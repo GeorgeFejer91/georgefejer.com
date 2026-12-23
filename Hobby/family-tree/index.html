@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fried &amp; Fejér · Family tree</title>
 <meta name="description" content="The family of Elemér Fejér, Ilona Szőllősy and György Artur Fejér, with original Hungarian newspaper scans and research notes.">
-<link rel="stylesheet" href="tree.css?v=7db2941-mobile">
+<link rel="stylesheet" href="tree.css?v=family-views-1">
 </head>
 <body>
 <header>
@@ -23,6 +23,35 @@
 <main id="tree">
   <h1>Fried <i>&amp;</i> Fejér</h1>
   <noscript><p>Open the <a href="archive/research.html">illustrated history</a> or <a href="family.ged">download the family tree</a>. Enable JavaScript for the interactive branches and album.</p></noscript>
+  <div id="views" role="group" aria-label="Family tree views" hidden>
+    <a href="#people" data-view="tree" aria-current="true">Continuous tree</a>
+    <a href="#chart-5" data-view="chart">Family chart</a>
+    <a href="#fan-5" data-view="fan">Ancestor fan</a>
+    <a href="#path-2-98" data-view="path">Connections</a>
+  </div>
+  <section id="charts" hidden aria-label="Interactive family charts">
+    <div class="chart-tools">
+      <label class="picker"><span id="focus-label">Center on</span>
+        <span class="pick"><span id="focus-title" aria-hidden="true"></span><select id="focus-person"></select></span>
+      </label>
+      <label class="picker" id="to-picker" hidden>To
+        <span class="pick"><span id="to-title" aria-hidden="true"></span><select id="to-person"></select></span>
+      </label>
+      <div class="chart-zoom" role="group" aria-label="Chart controls">
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="fit-chart" type="button">Fit</button>
+        <button id="save-chart" type="button">Save SVG</button>
+      </div>
+    </div>
+    <div id="canvas" tabindex="0" role="region" aria-label="Family diagram. Scroll or drag to move."></div>
+    <div class="chart-key">
+      <p id="chart-help"></p>
+      <button id="open-profile" type="button">Open profile</button>
+    </div>
+    <a class="booklet" href="archive/charts/Fejer-family-charts.pdf">Five family charts · Printable PDF ↓</a>
+    <details id="chart-index"><summary></summary><div id="chart-list"></div></details>
+  </section>
   <section id="people" hidden aria-label="Interactive family tree">
     <form id="finder" role="search">
       <label class="search">Find a relative
@@ -88,6 +117,7 @@
   </section>
   <section id="sources" aria-labelledby="source-title">
     <h2 id="source-title">Original documents</h2>
+    <p><a href="archive/charts/Fejer-family-charts.pdf">Print the five family charts</a> or choose a chart above to export a different branch.</p>
     <p>Open a newspaper at the relevant page. The <a href="archive/research.html">research notes</a> include translations, archive references and conflicting spellings.</p>
     <ul>
       <li><a href="archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_engagement.pdf#page=2"><span>5 Jan 1879</span>Arthur and Róza · Debreczen-Nagyváradi Értesítő</a></li>
@@ -118,8 +148,8 @@
   <div class="toolbar"><button id="back" type="button">← Back</button><button type="button" id="close" aria-label="Close details">Close ×</button></div>
   <div id="contents"></div>
 </dialog>
-<script src="data.js?v=7db2941-mobile" defer></script>
-<script src="tree.js?v=7db2941-mobile" defer></script>
-<script src="measure.min.js?v=7db2941-mobile" defer></script>
+<script src="data.js?v=family-views-1" defer></script>
+<script src="tree.js?v=family-views-1" defer></script>
+<script src="measure.min.js?v=family-views-1" defer></script>
 </body>
 </html>

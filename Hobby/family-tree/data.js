@@ -393,6 +393,13 @@ window.familyArchive = {
      ]
     ],
     [
+     "Artúr Fejér",
+     "Short form in a 1986 death index. The day and city agree with the Bor register.",
+     [
+      "S97"
+     ]
+    ],
+    [
      "Gy. Artur Fejér",
      "Abbreviated by the Bor index.",
      [
@@ -412,7 +419,8 @@ window.familyArchive = {
     "The medical examination index gives volume 117 page 163 and volume 76 page 369. The abbreviated Arthur Tivadar at 111/440 may be the same student.",
     "The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.",
     "No legal change of surname is implied by the index variants.",
-    "The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917."
+    "The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917.",
+    "The military archive reference in Csapody’s note 281 is HM HIM HL VII. 205. Pgy-Jug. 57. He reports the recorded interview as lost in note 271."
    ],
    "refs": [
     "S9",
@@ -428,6 +436,7 @@ window.familyArchive = {
     "S47",
     "S53",
     "S67",
+    "S97",
     "S14",
     "S15",
     "S48"
@@ -456,6 +465,7 @@ window.familyArchive = {
     "Fejer Artur Tivadar Gorgy",
     "Fejér Arthur György",
     "Fejér György",
+    "Fejér Artúr",
     "Fejér Gy. Artur",
     "Feier Artur",
     "Fejer Tivodor"
@@ -5180,6 +5190,13 @@ window.familyArchive = {
      ]
     ],
     [
+     "Edvárd Mandel",
+     "Form of his given name in the student entry for his son József.",
+     [
+      "S93"
+     ]
+    ],
+    [
      "Ede Mandel",
      "",
      [
@@ -5199,7 +5216,9 @@ window.familyArchive = {
     "S80",
     "S81",
     "S78",
+    "S93",
     "S79",
+    "S96",
     "S82"
    ],
    "parents": [
@@ -5208,7 +5227,8 @@ window.familyArchive = {
    "partners": [],
    "children": [
     111,
-    112
+    112,
+    130
    ],
    "siblings": [
     30
@@ -5216,6 +5236,7 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Mandel Eduárd",
+    "Mandel Edvárd",
     "Mandel Ede"
    ],
    "media": [
@@ -5235,7 +5256,7 @@ window.familyArchive = {
     ]
    ],
    "events": [
-    "Birth · 1850",
+    "Birth · 1850 · Nyírbátor, Hungary",
     "Death · 1943",
     "Director of the Bóni works in Nyírbátor"
    ],
@@ -5244,6 +5265,9 @@ window.familyArchive = {
    ],
    "refs": [
     "S82",
+    "S95",
+    "S93",
+    "S96",
     "S80"
    ],
    "parents": [
@@ -5256,7 +5280,8 @@ window.familyArchive = {
     115
    ],
    "siblings": [
-    112
+    112,
+    130
    ],
    "other": [
     [
@@ -5285,6 +5310,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S82",
+    "S93",
+    "S96",
     "S80"
    ],
    "parents": [
@@ -5297,7 +5324,8 @@ window.familyArchive = {
     114
    ],
    "siblings": [
-    111
+    111,
+    130
    ],
    "other": [],
    "queries": [
@@ -5347,14 +5375,24 @@ window.familyArchive = {
      [
       "S82"
      ]
+    ],
+    [
+     "Mandel Dezsőné",
+     "Married name in the Szentendre register, beside her birth name.",
+     [
+      "S95"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · ABT 1862 · Nyírbátor, Hungary"
+   ],
    "notes": [
     "The town biography identifies her as both the granddaughter of Eduárd and the wife of his son Dezső."
    ],
    "refs": [
-    "S82"
+    "S82",
+    "S95"
    ],
    "parents": [
     113,
@@ -6025,6 +6063,59 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "mandy"
+  },
+  "130": {
+   "sex": "M",
+   "names": [
+    [
+     "József Mandel",
+     "",
+     [
+      "S94"
+     ]
+    ],
+    [
+     "József Mandl",
+     "The student index gives both forms. A legal surname change has not been established.",
+     [
+      "S93"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 10 JUL 1860 · Nyírbátor, Hungary",
+    "Painter and photographer",
+    "Studied wood engraving after four years at a school for deaf students in Vienna · 1881",
+    "Death · 1944"
+   ],
+   "notes": [
+    "The university register names Edvárd as his parent. The family biography identifies József as a son of Eduárd. His year and town of birth and artistic training agree across the accounts.",
+    "The Szentendre list leaves his death open. Sófár gives 1944 without a cause. No verified Shoah attribution."
+   ],
+   "refs": [
+    "S94",
+    "S93",
+    "S95",
+    "S96",
+    "S80",
+    "S82"
+   ],
+   "parents": [
+    110
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    111,
+    112
+   ],
+   "other": [],
+   "queries": [
+    "Mandel József",
+    "Mandl József"
+   ],
+   "media": [],
+   "section": "mandy"
   }
  },
  "sources": {
@@ -6574,6 +6665,36 @@ window.familyArchive = {
    "Budapest directory, widow Szőllősy Tivadarné at Baross utca 75 (Arcanum preview)",
    [
     "https://adt.arcanum.com/hu/view/FszekCimNevTarak_20_019_01/?pg=417"
+   ]
+  ],
+  "S93": [
+   "ELTE University Archives, student register, entry Mandl, József (Mandel), 1881",
+   [
+    "https://libraryservices.elte.hu/leveltar/databasesnew.php?ekod=92"
+   ]
+  ],
+  "S94": [
+   "Sófár, April 2024, p. 9. A megye neves zsidó képzőművészei",
+   [
+    "https://sofar-ujsag.hu/wp-content/uploads/2024/09/sofar_2024_aprilis.pdf#page=9"
+   ]
+  ],
+  "S95": [
+   "Szomszédaink voltak / They Were Our Neighbours, Szentendre register, PDF pp. 86–91",
+   [
+    "https://mek.oszk.hu/16000/16026/16026.pdf#page=87"
+   ]
+  ],
+  "S96": [
+   "Mandel Eduárd, Hungarian Wikipedia, family section. Secondary identification of the artist",
+   [
+    "https://hu.wikipedia.org/w/index.php?title=Mandel_Edu%C3%A1rd&oldid=26185848"
+   ]
+  ],
+  "S97": [
+   "Könyvtáros, June 1987, Pótlások a lexikonokhoz az 1986. évről. Fejér Artúr, PDF p. 3",
+   [
+    "https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3"
    ]
   ]
  },

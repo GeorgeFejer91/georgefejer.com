@@ -191,6 +191,11 @@
 1 NAME György /Fejér/
 2 NOTE Alternate form in that index.
 2 SOUR @S67@
+1 NAME Artúr /Fejér/
+2 NOTE Short form in a 1986 death index. The day and city agree with the Bor register.
+2 SOUR @S97@
+1 NOTE The military archive reference in Csapody’s note 281 is HM HIM HL VII. 205. Pgy-Jug. 57. He reports the recorded interview as lost in note 271.
+1 SOUR @S27@
 1 NAME Gy. Artur /Fejér/
 2 NOTE Abbreviated by the Bor index.
 2 SOUR @S67@
@@ -1443,6 +1448,9 @@
 1 NOTE Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893.
 1 SOUR @S78@
 1 SOUR @S81@
+1 NAME Edvárd /Mandel/
+2 NOTE Form of his given name in the student entry for his son József.
+2 SOUR @S93@
 1 NAME Ede /Mandel/
 2 SOUR @S81@
 1 FAMC @F44@
@@ -1457,7 +1465,9 @@
 1 SEX M
 1 BIRT
 2 DATE 1850
+2 PLAC Nyírbátor, Hungary
 2 SOUR @S82@
+2 SOUR @S95@
 1 DEAT
 2 DATE 1943
 2 SOUR @S82@
@@ -1484,6 +1494,13 @@
 1 NAME Gizella /Kern/
 2 SOUR @S82@
 1 SEX F
+1 NAME /Mandel/ Dezsőné
+2 NOTE Married name in the Szentendre register, beside her birth name.
+2 SOUR @S95@
+1 BIRT
+2 DATE ABT 1862
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S95@
 1 NOTE The town biography identifies her as both the granddaughter of Eduárd and the wife of his son Dezső.
 1 FAMC @F46@
 1 FAMS @F47@
@@ -1664,6 +1681,32 @@
 2 RELA Father-in-law
 2 SOUR @S82@
 1 NOTE The biography calls him a son-in-law of Dezső. It does not specify which daughter he married.
+0 @I130@ INDI
+1 NAME József /Mandel/
+2 SOUR @S94@
+1 NAME József /Mandl/
+2 NOTE The student index gives both forms. A legal surname change has not been established.
+2 SOUR @S93@
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1860
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S93@
+2 SOUR @S94@
+1 OCCU Painter and photographer
+2 SOUR @S94@
+1 EVEN
+2 TYPE Studied wood engraving after four years at a school for deaf students in Vienna
+2 DATE 1881
+2 SOUR @S93@
+1 DEAT
+2 DATE 1944
+2 SOUR @S94@
+1 NOTE The university register names Edvárd as his parent. The family biography identifies József as a son of Eduárd. His year and town of birth and artistic training agree across the accounts.
+1 NOTE The Szentendre list leaves his death open. Sófár gives 1944 without a cause. No verified Shoah attribution.
+1 SOUR @S95@
+1 SOUR @S96@
+1 FAMC @F45@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -1951,6 +1994,9 @@
 1 HUSB @I110@
 1 CHIL @I111@
 1 CHIL @I112@
+1 CHIL @I130@
+1 SOUR @S93@
+1 SOUR @S96@
 1 SOUR @S80@
 1 SOUR @S82@
 0 @F46@ FAM
@@ -2285,4 +2331,19 @@
 0 @S92@ SOUR
 1 TITL Budapest directory, widow Szőllősy Tivadarné at Baross utca 75 (Arcanum preview)
 1 NOTE https://adt.arcanum.com/hu/view/FszekCimNevTarak_20_019_01/?pg=417
+0 @S93@ SOUR
+1 TITL ELTE University Archives, student register, entry Mandl, József (Mandel), 1881
+1 NOTE https://libraryservices.elte.hu/leveltar/databasesnew.php?ekod=92
+0 @S94@ SOUR
+1 TITL Sófár, April 2024, p. 9. A megye neves zsidó képzőművészei
+1 NOTE https://sofar-ujsag.hu/wp-content/uploads/2024/09/sofar_2024_aprilis.pdf#page=9
+0 @S95@ SOUR
+1 TITL Szomszédaink voltak / They Were Our Neighbours, Szentendre register, PDF pp. 86–91
+1 NOTE https://mek.oszk.hu/16000/16026/16026.pdf#page=87
+0 @S96@ SOUR
+1 TITL Mandel Eduárd, Hungarian Wikipedia, family section. Secondary identification of the artist
+1 NOTE https://hu.wikipedia.org/w/index.php?title=Mandel_Edu%C3%A1rd&oldid=26185848
+0 @S97@ SOUR
+1 TITL Könyvtáros, June 1987, Pótlások a lexikonokhoz az 1986. évről. Fejér Artúr, PDF p. 3
+1 NOTE https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3
 0 TRLR

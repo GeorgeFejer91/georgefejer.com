@@ -21,7 +21,7 @@
   }
   const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const names = p => [...new Set(p.names.map(n => n[0]))];
-  const title = i => ({46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
+  const title = i => ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
   let kind = 'All', moreImages = false;
   const pages = [];
@@ -142,6 +142,7 @@
       target.scrollIntoView({block:'center'});
     };
     actions.append(locateButton);
+    if(window.treeUI?.chart)actions.append(button('Family chart',()=>{close();window.treeUI.chart(id);}));
     if(p.parents.length+p.partners.length+p.children.length+p.other.length)
       actions.append(button('Family',scrollTo('.relations button')));
     if(p.media.length)actions.append(button('Images ('+p.media.length+')',scrollTo('.pictures button')));
@@ -329,6 +330,7 @@
     for(let j=path.get(i);j;j=path.get(j))if(folds.has(j))setOpen(j,true);
   }
   function locate(i) {
+    if(!$('charts').hidden)window.treeUI.showTree();
     reveal(i);
     const node=nodes.get(i);
     node.focus({preventScroll:true});
@@ -395,6 +397,7 @@
       open('person',id);
     } else if (modal.open) close();
   }
+  window.treeUI={title,years,clean,profile:i=>open('person',i)};
   window.addEventListener('hashchange',showLinkedPerson);
   showLinkedPerson();
 })();
