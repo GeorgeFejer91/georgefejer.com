@@ -503,5 +503,101 @@
     "credit": "Semmelweis University Archives · Végbizonyítványok névmutatója · p. 25",
     "url": "https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25",
     "license": "Index entry"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/eduard-mandel.jpg",
+    "title": "Eduárd Mandel",
+    "date": "19th century",
+    "caption": "Also called Ede. Ábrahám’s younger brother founded the Bóni works in Nyírbátor.",
+    "ids": [
+      110
+    ],
+    "credit": "Town of Nyírbátor · photographer unknown",
+    "url": "https://nyirbator.hu/turista/latnivalok/mandel-eduard",
+    "license": "Historical photograph"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/samuel-mandy.jpg",
+    "title": "Sámuel Mándy",
+    "date": "1926–27",
+    "caption": "The handwritten signature reads K. Mándy Sámuel. The initial refers to Kántorjánosi.",
+    "ids": [
+      117
+    ],
+    "credit": "OSZK Kézirattár · Arckep_0242 · Béla Halmi, Strelisky",
+    "url": "https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/",
+    "license": "Public domain"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/samuel-mandy-verso.jpg",
+    "title": "The reverse of Sámuel’s portrait",
+    "date": "Studio imprint",
+    "caption": "The back identifies the Budapest studio and plate 15309. The imprint includes 1917. The library dates the portrait to 1926–27.",
+    "ids": [
+      117
+    ],
+    "credit": "OSZK Kézirattár · Arckep_0242 · Béla Halmi, Strelisky",
+    "url": "https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/",
+    "license": "Public domain"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandy-genealogy.jpg",
+    "title": "Four generations of the Mándy family",
+    "date": "Early 20th century",
+    "caption": "The bracket under Sámuel and Paula leads to Sándor, Thyra, Tibor and Pál. Géza is Sámuel’s brother.",
+    "ids": [
+      35,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "credit": "Béla Kempelen · Magyar nemes családok",
+    "url": "https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/k_laa-mzzxw-Title.html#Heading8728",
+    "license": "Historical genealogy"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-mandi.png",
+    "title": "Mandel and Mándi in the name index",
+    "date": "1881 and 1893",
+    "caption": "The places and relationships need checking against the decrees. The word gyerm. places Géza under Sámuel as a child, in conflict with the family table.",
+    "ids": [
+      35,
+      117,
+      118
+    ],
+    "credit": "Századunk névváltoztatásai · p. 155",
+    "url": "https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157",
+    "license": "Historical name index"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-mandy-1923.png",
+    "title": "Ábrahám Mandel’s grandson",
+    "date": "27 Jan 1923",
+    "caption": "The article names Samu Mándy’s father Ignác, grandfather Ábrahám and father-in-law Pál Mandel.",
+    "ids": [
+      117,
+      35,
+      30,
+      32
+    ],
+    "credit": "Egyenlőség · p. 2 · Cluj University Library",
+    "url": "archive/sources/XLII-04-19230127.pdf#page=2",
+    "license": "Historical newspaper"
   }
 ]

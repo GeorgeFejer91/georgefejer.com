@@ -233,6 +233,13 @@
 1 FAMC @F8@
 1 SOUR @S16@
 1 SOUR @S13@
+1 OCCU Wine wholesaler and sparkling wine producer in Sátoraljaújhely
+2 SOUR @S68@
+1 SOUR @S71@
+1 SOUR @S72@
+1 SOUR @S92@
+1 NOTE The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75.
+1 FAMS @F40@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -484,6 +491,11 @@
 1 SOUR @S21@
 1 SOUR @S23@
 1 SOUR @S24@
+1 NAME Jákob /Mandel/
+2 SOUR @S22@
+1 NAME Jákob /Mendli/
+2 NOTE Historical form reproduced in Várkonyi, PDF p. 82.
+2 SOUR @S24@
 0 @I29@ INDI
 1 NAME Amália /Nagy/
 1 SEX F
@@ -513,6 +525,7 @@
 1 SOUR @S23@
 1 SOUR @S24@
 1 SOUR @S29@
+1 FAMC @F44@
 0 @I31@ INDI
 1 NAME Johanna /Képes/
 1 SEX F
@@ -557,6 +570,7 @@
 2 FILE archive/images/pal-mandel-1896.jpeg
 3 FORM jpeg
 2 TITL Pál Mandel, parliamentarian
+1 FAMS @F49@
 0 @I33@ INDI
 1 NAME /Fuchs/
 1 SEX F
@@ -577,6 +591,31 @@
 1 FAMC @F12@
 1 SOUR @S21@
 1 SOUR @S22@
+1 NAME Ignátz /Mandel/
+2 SOUR @S22@
+1 NAME Ignác /Mandel/
+2 SOUR @S83@
+1 NAME Ignácz /Mándy/
+2 NOTE Later family name. He received the territorial designation kántorjánosi in 1896.
+2 SOUR @S84@
+1 NAME kántorjánosi /Mándy/ Ignácz
+2 NOTE Hungarian order with territorial designation.
+2 SOUR @S85@
+1 BIRT
+2 DATE 1837
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S84@
+1 DEAT
+2 DATE 1912
+2 PLAC Budapest, Hungary
+2 SOUR @S84@
+1 EVEN
+2 TYPE Grant of nobility
+2 DATE 10 OCT 1896
+2 SOUR @S84@
+1 SOUR @S86@
+1 NOTE The name index lists a Mandel Ignácz changing to Mándi in Kis-János, decree 16815/1893. Identification is provisional.
+1 FAMS @F48@
 0 @I36@ INDI
 1 NAME József /Mandel/
 1 SEX M
@@ -1211,6 +1250,420 @@
 2 SOUR @S66@
 1 NOTE Her mother’s given name, exact prewar address and transport history match Erzsébet. The entries do not give her mother’s birth surname or identify her father.
 1 SOUR @S66@
+0 @I95@ INDI
+1 NAME Margit /Beer/
+2 SOUR @S68@
+1 SEX F
+1 OCCU Owner of Szőllősy Tivadar utóda, a wine and spirits business
+2 SOUR @S71@
+1 NOTE The 1907 register gives her birth and married names together. Tivadar could sign for the firm. In 1908 she appears in a partnership with Albert Friedmann and Herman Rübner.
+1 SOUR @S72@
+1 SOUR @S91@
+1 SOUR @S92@
+1 NAME /Szőllősy/ Tivadarné
+2 NOTE Married name in the commercial register.
+2 SOUR @S71@
+1 NAME /Szöllösy/ Tivadarné
+2 NOTE Married name in her mother’s death notice.
+2 SOUR @S73@
+1 FAMS @F40@
+1 FAMC @F41@
+0 @I96@ INDI
+1 NAME Dr. Mór /Beer/
+2 SOUR @S74@
+1 SEX M
+1 DEAT
+2 DATE 14 JUN 1917
+2 PLAC Lőcse, Hungary (Levoča, Slovakia)
+2 SOUR @S74@
+1 OCCU Lawyer in Lőcse
+2 SOUR @S68@
+1 NOTE His obituary mentions six daughters. The family notices identify four by name.
+1 FAMS @F41@
+0 @I97@ INDI
+1 NAME Jeanette /Kuffler/
+2 SOUR @S73@
+1 SEX F
+1 DEAT
+2 DATE 21 FEB 1915
+2 SOUR @S73@
+1 NOTE The obituary gives her age as 62. Her daughter Ilona’s Budapest memorial record also calls her Janka.
+1 SOUR @S75@
+1 NAME Janka /Kuffler/
+2 NOTE Given name in the local report.
+2 SOUR @S73@
+1 NAME Dr. /Beer/ Mórné
+2 NOTE Married name.
+2 SOUR @S73@
+1 FAMS @F41@
+0 @I98@ INDI
+1 NAME Ilona /Beer/
+2 SOUR @S73@
+1 SEX F
+1 BIRT
+2 DATE 1876
+2 PLAC Lőcse, Hungary (Levoča, Slovakia)
+2 SOUR @S75@
+1 DEAT
+2 DATE 1944
+2 NOTE Murdered in the Shoah. The exact date and place are disputed.
+2 SOUR @S75@
+2 SOUR @S76@
+1 NOTE Her mother’s 1915 notice names Dr. Márk Róth as her husband. Yad Vashem 5801190 gives 2 July in Bécs (Vienna). Record 6802448 gives 15 August and a different form of her mother’s name.
+1 NOTE A testimony for Ilona Rut née Ber names a different husband and residence. It remains a separate lead.
+1 SOUR @S77@
+1 NAME Dr. /Róth/ Márkné
+2 NOTE Married name in the 1915 family notice.
+2 SOUR @S73@
+1 NAME Ilona /Roth/
+2 NOTE Married surname in the memorial index.
+2 SOUR @S75@
+1 FAMC @F41@
+1 FAMS @F42@
+0 @I99@ INDI
+1 NAME Dr. Márk /Róth/
+2 SOUR @S73@
+1 SEX M
+1 NOTE His wife was a widow according to the Budapest memorial record.
+1 SOUR @S75@
+1 NAME Mark /Roth/
+2 NOTE Spelling in the memorial index.
+2 SOUR @S75@
+1 FAMS @F42@
+0 @I100@ INDI
+1 NAME Angella /Beer/
+2 SOUR @S73@
+1 SEX F
+1 NOTE Already widowed by February 1915.
+1 NAME Angela /Beer/
+2 SOUR @S74@
+1 NAME Dr. /Goldner/ Fülöpné
+2 NOTE Married name. The notice uses özv. for widow.
+2 SOUR @S73@
+1 FAMC @F41@
+1 FAMS @F43@
+0 @I101@ INDI
+1 NAME Dr. Fülöp /Goldner/
+2 SOUR @S73@
+1 SEX M
+1 DEAT
+2 DATE BEF 27 FEB 1915
+2 SOUR @S73@
+1 FAMS @F43@
+0 @I102@ INDI
+1 NAME Mariska /Beer/
+2 SOUR @S73@
+1 SEX F
+1 FAMC @F41@
+0 @I103@ INDI
+1 NAME Erzsi /Róth/
+2 SOUR @S73@
+1 SEX F
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I104@ INDI
+1 NAME Imre /Róth/
+2 SOUR @S73@
+1 SEX M
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I105@ INDI
+1 NAME Károly /Róth/
+2 SOUR @S73@
+1 SEX M
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I106@ INDI
+1 NAME Magda /Róth/
+2 SOUR @S73@
+1 SEX F
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I107@ INDI
+1 NAME Marianne /Goldner/
+2 SOUR @S73@
+1 SEX F
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I108@ INDI
+1 NAME Pista /Goldner/
+2 SOUR @S73@
+1 SEX M
+1 ASSO @I97@
+2 RELA Grandmother
+2 SOUR @S73@
+1 ASSO @I96@
+2 RELA Grandfather
+2 SOUR @S73@
+1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+0 @I109@ INDI
+1 NAME Simon /Mandel/
+2 SOUR @S78@
+1 SEX M
+1 NOTE The Hungarian Jewish Lexicon credits Simon and five sons with founding the Jewish community of Nyírbátor around 1816. Two sons are identified here.
+1 SOUR @S79@
+1 FAMS @F44@
+0 @I110@ INDI
+1 NAME Eduárd /Mandel/
+2 SOUR @S80@
+1 SEX M
+1 BIRT
+2 DATE 1814
+2 SOUR @S81@
+1 DEAT
+2 DATE 1899
+2 SOUR @S81@
+1 OCCU Founder of the Bóni industrial works in Nyírbátor
+2 SOUR @S80@
+1 NOTE Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893.
+1 SOUR @S78@
+1 SOUR @S81@
+1 NAME Ede /Mandel/
+2 SOUR @S81@
+1 FAMC @F44@
+1 FAMS @F45@
+1 OBJE
+2 FILE archive/images/eduard-mandel.jpg
+3 FORM jpeg
+2 TITL Eduárd Mandel
+0 @I111@ INDI
+1 NAME Dezső /Mandel/
+2 SOUR @S82@
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 SOUR @S82@
+1 DEAT
+2 DATE 1943
+2 SOUR @S82@
+1 OCCU Director of the Bóni works in Nyírbátor
+2 SOUR @S82@
+1 NOTE Son of Eduárd. His wife Gizella was the daughter of his sister Mária. The town biography describes six daughters and a son.
+1 ASSO @I129@
+2 RELA Son-in-law
+2 SOUR @S82@
+1 FAMC @F45@
+1 FAMS @F47@
+0 @I112@ INDI
+1 NAME Mária /Mandel/
+2 SOUR @S82@
+1 SEX F
+1 FAMC @F45@
+1 FAMS @F46@
+0 @I113@ INDI
+1 NAME Leopold /Kern/
+2 SOUR @S82@
+1 SEX M
+1 FAMS @F46@
+0 @I114@ INDI
+1 NAME Gizella /Kern/
+2 SOUR @S82@
+1 SEX F
+1 NOTE The town biography identifies her as both the granddaughter of Eduárd and the wife of his son Dezső.
+1 FAMC @F46@
+1 FAMS @F47@
+0 @I115@ INDI
+1 NAME András /Mandel/
+2 SOUR @S82@
+1 SEX M
+1 OCCU Farmer and board member of Bóni R.T.
+2 SOUR @S82@
+1 FAMC @F47@
+0 @I116@ INDI
+1 NAME Terézia /Polatzek/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1842
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S84@
+1 DEAT
+2 DATE 1884
+2 PLAC Vienna, Austria
+2 SOUR @S84@
+1 FAMS @F48@
+0 @I117@ INDI
+1 NAME Sámuel /Mándy/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1860
+2 PLAC Kántorjánosi, Hungary
+2 SOUR @S87@
+1 DEAT
+2 DATE 18 NOV 1942
+2 PLAC Budapest, Hungary
+2 SOUR @S87@
+1 OCCU Member of the Hungarian Parliament
+2 SOUR @S83@
+1 NOTE The 1923 newspaper calls him a grandson of Ábrahám Mandel. It identifies Ignác Mandel as his father and the MP Pál Mandel as his father-in-law.
+1 NOTE Mándi is a possible intermediate surname. The entry under 40266/1881 calls Géza a child of Sámuel, although the family table shows them as brothers.
+1 SOUR @S86@
+1 SOUR @S88@
+1 NAME Samu /Mándy/
+2 NOTE Form used in 1923.
+2 SOUR @S83@
+1 NAME Sámuel Dezső /Mándy/
+2 SOUR @S88@
+1 NAME K. /Mándy/ Sámuel
+2 NOTE Signature on his portrait. K. stands for kántorjánosi.
+2 SOUR @S90@
+1 NAME Sámuel /Mandel/
+2 NOTE Probable earlier family name. The 1881 entry needs verification against the decree.
+2 SOUR @S86@
+1 FAMC @F48@
+1 FAMS @F50@
+1 OBJE
+2 FILE archive/images/samuel-mandy.jpg
+3 FORM jpeg
+2 TITL Sámuel Mándy
+0 @I118@ INDI
+1 NAME Géza /Mándy/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 1867
+2 PLAC Kántorjánosi, Hungary
+2 SOUR @S84@
+1 NOTE Kempelen and the grave history identify him as Sámuel’s brother. The 1881 entry linking the names Mandel and Mándi instead calls Géza a child.
+1 SOUR @S86@
+1 SOUR @S88@
+1 FAMC @F48@
+1 FAMS @F51@
+0 @I119@ INDI
+1 NAME Paula /Mandel/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1867
+2 PLAC Budapest, Hungary
+2 SOUR @S84@
+1 NOTE Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Paula’s mother has yet to be verified.
+1 SOUR @S83@
+1 FAMC @F49@
+1 FAMS @F50@
+0 @I120@ INDI
+1 NAME Margit /Fischer/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1872
+2 PLAC Budapest, Hungary
+2 SOUR @S84@
+1 FAMS @F51@
+0 @I121@ INDI
+1 NAME Sándor /Mándy/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 1885
+2 PLAC Kántorjánosi, Hungary
+2 SOUR @S84@
+1 OCCU Landowner and member of parliament
+2 SOUR @S89@
+1 NOTE Nagyatád’s library names his father and wife. Its current biography gives 1948 as his death year, while a search index retained 1955. The civil entry remains to be checked.
+1 SOUR @S89@
+1 NAME Dr. Sándor /Mándy/
+2 SOUR @S89@
+1 FAMC @F50@
+1 FAMS @F52@
+0 @I122@ INDI
+1 NAME Erzsébet /Dévay/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1887
+2 PLAC Budapest, Hungary
+2 SOUR @S84@
+1 SOUR @S89@
+1 FAMS @F52@
+0 @I123@ INDI
+1 NAME Thyra /Mándy/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1887
+2 PLAC Kántorjánosi, Hungary
+2 SOUR @S84@
+1 FAMC @F50@
+1 FAMS @F53@
+0 @I124@ INDI
+1 NAME Ferencz /Jeszenszky/ Jr.
+2 SOUR @S84@
+1 SEX M
+1 NAME kisjeszenei és megyefalvai ifj. /Jeszenszky/ Ferencz
+2 NOTE Hungarian order with territorial designation.
+2 SOUR @S84@
+1 FAMS @F53@
+0 @I125@ INDI
+1 NAME Ferencz /Jeszenszky/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 1910
+2 SOUR @S84@
+1 FAMC @F53@
+0 @I126@ INDI
+1 NAME Mária /Jeszenszky/
+2 SOUR @S84@
+1 SEX F
+1 BIRT
+2 DATE 1911
+2 SOUR @S84@
+1 FAMC @F53@
+0 @I127@ INDI
+1 NAME Tibor /Mándy/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 PLAC Kántorjánosi, Hungary
+2 SOUR @S84@
+1 FAMC @F50@
+0 @I128@ INDI
+1 NAME Pál /Mándy/
+2 SOUR @S84@
+1 SEX M
+1 BIRT
+2 DATE 1893
+2 PLAC Baranyaszentlőrincz, Hungary
+2 SOUR @S84@
+1 FAMC @F50@
+0 @I129@ INDI
+1 NAME Károly /Knap/
+2 SOUR @S82@
+1 SEX M
+1 OCCU Director of Bóni R.T.
+2 SOUR @S82@
+1 ASSO @I111@
+2 RELA Father-in-law
+2 SOUR @S82@
+1 NOTE The biography calls him a son-in-law of Dezső. It does not specify which daughter he married.
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -1457,6 +1910,102 @@
 1 WIFE @I93@
 1 CHIL @I92@
 1 SOUR @S65@
+0 @F40@ FAM
+1 HUSB @I8@
+1 WIFE @I95@
+1 MARR Y
+2 NOTE Wedding announced for 11 December 1906 and reported by 15 December. Exact civil date unverified.
+2 SOUR @S70@
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S70@
+1 SOUR @S71@
+1 SOUR @S73@
+0 @F41@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I98@
+1 CHIL @I100@
+1 CHIL @I102@
+1 CHIL @I95@
+1 SOUR @S68@
+1 SOUR @S73@
+1 SOUR @S74@
+0 @F42@ FAM
+1 HUSB @I99@
+1 WIFE @I98@
+1 SOUR @S73@
+1 SOUR @S75@
+1 SOUR @S76@
+0 @F43@ FAM
+1 HUSB @I101@
+1 WIFE @I100@
+1 SOUR @S73@
+0 @F44@ FAM
+1 HUSB @I109@
+1 CHIL @I30@
+1 CHIL @I110@
+1 SOUR @S78@
+1 SOUR @S79@
+0 @F45@ FAM
+1 HUSB @I110@
+1 CHIL @I111@
+1 CHIL @I112@
+1 SOUR @S80@
+1 SOUR @S82@
+0 @F46@ FAM
+1 HUSB @I113@
+1 WIFE @I112@
+1 CHIL @I114@
+1 SOUR @S82@
+0 @F47@ FAM
+1 HUSB @I111@
+1 WIFE @I114@
+1 CHIL @I115@
+1 SOUR @S82@
+0 @F48@ FAM
+1 HUSB @I35@
+1 WIFE @I116@
+1 CHIL @I117@
+1 CHIL @I118@
+1 MARR
+2 DATE 1859
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S84@
+1 SOUR @S83@
+1 SOUR @S84@
+1 SOUR @S88@
+0 @F49@ FAM
+1 HUSB @I32@
+1 CHIL @I119@
+1 SOUR @S83@
+1 SOUR @S84@
+0 @F50@ FAM
+1 HUSB @I117@
+1 WIFE @I119@
+1 CHIL @I121@
+1 CHIL @I123@
+1 CHIL @I127@
+1 CHIL @I128@
+1 NOTE Kempelen draws one bracket from Sámuel and Paula to four children. Nagyatád’s library confirms Sándor’s father.
+1 SOUR @S89@
+1 SOUR @S84@
+1 SOUR @S83@
+0 @F51@ FAM
+1 HUSB @I118@
+1 WIFE @I120@
+1 SOUR @S84@
+0 @F52@ FAM
+1 HUSB @I121@
+1 WIFE @I122@
+1 SOUR @S84@
+1 SOUR @S89@
+0 @F53@ FAM
+1 HUSB @I124@
+1 WIFE @I123@
+1 CHIL @I125@
+1 CHIL @I126@
+1 SOUR @S84@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -1658,4 +2207,82 @@
 0 @S67@ SOUR
 1 TITL Tamás Csapody, Bortól Szombathelyig, volume I, PDF pp. 33, 45, 220. Fejér Arthur György
 1 NOTE https://mek.oszk.hu/16900/16957/pdf/16957_1.pdf#page=33
+0 @S68@ SOUR
+1 TITL Szepesi Hírnök, 13 October 1906. Engagement of Margit Beer and Tivadar Szőllősy (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=252
+0 @S69@ SOUR
+1 TITL Budapesti Hírlap, 14 October 1906. Engagement of Margit and Tivadar (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/BudapestiHirlap_1906_10/?pg=345
+0 @S70@ SOUR
+1 TITL Szepesi Hírnök, 8 and 15 December 1906. Wedding announcement and subsequent report (Arcanum previews)
+1 NOTE https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=303
+1 NOTE https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=312
+0 @S71@ SOUR
+1 TITL Központi Értesítő, 12 December 1907. Trade entry 21498, Szőllősy Tivadar utóda (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1907_2/?pg=1026
+0 @S72@ SOUR
+1 TITL Központi Értesítő, 23 July 1908. Wine business partnership (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1908_2/?pg=168
+0 @S73@ SOUR
+1 TITL Szepesi Hírnök, 27 February 1915. Family announcement and obituary of Dr. Beer Mórné, born Jeanette Kuffler (Arcanum previews)
+1 NOTE https://adt.arcanum.com/hu/view/SzepesiErtesito_1915/?pg=37
+0 @S74@ SOUR
+1 TITL Szepesi Hírnök, 16 June 1917. Death of Dr. Mór Beer and family notice (Arcanum previews)
+1 NOTE https://adt.arcanum.com/hu/view/SzepesiErtesito_1917/?pg=186
+0 @S75@ SOUR
+1 TITL Yad Vashem 5801190. Ilona Roth née Beer, Holocaust Documentation Center, Budapest
+1 NOTE https://collections.yadvashem.org/en/names/5801190
+0 @S76@ SOUR
+1 TITL Yad Vashem 6802448. Ilona Roth, Hungarian victim card
+1 NOTE https://collections.yadvashem.org/en/names/6802448
+0 @S77@ SOUR
+1 TITL Yad Vashem 981006. Ilona Rut née Ber, Page of Testimony. Identity unresolved
+1 NOTE https://collections.yadvashem.org/en/names/981006
+0 @S78@ SOUR
+1 TITL Tibor Várkonyi, A megtalált anya (2017), chapter 3.1.7, PDF pp. 95–97. Simon and his sons
+1 NOTE https://mek.oszk.hu/17500/17599/17599.pdf#page=95
+0 @S79@ SOUR
+1 TITL Magyar zsidó lexikon (1929), Nyírbátor. Early history of the Jewish community
+1 NOTE https://mek.oszk.hu/04000/04093/pdf/n.pdf#page=35
+0 @S80@ SOUR
+1 TITL Nyírbátor, biography and photograph of Eduárd Mandel
+1 NOTE https://nyirbator.hu/turista/latnivalok/mandel-eduard
+0 @S81@ SOUR
+1 TITL Sófár XV/5, p. 2. Ede Mandel and Nyírbátor
+1 NOTE https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-5.pdf#page=2
+0 @S82@ SOUR
+1 TITL Nyírbátor, biography of Dezső Mandel and the Kern family
+1 NOTE https://nyirbator.hu/turista/latnivalok/mandel-dezso
+0 @S83@ SOUR
+1 TITL Egyenlőség, 27 January 1923, p. 2. Mandel Ábrahám unokája
+1 NOTE archive/sources/XLII-04-19230127.pdf
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/92351/1/XLII-04-19230127.pdf#page=2
+0 @S84@ SOUR
+1 TITL Béla Kempelen, Magyar nemes családok. Mándy (kántorjánosi), genealogy table
+1 NOTE https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/k_laa-mzzxw-Title.html#Heading8728
+1 NOTE https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/images/k_laa-mzzxw55.jpg
+0 @S85@ SOUR
+1 TITL Béla Kempelen, Magyar nemesi almanach 1867–1909 (1910), Mándy
+1 NOTE https://real-eod.mtak.hu/8354/1/CsaladHely_NevtarArchontologia_Magyar_nemesi_almanach_1867_1909_Kempelen.pdf#page=90
+0 @S86@ SOUR
+1 TITL Századunk névváltoztatásai, p. 155. Two Mándi entries, attribution uncertain
+1 NOTE https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157
+0 @S87@ SOUR
+1 TITL Necropolium, kántorjánosi Mándy Sámuel, parliamentary biography
+1 NOTE https://necropolium.grgtth.com/szemelyek/mandy-samuel
+0 @S88@ SOUR
+1 TITL Köztérkép, kántorjánosi Mándy family grave
+1 NOTE https://www.kozterkep.hu/30344/kantorjanosi-mandy-csalad-siremleke
+0 @S89@ SOUR
+1 TITL Bertók László Városi Könyvtár, Nagyatád. Dr. Sándor Mándy
+1 NOTE https://konyvtar.nksk.hu/encyclopedia/mandy-sandor-dr/
+0 @S90@ SOUR
+1 TITL OSZK Kézirattár, Arckep_0242. K. Mándy Sámuel képmása, Béla Halmi, Strelisky
+1 NOTE https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/
+0 @S91@ SOUR
+1 TITL Magyar Kereskedők Lapja, 21 December 1907. Szőllősy Tivadar utóda (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/MagyarKereskedokLapja_1907_07-12/?pg=378
+0 @S92@ SOUR
+1 TITL Budapest directory, widow Szőllősy Tivadarné at Baross utca 75 (Arcanum preview)
+1 NOTE https://adt.arcanum.com/hu/view/FszekCimNevTarak_20_019_01/?pg=417
 0 TRLR

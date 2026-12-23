@@ -71,7 +71,7 @@ The [5 January 1879 engagement announcement](sources/Debreczen_Nagyvaradi_Ertesi
 
 [Derecske’s local history](https://anno.derecske.hu/cikkek/anno/a-morgo-multja-derecsken/) places Jakab’s birth in Nyírbátor in 1832 and his death in Derecske on 14 January 1890. [Tibor Várkonyi](https://mek.oszk.hu/17500/17599/17599.pdf#page=81) also gives 1832. [Egyenlőség](https://adt.arcanum.com/hu/view/Egyenloseg_1890/?pg=38) places him in his 58th year, while a [Pesti Hírlap preview](https://adt.arcanum.com/hu/view/PestiHirlap_1890_01/?pg=302) reads 48th. The discrepancy may be in the print or its transcription.
 
-**The two portraits** in the [family album](../index.html#album) show Jakab’s brother Dr. Pál Mandel. [Menyhért Szabó’s account](https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-3.pdf#page=9) names all five brothers and reproduces the yearbook likeness. The [second photograph](https://commons.wikimedia.org/wiki/File:Mandel_P%C3%A1l_k%C3%A9pvisel%C5%91.jpg) shows a different pose. The precise year of that sitting is uncertain. The Pál named among Amália’s children in 1904 belongs to a later generation.
+**Two portraits** in the [family album](../index.html#album) show Jakab’s brother Dr. Pál Mandel. [Menyhért Szabó’s account](https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-3.pdf#page=9) names all five brothers and reproduces the yearbook likeness. The [second photograph](https://commons.wikimedia.org/wiki/File:Mandel_P%C3%A1l_k%C3%A9pvisel%C5%91.jpg) shows a different pose. The precise year of that sitting is uncertain. The Pál named among Amália’s children in 1904 belongs to a later generation.
 
 ### Goldhammer, Gerő, Fried and Békés
 
@@ -81,7 +81,23 @@ The [5 January 1879 engagement announcement](sources/Debreczen_Nagyvaradi_Ertesi
 
 Decree **1177/1890** covers **Lajos, Sándor and Gyula Fried → Békés** together. The 1887 cards for Márton (**57006**), Adolf (**57839**) and Emil (**15076**, indexed *Békes*) are plausible individual matches. The index places Márton in Budapest and the others in Debrecen. There is no established blood connection between this Fried family and Elemér’s father. A shared surname alone would be insufficient.
 
-The [MACSE index](https://macse.hu/db/names/names.php) gives the 1890 entries on page 3, lines 17–19 and page 4, lines 9–10. The three 1887 entries are on page 3, lines 2, 3 and 10. A surname change applies to the people named on the record. It does not automatically apply to later generations. The directory preserves known birth and married names, labels uncertain readings, and offers unverified Hungarian marriage forms separately as search terms.
+The [MACSE index](https://macse.hu/db/names/names.php) gives the 1890 entries on page 3, lines 17–19 and page 4, lines 9–10. The three 1887 entries are on page 3, lines 2, 3 and 10. A surname change applies to the people named on the record. It does not automatically apply to later generations. The tree preserves known birth and married names, labels uncertain readings, and offers unverified Hungarian marriage forms separately as search terms.
+
+## Simon Mandel and the Mándy family
+
+The earliest name so far in Róza’s paternal line is **Simon Mandel**. [Tibor Várkonyi’s family history, chapter 3.1.7](https://mek.oszk.hu/17500/17599/17599.pdf#page=95) identifies Ábrahám as Simon’s son and Eduárd as Ábrahám’s younger brother. The [Hungarian Jewish Lexicon of 1929](https://mek.oszk.hu/04000/04093/pdf/n.pdf#page=35) associates Simon and five sons with the beginnings of Nyírbátor’s Jewish community around 1816. The line runs from Simon through Ábrahám and Jakab to Róza. Ilona’s mother remains unverified.
+
+**Eduárd and his family.** The [town’s biography](https://nyirbator.hu/turista/latnivalok/mandel-eduard) shows Eduárd Mandel, also called [Ede](https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-5.pdf#page=2), who founded the Bóni works in Nyírbátor. His son [Dezső](https://nyirbator.hu/turista/latnivalok/mandel-dezso) took over the works when he married Gizella Kern. The town names Gizella’s parents as Leopold Kern and Mária Mandel, Eduárd’s daughter. This makes Gizella the niece of her husband. The biography names their son András and mentions six daughters. It calls Károly Knap a son-in-law without identifying his wife. Another Dezső Mandel, husband of Laura Deutsch, appears separately in the Derecske family.
+
+**The change from Mandel to Mándy.** In [Egyenlőség, 27 January 1923, page 2](sources/XLII-04-19230127.pdf#page=2), the writer identifies Samu Mándy’s father as Ignác Mandel, his grandfather as Ábrahám Mandel and his father-in-law as Pál Mandel, the member of parliament. The article criticized Samu’s politics. Its reference to industrialist Dezső as an uncle does not fit the generations described by Várkonyi and the town. The tree leaves that claim aside.
+
+[Béla Kempelen’s family table](https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/k_laa-mzzxw-Title.html#Heading8728) dates the marriage of **Ignácz Mandel**, later **kántorjánosi Mándy Ignácz**, and **Terézia Polatzek** to 1859 at Sátoraljaújhely. It places Sámuel and Géza together as sons. The [1910 almanac](https://real-eod.mtak.hu/8354/1/CsaladHely_NevtarArchontologia_Magyar_nemesi_almanach_1867_1909_Kempelen.pdf#page=90) records the grant of nobility with the Kántorjánosi designation on 10 October 1896. The date of the surname change is still open.
+
+Two entries in the [name-change index, printed page 155](https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157) use the intermediate spelling *Mándi*. One gives Ignácz Mandel of Kis-János and decree **16815/1893**. The second gives Sámuel Mandel of Kántor-Jánosi and decree **40266/1881**. It calls Géza his child, although Kempelen’s chart and the [family grave account](https://www.kozterkep.hu/30344/kantorjanosi-mandy-csalad-siremleke) make them brothers born seven years apart. The underlying decrees are needed before attributing either entry.
+
+**Sámuel and Paula.** Kempelen identifies Sámuel’s wife as Paula Mandel. The newspaper’s identification of her father, together with the evidence that Ignácz and Pál were brothers, makes Sámuel and Paula first cousins. The table links them to Sándor, Thyra, Tibor and Pál. [Nagyatád’s library](https://konyvtar.nksk.hu/encyclopedia/mandy-sandor-dr/) independently names Sámuel as Sándor’s father and Erzsébet Dévay as his wife. The current page gives 1948 for Sándor’s death. An earlier search result displayed 1955. His death entry remains to be checked.
+
+See the [portrait of Eduárd](images/eduard-mandel.jpg), [Sámuel’s signed portrait and studio imprint](https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/) and the [family chart](images/mandy-genealogy.jpg). The Hungarian national library dates the portrait to 1926–27. The studio imprint includes 1917. The signature reads *K. Mándy Sámuel*.
 
 ## József Fried and his children
 
@@ -135,6 +151,18 @@ The family identifies György Fejér Jr. (ifj. Fejér György) as the son of Dr.
 
 The family identifies **Gabrielle** as Dr. György Artur Fejér’s wife. The family papers examined so far establish the doctor’s parents and his service at Bor. They give no birth surname for Gabrielle. Her parents and her relationship to György Jr. remain open. A marriage entry or a family notice naming the couple together would distinguish her from unrelated women indexed as *Fejér Györgyné*. The Hungarian spelling *Gabriella* is a search lead.
 
+## Tivadar Szőllősy and Margit Beer
+
+The [1903 wine advertisement](https://library.hungaricana.hu/hu/view/SatoraljaujhelyiLeveltar_FelsomagyarorszagiHirlap_1903_1/?pg=140) gives us a way to identify Ilona’s brother Tivadar. It names his father Arthur and places Tivadar in the wine trade at Sátoraljaújhely. On [13 October 1906](https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=252), the Lőcse paper *Szepesi Hírnök* announced that **Margit Beer**, daughter of local lawyer **Dr. Mór Beer**, was engaged to the sparkling wine producer and wholesaler from that same town. [Budapesti Hírlap](https://adt.arcanum.com/hu/view/BudapestiHirlap_1906_10/?pg=345) reported the engagement the next day. [The wedding announcement](https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=303) named 11 December. [The next issue](https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=312) reported their marriage. The civil register could confirm the precise date.
+
+The [trade register of 12 December 1907](https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1907_2/?pg=1026) gives Margit’s names together as **Szőllősy Tivadarné szül. Beer Margit**. She owned the successor firm *Szőllősy Tivadar utóda* and her husband held signing authority. [A trade paper](https://adt.arcanum.com/hu/view/MagyarKereskedokLapja_1907_07-12/?pg=378) also reported the firm. In [July 1908](https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1908_2/?pg=168) she appears as Szöllösy Tivadarné in a partnership with Albert Friedmann and Herman Rübner. A [Budapest directory](https://adt.arcanum.com/hu/view/FszekCimNevTarak_20_019_01/?pg=417) lists the widow at Baross utca 75, the address of the later food company.
+
+**The family in Lőcse, now Levoča in Slovakia.** A [family notice on 27 February 1915](https://adt.arcanum.com/hu/view/SzepesiErtesito_1915/?pg=37) names Margit’s mother **Jeanette Kuffler**, also known as **Janka Kuffler** and **Dr. Beer Mórné**. She died on 21 February. Her four named daughters were Ilona, wife of Dr. Márk Róth, Angella or Angela, widow of Dr. Fülöp Goldner, Mariska, and Margit, wife of Tivadar. [Mór’s obituary](https://adt.arcanum.com/hu/view/SzepesiErtesito_1917/?pg=186) reports his death on 14 June 1917 and says six daughters were born to the couple. Two remain unidentified.
+
+The notice names six grandchildren together. They were Erzsi, Imre, Károly and Magda Róth, and Marianne and Pista Goldner. The tree links them to their grandparents. Their surnames suggest which daughters were their mothers, but the notice does not specify those relationships.
+
+The newspaper, directory and trade-register references in this section use Arcanum’s public text previews. The linked pages identify the issues. Some page images require a subscription.
+
 ## The Shoah and the family
 
 ### Dr. Fejér at Bor
@@ -159,9 +187,17 @@ A signed address of thanks, dated **November 1944** and preserved by the family,
 
 **Dr. Ágnes Békés**, a [documented survivor](https://collections.yadvashem.org/en/names/14792047), is a probable daughter of Erzsébet. Her mother’s given name, the same address at Piac utca 61 and the journey from Bergen-Belsen on 7 April 1945 to liberation at Farsleben all agree. The records give no maternal birth surname or father. The directory shows this as a possible relationship and the GEDCOM leaves her parents unassigned.
 
+### Ilona Beer, also known as Dr. Róth Márkné
+
+The [1915 death notice for Jeanette Kuffler](https://adt.arcanum.com/hu/view/SzepesiErtesito_1915/?pg=37) ties Ilona to her parents and husband. [Yad Vashem 5801190](https://collections.yadvashem.org/en/names/5801190) records the murder of **Ilona Roth**, born Beer in 1876 in Lőcse. The entry names her father Dr. Mór, her mother Janka Kuffler and her husband Dr. Márk. It describes her as a widow and gives **2 July 1944 in Bécs (Vienna)**.
+
+[Record 6802448](https://collections.yadvashem.org/en/names/6802448) agrees on the year and town of birth, father, husband and murder, but gives her mother as Aranka Kueffer. It places her in Debrecen and dates her death to **15 August 1944**. The tree records her murder in **1944**, leaving the day and place open.
+
+A [Page of Testimony for Ilona Rut, born Ber](https://collections.yadvashem.org/en/names/981006) has a similar age, birthplace and parents. The husband’s name, residence in Mezőcsát and account of death in Auschwitz in June differ. That testimony remains separate. Two further Roth Ilona entries from Baja and Püspökladány have different ages and fathers. A Mándy Géza entry at Somogyudvarhely names Gyula Mandel as his father and gives age 55 in 1945. That rules out Ignácz’s son, born in 1867.
+
 ### Scope and uncertain matches
 
-The search compared names across the directory, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). Its 10,025 dated rows include parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
+The search compared names across all 129 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). Its 10,025 dated rows include parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
 
 - [Andor Fejer, 5850282](https://collections.yadvashem.org/en/names/5850282) was born in 1905 to Jenő and Sarolta Steinitz. Elemér’s brother, son of József, married in 1911. The Fried Andor in the Polgár entry in Elődeink has different parents and a different spouse.
 - [Róza Goldstein, born Reichmann, 14344127](https://collections.yadvashem.org/en/names/14344127) has a different husband. [Klára Kiss, born Fejér, 11115238](https://collections.yadvashem.org/en/names/11115238) lacks the parent names needed to connect her to Klárika.
@@ -193,6 +229,16 @@ The [district’s street history, p. 2](https://jozsefvaros.hu/downloads/2022/03
 - **Burial indexed under Fehér** — Search [Friends of Budapest Jewish Cemetery](https://database.budapestjewishcemetery.com/) for Fehér Elemér, death year 1927. Expand the row. [Saved database response](kozma-16062.json) shows record 16062, 30 June 1927, age 44, estimated birth 1883, [Kozma Street Jewish Cemetery](https://www.budapestjewishcemetery.com/), section 11, row 7, grave 12. The database labels birth years approximate. The birth extract makes him 43 at death. The same search without a date returned another Fehér Elemér who died in 1969. Fejér Elemér returned no match.
 - **Shared grave** — Record 16061 gives Fried József, died 15 June 1920 aged 70. The shared grave corroborates the 1920 family announcement. The original database response retains the spelling Fehér.
 - **Excluded namesake** — [Petőfi Literary Museum, PIM53901](https://opac-nevter.pim.hu/record/-/record/PIM53901) identifies the politician szajoli Fejér Elemér as born in 1870 and deceased on 27 December 1931.
+
+## Registers for the next comparisons
+
+The [Borsod-Abaúj-Zemplén film list, PDF pages 9 and 14](https://levlista.theka.hu/pipermail/csaladtortenet/attachments/20190120/0b98f382/BAZmegyepolgriak..pdf#page=9) identifies the Sátoraljaújhely civil marriage series for 1910–14 as [film 5846765](https://www.familysearch.org/en/search/film/005846765) and the 1915–17 birth series as [film 5847233](https://www.familysearch.org/en/search/film/005847233). Check the marriage of 18 February 1914 and birth entry 337 in 1917, including marginal corrections. FamilySearch required sign-in to inspect the marriage film.
+
+The Hungarian National Archives catalogue identifies three further volumes. The individual entries still need to be located.
+
+- [Sátoraljaújhely Jewish births, 1886–95](https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29722), X 5537, A3553, 417/3. Search for Ilona around 1890–91 and compare the mother’s name.
+- [Sátoraljaújhely Jewish marriages, 1874–85](https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29744), X 5537, A3554, 417/17. Search after Arthur and Róza’s engagement in January 1879.
+- [Nyírmihálydi births, 1850–85](https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29238), X 5338, A3526, 330/1. Compare the mother’s name in Andor Fried’s birth record with Elemér’s extract.
 
 ## Where to look next
 

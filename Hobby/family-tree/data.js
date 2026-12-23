@@ -2,6 +2,7 @@
 window.familyArchive = {
  "people": {
   "1": {
+   "sex": "M",
    "names": [
     [
      "József Fried",
@@ -50,6 +51,7 @@ window.familyArchive = {
    "section": "fried"
   },
   "2": {
+   "sex": "M",
    "names": [
     [
      "Elemér Fejér",
@@ -130,6 +132,7 @@ window.familyArchive = {
    "section": "name"
   },
   "3": {
+   "sex": "M",
    "names": [
     [
      "Arthur Szőllősy",
@@ -228,6 +231,7 @@ window.familyArchive = {
    "section": "weinberger"
   },
   "4": {
+   "sex": "F",
    "names": [
     [
      "Ilona Szőllősy",
@@ -309,6 +313,7 @@ window.familyArchive = {
    "section": "wedding"
   },
   "5": {
+   "sex": "M",
    "names": [
     [
      "Dr. György Artur Fejér",
@@ -466,6 +471,7 @@ window.familyArchive = {
    "war": "Survived the Shoah · physician in forced labour at Bor, 1944"
   },
   "6": {
+   "sex": "M",
    "names": [
     [
      "Andor Fejér",
@@ -510,6 +516,7 @@ window.familyArchive = {
    "section": "andor"
   },
   "7": {
+   "sex": "F",
    "names": [
     [
      "Rózsika Reichmann",
@@ -573,6 +580,7 @@ window.familyArchive = {
    "section": "reichmann"
   },
   "8": {
+   "sex": "M",
    "names": [
     [
      "Tivadar Szőllősy",
@@ -581,20 +589,32 @@ window.familyArchive = {
     ]
    ],
    "events": [
-    "Company director at Budapesti Élelmezési Rt."
+    "Company director at Budapesti Élelmezési Rt.",
+    "Wine wholesaler and sparkling wine producer in Sátoraljaújhely"
    ],
-   "notes": [],
+   "notes": [
+    "The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75."
+   ],
    "refs": [
     "S12",
     "S16",
     "S13",
-    "S18"
+    "S68",
+    "S71",
+    "S72",
+    "S92",
+    "S18",
+    "S70",
+    "S69",
+    "S73"
    ],
    "parents": [
     3,
     13
    ],
-   "partners": [],
+   "partners": [
+    95
+   ],
    "children": [],
    "siblings": [
     4,
@@ -613,9 +633,10 @@ window.familyArchive = {
     15,
     24
    ],
-   "section": "business"
+   "section": "beer"
   },
   "9": {
+   "sex": "M",
    "names": [
     [
      "József Reichmann",
@@ -678,6 +699,7 @@ window.familyArchive = {
    "media": []
   },
   "10": {
+   "sex": "M",
    "names": [
     [
      "György Fejér Jr.",
@@ -712,6 +734,7 @@ window.familyArchive = {
    "section": "junior"
   },
   "11": {
+   "sex": "M",
    "names": [
     [
      "Bernát Szőllősi",
@@ -771,6 +794,7 @@ window.familyArchive = {
    "section": "weinberger"
   },
   "12": {
+   "sex": "F",
    "names": [
     [
      "Vilma Schön",
@@ -825,6 +849,7 @@ window.familyArchive = {
    ]
   },
   "13": {
+   "sex": "F",
    "names": [
     [
      "Róza Mandel",
@@ -902,6 +927,7 @@ window.familyArchive = {
    "section": "mandel"
   },
   "14": {
+   "sex": "M",
    "names": [
     [
      "Kornél Szőllősi",
@@ -940,6 +966,7 @@ window.familyArchive = {
    ]
   },
   "15": {
+   "sex": "F",
    "names": [
     [
      "Paula Szőllősi",
@@ -978,6 +1005,7 @@ window.familyArchive = {
    ]
   },
   "16": {
+   "sex": "F",
    "names": [
     [
      "Otília Szőllősi",
@@ -1046,6 +1074,7 @@ window.familyArchive = {
    ]
   },
   "18": {
+   "sex": "M",
    "names": [
     [
      "Gyula Szőllősi",
@@ -1106,6 +1135,7 @@ window.familyArchive = {
    ]
   },
   "20": {
+   "sex": "M",
    "names": [
     [
      "Sándor Szőllősi",
@@ -1162,6 +1192,7 @@ window.familyArchive = {
    ]
   },
   "21": {
+   "sex": "M",
    "names": [
     [
      "Mór Szőllősi",
@@ -1216,6 +1247,7 @@ window.familyArchive = {
    ]
   },
   "25": {
+   "sex": "F",
    "names": [
     [
      "Alice Szőllősi",
@@ -1247,6 +1279,7 @@ window.familyArchive = {
    ]
   },
   "26": {
+   "sex": "M",
    "names": [
     [
      "Oszkár Szőllősi",
@@ -1278,6 +1311,7 @@ window.familyArchive = {
    ]
   },
   "27": {
+   "sex": "M",
    "names": [
     [
      "Aurél Szőllősi",
@@ -1309,6 +1343,7 @@ window.familyArchive = {
    ]
   },
   "17": {
+   "sex": "M",
    "names": [
     [
      "Frigyes Kun",
@@ -1359,6 +1394,7 @@ window.familyArchive = {
    ]
   },
   "19": {
+   "sex": "F",
    "names": [
     [
      "Amália Barna",
@@ -1391,6 +1427,7 @@ window.familyArchive = {
    ]
   },
   "22": {
+   "sex": "M",
    "names": [
     [
      "Viktor Kun",
@@ -1441,6 +1478,7 @@ window.familyArchive = {
    ]
   },
   "23": {
+   "sex": "M",
    "names": [
     [
      "Béla Kun",
@@ -1491,6 +1529,7 @@ window.familyArchive = {
    ]
   },
   "24": {
+   "sex": "M",
    "names": [
     [
      "Géza Kun",
@@ -1522,11 +1561,26 @@ window.familyArchive = {
    ]
   },
   "28": {
+   "sex": "M",
    "names": [
     [
      "Jakab Mandel",
      "",
      []
+    ],
+    [
+     "Jákob Mandel",
+     "",
+     [
+      "S22"
+     ]
+    ],
+    [
+     "Jákob Mendli",
+     "Historical form reproduced in Várkonyi, PDF p. 82.",
+     [
+      "S24"
+     ]
     ]
    ],
    "events": [
@@ -1543,8 +1597,8 @@ window.familyArchive = {
     "S20",
     "S21",
     "S24",
-    "S19",
     "S22",
+    "S19",
     "S29",
     "S30"
    ],
@@ -1566,16 +1620,20 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mandel Jakab"
+    "Mandel Jakab",
+    "Mandel Jákob",
+    "Mendli Jákob"
    ],
    "media": [
     11,
     13,
     14,
     17
-   ]
+   ],
+   "section": "mandy"
   },
   "29": {
+   "sex": "F",
    "names": [
     [
      "Amália Nagy",
@@ -1632,6 +1690,7 @@ window.familyArchive = {
    ]
   },
   "30": {
+   "sex": "M",
    "names": [
     [
      "Ábrahám Mandel",
@@ -1653,9 +1712,13 @@ window.familyArchive = {
     "S29",
     "S20",
     "S22",
-    "S30"
+    "S30",
+    "S78",
+    "S79"
    ],
-   "parents": [],
+   "parents": [
+    109
+   ],
    "partners": [
     31
    ],
@@ -1666,17 +1729,22 @@ window.familyArchive = {
     36,
     32
    ],
-   "siblings": [],
+   "siblings": [
+    110
+   ],
    "other": [],
    "queries": [
     "Mandel Ábrahám"
    ],
    "media": [
     11,
-    14
-   ]
+    14,
+    34
+   ],
+   "section": "mandy"
   },
   "31": {
+   "sex": "F",
    "names": [
     [
      "Johanna Képes",
@@ -1739,6 +1807,7 @@ window.familyArchive = {
    ]
   },
   "32": {
+   "sex": "M",
    "names": [
     [
      "Pál Mandel",
@@ -1762,7 +1831,9 @@ window.familyArchive = {
     "S31",
     "S23",
     "S29",
-    "S30"
+    "S30",
+    "S83",
+    "S84"
    ],
    "parents": [
     30,
@@ -1771,7 +1842,9 @@ window.familyArchive = {
    "partners": [
     33
    ],
-   "children": [],
+   "children": [
+    119
+   ],
    "siblings": [
     34,
     28,
@@ -1786,10 +1859,13 @@ window.familyArchive = {
     0,
     2,
     11,
-    14
-   ]
+    14,
+    34
+   ],
+   "section": "mandy"
   },
   "33": {
+   "sex": "F",
    "names": [
     [
      "Fuchs",
@@ -1818,6 +1894,7 @@ window.familyArchive = {
    "media": []
   },
   "34": {
+   "sex": "M",
    "names": [
     [
      "Mór Mandel",
@@ -1865,30 +1942,75 @@ window.familyArchive = {
    ]
   },
   "35": {
+   "sex": "M",
    "names": [
     [
      "Ignácz Mandel",
      "",
      []
+    ],
+    [
+     "Ignátz Mandel",
+     "",
+     [
+      "S22"
+     ]
+    ],
+    [
+     "Ignác Mandel",
+     "",
+     [
+      "S83"
+     ]
+    ],
+    [
+     "Ignácz Mándy",
+     "Later family name. He received the territorial designation kántorjánosi in 1896.",
+     [
+      "S84"
+     ]
+    ],
+    [
+     "kántorjánosi Mándy Ignácz",
+     "Hungarian order with territorial designation.",
+     [
+      "S85"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Birth · 1837 · Nyírbátor, Hungary",
+    "Death · 1912 · Budapest, Hungary",
+    "Grant of nobility · 10 OCT 1896"
+   ],
+   "notes": [
+    "The name index lists a Mandel Ignácz changing to Mándi in Kis-János, decree 16815/1893. Identification is provisional."
+   ],
    "refs": [
     "S21",
     "S22",
+    "S83",
+    "S84",
+    "S85",
+    "S86",
     "S20",
     "S23",
     "S24",
     "S29",
-    "S30"
+    "S30",
+    "S88"
    ],
    "parents": [
     30,
     31
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    116
+   ],
+   "children": [
+    117,
+    118
+   ],
    "siblings": [
     34,
     28,
@@ -1897,13 +2019,23 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mandel Ignácz"
+    "Mandel Ignácz",
+    "Mandel Ignátz",
+    "Mandel Ignác",
+    "Mándy Ignácz",
+    "Mándy kántorjánosi Ignácz",
+    "Mándi Ignácz"
    ],
    "media": [
-    11
-   ]
+    11,
+    32,
+    33,
+    34
+   ],
+   "section": "mandy"
   },
   "36": {
+   "sex": "M",
    "names": [
     [
      "József Mandel",
@@ -1943,6 +2075,7 @@ window.familyArchive = {
    ]
   },
   "37": {
+   "sex": "F",
    "names": [
     [
      "Amália Sternberg",
@@ -1969,6 +2102,7 @@ window.familyArchive = {
    "media": []
   },
   "38": {
+   "sex": "M",
    "names": [
     [
      "Márton Mandel",
@@ -2010,6 +2144,7 @@ window.familyArchive = {
    ]
   },
   "39": {
+   "sex": "F",
    "names": [
     [
      "Vilma Mandel",
@@ -2040,6 +2175,7 @@ window.familyArchive = {
    ]
   },
   "40": {
+   "sex": "F",
    "names": [
     [
      "Sarolta Mandel",
@@ -2082,6 +2218,7 @@ window.familyArchive = {
    ]
   },
   "41": {
+   "sex": "M",
    "names": [
     [
      "Herman Fuchs",
@@ -2109,6 +2246,7 @@ window.familyArchive = {
    ]
   },
   "42": {
+   "sex": "M",
    "names": [
     [
      "Mihály Mandel",
@@ -2150,6 +2288,7 @@ window.familyArchive = {
    ]
   },
   "43": {
+   "sex": "F",
    "names": [
     [
      "Berta Montag",
@@ -2178,6 +2317,7 @@ window.familyArchive = {
    ]
   },
   "44": {
+   "sex": "F",
    "names": [
     [
      "Anna Mandel",
@@ -2221,6 +2361,7 @@ window.familyArchive = {
    ]
   },
   "45": {
+   "sex": "M",
    "names": [
     [
      "Albert Gerő",
@@ -2263,6 +2404,7 @@ window.familyArchive = {
    ]
   },
   "46": {
+   "sex": "M",
    "names": [
     [
      "Dezső Mandel",
@@ -2304,6 +2446,7 @@ window.familyArchive = {
    ]
   },
   "47": {
+   "sex": "F",
    "names": [
     [
      "Laura Deutsch",
@@ -2332,6 +2475,7 @@ window.familyArchive = {
    ]
   },
   "48": {
+   "sex": "F",
    "names": [
     [
      "Hermina Mandel",
@@ -2383,6 +2527,7 @@ window.familyArchive = {
    ]
   },
   "49": {
+   "sex": "M",
    "names": [
     [
      "Ernő Popper",
@@ -2410,6 +2555,7 @@ window.familyArchive = {
    ]
   },
   "50": {
+   "sex": "F",
    "names": [
     [
      "Vilma Mandel",
@@ -2454,6 +2600,7 @@ window.familyArchive = {
    ]
   },
   "51": {
+   "sex": "M",
    "names": [
     [
      "Miklós Berkovits",
@@ -2481,6 +2628,7 @@ window.familyArchive = {
    ]
   },
   "52": {
+   "sex": "M",
    "names": [
     [
      "Béla Mandel",
@@ -2522,6 +2670,7 @@ window.familyArchive = {
    ]
   },
   "53": {
+   "sex": "M",
    "names": [
     [
      "Pál Mandel",
@@ -2563,6 +2712,7 @@ window.familyArchive = {
    ]
   },
   "54": {
+   "sex": "F",
    "names": [
     [
      "Margit Mandel",
@@ -2606,6 +2756,7 @@ window.familyArchive = {
    ]
   },
   "55": {
+   "sex": "M",
    "names": [
     [
      "Lajos Békés",
@@ -2660,6 +2811,7 @@ window.familyArchive = {
    ]
   },
   "56": {
+   "sex": "F",
    "names": [
     [
      "Gutman",
@@ -2699,6 +2851,7 @@ window.familyArchive = {
    "section": "birth"
   },
   "57": {
+   "sex": "F",
    "names": [
     [
      "Gabrielle",
@@ -2725,6 +2878,7 @@ window.familyArchive = {
    "section": "gabrielle"
   },
   "58": {
+   "sex": "M",
    "names": [
     [
      "Pál Gerő",
@@ -2761,6 +2915,7 @@ window.familyArchive = {
    "media": []
   },
   "59": {
+   "sex": "M",
    "names": [
     [
      "Ignácz Fried",
@@ -2798,6 +2953,7 @@ window.familyArchive = {
    ]
   },
   "60": {
+   "sex": "F",
    "names": [
     [
      "Fried Ignáczné",
@@ -2839,6 +2995,7 @@ window.familyArchive = {
    ]
   },
   "61": {
+   "sex": "M",
    "names": [
     [
      "Márton Békés",
@@ -2892,6 +3049,7 @@ window.familyArchive = {
    ]
   },
   "62": {
+   "sex": "M",
    "names": [
     [
      "Adolf Békés",
@@ -2945,6 +3103,7 @@ window.familyArchive = {
    ]
   },
   "63": {
+   "sex": "M",
    "names": [
     [
      "Emil Békés",
@@ -3012,6 +3171,7 @@ window.familyArchive = {
    ]
   },
   "64": {
+   "sex": "M",
    "names": [
     [
      "Sándor Békés",
@@ -3061,6 +3221,7 @@ window.familyArchive = {
    ]
   },
   "65": {
+   "sex": "M",
    "names": [
     [
      "Gyula Békés",
@@ -3112,6 +3273,7 @@ window.familyArchive = {
    ]
   },
   "66": {
+   "sex": "F",
    "names": [
     [
      "Gizella Fried",
@@ -3153,6 +3315,7 @@ window.familyArchive = {
    ]
   },
   "67": {
+   "sex": "F",
    "names": [
     [
      "Ida Fried",
@@ -3191,6 +3354,7 @@ window.familyArchive = {
    ]
   },
   "68": {
+   "sex": "F",
    "names": [
     [
      "Lilla Fried",
@@ -3238,6 +3402,7 @@ window.familyArchive = {
    ]
   },
   "69": {
+   "sex": "F",
    "names": [
     [
      "Fanny Kohn",
@@ -3268,6 +3433,7 @@ window.familyArchive = {
    ]
   },
   "70": {
+   "sex": "F",
    "names": [
     [
      "Ilona Ehrlich",
@@ -3324,6 +3490,7 @@ window.familyArchive = {
    ]
   },
   "71": {
+   "sex": "F",
    "names": [
     [
      "Regina Frankovits",
@@ -3392,6 +3559,7 @@ window.familyArchive = {
    "war": "Fate unresolved · conflicting memorial and survivor records"
   },
   "72": {
+   "sex": "M",
    "names": [
     [
      "Lipót Mandel",
@@ -3419,6 +3587,7 @@ window.familyArchive = {
    ]
   },
   "73": {
+   "sex": "M",
    "names": [
     [
      "László Békés",
@@ -3447,6 +3616,7 @@ window.familyArchive = {
    ]
   },
   "74": {
+   "sex": "M",
    "names": [
     [
      "Kálmán Békés",
@@ -3524,6 +3694,7 @@ window.familyArchive = {
    "war": "Shoah victim · died in May 1945 after liberation · Yad Vashem 13742039"
   },
   "75": {
+   "sex": "F",
    "names": [
     [
      "Jenny Friedmann",
@@ -3560,6 +3731,7 @@ window.familyArchive = {
    "media": []
   },
   "76": {
+   "sex": "M",
    "names": [
     [
      "Béla Rákosi",
@@ -3606,6 +3778,7 @@ window.familyArchive = {
    "media": []
   },
   "77": {
+   "sex": "M",
    "names": [
     [
      "Ernő Rákosi",
@@ -3650,6 +3823,7 @@ window.familyArchive = {
    "media": []
   },
   "78": {
+   "sex": "F",
    "names": [
     [
      "Erzsi Reichman",
@@ -3694,6 +3868,7 @@ window.familyArchive = {
    "media": []
   },
   "79": {
+   "sex": "F",
    "names": [
     [
      "Anna Reichman",
@@ -3738,6 +3913,7 @@ window.familyArchive = {
    "media": []
   },
   "80": {
+   "sex": "F",
    "names": [
     [
      "Ilona Reichman",
@@ -3782,6 +3958,7 @@ window.familyArchive = {
    "media": []
   },
   "81": {
+   "sex": "M",
    "names": [
     [
      "Manó Friss",
@@ -3807,6 +3984,7 @@ window.familyArchive = {
    "media": []
   },
   "82": {
+   "sex": "M",
    "names": [
     [
      "Béla Kertész",
@@ -3832,6 +4010,7 @@ window.familyArchive = {
    "media": []
   },
   "83": {
+   "sex": "M",
    "names": [
     [
      "Ödön Miklós",
@@ -3857,6 +4036,7 @@ window.familyArchive = {
    "media": []
   },
   "84": {
+   "sex": "F",
    "names": [
     [
      "Klárika Fejér",
@@ -3893,6 +4073,7 @@ window.familyArchive = {
    "media": []
   },
   "85": {
+   "sex": "F",
    "names": [
     [
      "Lilike Friss",
@@ -3923,6 +4104,7 @@ window.familyArchive = {
    "media": []
   },
   "86": {
+   "sex": "F",
    "names": [
     [
      "Évike Kertész",
@@ -3953,6 +4135,7 @@ window.familyArchive = {
    "media": []
   },
   "87": {
+   "sex": "F",
    "names": [
     [
      "Sárika Miklós",
@@ -3983,6 +4166,7 @@ window.familyArchive = {
    "media": []
   },
   "88": {
+   "sex": "F",
    "names": [
     [
      "Záli Friedmann",
@@ -4008,6 +4192,7 @@ window.familyArchive = {
    "media": []
   },
   "89": {
+   "sex": "F",
    "names": [
     [
      "Weiss Károlyné",
@@ -4043,6 +4228,7 @@ window.familyArchive = {
    "section": "fried"
   },
   "90": {
+   "sex": "M",
    "names": [
     [
      "Károly Weiss",
@@ -4071,6 +4257,7 @@ window.familyArchive = {
    "section": "fried"
   },
   "91": {
+   "sex": "M",
    "names": [
     [
      "Imre Békés",
@@ -4121,6 +4308,7 @@ window.familyArchive = {
    "war": "Murdered in the Shoah · Yad Vashem 10971281"
   },
   "92": {
+   "sex": "F",
    "names": [
     [
      "Erzsébet Székács",
@@ -4203,6 +4391,7 @@ window.familyArchive = {
    "war": "Survived the Shoah · liberated at Farsleben · Yad Vashem 13501830"
   },
   "93": {
+   "sex": "F",
    "names": [
     [
      "Karolin",
@@ -4229,6 +4418,7 @@ window.familyArchive = {
    "section": "shoah"
   },
   "94": {
+   "sex": "F",
    "names": [
     [
      "Dr. Ágnes Békés",
@@ -4273,6 +4463,1568 @@ window.familyArchive = {
    "media": [],
    "section": "shoah",
    "war": "Survived the Shoah · family link probable · Yad Vashem 14792047"
+  },
+  "95": {
+   "sex": "F",
+   "names": [
+    [
+     "Margit Beer",
+     "",
+     [
+      "S68"
+     ]
+    ],
+    [
+     "Szőllősy Tivadarné",
+     "Married name in the commercial register.",
+     [
+      "S71"
+     ]
+    ],
+    [
+     "Szöllösy Tivadarné",
+     "Married name in her mother’s death notice.",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [
+    "Owner of Szőllősy Tivadar utóda, a wine and spirits business"
+   ],
+   "notes": [
+    "The wedding was announced for 11 December 1906 and reported by 15 December. The civil date remains unverified.",
+    "The 1907 register gives her birth and married names together. Tivadar could sign for the firm. In 1908 she appears in a partnership with Albert Friedmann and Herman Rübner."
+   ],
+   "refs": [
+    "S68",
+    "S71",
+    "S72",
+    "S91",
+    "S92",
+    "S73",
+    "S70",
+    "S69",
+    "S74"
+   ],
+   "parents": [
+    96,
+    97
+   ],
+   "partners": [
+    8
+   ],
+   "children": [],
+   "siblings": [
+    98,
+    100,
+    102
+   ],
+   "other": [],
+   "queries": [
+    "Beer Margit",
+    "Szőllősy Tivadarné",
+    "Szöllösy Tivadarné"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "96": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Mór Beer",
+     "",
+     [
+      "S74"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 14 JUN 1917 · Lőcse, Hungary (Levoča, Slovakia)",
+    "Lawyer in Lőcse"
+   ],
+   "notes": [
+    "His obituary mentions six daughters. The family notices identify four by name."
+   ],
+   "refs": [
+    "S74",
+    "S68",
+    "S73"
+   ],
+   "parents": [],
+   "partners": [
+    97
+   ],
+   "children": [
+    98,
+    100,
+    102,
+    95
+   ],
+   "siblings": [],
+   "other": [
+    [
+     103,
+     "Grandchild"
+    ],
+    [
+     104,
+     "Grandchild"
+    ],
+    [
+     105,
+     "Grandchild"
+    ],
+    [
+     106,
+     "Grandchild"
+    ],
+    [
+     107,
+     "Grandchild"
+    ],
+    [
+     108,
+     "Grandchild"
+    ]
+   ],
+   "queries": [
+    "Beer Dr. Mór",
+    "Beer Mór"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "97": {
+   "sex": "F",
+   "names": [
+    [
+     "Jeanette Kuffler",
+     "",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Janka Kuffler",
+     "Given name in the local report.",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Dr. Beer Mórné",
+     "Married name.",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 21 FEB 1915"
+   ],
+   "notes": [
+    "The obituary gives her age as 62. Her daughter Ilona’s Budapest memorial record also calls her Janka."
+   ],
+   "refs": [
+    "S73",
+    "S75",
+    "S68",
+    "S74"
+   ],
+   "parents": [],
+   "partners": [
+    96
+   ],
+   "children": [
+    98,
+    100,
+    102,
+    95
+   ],
+   "siblings": [],
+   "other": [
+    [
+     103,
+     "Grandchild"
+    ],
+    [
+     104,
+     "Grandchild"
+    ],
+    [
+     105,
+     "Grandchild"
+    ],
+    [
+     106,
+     "Grandchild"
+    ],
+    [
+     107,
+     "Grandchild"
+    ],
+    [
+     108,
+     "Grandchild"
+    ]
+   ],
+   "queries": [
+    "Kuffler Jeanette",
+    "Kuffler Janka",
+    "Beer Dr. Mórné"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "98": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Beer",
+     "",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Dr. Róth Márkné",
+     "Married name in the 1915 family notice.",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Ilona Roth",
+     "Married surname in the memorial index.",
+     [
+      "S75"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1876 · Lőcse, Hungary (Levoča, Slovakia)",
+    "Death · 1944 · Murdered in the Shoah. The exact date and place are disputed."
+   ],
+   "notes": [
+    "Her mother’s 1915 notice names Dr. Márk Róth as her husband. Yad Vashem 5801190 gives 2 July in Bécs (Vienna). Record 6802448 gives 15 August and a different form of her mother’s name.",
+    "A testimony for Ilona Rut née Ber names a different husband and residence. It remains a separate lead."
+   ],
+   "refs": [
+    "S73",
+    "S75",
+    "S76",
+    "S77",
+    "S68",
+    "S74"
+   ],
+   "parents": [
+    96,
+    97
+   ],
+   "partners": [
+    99
+   ],
+   "children": [],
+   "siblings": [
+    100,
+    102,
+    95
+   ],
+   "other": [],
+   "queries": [
+    "Beer Ilona",
+    "Róth Dr. Márkné",
+    "Roth Ilona"
+   ],
+   "media": [],
+   "section": "ilona-beer",
+   "war": "Murdered in the Shoah · 1944 · Yad Vashem 5801190 and 6802448"
+  },
+  "99": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Márk Róth",
+     "",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Mark Roth",
+     "Spelling in the memorial index.",
+     [
+      "S75"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "His wife was a widow according to the Budapest memorial record."
+   ],
+   "refs": [
+    "S73",
+    "S75",
+    "S76"
+   ],
+   "parents": [],
+   "partners": [
+    98
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Róth Dr. Márk",
+    "Roth Mark",
+    "Róth Márk"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "100": {
+   "sex": "F",
+   "names": [
+    [
+     "Angella Beer",
+     "",
+     [
+      "S73"
+     ]
+    ],
+    [
+     "Angela Beer",
+     "",
+     [
+      "S74"
+     ]
+    ],
+    [
+     "Dr. Goldner Fülöpné",
+     "Married name. The notice uses özv. for widow.",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Already widowed by February 1915."
+   ],
+   "refs": [
+    "S73",
+    "S74",
+    "S68"
+   ],
+   "parents": [
+    96,
+    97
+   ],
+   "partners": [
+    101
+   ],
+   "children": [],
+   "siblings": [
+    98,
+    102,
+    95
+   ],
+   "other": [],
+   "queries": [
+    "Beer Angella",
+    "Beer Angela",
+    "Goldner Dr. Fülöpné"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "101": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Fülöp Goldner",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · BEF 27 FEB 1915"
+   ],
+   "notes": [],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [
+    100
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Goldner Dr. Fülöp",
+    "Goldner Fülöp"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "102": {
+   "sex": "F",
+   "names": [
+    [
+     "Mariska Beer",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S73",
+    "S68",
+    "S74"
+   ],
+   "parents": [
+    96,
+    97
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    98,
+    100,
+    95
+   ],
+   "other": [],
+   "queries": [
+    "Beer Mariska"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "103": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsi Róth",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Róth Erzsi"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "104": {
+   "sex": "M",
+   "names": [
+    [
+     "Imre Róth",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Róth Imre"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "105": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Róth",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Róth Károly"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "106": {
+   "sex": "F",
+   "names": [
+    [
+     "Magda Róth",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Róth Magda"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "107": {
+   "sex": "F",
+   "names": [
+    [
+     "Marianne Goldner",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Goldner Marianne"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "108": {
+   "sex": "M",
+   "names": [
+    [
+     "Pista Goldner",
+     "",
+     [
+      "S73"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+   ],
+   "refs": [
+    "S73"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     96,
+     "Grandfather"
+    ],
+    [
+     97,
+     "Grandmother"
+    ]
+   ],
+   "queries": [
+    "Goldner Pista"
+   ],
+   "media": [],
+   "section": "beer"
+  },
+  "109": {
+   "sex": "M",
+   "names": [
+    [
+     "Simon Mandel",
+     "",
+     [
+      "S78"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The Hungarian Jewish Lexicon credits Simon and five sons with founding the Jewish community of Nyírbátor around 1816. Two sons are identified here."
+   ],
+   "refs": [
+    "S78",
+    "S79"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    30,
+    110
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Simon"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "110": {
+   "sex": "M",
+   "names": [
+    [
+     "Eduárd Mandel",
+     "",
+     [
+      "S80"
+     ]
+    ],
+    [
+     "Ede Mandel",
+     "",
+     [
+      "S81"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1814",
+    "Death · 1899",
+    "Founder of the Bóni industrial works in Nyírbátor"
+   ],
+   "notes": [
+    "Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893."
+   ],
+   "refs": [
+    "S80",
+    "S81",
+    "S78",
+    "S79",
+    "S82"
+   ],
+   "parents": [
+    109
+   ],
+   "partners": [],
+   "children": [
+    111,
+    112
+   ],
+   "siblings": [
+    30
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Eduárd",
+    "Mandel Ede"
+   ],
+   "media": [
+    29
+   ],
+   "section": "mandy"
+  },
+  "111": {
+   "sex": "M",
+   "names": [
+    [
+     "Dezső Mandel",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1850",
+    "Death · 1943",
+    "Director of the Bóni works in Nyírbátor"
+   ],
+   "notes": [
+    "Son of Eduárd. His wife Gizella was the daughter of his sister Mária. The town biography describes six daughters and a son."
+   ],
+   "refs": [
+    "S82",
+    "S80"
+   ],
+   "parents": [
+    110
+   ],
+   "partners": [
+    114
+   ],
+   "children": [
+    115
+   ],
+   "siblings": [
+    112
+   ],
+   "other": [
+    [
+     129,
+     "Son-in-law"
+    ]
+   ],
+   "queries": [
+    "Mandel Dezső"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "112": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Mandel",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S82",
+    "S80"
+   ],
+   "parents": [
+    110
+   ],
+   "partners": [
+    113
+   ],
+   "children": [
+    114
+   ],
+   "siblings": [
+    111
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Mária",
+    "Kern Leopoldné"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "113": {
+   "sex": "M",
+   "names": [
+    [
+     "Leopold Kern",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S82"
+   ],
+   "parents": [],
+   "partners": [
+    112
+   ],
+   "children": [
+    114
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kern Leopold"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "114": {
+   "sex": "F",
+   "names": [
+    [
+     "Gizella Kern",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The town biography identifies her as both the granddaughter of Eduárd and the wife of his son Dezső."
+   ],
+   "refs": [
+    "S82"
+   ],
+   "parents": [
+    113,
+    112
+   ],
+   "partners": [
+    111
+   ],
+   "children": [
+    115
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kern Gizella",
+    "Mandel Dezsőné"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "115": {
+   "sex": "M",
+   "names": [
+    [
+     "András Mandel",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [
+    "Farmer and board member of Bóni R.T."
+   ],
+   "notes": [],
+   "refs": [
+    "S82"
+   ],
+   "parents": [
+    111,
+    114
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel András"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "116": {
+   "sex": "F",
+   "names": [
+    [
+     "Terézia Polatzek",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1842 · Sátoraljaújhely, Hungary",
+    "Death · 1884 · Vienna, Austria"
+   ],
+   "notes": [],
+   "refs": [
+    "S84",
+    "S83",
+    "S88"
+   ],
+   "parents": [],
+   "partners": [
+    35
+   ],
+   "children": [
+    117,
+    118
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Polatzek Terézia",
+    "Mandel Ignáczné"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "117": {
+   "sex": "M",
+   "names": [
+    [
+     "Sámuel Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ],
+    [
+     "Samu Mándy",
+     "Form used in 1923.",
+     [
+      "S83"
+     ]
+    ],
+    [
+     "Sámuel Dezső Mándy",
+     "",
+     [
+      "S88"
+     ]
+    ],
+    [
+     "K. Mándy Sámuel",
+     "Signature on his portrait. K. stands for kántorjánosi.",
+     [
+      "S90"
+     ]
+    ],
+    [
+     "Sámuel Mandel",
+     "Probable earlier family name. The 1881 entry needs verification against the decree.",
+     [
+      "S86"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 28 OCT 1860 · Kántorjánosi, Hungary",
+    "Death · 18 NOV 1942 · Budapest, Hungary",
+    "Member of the Hungarian Parliament"
+   ],
+   "notes": [
+    "The 1923 newspaper calls him a grandson of Ábrahám Mandel. It identifies Ignác Mandel as his father and the MP Pál Mandel as his father-in-law.",
+    "Mándi is a possible intermediate surname. The entry under 40266/1881 calls Géza a child of Sámuel, although the family table shows them as brothers."
+   ],
+   "refs": [
+    "S84",
+    "S87",
+    "S83",
+    "S86",
+    "S88",
+    "S90",
+    "S89"
+   ],
+   "parents": [
+    35,
+    116
+   ],
+   "partners": [
+    119
+   ],
+   "children": [
+    121,
+    123,
+    127,
+    128
+   ],
+   "siblings": [
+    118
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Sámuel",
+    "Mándy Samu",
+    "Mándy Sámuel Dezső",
+    "Mándy K. Sámuel",
+    "Mandel Sámuel",
+    "Mándi Sámuel"
+   ],
+   "media": [
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "section": "mandy"
+  },
+  "118": {
+   "sex": "M",
+   "names": [
+    [
+     "Géza Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1867 · Kántorjánosi, Hungary"
+   ],
+   "notes": [
+    "Kempelen and the grave history identify him as Sámuel’s brother. The 1881 entry linking the names Mandel and Mándi instead calls Géza a child."
+   ],
+   "refs": [
+    "S84",
+    "S86",
+    "S88",
+    "S83"
+   ],
+   "parents": [
+    35,
+    116
+   ],
+   "partners": [
+    120
+   ],
+   "children": [],
+   "siblings": [
+    117
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Géza",
+    "Mándi Géza",
+    "Mandel Géza"
+   ],
+   "media": [
+    32,
+    33
+   ],
+   "section": "mandy"
+  },
+  "119": {
+   "sex": "F",
+   "names": [
+    [
+     "Paula Mandel",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1867 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Paula’s mother has yet to be verified."
+   ],
+   "refs": [
+    "S84",
+    "S83",
+    "S89"
+   ],
+   "parents": [
+    32
+   ],
+   "partners": [
+    117
+   ],
+   "children": [
+    121,
+    123,
+    127,
+    128
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Paula",
+    "Mándy Sámuelné"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "120": {
+   "sex": "F",
+   "names": [
+    [
+     "Margit Fischer",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1872 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S84"
+   ],
+   "parents": [],
+   "partners": [
+    118
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Fischer Margit",
+    "Mándy Gézané"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "121": {
+   "sex": "M",
+   "names": [
+    [
+     "Sándor Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ],
+    [
+     "Dr. Sándor Mándy",
+     "",
+     [
+      "S89"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1885 · Kántorjánosi, Hungary",
+    "Landowner and member of parliament"
+   ],
+   "notes": [
+    "Nagyatád’s library names his father and wife. Its current biography gives 1948 as his death year, while a search index retained 1955. The civil entry remains to be checked."
+   ],
+   "refs": [
+    "S84",
+    "S89",
+    "S83"
+   ],
+   "parents": [
+    117,
+    119
+   ],
+   "partners": [
+    122
+   ],
+   "children": [],
+   "siblings": [
+    123,
+    127,
+    128
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Sándor",
+    "Mándy Dr. Sándor"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "122": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Dévay",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1887 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S84",
+    "S89"
+   ],
+   "parents": [],
+   "partners": [
+    121
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Dévay Erzsébet",
+    "Mándy Sándorné"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "123": {
+   "sex": "F",
+   "names": [
+    [
+     "Thyra Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1887 · Kántorjánosi, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S84",
+    "S89",
+    "S83"
+   ],
+   "parents": [
+    117,
+    119
+   ],
+   "partners": [
+    124
+   ],
+   "children": [
+    125,
+    126
+   ],
+   "siblings": [
+    121,
+    127,
+    128
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Thyra"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "124": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferencz Jeszenszky Jr.",
+     "",
+     [
+      "S84"
+     ]
+    ],
+    [
+     "kisjeszenei és megyefalvai ifj. Jeszenszky Ferencz",
+     "Hungarian order with territorial designation.",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S84"
+   ],
+   "parents": [],
+   "partners": [
+    123
+   ],
+   "children": [
+    125,
+    126
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferencz Jr.",
+    "Jeszenszky kisjeszenei és megyefalvai ifj. Ferencz"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "125": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferencz Jeszenszky",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1910"
+   ],
+   "notes": [],
+   "refs": [
+    "S84"
+   ],
+   "parents": [
+    124,
+    123
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    126
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferencz"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "126": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Jeszenszky",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1911"
+   ],
+   "notes": [],
+   "refs": [
+    "S84"
+   ],
+   "parents": [
+    124,
+    123
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    125
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Mária"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "127": {
+   "sex": "M",
+   "names": [
+    [
+     "Tibor Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1891 · Kántorjánosi, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S84",
+    "S89",
+    "S83"
+   ],
+   "parents": [
+    117,
+    119
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    121,
+    123,
+    128
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Tibor"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "128": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Mándy",
+     "",
+     [
+      "S84"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1893 · Baranyaszentlőrincz, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S84",
+    "S89",
+    "S83"
+   ],
+   "parents": [
+    117,
+    119
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    121,
+    123,
+    127
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Pál"
+   ],
+   "media": [
+    32
+   ],
+   "section": "mandy"
+  },
+  "129": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Knap",
+     "",
+     [
+      "S82"
+     ]
+    ]
+   ],
+   "events": [
+    "Director of Bóni R.T."
+   ],
+   "notes": [
+    "The biography calls him a son-in-law of Dezső. It does not specify which daughter he married."
+   ],
+   "refs": [
+    "S82"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     111,
+     "Father-in-law"
+    ]
+   ],
+   "queries": [
+    "Knap Károly"
+   ],
+   "media": [],
+   "section": "mandy"
   }
  },
  "sources": {
@@ -4669,6 +6421,159 @@ window.familyArchive = {
    "Tamás Csapody, Bortól Szombathelyig, volume I, PDF pp. 33, 45, 220. Fejér Arthur György",
    [
     "https://mek.oszk.hu/16900/16957/pdf/16957_1.pdf#page=33"
+   ]
+  ],
+  "S68": [
+   "Szepesi Hírnök, 13 October 1906. Engagement of Margit Beer and Tivadar Szőllősy (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=252"
+   ]
+  ],
+  "S69": [
+   "Budapesti Hírlap, 14 October 1906. Engagement of Margit and Tivadar (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/BudapestiHirlap_1906_10/?pg=345"
+   ]
+  ],
+  "S70": [
+   "Szepesi Hírnök, 8 and 15 December 1906. Wedding announcement and subsequent report (Arcanum previews)",
+   [
+    "https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=303",
+    "https://adt.arcanum.com/hu/view/SzepesiErtesito_1906/?pg=312"
+   ]
+  ],
+  "S71": [
+   "Központi Értesítő, 12 December 1907. Trade entry 21498, Szőllősy Tivadar utóda (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1907_2/?pg=1026"
+   ]
+  ],
+  "S72": [
+   "Központi Értesítő, 23 July 1908. Wine business partnership (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1908_2/?pg=168"
+   ]
+  ],
+  "S73": [
+   "Szepesi Hírnök, 27 February 1915. Family announcement and obituary of Dr. Beer Mórné, born Jeanette Kuffler (Arcanum previews)",
+   [
+    "https://adt.arcanum.com/hu/view/SzepesiErtesito_1915/?pg=37"
+   ]
+  ],
+  "S74": [
+   "Szepesi Hírnök, 16 June 1917. Death of Dr. Mór Beer and family notice (Arcanum previews)",
+   [
+    "https://adt.arcanum.com/hu/view/SzepesiErtesito_1917/?pg=186"
+   ]
+  ],
+  "S75": [
+   "Yad Vashem 5801190. Ilona Roth née Beer, Holocaust Documentation Center, Budapest",
+   [
+    "https://collections.yadvashem.org/en/names/5801190"
+   ]
+  ],
+  "S76": [
+   "Yad Vashem 6802448. Ilona Roth, Hungarian victim card",
+   [
+    "https://collections.yadvashem.org/en/names/6802448"
+   ]
+  ],
+  "S77": [
+   "Yad Vashem 981006. Ilona Rut née Ber, Page of Testimony. Identity unresolved",
+   [
+    "https://collections.yadvashem.org/en/names/981006"
+   ]
+  ],
+  "S78": [
+   "Tibor Várkonyi, A megtalált anya (2017), chapter 3.1.7, PDF pp. 95–97. Simon and his sons",
+   [
+    "https://mek.oszk.hu/17500/17599/17599.pdf#page=95"
+   ]
+  ],
+  "S79": [
+   "Magyar zsidó lexikon (1929), Nyírbátor. Early history of the Jewish community",
+   [
+    "https://mek.oszk.hu/04000/04093/pdf/n.pdf#page=35"
+   ]
+  ],
+  "S80": [
+   "Nyírbátor, biography and photograph of Eduárd Mandel",
+   [
+    "https://nyirbator.hu/turista/latnivalok/mandel-eduard"
+   ]
+  ],
+  "S81": [
+   "Sófár XV/5, p. 2. Ede Mandel and Nyírbátor",
+   [
+    "https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-5.pdf#page=2"
+   ]
+  ],
+  "S82": [
+   "Nyírbátor, biography of Dezső Mandel and the Kern family",
+   [
+    "https://nyirbator.hu/turista/latnivalok/mandel-dezso"
+   ]
+  ],
+  "S83": [
+   "Egyenlőség, 27 January 1923, p. 2. Mandel Ábrahám unokája",
+   [
+    "archive/sources/XLII-04-19230127.pdf",
+    "https://dspace.bcucluj.ro/bitstream/123456789/92351/1/XLII-04-19230127.pdf#page=2"
+   ]
+  ],
+  "S84": [
+   "Béla Kempelen, Magyar nemes családok. Mándy (kántorjánosi), genealogy table",
+   [
+    "https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/k_laa-mzzxw-Title.html#Heading8728",
+    "https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/images/k_laa-mzzxw55.jpg"
+   ]
+  ],
+  "S85": [
+   "Béla Kempelen, Magyar nemesi almanach 1867–1909 (1910), Mándy",
+   [
+    "https://real-eod.mtak.hu/8354/1/CsaladHely_NevtarArchontologia_Magyar_nemesi_almanach_1867_1909_Kempelen.pdf#page=90"
+   ]
+  ],
+  "S86": [
+   "Századunk névváltoztatásai, p. 155. Two Mándi entries, attribution uncertain",
+   [
+    "https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157"
+   ]
+  ],
+  "S87": [
+   "Necropolium, kántorjánosi Mándy Sámuel, parliamentary biography",
+   [
+    "https://necropolium.grgtth.com/szemelyek/mandy-samuel"
+   ]
+  ],
+  "S88": [
+   "Köztérkép, kántorjánosi Mándy family grave",
+   [
+    "https://www.kozterkep.hu/30344/kantorjanosi-mandy-csalad-siremleke"
+   ]
+  ],
+  "S89": [
+   "Bertók László Városi Könyvtár, Nagyatád. Dr. Sándor Mándy",
+   [
+    "https://konyvtar.nksk.hu/encyclopedia/mandy-sandor-dr/"
+   ]
+  ],
+  "S90": [
+   "OSZK Kézirattár, Arckep_0242. K. Mándy Sámuel képmása, Béla Halmi, Strelisky",
+   [
+    "https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/"
+   ]
+  ],
+  "S91": [
+   "Magyar Kereskedők Lapja, 21 December 1907. Szőllősy Tivadar utóda (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/MagyarKereskedokLapja_1907_07-12/?pg=378"
+   ]
+  ],
+  "S92": [
+   "Budapest directory, widow Szőllősy Tivadarné at Baross utca 75 (Arcanum preview)",
+   [
+    "https://adt.arcanum.com/hu/view/FszekCimNevTarak_20_019_01/?pg=417"
    ]
   ]
  },
@@ -5177,6 +7082,102 @@ window.familyArchive = {
    "credit": "Semmelweis University Archives · Végbizonyítványok névmutatója · p. 25",
    "url": "https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25",
    "license": "Index entry"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/eduard-mandel.jpg",
+   "title": "Eduárd Mandel",
+   "date": "19th century",
+   "caption": "Also called Ede. Ábrahám’s younger brother founded the Bóni works in Nyírbátor.",
+   "ids": [
+    110
+   ],
+   "credit": "Town of Nyírbátor · photographer unknown",
+   "url": "https://nyirbator.hu/turista/latnivalok/mandel-eduard",
+   "license": "Historical photograph"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/samuel-mandy.jpg",
+   "title": "Sámuel Mándy",
+   "date": "1926–27",
+   "caption": "The handwritten signature reads K. Mándy Sámuel. The initial refers to Kántorjánosi.",
+   "ids": [
+    117
+   ],
+   "credit": "OSZK Kézirattár · Arckep_0242 · Béla Halmi, Strelisky",
+   "url": "https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/",
+   "license": "Public domain"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/samuel-mandy-verso.jpg",
+   "title": "The reverse of Sámuel’s portrait",
+   "date": "Studio imprint",
+   "caption": "The back identifies the Budapest studio and plate 15309. The imprint includes 1917. The library dates the portrait to 1926–27.",
+   "ids": [
+    117
+   ],
+   "credit": "OSZK Kézirattár · Arckep_0242 · Béla Halmi, Strelisky",
+   "url": "https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/",
+   "license": "Public domain"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandy-genealogy.jpg",
+   "title": "Four generations of the Mándy family",
+   "date": "Early 20th century",
+   "caption": "The bracket under Sámuel and Paula leads to Sándor, Thyra, Tibor and Pál. Géza is Sámuel’s brother.",
+   "ids": [
+    35,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+   ],
+   "credit": "Béla Kempelen · Magyar nemes családok",
+   "url": "https://www.pechy-de-pechujfalu.hu/myfiles/htmls/kemp/k_laa-mzzxw/k_laa-mzzxw-Title.html#Heading8728",
+   "license": "Historical genealogy"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-mandi.png",
+   "title": "Mandel and Mándi in the name index",
+   "date": "1881 and 1893",
+   "caption": "The places and relationships need checking against the decrees. The word gyerm. places Géza under Sámuel as a child, in conflict with the family table.",
+   "ids": [
+    35,
+    117,
+    118
+   ],
+   "credit": "Századunk névváltoztatásai · p. 155",
+   "url": "https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157",
+   "license": "Historical name index"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-mandy-1923.png",
+   "title": "Ábrahám Mandel’s grandson",
+   "date": "27 Jan 1923",
+   "caption": "The article names Samu Mándy’s father Ignác, grandfather Ábrahám and father-in-law Pál Mandel.",
+   "ids": [
+    117,
+    35,
+    30,
+    32
+   ],
+   "credit": "Egyenlőség · p. 2 · Cluj University Library",
+   "url": "archive/sources/XLII-04-19230127.pdf#page=2",
+   "license": "Historical newspaper"
   }
  ]
 };

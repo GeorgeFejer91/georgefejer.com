@@ -21,9 +21,9 @@
   }
   const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const names = p => [...new Set(p.names.map(n => n[0]))];
-  const title = i => ({33:'Fuchs · given name uncertain',56:'Gutman · given name uncertain',57:'Gabrielle · surname unknown',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
+  const title = i => ({46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
-  let kind = 'All', branch = 'All', moreImages = false, morePeople = false;
+  let kind = 'All', moreImages = false;
   const pages = [];
   const modal = $('detail'), content = $('contents');
   function open(type,id,sequence) {
@@ -102,7 +102,13 @@
   }
   function personView(id) {
     const p=people[id];
+    const actions=el('div','','profile-actions');
+    const locateButton=button('Show in tree',()=>{close();requestAnimationFrame(()=>locate(id));});
+    actions.append(locateButton,link('Direct link','#person-'+id));
+    content.append(actions);
     if(p.war) content.append(el('p',p.war,'war'));
+    if(id===57)content.append(el('p','Her birth surname and parents are unknown. Her relationship to György Jr. is unconfirmed.'));
+    if(id===56)content.append(el('p','Her given name remains uncertain.'));
     const variants=el('div','','variants');
     for (const [name,note,refs] of p.names) {
       const row=el('p');row.append(el('strong',name));
@@ -159,53 +165,189 @@
   }
   function gallery() {
     const set=album.map((a,i)=>i).filter(i=>kind==='All'||album[i].kind===kind);
+    if(kind==='All')set.sort((a,b)=>Number(album[b].kind==='Portrait')-Number(album[a].kind==='Portrait'));
     $('pictures').replaceChildren(...set.slice(0,moreImages?set.length:8).map(i=>photo(i,set)));
     $('expand').hidden=set.length<=8;
     $('expand').textContent=moreImages?'Show fewer images':'Show all '+set.length+' images';
   }
-  function directory() {
-    const q=clean($('lookup').value).split(' ');
-    const ids=Object.keys(people).filter(i=>{
-      const p=people[i], hay=clean([...names(p),...p.queries,...p.events,title(i)].join(' '));
-      const b=Number(i);
-      return q.every(w=>hay.includes(w)) && (branch==='All' || branch==='War'&&p.war ||
-        branch==='Core'&&(b<=10||[56,57,89,90].includes(b)) ||
-        branch==='Arthur'&&([3,4,8].includes(b)||b>=11&&b<=27) ||
-        branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58) ||
-        branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94) ||
-        branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87));
-    });
-    const limit=morePeople?ids.length:12;
-    $('total').textContent=ids.length?Math.min(limit,ids.length)+' of '+ids.length+' people':'No match. Try a shorter name or another branch.';
-    const matches=$('matches');matches.replaceChildren();
-    for(const i of ids.slice(0,limit)) {
-      const p=people[i], b=button('',()=>open('person',i),'entry');
-      b.append(el('span',title(i)));
-      const variants=names(p).slice(1);
-      const event=p.events.find(s=>s.startsWith('Birth')||s.startsWith('Death'));
-      if(variants.length)b.append(el('small',variants.join(' · ')));
-      if(event)b.append(el('small',event));
-      if(p.war)b.append(el('small',p.war,'war'));
-      if(p.media.length)b.append(el('small',p.media.length+' image'+(p.media.length===1?'':'s')+' ↗','counter'));
-      matches.append(b);
-    }
-    $('allnames').hidden=ids.length<=12;
-    $('allnames').textContent=morePeople?'Show fewer people':'Show all '+ids.length+' people';
+  // Lay out the central family once. Use confirmed links before possible ones
+  // so a shorter, speculative path never replaces a documented relationship.
+  const core = [1,56,3,2,4,5,57,10];
+  const order = [...core], path = new Map(), folds = new Map(), nodes = new Map();
+  const children = new Map(Object.keys(people).map(i => [Number(i),[]]));
+  const given = i => names(people[i])[0].replace(/^Dr\. /,'').split(' ')[0];
+  const relation = (kind,i) => {
+    const f=people[i].sex==='F';
+    return {parents:f?'Mother':'Father',partners:f?'Wife':'Husband',children:f?'Daughter':'Son'}[kind];
+  };
+  function links(i) {
+    const p=people[i];
+    return ['parents','partners','children'].flatMap(k=>p[k].map(j=>[j,relation(k,j)])).concat(p.other);
   }
-  $('lookup').addEventListener('input',()=>{ morePeople=false;directory(); });
+  for(const allowTentative of [false,true]) {
+    for(const i of order) {
+      for(const [j,label] of links(i)) {
+        if(core.includes(j)||path.has(j)||(!allowTentative && /probable|possible/i.test(label)))continue;
+        path.set(j,i);
+        children.get(i).push([j,label]);
+        order.push(j);
+      }
+    }
+  }
+  const years = p => {
+    const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.match(/\b(\d{4})\b/)?.[1];
+    const b=year('Birth'),d=year('Death');
+    if(b&&d)return (p.events.some(x=>x.startsWith('Birth · ABT'))?'c. ':'')+b+' – '+d;
+    return b?'Born '+b:d?'Died '+d:'';
+  };
+  function person(i,caption) {
+    const p=people[i],box=el('div','','node');
+    const card=button('',()=>open('person',i),'person');
+    card.dataset.person=i;
+    if(caption)card.append(el('span',caption,'kin'));
+    const photo=p.media.map(k=>album[k]).find(x=>x.kind==='Portrait');
+    if(photo) {
+      const img=el('img'); img.src=photo.file;img.alt='';img.loading='lazy';
+      card.append(img);
+    }
+    card.append(el('span',title(i),'name'));
+    const year=years(p);
+    if(year)card.append(el('span',year,'life'));
+    const aliases=names(p).slice(1);
+    // Keep surname changes and married forms in view. Full readings, with
+    // uncertain spellings and citations, open on the name.
+    const short={28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
+    const other=short||forms.join(' · ')||aliases[0];
+    if(other)card.append(el('span',other,'aliases'));
+    if(p.war)card.append(el('span',p.war.split(' · ')[0],'war'));
+    if(p.media.length&&!photo)card.append(el('span',p.media.length+(p.media.length===1?' image':' images'),'counter'));
+    nodes.set(i,card);
+    box.append(card);
+    return box;
+  }
+  function populate(parent,host) {
+    const list=el('ul','','limbs');
+    for(const [i,label] of children.get(parent)) {
+      const item=el('li','','twig');
+      if(/possible|probable/i.test(label))item.classList.add('tentative');
+      const both=people[i].parents.length===2 && people[i].parents.includes(parent);
+      const grand=label==='Grandchild'&&people[i].other.filter(([,r])=>r==='Grandmother'||r==='Grandfather').length===2;
+      const pair=both?people[i].parents:grand?people[i].other.filter(([,r])=>r==='Grandmother'||r==='Grandfather').map(([j])=>j):[parent];
+      const box=person(i,label+' of '+pair.map(given).join(' and '));
+      item.append(box);
+      // Spouses, siblings with a second recorded parent and repeated ancestors
+      // share one profile. Cross-links return to its existing place in the tree.
+      for(const [j,rel] of links(i)) {
+        if(pair.includes(j)||path.get(j)===i||path.get(j)===parent)continue;
+        if((people[i].children.includes(j)||rel==='Grandchild') && path.has(j))continue;
+        const text=rel+' · '+names(people[j])[0]+' ↗';
+        box.append(button(text,()=>locate(j),'cross'));
+      }
+      if(children.get(i).length) {
+        const branch=populate(i,item);
+        branch.id='kin-'+i;
+        const count=branch.querySelectorAll('.person').length;
+        const toggle=button('',()=>{
+          const top=toggle.getBoundingClientRect().top;
+          setOpen(i,branch.hidden);
+          // Keep the control under the reader when a flex row splits.
+          window.scrollBy(0,toggle.getBoundingClientRect().top-top);
+        },'toggle');
+        toggle.setAttribute('aria-controls',branch.id);
+        folds.set(i,{toggle,branch,count});
+        box.append(toggle);
+        setOpen(i,false);
+      }
+      list.append(item);
+    }
+    host.append(list);
+    return list;
+  }
+  function setOpen(i,expanded) {
+    const {branch,toggle,count}=folds.get(i);
+    if(branch.hidden===!expanded&&toggle.hasAttribute('aria-expanded'))return;
+    branch.hidden=!expanded;
+    toggle.setAttribute('aria-expanded',expanded);
+    const action=expanded?'− Hide':'+ Show';
+    toggle.textContent=action+' '+count+(count===1?' relative':' relatives');
+    toggle.setAttribute('aria-label',toggle.textContent+' · '+title(i));
+    updateExpand();
+  }
+  function updateExpand() {
+    $('unfold').textContent=[...folds.values()].every(o=>!o.branch.hidden)?'Collapse all':'Expand all';
+  }
+  $('fried').append(person(1),person(56));
+  $('szollosy').append(person(3));
+  $('couple').append(person(2),person(4));
+  $('doctor').append(person(5,'Their son'));
+  $('younger').append(person(57,'His wife'),person(10,'His son'));
+  populate(1,$('west'));populate(3,$('east'));
+  if(nodes.size!==Object.keys(people).length)throw new Error('Unattached family record');
+  function reveal(i) {
+    for(let j=path.get(i);j;j=path.get(j))if(folds.has(j))setOpen(j,true);
+  }
+  function locate(i) {
+    reveal(i);
+    const node=nodes.get(i);
+    node.focus({preventScroll:true});
+    node.scrollIntoView({block:'center',behavior:'instant'});
+  }
+  function inBranch(b,branch) {
+    return branch==='All'||branch==='War'&&people[b].war||
+      branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
+      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109)||
+      branch==='Beer'&&(b===8||b>=95&&b<=108)||
+      branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94)||
+      branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87);
+  }
+  const all=[...document.querySelectorAll('.person')].map(b=>Number(b.dataset.person));
+  let hits=[],cursor=0;
+  function showHit() {
+    for(const id of ['previous','next'])$(id).hidden=hits.length<2;
+    $('jump').hidden=!hits.length;
+    $('total').textContent=hits.length?(cursor+1)+' of '+hits.length:'No match';
+    if(hits.length)$('jump').textContent='Go to '+title(hits[cursor])+' ↓';
+  }
+  function search() {
+    const q=clean($('lookup').value).split(' ').filter(Boolean);
+    const branch=$('branches').value,active=q.length>0||branch!=='All';
+    $('choice').textContent=$('branches').selectedOptions[0].textContent;
+    hits=[];cursor=0;
+    for(const i of all) {
+      const p=people[i],hay=clean([...names(p),...p.queries,...p.events,title(i)].join(' '));
+      const match=!!(active&&inBranch(i,branch)&&q.every(w=>hay.includes(w)));
+      nodes.get(i).classList.toggle('match',match);
+      if(match)hits.push(i);
+    }
+    for(const i of folds.keys())setOpen(i,false);
+    for(const i of hits)reveal(i);
+    showHit();
+    if(!active)$('total').textContent=all.length+' people · Select a name for records and photographs';
+  }
+  $('lookup').addEventListener('input',search);
+  $('branches').addEventListener('change',search);
+  $('finder').onsubmit=e=>{e.preventDefault();if(hits.length)locate(hits[cursor]);};
+  $('finder').onreset=()=>requestAnimationFrame(search);
+  for(const [id,n] of [['previous',-1],['next',1]])$(id).onclick=()=>{cursor=(cursor+n+hits.length)%hits.length;showHit();};
+  $('unfold').onclick=()=>{
+    const expand=$('unfold').textContent==='Expand all';
+    for(const i of folds.keys())setOpen(i,expand);
+  };
+  search();
   $('expand').onclick=()=>{moreImages=!moreImages;gallery();if(!moreImages)$('album').scrollIntoView();};
-  $('allnames').onclick=()=>{morePeople=!morePeople;directory();if(!morePeople)$('people').scrollIntoView();};
-  document.querySelectorAll('[data-person]').forEach(a=>a.addEventListener('click',e=>{
+  document.querySelectorAll('a[data-person]').forEach(a=>a.addEventListener('click',e=>{
     if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
     e.preventDefault();open('person',a.dataset.person);
   }));
   filters('types',{All:'All',Portrait:'Portraits',Place:'Places',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
-  filters('branches',{All:'All',Core:'Fried · Fejér',Arthur:'Weinberger · Szőllősy',Mandel:'Mandel',Bekes:'Fried · Békés',Reichman:'Reichmann',War:'Shoah records'},v=>{branch=v;morePeople=false;directory();});
   $('album').hidden=$('people').hidden=false;
-  gallery();directory();
+  gallery();
   function showLinkedPerson() {
     const id=location.hash.match(/^#person-(\d+)$/)?.[1];
     if(id && people[id]) {
+      locate(Number(id));
       pages.length=0;
       open('person',id);
     } else if (modal.open) close();
