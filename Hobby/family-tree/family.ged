@@ -194,6 +194,9 @@
 1 NAME Artúr /Fejér/
 2 NOTE Short form in a 1986 death index. The day and city agree with the Bor register.
 2 SOUR @S97@
+1 NOTE Csapody identifies Dr. Fejér as the inspiration for Benedek István Gábor’s 2010 novel Artúr. Artúr Fábián is the fictional character and is excluded from the doctor's names.
+1 SOUR @S27@
+1 SOUR @S107@
 1 NOTE The military archive reference in Csapody’s note 281 is HM HIM HL VII. 205. Pgy-Jug. 57. He reports the recorded interview as lost in note 271.
 1 SOUR @S27@
 1 NAME Gy. Artur /Fejér/
@@ -1553,12 +1556,14 @@
 1 NAME Sámuel /Mandel/
 2 NOTE Probable earlier family name. The 1881 entry needs verification against the decree.
 2 SOUR @S86@
-1 FAMC @F48@
-1 FAMS @F50@
 1 OBJE
 2 FILE archive/images/samuel-mandy.jpg
 3 FORM jpeg
 2 TITL Sámuel Mándy
+1 SOUR @S101@
+1 SOUR @S102@
+1 FAMC @F48@
+1 FAMS @F50@
 0 @I118@ INDI
 1 NAME Géza /Mándy/
 2 SOUR @S84@
@@ -1607,6 +1612,8 @@
 1 SOUR @S89@
 1 NAME Dr. Sándor /Mándy/
 2 SOUR @S89@
+1 SOUR @S101@
+1 SOUR @S102@
 1 FAMC @F50@
 1 FAMS @F52@
 0 @I122@ INDI
@@ -1618,6 +1625,9 @@
 2 PLAC Budapest, Hungary
 2 SOUR @S84@
 1 SOUR @S89@
+1 NAME /Mándy/ Sándorné
+2 NOTE Married name in Hungarian order. Likely reference in the wedding caption.
+2 SOUR @S101@
 1 FAMS @F52@
 0 @I123@ INDI
 1 NAME Thyra /Mándy/
@@ -1627,6 +1637,19 @@
 2 DATE 1887
 2 PLAC Kántorjánosi, Hungary
 2 SOUR @S84@
+1 SOUR @S101@
+1 SOUR @S102@
+1 NAME Tyra /Mándy/
+2 NOTE Spelling in Andretzky, p. 40.
+2 SOUR @S100@
+1 NAME kántorjánosi /Mándy/ Thyra
+2 NOTE Hungarian order with territorial designation.
+2 SOUR @S98@
+1 NAME /Jeszenszky/ Ferencné
+2 NOTE Married name in Hungarian order. The wedding caption places her next to the bride.
+2 SOUR @S101@
+1 NOTE Married Ferenc in Budapest on 3 June 1909. Ernyes names Ferenc, Mária and Hanna and cites the family notice of 11 January 1919.
+1 SOUR @S99@
 1 FAMC @F50@
 1 FAMS @F53@
 0 @I124@ INDI
@@ -1636,14 +1659,42 @@
 1 NAME kisjeszenei és megyefalvai ifj. /Jeszenszky/ Ferencz
 2 NOTE Hungarian order with territorial designation.
 2 SOUR @S84@
+1 NAME Ferenc /Jeszenszky/
+2 NOTE Modern spelling. His father and his son also bore this name.
+2 SOUR @S99@
+1 NAME kisjeszeni és megyefalvai /Jeszenszky/ Ferenc
+2 NOTE Hungarian order with territorial designations.
+2 SOUR @S99@
+1 BIRT
+2 DATE 13 OCT 1872
+2 PLAC Pécs, Hungary
+2 SOUR @S99@
+1 DEAT
+2 DATE 11 JAN 1919
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 BURI
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 OCCU Landowner and member of parliament
+2 SOUR @S99@
+1 NOTE The husband of Thyra appears as the fourth Ferenc in the Bükkösd sequence and the fifth in Andretzky’s wider genealogy.
+1 SOUR @S100@
 1 FAMS @F53@
+1 FAMC @F56@
 0 @I125@ INDI
 1 NAME Ferencz /Jeszenszky/
 2 SOUR @S84@
 1 SEX M
 1 BIRT
 2 DATE 1910
+2 PLAC Bükkösd, Hungary
+2 SOUR @S98@
 2 SOUR @S84@
+1 NAME Ferenc /Jeszenszky/
+2 NOTE Modern spelling. Born in Bükkösd in 1910. His cousin of the same name was born in Budapest in 1902.
+2 SOUR @S98@
+1 SOUR @S106@
 1 FAMC @F53@
 0 @I126@ INDI
 1 NAME Mária /Jeszenszky/
@@ -1652,7 +1703,25 @@
 1 BIRT
 2 DATE 1911
 2 SOUR @S84@
+1 NAME kisjeszeni és megyefalvai /Jeszenszky/ Mária
+2 NOTE Wedding caption. The accompanying report uses megyefalvi.
+2 SOUR @S101@
+1 NAME kisjeszeni és megyefalvi /Jeszenszky/ Mária
+2 NOTE Wedding report, p. 5.
+2 SOUR @S101@
+1 NAME /Somogyi/ Béláné
+2 NOTE Married name in Hungarian order. The death notice is a likely match.
+2 SOUR @S103@
+1 NAME Maria /Jeszenszky/
+2 NOTE Likely reference in the death notice. Printed without an accent.
+2 SOUR @S103@
+1 NOTE The 1933 wedding photographs identify Mária and Béla. The report says the 19th but appears on 5 March, leaving the exact date to check.
+1 SOUR @S101@
+1 NOTE A December 1991 notice gives 15 September for a woman with these married and birth names. Likely identification pending a second source with a birth detail or parent.
+1 SOUR @S103@
+1 SOUR @S106@
 1 FAMC @F53@
+1 FAMS @F55@
 0 @I127@ INDI
 1 NAME Tibor /Mándy/
 2 SOUR @S84@
@@ -1661,6 +1730,8 @@
 2 DATE 1891
 2 PLAC Kántorjánosi, Hungary
 2 SOUR @S84@
+1 SOUR @S101@
+1 SOUR @S102@
 1 FAMC @F50@
 0 @I128@ INDI
 1 NAME Pál /Mándy/
@@ -1670,6 +1741,8 @@
 2 DATE 1893
 2 PLAC Baranyaszentlőrincz, Hungary
 2 SOUR @S84@
+1 SOUR @S101@
+1 SOUR @S102@
 1 FAMC @F50@
 0 @I129@ INDI
 1 NAME Károly /Knap/
@@ -1707,6 +1780,758 @@
 1 SOUR @S95@
 1 SOUR @S96@
 1 FAMC @F45@
+0 @I131@ INDI
+1 NAME Johanna /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S99@
+1 SEX F
+1 NOTE Kiticsics names Johanna between Ferenc and Mária and gives her husband. Ernyes identifies the third child of the same parents as Hanna. Both wedding groups name Hanna.
+1 NAME Hanna /Jeszenszky/
+2 NOTE Name in the family history and both wedding captions.
+2 SOUR @S99@
+1 SOUR @S101@
+1 SOUR @S102@
+1 FAMC @F53@
+1 FAMS @F54@
+0 @I132@ INDI
+1 NAME Imre /Ugron/
+2 SOUR @S98@
+1 SEX M
+1 NOTE Named as Johanna’s husband on two charts in the local history. His parents have not been independently established.
+1 FAMS @F54@
+0 @I133@ INDI
+1 NAME Béla /Somogyi/
+2 SOUR @S101@
+2 SOUR @S98@
+1 SEX M
+1 NOTE The wedding account calls him an employee of the National Bank. A possible match in Gerő, p. 324, lacks the bride’s name. His birth date and parents remain open.
+1 NAME gyöngyösi /Somogyi/ Béla
+2 NOTE Hungarian order with territorial designation.
+2 SOUR @S101@
+1 SOUR @S105@
+1 FAMS @F55@
+0 @I134@ INDI
+1 NAME Erzsébet /Mándy/
+2 SOUR @S89@
+1 SEX F
+1 FAMC @F52@
+0 @I135@ INDI
+1 NAME Klára /Mándy/
+2 SOUR @S89@
+1 SEX F
+1 FAMC @F52@
+0 @I136@ INDI
+1 NAME László /Mándy/
+2 SOUR @S89@
+1 SEX M
+1 FAMC @F52@
+0 @I137@ INDI
+1 NAME Ferenc /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1846
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 DEAT
+2 DATE 12 NOV 1912
+2 PLAC Budapest, Hungary
+2 SOUR @S99@
+1 NOTE Member of parliament. Father of Thyra’s husband. Buried in the family vault at Bükkösd.
+1 FAMS @F56@
+1 FAMC @F74@
+0 @I138@ INDI
+1 NAME Teréz /Friebeisz/
+2 SOUR @S99@
+2 SOUR @S98@
+1 SEX F
+1 BIRT
+2 DATE 2 JUN 1852
+2 PLAC Kürtös, Hungary
+2 SOUR @S99@
+1 DEAT
+2 DATE 9 APR 1910
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 NOTE Ernyes gives 9 April in the biography and dates the cited death notice 19 April. Check the original notice.
+1 NAME Riza /Friebeisz/
+2 NOTE Name in the county genealogy and in the notice cited by Ernyes.
+2 SOUR @S100@
+1 NAME /Jeszenszky/ Ferencné
+2 NOTE Married name in Hungarian order. The wedding caption places her next to the bride.
+2 SOUR @S99@
+1 FAMS @F56@
+0 @I139@ INDI
+1 NAME Ferenc /Jeszenszky/
+2 SOUR @S104@
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX M
+1 BIRT
+2 DATE 25 APR 1822
+2 PLAC Ibafa, Hungary
+2 SOUR @S104@
+1 DEAT
+2 DATE 22 JUL 1891
+2 PLAC Bükkösd, Hungary
+2 SOUR @S104@
+1 NOTE County official in Baranya. The 1909 account names seven children. The later village account gives a larger total without naming the others.
+1 FAMS @F74@
+1 FAMC @F75@
+0 @I140@ INDI
+1 NAME Ilona /Siskovits/
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX F
+1 NAME Ilona /Siskovich/
+2 NOTE Spelling in the village history.
+2 SOUR @S98@
+1 NAME almási és gödrei /Siskovits/ Ilona
+2 NOTE Hungarian order with territorial designations.
+2 SOUR @S100@
+1 FAMS @F74@
+0 @I141@ INDI
+1 NAME Ferenc /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1783
+2 SOUR @S98@
+1 NOTE The charts on PDF pp. 23, 27 and 38 give 1783. One passage on p. 26 reverses the final digits to 1738, before the birth of his father.
+1 DEAT
+2 DATE 16 DEC 1835
+2 SOUR @S100@
+1 FAMS @F75@
+1 FAMC @F76@
+0 @I142@ INDI
+1 NAME Teréz /Kliegl/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 DEAT
+2 DATE 1842
+2 SOUR @S98@
+1 NAME Terézia /Kliegl/
+2 NOTE Longer form used in the village history.
+2 SOUR @S98@
+1 FAMS @F75@
+0 @I143@ INDI
+1 NAME Emánuel /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1749
+2 SOUR @S98@
+1 DEAT
+2 DATE 1805
+2 SOUR @S98@
+1 NAME Emmanuel /Jeszenszky/
+2 NOTE Variant spelling in the local account.
+2 SOUR @S98@
+1 NAME Emanuel /Jeszenszky/
+2 NOTE Further spelling in the same chart.
+2 SOUR @S98@
+1 FAMS @F76@
+1 FAMC @F80@
+0 @I144@ INDI
+1 NAME Franciska /Bakó/
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX F
+1 FAMS @F76@
+0 @I145@ INDI
+1 NAME János /Jeszenszky/
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX M
+1 NOTE Moved from Kis-Jeszen in Turóc County to Baranya and commanded Szigetvár. The county archivist relates the later territorial designation Megyefalva to his wife Klára.
+1 NAME János /Jeszenszky Paulovitz/
+2 NOTE Family heading in Andretzky. Individual use of the compound form is unverified.
+2 SOUR @S100@
+1 FAMS @F80@
+1 FAMC @F81@
+0 @I146@ INDI
+1 NAME Klára /Horváth/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 BIRT
+2 DATE 1728
+2 SOUR @S98@
+1 DEAT
+2 DATE 1805
+2 SOUR @S98@
+1 FAMS @F80@
+1 FAMC @F83@
+0 @I147@ INDI
+1 NAME Ferenc /Jeszenszky/
+2 SOUR @S100@
+1 SEX M
+1 NOTE Father of János. Andretzky places this branch under Jeszenszky Paulovitz de Kis-Jeszen.
+1 NAME Ferenc /Jeszenszky Paulovitz/
+2 NOTE Family heading in Andretzky. Individual use of the compound form is unverified.
+2 SOUR @S100@
+1 FAMS @F81@
+1 FAMC @F82@
+0 @I148@ INDI
+1 NAME Mátyás /Jeszenszky/
+2 SOUR @S100@
+1 SEX M
+1 NOTE Earliest person named in the county genealogy for this branch. No dated life event established.
+1 NAME Mátyás /Jeszenszky Paulovitz/
+2 NOTE Family heading in Andretzky. Individual use of the compound form is unverified.
+2 SOUR @S100@
+1 FAMS @F82@
+0 @I149@ INDI
+1 NAME Dániel /Horváth/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 NOTE Father of Klára and Krisztina. The village history gives alternative names for his father, József or Péter. That generation remains open.
+1 FAMS @F83@
+0 @I150@ INDI
+1 NAME Katalin /Pávicz/
+2 SOUR @S98@
+1 SEX F
+1 NAME Katalin /Pávics/
+2 NOTE Variant in the Megyefa family table.
+2 SOUR @S98@
+1 NAME Katalin /Pávich/
+2 NOTE Variant in the Megyefa family table.
+2 SOUR @S98@
+1 FAMS @F83@
+0 @I151@ INDI
+1 NAME Ilona /Jeszenszky/
+2 SOUR @S99@
+1 SEX F
+1 BIRT
+2 DATE 25 MAY 1882
+2 SOUR @S99@
+1 DEAT
+2 DATE 29 JUN 1882
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 FAMC @F56@
+0 @I152@ INDI
+1 NAME Manó /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1873
+2 PLAC Limanova, Galicia
+2 SOUR @S99@
+1 DEAT
+2 DATE 30 JUN 1915
+2 SOUR @S99@
+1 NOTE Hussar officer killed in the fighting at Jakimów. Ernyes reports an initial burial at Ceperów.
+1 NAME Emánuel /Jeszenszky/
+2 NOTE Long form used alongside Manó.
+2 SOUR @S99@
+1 NAME Emmanuel /Jeszenszky/
+2 NOTE Spelling in Kiticsics.
+2 SOUR @S98@
+1 FAMC @F56@
+1 FAMS @F57@
+0 @I153@ INDI
+1 NAME Elemér /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1874
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 NOTE Hussar major and horse breeder. Ernyes reports that he was alive after 1943. No exact death date entered.
+1 FAMC @F56@
+1 FAMS @F58@
+0 @I154@ INDI
+1 NAME Dr. Andor /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1876
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 DEAT
+2 DATE 24 MAR 1943
+2 PLAC Budapest, Hungary
+2 SOUR @S99@
+1 BURI
+2 DATE 27 MAR 1943
+2 PLAC Farkasréti Cemetery, Budapest, Hungary
+2 SOUR @S99@
+1 FAMC @F56@
+1 FAMS @F59@
+0 @I155@ INDI
+1 NAME Rezső /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 9 SEP 1878
+2 SOUR @S99@
+1 NAME Dezső /Jeszenszky/
+2 NOTE Both names are given for the same son.
+2 SOUR @S99@
+1 FAMC @F56@
+1 FAMS @F60@
+0 @I156@ INDI
+1 NAME Iván /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1879
+2 PLAC Bükkösd, Hungary
+2 SOUR @S99@
+1 DEAT
+2 DATE 1955
+2 SOUR @S99@
+1 FAMC @F56@
+1 FAMS @F61@
+0 @I157@ INDI
+1 NAME Ilona /Nauratyil-Náday/
+2 SOUR @S99@
+1 SEX F
+1 NAME Ilonka /Náday/
+2 NOTE Familiar form in the 1909 list.
+2 SOUR @S100@
+1 NAME Ilona /Náday/
+2 NOTE Surname and given name in her son’s entry.
+2 SOUR @S105@
+1 FAMS @F57@
+0 @I158@ INDI
+1 NAME Ferenc /Jeszenszky/
+2 SOUR @S105@
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1902
+2 PLAC Budapest, Hungary
+2 SOUR @S105@
+1 NOTE His parents Manó and Ilona Náday distinguish him from his cousin Ferenc of Bükkösd, born in 1910.
+1 FAMC @F57@
+0 @I159@ INDI
+1 NAME Ilona /Jeszenszky/
+2 SOUR @S99@
+2 SOUR @S100@
+1 SEX F
+1 NAME Ilonka /Jeszenszky/
+2 NOTE Familiar form in the county genealogy.
+2 SOUR @S100@
+1 FAMC @F57@
+0 @I160@ INDI
+1 NAME Paula /Duka/
+2 SOUR @S99@
+1 SEX F
+1 NAME /Jeszenszky/ Elemérné
+2 NOTE Married name in Hungarian order. Likely reference in the wedding caption.
+2 SOUR @S101@
+1 FAMS @F58@
+0 @I161@ INDI
+1 NAME Mária /Szomy/
+2 SOUR @S99@
+1 SEX F
+1 FAMS @F59@
+0 @I162@ INDI
+1 NAME Ella /Kalocsay/
+2 SOUR @S99@
+1 SEX F
+1 FAMS @F60@
+0 @I163@ INDI
+1 NAME Mária Fedóra /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S99@
+1 SEX F
+1 BIRT
+2 DATE 1901
+2 SOUR @S98@
+1 DEAT
+2 DATE 1979
+2 SOUR @S98@
+1 NOTE The local history identifies her as the only child of Lajos Jeszenszky and Irma Duchon of Megyefa.
+1 NAME Irma /Jeszenszky/
+2 NOTE Also named Irma in the village account.
+2 SOUR @S98@
+1 NAME Teodóra /Jeszenszky/
+2 NOTE The biography gives Fedóra or Teodóra without a birth surname.
+2 SOUR @S99@
+1 NAME /Jeszenszky/ Ivánné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S99@
+1 FAMS @F61@
+1 FAMC @F62@
+0 @I164@ INDI
+1 NAME Lajos /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1854
+2 SOUR @S98@
+1 DEAT
+2 DATE 1917
+2 SOUR @S98@
+1 FAMS @F62@
+1 FAMC @F79@
+0 @I165@ INDI
+1 NAME Irma /Duchon/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 FAMS @F62@
+0 @I166@ INDI
+1 NAME Teréz /Jeszenszky/
+2 SOUR @S98@
+1 SEX F
+1 DEAT
+2 DATE 1922
+2 SOUR @S98@
+1 NOTE Died in infancy. The village account also names two younger sisters who were living when last documented. Private details are omitted.
+1 FAMC @F61@
+0 @I167@ INDI
+1 NAME Teréz /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Németh/ Ignácné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F63@
+1 FAMC @F74@
+0 @I168@ INDI
+1 NAME Ignác /Németh/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F63@
+0 @I169@ INDI
+1 NAME Mária /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Nádosy/ Kálmánné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F64@
+1 FAMC @F74@
+0 @I170@ INDI
+1 NAME Kálmán /Nádosy/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F64@
+0 @I171@ INDI
+1 NAME Ilka /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Suly/ Lászlóné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F65@
+1 FAMC @F74@
+0 @I172@ INDI
+1 NAME László /Suly/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F65@
+0 @I173@ INDI
+1 NAME Zsuzsa /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Somsich/ Andorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F66@
+1 FAMC @F74@
+0 @I174@ INDI
+1 NAME Andor /Somsich/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F66@
+0 @I175@ INDI
+1 NAME Etelka /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Hirsch/ Lajosné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F67@
+1 FAMC @F74@
+0 @I176@ INDI
+1 NAME Lajos /Hirsch/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F67@
+0 @I177@ INDI
+1 NAME Anna /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Stefaics/ Richárdné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F68@
+1 FAMC @F75@
+0 @I178@ INDI
+1 NAME Richárd /Stefaics/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F68@
+0 @I179@ INDI
+1 NAME Norbertina /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Véssey/ Miklósné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F69@
+1 FAMC @F75@
+0 @I180@ INDI
+1 NAME Miklós /Véssey/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F69@
+0 @I181@ INDI
+1 NAME Antonia /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Somogyi/ Lajosné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F70@
+1 FAMC @F75@
+0 @I182@ INDI
+1 NAME Lajos /Somogyi/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F70@
+0 @I183@ INDI
+1 NAME Teréz /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Wieser/ Adolfné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F71@
+1 FAMC @F75@
+0 @I184@ INDI
+1 NAME Adolf /Wieser/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F71@
+0 @I185@ INDI
+1 NAME Amália /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 NAME /Igmándy/ Ferencné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S100@
+1 FAMS @F72@
+1 FAMC @F75@
+0 @I186@ INDI
+1 NAME Ferenc /Igmándy/
+2 SOUR @S100@
+1 SEX M
+1 NOTE The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied.
+1 FAMS @F72@
+0 @I187@ INDI
+1 NAME Imre /Jeszenszky/
+2 SOUR @S100@
+1 SEX M
+1 FAMS @F73@
+1 FAMC @F74@
+0 @I188@ INDI
+1 NAME Lara /Csernovics/
+2 SOUR @S100@
+1 SEX F
+1 NOTE Andretzky prints Lara. Gerő names Sára Csernovics for a son of Imre born at Kaposmérő in 1898. The readings need a register comparison.
+1 SOUR @S105@
+1 FAMS @F73@
+0 @I189@ INDI
+1 NAME Imre /Jeszenszky/
+2 SOUR @S100@
+1 SEX M
+1 FAMC @F73@
+0 @I190@ INDI
+1 NAME Ilonka /Jeszenszky/
+2 SOUR @S100@
+1 SEX F
+1 FAMC @F73@
+0 @I191@ INDI
+1 NAME Imre /Jeszenszky/
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX M
+1 NOTE Named as a lieutenant in 1809.
+1 FAMC @F76@
+0 @I192@ INDI
+1 NAME Emánuel /Jeszenszky/
+2 SOUR @S100@
+1 SEX M
+1 DEAT
+2 DATE 1815
+2 SOUR @S100@
+1 FAMC @F76@
+0 @I193@ INDI
+1 NAME Anna /Jeszenszky/
+2 SOUR @S100@
+2 SOUR @S98@
+1 SEX F
+1 NOTE Both accounts place Anna in this family, but they name different husbands. No spouse link added until independent confirmation.
+1 NAME báró /Schmertzing/ Antal Hannibálné
+2 NOTE Disputed married name. The local table places Gaál János here, while Andretzky gives him to an Anna one generation earlier.
+2 SOUR @S100@
+1 FAMC @F76@
+0 @I194@ INDI
+1 NAME Antal /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1752
+2 SOUR @S98@
+1 DEAT
+2 DATE 1810
+2 SOUR @S98@
+1 FAMS @F77@
+1 FAMC @F80@
+0 @I195@ INDI
+1 NAME Zsófia /Gaál/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 ASSO @I207@
+2 RELA Sister
+2 SOUR @S98@
+1 FAMS @F77@
+0 @I196@ INDI
+1 NAME Nepomuki János /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 BIRT
+2 DATE 1793
+2 SOUR @S98@
+1 DEAT
+2 DATE 1855
+2 SOUR @S98@
+1 FAMC @F77@
+1 FAMS @F78@
+0 @I197@ INDI
+1 NAME Teréz /Kun/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 NAME Terézia /Kun/
+2 NOTE Longer form at the start of the Megyefa chart.
+2 SOUR @S98@
+1 FAMS @F78@
+0 @I198@ INDI
+1 NAME Zoltán /Jeszenszky/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX M
+1 DEAT
+2 DATE 1885
+2 SOUR @S98@
+1 FAMC @F78@
+1 FAMS @F79@
+0 @I199@ INDI
+1 NAME Júlianna /Igmándy/
+2 SOUR @S98@
+2 SOUR @S100@
+1 SEX F
+1 NAME Julia /Igmándy/
+2 NOTE Spelling in the county genealogy.
+2 SOUR @S100@
+1 FAMS @F79@
+0 @I200@ INDI
+1 NAME Krisztina /Horváth/
+2 SOUR @S98@
+1 SEX F
+1 FAMC @F83@
+1 FAMS @F85@
+0 @I201@ INDI
+1 NAME Ferenc /Petrovszky/
+2 SOUR @S98@
+1 SEX M
+1 FAMC @F84@
+1 FAMS @F85@
+0 @I202@ INDI
+1 NAME József /Petrovszky/
+2 SOUR @S98@
+1 SEX M
+1 FAMS @F84@
+0 @I203@ INDI
+1 NAME Zsigmond /Petrovszky/
+2 SOUR @S98@
+1 SEX M
+1 DEAT
+2 DATE 1799
+2 SOUR @S98@
+1 NOTE The birth year in the chart is incomplete. Kiticsics credits him with building the Bükkösd house in 1786.
+1 FAMC @F85@
+0 @I204@ INDI
+1 NAME Katalin /Petrovszky/
+2 SOUR @S98@
+1 SEX F
+1 BIRT
+2 DATE 1759
+2 SOUR @S98@
+1 DEAT
+2 DATE 1793
+2 SOUR @S98@
+1 NOTE Twin of János.
+1 FAMC @F85@
+0 @I205@ INDI
+1 NAME János /Petrovszky/
+2 SOUR @S98@
+1 SEX M
+1 BIRT
+2 DATE 1759
+2 SOUR @S98@
+1 DEAT
+2 DATE 1803
+2 SOUR @S98@
+1 NOTE Twin of Katalin.
+1 FAMC @F85@
+1 FAMS @F86@
+0 @I206@ INDI
+1 NAME Sándor /Petrovszky/
+2 SOUR @S98@
+1 SEX M
+1 BIRT
+2 DATE 1760
+2 SOUR @S98@
+1 DEAT
+2 DATE 1798
+2 SOUR @S98@
+1 FAMC @F85@
+0 @I207@ INDI
+1 NAME Franciska /Gaál/
+2 SOUR @S98@
+1 SEX F
+1 DEAT
+2 DATE 1832
+2 SOUR @S98@
+1 NOTE Kiticsics identifies her as the younger sister of Zsófia Gaál. Their parents are not named in the chart.
+1 ASSO @I195@
+2 RELA Sister
+2 SOUR @S98@
+1 FAMS @F86@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -2044,6 +2869,9 @@
 0 @F52@ FAM
 1 HUSB @I121@
 1 WIFE @I122@
+1 CHIL @I134@
+1 CHIL @I135@
+1 CHIL @I136@
 1 SOUR @S84@
 1 SOUR @S89@
 0 @F53@ FAM
@@ -2051,7 +2879,225 @@
 1 WIFE @I123@
 1 CHIL @I125@
 1 CHIL @I126@
+1 CHIL @I131@
+1 MARR
+2 DATE 3 JUN 1909
+2 PLAC Budapest, Hungary
+2 SOUR @S99@
 1 SOUR @S84@
+1 SOUR @S98@
+1 SOUR @S99@
+1 SOUR @S100@
+0 @F54@ FAM
+1 HUSB @I132@
+1 WIFE @I131@
+1 SOUR @S98@
+0 @F55@ FAM
+1 HUSB @I133@
+1 WIFE @I126@
+1 MARR
+2 DATE 1933
+2 PLAC Bükkösd, Hungary
+2 SOUR @S101@
+1 SOUR @S101@
+1 SOUR @S98@
+0 @F56@ FAM
+1 HUSB @I137@
+1 WIFE @I138@
+1 CHIL @I124@
+1 CHIL @I152@
+1 CHIL @I153@
+1 CHIL @I154@
+1 CHIL @I155@
+1 CHIL @I156@
+1 CHIL @I151@
+1 MARR
+2 DATE 22 OCT 1871
+2 PLAC Kürtös, Hungary
+2 SOUR @S99@
+1 SOUR @S99@
+1 SOUR @S98@
+1 SOUR @S100@
+0 @F57@ FAM
+1 HUSB @I152@
+1 WIFE @I157@
+1 CHIL @I158@
+1 CHIL @I159@
+1 MARR
+2 DATE 7 JAN 1902
+2 SOUR @S99@
+1 SOUR @S99@
+1 SOUR @S100@
+1 SOUR @S105@
+0 @F58@ FAM
+1 HUSB @I153@
+1 WIFE @I160@
+1 MARR
+2 DATE 6 FEB 1913
+2 PLAC Budapest, Hungary
+2 SOUR @S99@
+1 SOUR @S99@
+0 @F59@ FAM
+1 HUSB @I154@
+1 WIFE @I161@
+1 MARR
+2 DATE 1915
+2 SOUR @S99@
+1 SOUR @S99@
+0 @F60@ FAM
+1 HUSB @I155@
+1 WIFE @I162@
+1 MARR
+2 DATE 1913
+2 SOUR @S99@
+1 SOUR @S99@
+0 @F61@ FAM
+1 HUSB @I156@
+1 WIFE @I163@
+1 CHIL @I166@
+1 MARR
+2 DATE 1920
+2 SOUR @S98@
+1 SOUR @S98@
+1 SOUR @S99@
+0 @F62@ FAM
+1 HUSB @I164@
+1 WIFE @I165@
+1 CHIL @I163@
+1 SOUR @S98@
+1 SOUR @S100@
+0 @F63@ FAM
+1 HUSB @I168@
+1 WIFE @I167@
+1 SOUR @S100@
+0 @F64@ FAM
+1 HUSB @I170@
+1 WIFE @I169@
+1 SOUR @S100@
+0 @F65@ FAM
+1 HUSB @I172@
+1 WIFE @I171@
+1 SOUR @S100@
+0 @F66@ FAM
+1 HUSB @I174@
+1 WIFE @I173@
+1 SOUR @S100@
+0 @F67@ FAM
+1 HUSB @I176@
+1 WIFE @I175@
+1 SOUR @S100@
+0 @F68@ FAM
+1 HUSB @I178@
+1 WIFE @I177@
+1 SOUR @S100@
+0 @F69@ FAM
+1 HUSB @I180@
+1 WIFE @I179@
+1 SOUR @S100@
+0 @F70@ FAM
+1 HUSB @I182@
+1 WIFE @I181@
+1 SOUR @S100@
+0 @F71@ FAM
+1 HUSB @I184@
+1 WIFE @I183@
+1 SOUR @S100@
+0 @F72@ FAM
+1 HUSB @I186@
+1 WIFE @I185@
+1 SOUR @S100@
+0 @F73@ FAM
+1 HUSB @I187@
+1 WIFE @I188@
+1 CHIL @I189@
+1 CHIL @I190@
+1 SOUR @S100@
+0 @F74@ FAM
+1 HUSB @I139@
+1 WIFE @I140@
+1 CHIL @I167@
+1 CHIL @I169@
+1 CHIL @I171@
+1 CHIL @I137@
+1 CHIL @I173@
+1 CHIL @I187@
+1 CHIL @I175@
+1 SOUR @S100@
+0 @F75@ FAM
+1 HUSB @I141@
+1 WIFE @I142@
+1 CHIL @I177@
+1 CHIL @I179@
+1 CHIL @I181@
+1 CHIL @I183@
+1 CHIL @I139@
+1 CHIL @I185@
+1 SOUR @S100@
+1 SOUR @S98@
+0 @F76@ FAM
+1 HUSB @I143@
+1 WIFE @I144@
+1 CHIL @I141@
+1 CHIL @I193@
+1 CHIL @I192@
+1 CHIL @I191@
+1 SOUR @S100@
+1 SOUR @S98@
+0 @F77@ FAM
+1 HUSB @I194@
+1 WIFE @I195@
+1 CHIL @I196@
+1 SOUR @S98@
+1 SOUR @S100@
+0 @F78@ FAM
+1 HUSB @I196@
+1 WIFE @I197@
+1 CHIL @I198@
+1 SOUR @S98@
+1 SOUR @S100@
+0 @F79@ FAM
+1 HUSB @I198@
+1 WIFE @I199@
+1 CHIL @I164@
+1 SOUR @S98@
+1 SOUR @S100@
+0 @F80@ FAM
+1 HUSB @I145@
+1 WIFE @I146@
+1 CHIL @I143@
+1 CHIL @I194@
+1 SOUR @S100@
+1 SOUR @S98@
+0 @F81@ FAM
+1 HUSB @I147@
+1 CHIL @I145@
+1 SOUR @S100@
+0 @F82@ FAM
+1 HUSB @I148@
+1 CHIL @I147@
+1 SOUR @S100@
+0 @F83@ FAM
+1 HUSB @I149@
+1 WIFE @I150@
+1 CHIL @I200@
+1 CHIL @I146@
+1 SOUR @S98@
+0 @F84@ FAM
+1 HUSB @I202@
+1 CHIL @I201@
+1 SOUR @S98@
+0 @F85@ FAM
+1 HUSB @I201@
+1 WIFE @I200@
+1 CHIL @I203@
+1 CHIL @I204@
+1 CHIL @I205@
+1 CHIL @I206@
+1 SOUR @S98@
+0 @F86@ FAM
+1 HUSB @I205@
+1 WIFE @I207@
+1 SOUR @S98@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -2346,4 +3392,39 @@
 0 @S97@ SOUR
 1 TITL Könyvtáros, June 1987, Pótlások a lexikonokhoz az 1986. évről. Fejér Artúr, PDF p. 3
 1 NOTE https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3
+0 @S98@ SOUR
+1 TITL Anikó Kiticsics, Bükkösd község helytörténete 1950-ig (1997), PDF pp. 21–23, 26–27 and 36–39
+1 NOTE https://bukkosd.hu/images/doc/helytortenet.pdf#page=39
+1 NOTE https://bukkosd.hu/images/doc/helytortenet.pdf#page=22
+0 @S99@ SOUR
+1 TITL Mihály Ernyes, Akik a Magyar Királyi Rendőrség vidéki főkapitányai voltak 1932–1944 (2020), pp. 34–35, notes 434–445
+1 NOTE https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=21
+1 NOTE https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=39
+0 @S100@ SOUR
+1 TITL József Andretzky, Baranyavármegye nemesei (Pécs, 1909), pp. 39–41. Jeszenszky Paulovitz and Jeszenszky
+1 NOTE https://real-eod.mtak.hu/5724/1/000910906.pdf#page=41
+1 NOTE https://real-eod.mtak.hu/5724/1/000910906.pdf#page=42
+0 @S101@ SOUR
+1 TITL A Társaság, 5 March 1933, printed pp. 2 and 5. Somogyi and Jeszenszky wedding at Bükkösd, group and photographs
+1 NOTE https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=4
+1 NOTE https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5
+0 @S102@ SOUR
+1 TITL A Társaság, 1 July 1934, p. 7. Captioned photograph of the Mándy and Nelky wedding
+1 NOTE https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7
+0 @S103@ SOUR
+1 TITL Életünk, December 1991, p. 7. Death notice for Somogyi Béláné, born Jeszenszky Maria
+1 NOTE https://epa.oszk.hu/04000/04031/00485/pdf/EPA04031_eletunk_1991_12.pdf#page=7
+0 @S104@ SOUR
+1 TITL Csorba Győző Library, Baranyai Digitár, biography 2258. Ferenc Jeszenszky of Ibafa, 1822–1891
+1 NOTE https://baranyaidigitar.hu/neves-szemely/2258
+0 @S105@ SOUR
+1 TITL József Gerő, A m. kir. belügyminiszter által igazolt nemesek 1867–1937, pp. 177 and 324. Jeszenszky and Somogyi
+1 NOTE https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=177
+1 NOTE https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=324
+0 @S106@ SOUR
+1 TITL László Fodor, A kisjeszeni Jeszenszky család Szatmárban (2008), p. 40, note 48. Children in Kempelen’s earlier table
+1 NOTE https://epa.oszk.hu/03300/03347/00017/pdf/EPA03347_szabolcsi_szemle_2008_1_029-048.pdf#page=12
+0 @S107@ SOUR
+1 TITL Szombat, 21 May 2010. Benedek István Gábor’s Artúr, launch announcement and fictional character
+1 NOTE https://szombat.org/kultura-muveszetek/3259-meghivo-benedek-istvan-gabor-uj-konyvenek-bemutatojara/
 0 TRLR

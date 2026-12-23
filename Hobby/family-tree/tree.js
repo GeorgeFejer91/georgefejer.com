@@ -21,7 +21,13 @@
   }
   const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const names = p => [...new Set(p.names.map(n => n[0]))];
-  const title = i => ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
+  const branchLabels = {
+    125:'born 1910',126:'wife of Béla Somogyi',137:'born 1846',139:'born 1822',141:'died 1835',
+    143:'born 1749',147:'father of János',151:'born 1882',158:'born 1902',159:'daughter of Manó',
+    166:'died 1922',167:'wife of Ignác Németh',169:'wife of Kálmán Nádosy',177:'wife of Richárd Stefaics',
+    183:'wife of Adolf Wieser',187:'husband of Lara',189:'son of Imre',191:'son of Emánuel',192:'died 1815',193:'daughter of Franciska'
+  };
+  const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
   let kind = 'All', moreImages = false;
   const pages = [];
@@ -207,7 +213,10 @@
   }
   function gallery() {
     const set=album.map((a,i)=>i).filter(i=>kind==='All'||album[i].kind===kind);
-    if(kind==='All')set.sort((a,b)=>Number(album[b].kind==='Portrait')-Number(album[a].kind==='Portrait'));
+    if(kind==='All'){
+      const priority={Portrait:2,Wedding:1};
+      set.sort((a,b)=>(priority[album[b].kind]||0)-(priority[album[a].kind]||0));
+    }
     $('pictures').replaceChildren(...set.slice(0,moreImages?set.length:8).map(i=>photo(i,set)));
     $('expand').hidden=set.length<=8;
     $('expand').textContent=moreImages?'Show fewer images':'Show all '+set.length+' images';
@@ -340,7 +349,8 @@
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136)||
+      branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94)||
       branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87);
@@ -384,7 +394,7 @@
     if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
     e.preventDefault();open('person',a.dataset.person);
   }));
-  filters('types',{All:'All',Portrait:'Portraits',Place:'Places',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
+  filters('types',{All:'All',Portrait:'Portraits',Wedding:'Weddings',Place:'Places',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
   $('album').hidden=$('people').hidden=false;
   menu.hidden=$('find-person').hidden=false;
   closeMenu();

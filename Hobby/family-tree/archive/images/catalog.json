@@ -599,5 +599,77 @@
     "credit": "Egyenlőség · p. 2 · Cluj University Library",
     "url": "archive/sources/XLII-04-19230127.pdf#page=2",
     "license": "Historical newspaper"
+  },
+  {
+    "kind": "Wedding",
+    "file": "archive/images/jeszenszky-somogyi-1933.jpg",
+    "title": "Mária and Béla with their guests",
+    "date": "Published 5 Mar 1933",
+    "caption": "Bükkösd, 1933. Look at the seated row. Mária Jeszenszky sits between her mother, named Jeszenszky Ferencné, and her groom Béla Somogyi. Sámuel Mándy is on the other side of the groom’s mother. The original caption lists the guests by row.",
+    "ids": [
+      126,
+      133,
+      123,
+      117,
+      131,
+      121,
+      122,
+      127,
+      128,
+      153,
+      160,
+      156,
+      163
+    ],
+    "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+    "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=4",
+    "license": "Historical press photograph"
+  },
+  {
+    "kind": "Wedding",
+    "file": "archive/images/bukkosd-procession-1933.jpg",
+    "title": "The procession at Bükkösd",
+    "date": "Published 5 Mar 1933",
+    "caption": "The wedding party outside the house at Bükkösd. The magazine identifies the occasion but gives no individual names for this view.",
+    "ids": [
+      126,
+      133
+    ],
+    "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+    "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5",
+    "license": "Historical press photograph"
+  },
+  {
+    "kind": "Wedding",
+    "file": "archive/images/bukkosd-church-1933.jpg",
+    "title": "Leaving the church",
+    "date": "Published 5 Mar 1933",
+    "caption": "Mária Jeszenszky and Béla Somogyi emerge from the church at Bükkösd. The report names Béla Igaz as the officiant.",
+    "ids": [
+      126,
+      133
+    ],
+    "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+    "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5",
+    "license": "Historical press photograph"
+  },
+  {
+    "kind": "Wedding",
+    "file": "archive/images/mandy-nelky-1934.jpg",
+    "title": "Hanna Jeszenszky and the Mándy family",
+    "date": "Published 1 Jul 1934",
+    "caption": "At Rózsi Mándy’s wedding, the caption names Hanna Jeszenszky first in the seated row and Sámuel Mándy first in the standing row. It also names Jeszenszky Ferencné, Mándy Sándorné, Tibor, Pál and Sándor Mándy. The bride’s parents remain unidentified.",
+    "ids": [
+      131,
+      117,
+      123,
+      122,
+      127,
+      128,
+      121
+    ],
+    "credit": "Csehi Foto, Pécs · A Társaság · OSZK, EPA",
+    "url": "https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7",
+    "license": "Historical press photograph"
   }
 ]

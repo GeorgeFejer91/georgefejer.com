@@ -420,6 +420,7 @@ window.familyArchive = {
     "The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.",
     "No legal change of surname is implied by the index variants.",
     "The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917.",
+    "Csapody identifies Dr. Fejér as the inspiration for Benedek István Gábor’s 2010 novel Artúr. Artúr Fábián is the fictional character and is excluded from the doctor's names.",
     "The military archive reference in Csapody’s note 281 is HM HIM HL VII. 205. Pgy-Jug. 57. He reports the recorded interview as lost in note 271."
    ],
    "refs": [
@@ -437,6 +438,7 @@ window.familyArchive = {
     "S53",
     "S67",
     "S97",
+    "S107",
     "S14",
     "S15",
     "S48"
@@ -5540,6 +5542,8 @@ window.familyArchive = {
     "S86",
     "S88",
     "S90",
+    "S101",
+    "S102",
     "S89"
    ],
    "parents": [
@@ -5572,7 +5576,9 @@ window.familyArchive = {
     31,
     32,
     33,
-    34
+    34,
+    35,
+    38
    ],
    "section": "mandy"
   },
@@ -5729,6 +5735,8 @@ window.familyArchive = {
    "refs": [
     "S84",
     "S89",
+    "S101",
+    "S102",
     "S83"
    ],
    "parents": [
@@ -5738,7 +5746,11 @@ window.familyArchive = {
    "partners": [
     122
    ],
-   "children": [],
+   "children": [
+    134,
+    135,
+    136
+   ],
    "siblings": [
     123,
     127,
@@ -5750,7 +5762,9 @@ window.familyArchive = {
     "Mándy Dr. Sándor"
    ],
    "media": [
-    32
+    32,
+    35,
+    38
    ],
    "section": "mandy"
   },
@@ -5763,6 +5777,13 @@ window.familyArchive = {
      [
       "S84"
      ]
+    ],
+    [
+     "Mándy Sándorné",
+     "Married name in Hungarian order. Likely reference in the wedding caption.",
+     [
+      "S101"
+     ]
     ]
    ],
    "events": [
@@ -5771,13 +5792,18 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S84",
-    "S89"
+    "S89",
+    "S101"
    ],
    "parents": [],
    "partners": [
     121
    ],
-   "children": [],
+   "children": [
+    134,
+    135,
+    136
+   ],
    "siblings": [],
    "other": [],
    "queries": [
@@ -5785,7 +5811,9 @@ window.familyArchive = {
     "Mándy Sándorné"
    ],
    "media": [
-    32
+    32,
+    35,
+    38
    ],
    "section": "mandy"
   },
@@ -5798,14 +5826,42 @@ window.familyArchive = {
      [
       "S84"
      ]
+    ],
+    [
+     "Tyra Mándy",
+     "Spelling in Andretzky, p. 40.",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "kántorjánosi Mándy Thyra",
+     "Hungarian order with territorial designation.",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "Jeszenszky Ferencné",
+     "Married name in Hungarian order. The wedding caption places her next to the bride.",
+     [
+      "S101"
+     ]
     ]
    ],
    "events": [
     "Birth · 1887 · Kántorjánosi, Hungary"
    ],
-   "notes": [],
+   "notes": [
+    "Married Ferenc in Budapest on 3 June 1909. Ernyes names Ferenc, Mária and Hanna and cites the family notice of 11 January 1919."
+   ],
    "refs": [
     "S84",
+    "S101",
+    "S102",
+    "S100",
+    "S98",
+    "S99",
     "S89",
     "S83"
    ],
@@ -5818,7 +5874,8 @@ window.familyArchive = {
    ],
    "children": [
     125,
-    126
+    126,
+    131
    ],
    "siblings": [
     121,
@@ -5827,12 +5884,17 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mándy Thyra"
+    "Mándy Thyra",
+    "Mándy Tyra",
+    "Mándy kántorjánosi Thyra",
+    "Jeszenszky Ferencné"
    ],
    "media": [
-    32
+    32,
+    35,
+    38
    ],
-   "section": "mandy"
+   "section": "bukkosd"
   },
   "124": {
    "sex": "M",
@@ -5850,31 +5912,68 @@ window.familyArchive = {
      [
       "S84"
      ]
+    ],
+    [
+     "Ferenc Jeszenszky",
+     "Modern spelling. His father and his son also bore this name.",
+     [
+      "S99"
+     ]
+    ],
+    [
+     "kisjeszeni és megyefalvai Jeszenszky Ferenc",
+     "Hungarian order with territorial designations.",
+     [
+      "S99"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
-   "refs": [
-    "S84"
+   "events": [
+    "Birth · 13 OCT 1872 · Pécs, Hungary",
+    "Death · 11 JAN 1919 · Bükkösd, Hungary",
+    "Burial · Bükkösd, Hungary",
+    "Landowner and member of parliament"
    ],
-   "parents": [],
+   "notes": [
+    "The husband of Thyra appears as the fourth Ferenc in the Bükkösd sequence and the fifth in Andretzky’s wider genealogy."
+   ],
+   "refs": [
+    "S84",
+    "S99",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    137,
+    138
+   ],
    "partners": [
     123
    ],
    "children": [
     125,
-    126
+    126,
+    131
    ],
-   "siblings": [],
+   "siblings": [
+    152,
+    153,
+    154,
+    155,
+    156,
+    151
+   ],
    "other": [],
    "queries": [
     "Jeszenszky Ferencz Jr.",
-    "Jeszenszky kisjeszenei és megyefalvai ifj. Ferencz"
+    "Jeszenszky kisjeszenei és megyefalvai ifj. Ferencz",
+    "Jeszenszky Ferenc",
+    "Jeszenszky kisjeszeni és megyefalvai Ferenc"
    ],
    "media": [
     32
    ],
-   "section": "mandy"
+   "section": "bukkosd"
   },
   "125": {
    "sex": "M",
@@ -5885,14 +5984,25 @@ window.familyArchive = {
      [
       "S84"
      ]
+    ],
+    [
+     "Ferenc Jeszenszky",
+     "Modern spelling. Born in Bükkösd in 1910. His cousin of the same name was born in Budapest in 1902.",
+     [
+      "S98"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1910"
+    "Birth · 1910 · Bükkösd, Hungary"
    ],
    "notes": [],
    "refs": [
-    "S84"
+    "S84",
+    "S98",
+    "S106",
+    "S99",
+    "S100"
    ],
    "parents": [
     124,
@@ -5901,16 +6011,18 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    126
+    126,
+    131
    ],
    "other": [],
    "queries": [
-    "Jeszenszky Ferencz"
+    "Jeszenszky Ferencz",
+    "Jeszenszky Ferenc"
    ],
    "media": [
     32
    ],
-   "section": "mandy"
+   "section": "bukkosd"
   },
   "126": {
    "sex": "F",
@@ -5921,32 +6033,80 @@ window.familyArchive = {
      [
       "S84"
      ]
+    ],
+    [
+     "kisjeszeni és megyefalvai Jeszenszky Mária",
+     "Wedding caption. The accompanying report uses megyefalvi.",
+     [
+      "S101"
+     ]
+    ],
+    [
+     "kisjeszeni és megyefalvi Jeszenszky Mária",
+     "Wedding report, p. 5.",
+     [
+      "S101"
+     ]
+    ],
+    [
+     "Somogyi Béláné",
+     "Married name in Hungarian order. The death notice is a likely match.",
+     [
+      "S103"
+     ]
+    ],
+    [
+     "Maria Jeszenszky",
+     "Likely reference in the death notice. Printed without an accent.",
+     [
+      "S103"
+     ]
     ]
    ],
    "events": [
     "Birth · 1911"
    ],
-   "notes": [],
+   "notes": [
+    "The 1933 wedding photographs identify Mária and Béla. The report says the 19th but appears on 5 March, leaving the exact date to check.",
+    "A December 1991 notice gives 15 September for a woman with these married and birth names. Likely identification pending a second source with a birth detail or parent."
+   ],
    "refs": [
-    "S84"
+    "S84",
+    "S101",
+    "S103",
+    "S106",
+    "S99",
+    "S98",
+    "S100"
    ],
    "parents": [
     124,
     123
    ],
-   "partners": [],
+   "partners": [
+    133
+   ],
    "children": [],
    "siblings": [
-    125
+    125,
+    131
    ],
    "other": [],
    "queries": [
-    "Jeszenszky Mária"
+    "Jeszenszky Mária",
+    "Jeszenszky kisjeszeni és megyefalvai Mária",
+    "Jeszenszky kisjeszeni és megyefalvi Mária",
+    "Somogyi Béláné",
+    "Jeszenszky Maria",
+    "Somogyi Bélané"
    ],
    "media": [
-    32
+    32,
+    35,
+    36,
+    37
    ],
-   "section": "mandy"
+   "section": "bukkosd"
   },
   "127": {
    "sex": "M",
@@ -5965,6 +6125,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S84",
+    "S101",
+    "S102",
     "S89",
     "S83"
    ],
@@ -5984,7 +6146,9 @@ window.familyArchive = {
     "Mándy Tibor"
    ],
    "media": [
-    32
+    32,
+    35,
+    38
    ],
    "section": "mandy"
   },
@@ -6005,6 +6169,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S84",
+    "S101",
+    "S102",
     "S89",
     "S83"
    ],
@@ -6024,7 +6190,9 @@ window.familyArchive = {
     "Mándy Pál"
    ],
    "media": [
-    32
+    32,
+    35,
+    38
    ],
    "section": "mandy"
   },
@@ -6116,6 +6284,3216 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "mandy"
+  },
+  "131": {
+   "sex": "F",
+   "names": [
+    [
+     "Johanna Jeszenszky",
+     "",
+     [
+      "S98",
+      "S99"
+     ]
+    ],
+    [
+     "Hanna Jeszenszky",
+     "Name in the family history and both wedding captions.",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Kiticsics names Johanna between Ferenc and Mária and gives her husband. Ernyes identifies the third child of the same parents as Hanna. Both wedding groups name Hanna."
+   ],
+   "refs": [
+    "S98",
+    "S99",
+    "S101",
+    "S102",
+    "S84",
+    "S100"
+   ],
+   "parents": [
+    124,
+    123
+   ],
+   "partners": [
+    132
+   ],
+   "children": [],
+   "siblings": [
+    125,
+    126
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Johanna",
+    "Jeszenszky Hanna",
+    "Ugron Imrené"
+   ],
+   "media": [
+    35,
+    38
+   ],
+   "section": "bukkosd"
+  },
+  "132": {
+   "sex": "M",
+   "names": [
+    [
+     "Imre Ugron",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as Johanna’s husband on two charts in the local history. His parents have not been independently established."
+   ],
+   "refs": [
+    "S98"
+   ],
+   "parents": [],
+   "partners": [
+    131
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Ugron Imre"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "133": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Somogyi",
+     "",
+     [
+      "S101",
+      "S98"
+     ]
+    ],
+    [
+     "gyöngyösi Somogyi Béla",
+     "Hungarian order with territorial designation.",
+     [
+      "S101"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The wedding account calls him an employee of the National Bank. A possible match in Gerő, p. 324, lacks the bride’s name. His birth date and parents remain open."
+   ],
+   "refs": [
+    "S101",
+    "S98",
+    "S105"
+   ],
+   "parents": [],
+   "partners": [
+    126
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Somogyi Béla",
+    "Somogyi gyöngyösi Béla"
+   ],
+   "media": [
+    35,
+    36,
+    37
+   ],
+   "section": "bukkosd"
+  },
+  "134": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Mándy",
+     "",
+     [
+      "S89"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S89",
+    "S84"
+   ],
+   "parents": [
+    121,
+    122
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    135,
+    136
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Erzsébet"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "135": {
+   "sex": "F",
+   "names": [
+    [
+     "Klára Mándy",
+     "",
+     [
+      "S89"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S89",
+    "S84"
+   ],
+   "parents": [
+    121,
+    122
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    134,
+    136
+   ],
+   "other": [],
+   "queries": [
+    "Mándy Klára"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "136": {
+   "sex": "M",
+   "names": [
+    [
+     "László Mándy",
+     "",
+     [
+      "S89"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S89",
+    "S84"
+   ],
+   "parents": [
+    121,
+    122
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    134,
+    135
+   ],
+   "other": [],
+   "queries": [
+    "Mándy László"
+   ],
+   "media": [],
+   "section": "mandy"
+  },
+  "137": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100",
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 MAY 1846 · Bükkösd, Hungary",
+    "Death · 12 NOV 1912 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Member of parliament. Father of Thyra’s husband. Buried in the family vault at Bükkösd."
+   ],
+   "refs": [
+    "S99",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    138
+   ],
+   "children": [
+    124,
+    152,
+    153,
+    154,
+    155,
+    156,
+    151
+   ],
+   "siblings": [
+    167,
+    169,
+    171,
+    173,
+    187,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "138": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Friebeisz",
+     "",
+     [
+      "S99",
+      "S98"
+     ]
+    ],
+    [
+     "Riza Friebeisz",
+     "Name in the county genealogy and in the notice cited by Ernyes.",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Jeszenszky Ferencné",
+     "Married name in Hungarian order. The wedding caption places her next to the bride.",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 2 JUN 1852 · Kürtös, Hungary",
+    "Death · 9 APR 1910 · Bükkösd, Hungary"
+   ],
+   "notes": [
+    "Ernyes gives 9 April in the biography and dates the cited death notice 19 April. Check the original notice."
+   ],
+   "refs": [
+    "S99",
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    137
+   ],
+   "children": [
+    124,
+    152,
+    153,
+    154,
+    155,
+    156,
+    151
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Friebeisz Teréz",
+    "Friebeisz Riza",
+    "Jeszenszky Ferencné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "139": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Jeszenszky",
+     "",
+     [
+      "S104",
+      "S100",
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 APR 1822 · Ibafa, Hungary",
+    "Death · 22 JUL 1891 · Bükkösd, Hungary"
+   ],
+   "notes": [
+    "County official in Baranya. The 1909 account names seven children. The later village account gives a larger total without naming the others."
+   ],
+   "refs": [
+    "S104",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    140
+   ],
+   "children": [
+    167,
+    169,
+    171,
+    137,
+    173,
+    187,
+    175
+   ],
+   "siblings": [
+    177,
+    179,
+    181,
+    183,
+    185
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "140": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Siskovits",
+     "",
+     [
+      "S100",
+      "S98"
+     ]
+    ],
+    [
+     "Ilona Siskovich",
+     "Spelling in the village history.",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "almási és gödrei Siskovits Ilona",
+     "Hungarian order with territorial designations.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [],
+   "partners": [
+    139
+   ],
+   "children": [
+    167,
+    169,
+    171,
+    137,
+    173,
+    187,
+    175
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Siskovits Ilona",
+    "Siskovich Ilona",
+    "Siskovits almási és gödrei Ilona",
+    "Jeszenszky Ferencné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "141": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1783",
+    "Death · 16 DEC 1835"
+   ],
+   "notes": [
+    "The charts on PDF pp. 23, 27 and 38 give 1783. One passage on p. 26 reverses the final digits to 1738, before the birth of his father."
+   ],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    143,
+    144
+   ],
+   "partners": [
+    142
+   ],
+   "children": [
+    177,
+    179,
+    181,
+    183,
+    139,
+    185
+   ],
+   "siblings": [
+    193,
+    192,
+    191
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "142": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Kliegl",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ],
+    [
+     "Terézia Kliegl",
+     "Longer form used in the village history.",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1842"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    141
+   ],
+   "children": [
+    177,
+    179,
+    181,
+    183,
+    139,
+    185
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kliegl Teréz",
+    "Kliegl Terézia",
+    "Jeszenszky Ferencné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "143": {
+   "sex": "M",
+   "names": [
+    [
+     "Emánuel Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ],
+    [
+     "Emmanuel Jeszenszky",
+     "Variant spelling in the local account.",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "Emanuel Jeszenszky",
+     "Further spelling in the same chart.",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1749",
+    "Death · 1805"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    145,
+    146
+   ],
+   "partners": [
+    144
+   ],
+   "children": [
+    141,
+    193,
+    192,
+    191
+   ],
+   "siblings": [
+    194
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Emánuel",
+    "Jeszenszky Emmanuel",
+    "Jeszenszky Emanuel"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "144": {
+   "sex": "F",
+   "names": [
+    [
+     "Franciska Bakó",
+     "",
+     [
+      "S100",
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [],
+   "partners": [
+    143
+   ],
+   "children": [
+    141,
+    193,
+    192,
+    191
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bakó Franciska",
+    "Jeszenszky Emánuelné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "145": {
+   "sex": "M",
+   "names": [
+    [
+     "János Jeszenszky",
+     "",
+     [
+      "S100",
+      "S98"
+     ]
+    ],
+    [
+     "János Jeszenszky Paulovitz",
+     "Family heading in Andretzky. Individual use of the compound form is unverified.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Moved from Kis-Jeszen in Turóc County to Baranya and commanded Szigetvár. The county archivist relates the later territorial designation Megyefalva to his wife Klára."
+   ],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    147
+   ],
+   "partners": [
+    146
+   ],
+   "children": [
+    143,
+    194
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky János",
+    "Jeszenszky Paulovitz János"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "146": {
+   "sex": "F",
+   "names": [
+    [
+     "Klára Horváth",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1728",
+    "Death · 1805"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    149,
+    150
+   ],
+   "partners": [
+    145
+   ],
+   "children": [
+    143,
+    194
+   ],
+   "siblings": [
+    200
+   ],
+   "other": [],
+   "queries": [
+    "Horváth Klára",
+    "Jeszenszky Jánosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "147": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Ferenc Jeszenszky Paulovitz",
+     "Family heading in Andretzky. Individual use of the compound form is unverified.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Father of János. Andretzky places this branch under Jeszenszky Paulovitz de Kis-Jeszen."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    148
+   ],
+   "partners": [],
+   "children": [
+    145
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferenc",
+    "Jeszenszky Paulovitz Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "148": {
+   "sex": "M",
+   "names": [
+    [
+     "Mátyás Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Mátyás Jeszenszky Paulovitz",
+     "Family heading in Andretzky. Individual use of the compound form is unverified.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Earliest person named in the county genealogy for this branch. No dated life event established."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    147
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Mátyás",
+    "Jeszenszky Paulovitz Mátyás"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "149": {
+   "sex": "M",
+   "names": [
+    [
+     "Dániel Horváth",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Father of Klára and Krisztina. The village history gives alternative names for his father, József or Péter. That generation remains open."
+   ],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    150
+   ],
+   "children": [
+    200,
+    146
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Horváth Dániel"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "150": {
+   "sex": "F",
+   "names": [
+    [
+     "Katalin Pávicz",
+     "",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "Katalin Pávics",
+     "Variant in the Megyefa family table.",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "Katalin Pávich",
+     "Variant in the Megyefa family table.",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98"
+   ],
+   "parents": [],
+   "partners": [
+    149
+   ],
+   "children": [
+    200,
+    146
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Pávicz Katalin",
+    "Pávics Katalin",
+    "Pávich Katalin",
+    "Horváth Dánielné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "151": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Jeszenszky",
+     "",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 MAY 1882",
+    "Death · 29 JUN 1882 · Bükkösd, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    124,
+    152,
+    153,
+    154,
+    155,
+    156
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ilona"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "152": {
+   "sex": "M",
+   "names": [
+    [
+     "Manó Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100"
+     ]
+    ],
+    [
+     "Emánuel Jeszenszky",
+     "Long form used alongside Manó.",
+     [
+      "S99"
+     ]
+    ],
+    [
+     "Emmanuel Jeszenszky",
+     "Spelling in Kiticsics.",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1873 · Limanova, Galicia",
+    "Death · 30 JUN 1915"
+   ],
+   "notes": [
+    "Hussar officer killed in the fighting at Jakimów. Ernyes reports an initial burial at Ceperów."
+   ],
+   "refs": [
+    "S99",
+    "S100",
+    "S98",
+    "S105"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [
+    157
+   ],
+   "children": [
+    158,
+    159
+   ],
+   "siblings": [
+    124,
+    153,
+    154,
+    155,
+    156,
+    151
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Manó",
+    "Jeszenszky Emánuel",
+    "Jeszenszky Emmanuel"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "153": {
+   "sex": "M",
+   "names": [
+    [
+     "Elemér Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 24 OCT 1874 · Bükkösd, Hungary"
+   ],
+   "notes": [
+    "Hussar major and horse breeder. Ernyes reports that he was alive after 1943. No exact death date entered."
+   ],
+   "refs": [
+    "S99",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [
+    160
+   ],
+   "children": [],
+   "siblings": [
+    124,
+    152,
+    154,
+    155,
+    156,
+    151
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Elemér"
+   ],
+   "media": [
+    35
+   ],
+   "section": "bukkosd"
+  },
+  "154": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Andor Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 8 AUG 1876 · Bükkösd, Hungary",
+    "Death · 24 MAR 1943 · Budapest, Hungary",
+    "Burial · 27 MAR 1943 · Farkasréti Cemetery, Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [
+    161
+   ],
+   "children": [],
+   "siblings": [
+    124,
+    152,
+    153,
+    155,
+    156,
+    151
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Dr. Andor"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "155": {
+   "sex": "M",
+   "names": [
+    [
+     "Rezső Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100"
+     ]
+    ],
+    [
+     "Dezső Jeszenszky",
+     "Both names are given for the same son.",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 9 SEP 1878"
+   ],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [
+    162
+   ],
+   "children": [],
+   "siblings": [
+    124,
+    152,
+    153,
+    154,
+    156,
+    151
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Rezső",
+    "Jeszenszky Dezső"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "156": {
+   "sex": "M",
+   "names": [
+    [
+     "Iván Jeszenszky",
+     "",
+     [
+      "S99",
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 15 SEP 1879 · Bükkösd, Hungary",
+    "Death · 1955"
+   ],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    137,
+    138
+   ],
+   "partners": [
+    163
+   ],
+   "children": [
+    166
+   ],
+   "siblings": [
+    124,
+    152,
+    153,
+    154,
+    155,
+    151
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Iván"
+   ],
+   "media": [
+    35
+   ],
+   "section": "bukkosd"
+  },
+  "157": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Nauratyil-Náday",
+     "",
+     [
+      "S99"
+     ]
+    ],
+    [
+     "Ilonka Náday",
+     "Familiar form in the 1909 list.",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Ilona Náday",
+     "Surname and given name in her son’s entry.",
+     [
+      "S105"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S100",
+    "S105"
+   ],
+   "parents": [],
+   "partners": [
+    152
+   ],
+   "children": [
+    158,
+    159
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nauratyil-Náday Ilona",
+    "Náday Ilonka",
+    "Náday Ilona",
+    "Jeszenszky Manóné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "158": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Jeszenszky",
+     "",
+     [
+      "S105",
+      "S99",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 NOV 1902 · Budapest, Hungary"
+   ],
+   "notes": [
+    "His parents Manó and Ilona Náday distinguish him from his cousin Ferenc of Bükkösd, born in 1910."
+   ],
+   "refs": [
+    "S105",
+    "S99",
+    "S100"
+   ],
+   "parents": [
+    152,
+    157
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    159
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "159": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Jeszenszky",
+     "",
+     [
+      "S99",
+      "S100"
+     ]
+    ],
+    [
+     "Ilonka Jeszenszky",
+     "Familiar form in the county genealogy.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S100",
+    "S105"
+   ],
+   "parents": [
+    152,
+    157
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    158
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ilona",
+    "Jeszenszky Ilonka"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "160": {
+   "sex": "F",
+   "names": [
+    [
+     "Paula Duka",
+     "",
+     [
+      "S99"
+     ]
+    ],
+    [
+     "Jeszenszky Elemérné",
+     "Married name in Hungarian order. Likely reference in the wedding caption.",
+     [
+      "S101"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S99",
+    "S101"
+   ],
+   "parents": [],
+   "partners": [
+    153
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Duka Paula",
+    "Jeszenszky Elemérné"
+   ],
+   "media": [
+    35
+   ],
+   "section": "bukkosd"
+  },
+  "161": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Szomy",
+     "",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S99"
+   ],
+   "parents": [],
+   "partners": [
+    154
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Szomy Mária",
+    "Jeszenszky Dr. Andorné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "162": {
+   "sex": "F",
+   "names": [
+    [
+     "Ella Kalocsay",
+     "",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S99"
+   ],
+   "parents": [],
+   "partners": [
+    155
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kalocsay Ella",
+    "Jeszenszky Rezsőné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "163": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Fedóra Jeszenszky",
+     "",
+     [
+      "S98",
+      "S99"
+     ]
+    ],
+    [
+     "Irma Jeszenszky",
+     "Also named Irma in the village account.",
+     [
+      "S98"
+     ]
+    ],
+    [
+     "Teodóra Jeszenszky",
+     "The biography gives Fedóra or Teodóra without a birth surname.",
+     [
+      "S99"
+     ]
+    ],
+    [
+     "Jeszenszky Ivánné",
+     "Married name in Hungarian order.",
+     [
+      "S99"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1901",
+    "Death · 1979"
+   ],
+   "notes": [
+    "The local history identifies her as the only child of Lajos Jeszenszky and Irma Duchon of Megyefa."
+   ],
+   "refs": [
+    "S98",
+    "S99",
+    "S100"
+   ],
+   "parents": [
+    164,
+    165
+   ],
+   "partners": [
+    156
+   ],
+   "children": [
+    166
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Mária Fedóra",
+    "Jeszenszky Irma",
+    "Jeszenszky Teodóra",
+    "Jeszenszky Ivánné"
+   ],
+   "media": [
+    35
+   ],
+   "section": "bukkosd"
+  },
+  "164": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1854",
+    "Death · 1917"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    198,
+    199
+   ],
+   "partners": [
+    165
+   ],
+   "children": [
+    163
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Lajos"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "165": {
+   "sex": "F",
+   "names": [
+    [
+     "Irma Duchon",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    164
+   ],
+   "children": [
+    163
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Duchon Irma",
+    "Jeszenszky Lajosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "166": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Jeszenszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1922"
+   ],
+   "notes": [
+    "Died in infancy. The village account also names two younger sisters who were living when last documented. Private details are omitted."
+   ],
+   "refs": [
+    "S98",
+    "S99"
+   ],
+   "parents": [
+    156,
+    163
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Teréz"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "167": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Németh Ignácné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    168
+   ],
+   "children": [],
+   "siblings": [
+    169,
+    171,
+    137,
+    173,
+    187,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Teréz",
+    "Németh Ignácné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "168": {
+   "sex": "M",
+   "names": [
+    [
+     "Ignác Németh",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    167
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Németh Ignác"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "169": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Nádosy Kálmánné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    170
+   ],
+   "children": [],
+   "siblings": [
+    167,
+    171,
+    137,
+    173,
+    187,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Mária",
+    "Nádosy Kálmánné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "170": {
+   "sex": "M",
+   "names": [
+    [
+     "Kálmán Nádosy",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    169
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nádosy Kálmán"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "171": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilka Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Suly Lászlóné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    172
+   ],
+   "children": [],
+   "siblings": [
+    167,
+    169,
+    137,
+    173,
+    187,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ilka",
+    "Suly Lászlóné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "172": {
+   "sex": "M",
+   "names": [
+    [
+     "László Suly",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    171
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Suly László"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "173": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsa Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Somsich Andorné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    174
+   ],
+   "children": [],
+   "siblings": [
+    167,
+    169,
+    171,
+    137,
+    187,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Zsuzsa",
+    "Somsich Andorné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "174": {
+   "sex": "M",
+   "names": [
+    [
+     "Andor Somsich",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    173
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Somsich Andor"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "175": {
+   "sex": "F",
+   "names": [
+    [
+     "Etelka Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Hirsch Lajosné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    176
+   ],
+   "children": [],
+   "siblings": [
+    167,
+    169,
+    171,
+    137,
+    173,
+    187
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Etelka",
+    "Hirsch Lajosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "176": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Hirsch",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    175
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hirsch Lajos"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "177": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Stefaics Richárdné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    178
+   ],
+   "children": [],
+   "siblings": [
+    179,
+    181,
+    183,
+    139,
+    185
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Anna",
+    "Stefaics Richárdné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "178": {
+   "sex": "M",
+   "names": [
+    [
+     "Richárd Stefaics",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    177
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Stefaics Richárd"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "179": {
+   "sex": "F",
+   "names": [
+    [
+     "Norbertina Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Véssey Miklósné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    180
+   ],
+   "children": [],
+   "siblings": [
+    177,
+    181,
+    183,
+    139,
+    185
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Norbertina",
+    "Véssey Miklósné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "180": {
+   "sex": "M",
+   "names": [
+    [
+     "Miklós Véssey",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    179
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Véssey Miklós"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "181": {
+   "sex": "F",
+   "names": [
+    [
+     "Antonia Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Somogyi Lajosné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    182
+   ],
+   "children": [],
+   "siblings": [
+    177,
+    179,
+    183,
+    139,
+    185
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Antonia",
+    "Somogyi Lajosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "182": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Somogyi",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    181
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Somogyi Lajos"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "183": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Wieser Adolfné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    184
+   ],
+   "children": [],
+   "siblings": [
+    177,
+    179,
+    181,
+    139,
+    185
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Teréz",
+    "Wieser Adolfné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "184": {
+   "sex": "M",
+   "names": [
+    [
+     "Adolf Wieser",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    183
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Wieser Adolf"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "185": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ],
+    [
+     "Igmándy Ferencné",
+     "Married name in Hungarian order.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    141,
+    142
+   ],
+   "partners": [
+    186
+   ],
+   "children": [],
+   "siblings": [
+    177,
+    179,
+    181,
+    183,
+    139
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Amália",
+    "Igmándy Ferencné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "186": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Igmándy",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The husband’s name is reconstructed from his wife’s married name in Andretzky. No other identification is implied."
+   ],
+   "refs": [
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    185
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Igmándy Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "187": {
+   "sex": "M",
+   "names": [
+    [
+     "Imre Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    139,
+    140
+   ],
+   "partners": [
+    188
+   ],
+   "children": [
+    189,
+    190
+   ],
+   "siblings": [
+    167,
+    169,
+    171,
+    137,
+    173,
+    175
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Imre"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "188": {
+   "sex": "F",
+   "names": [
+    [
+     "Lara Csernovics",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Andretzky prints Lara. Gerő names Sára Csernovics for a son of Imre born at Kaposmérő in 1898. The readings need a register comparison."
+   ],
+   "refs": [
+    "S100",
+    "S105"
+   ],
+   "parents": [],
+   "partners": [
+    187
+   ],
+   "children": [
+    189,
+    190
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Csernovics Lara",
+    "Jeszenszky Imrené"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "189": {
+   "sex": "M",
+   "names": [
+    [
+     "Imre Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    187,
+    188
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    190
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Imre"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "190": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilonka Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S100"
+   ],
+   "parents": [
+    187,
+    188
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    189
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Ilonka"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "191": {
+   "sex": "M",
+   "names": [
+    [
+     "Imre Jeszenszky",
+     "",
+     [
+      "S100",
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as a lieutenant in 1809."
+   ],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    143,
+    144
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    141,
+    193,
+    192
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Imre"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "192": {
+   "sex": "M",
+   "names": [
+    [
+     "Emánuel Jeszenszky",
+     "",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1815"
+   ],
+   "notes": [],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    143,
+    144
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    141,
+    193,
+    191
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Emánuel"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "193": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Jeszenszky",
+     "",
+     [
+      "S100",
+      "S98"
+     ]
+    ],
+    [
+     "báró Schmertzing Antal Hannibálné",
+     "Disputed married name. The local table places Gaál János here, while Andretzky gives him to an Anna one generation earlier.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Both accounts place Anna in this family, but they name different husbands. No spouse link added until independent confirmation."
+   ],
+   "refs": [
+    "S100",
+    "S98"
+   ],
+   "parents": [
+    143,
+    144
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    141,
+    192,
+    191
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Anna",
+    "Schmertzing báró Antal Hannibálné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "194": {
+   "sex": "M",
+   "names": [
+    [
+     "Antal Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1752",
+    "Death · 1810"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    145,
+    146
+   ],
+   "partners": [
+    195
+   ],
+   "children": [
+    196
+   ],
+   "siblings": [
+    143
+   ],
+   "other": [],
+   "queries": [
+    "Jeszenszky Antal"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "195": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsófia Gaál",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    194
+   ],
+   "children": [
+    196
+   ],
+   "siblings": [],
+   "other": [
+    [
+     207,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Gaál Zsófia",
+    "Jeszenszky Antalné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "196": {
+   "sex": "M",
+   "names": [
+    [
+     "Nepomuki János Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1793",
+    "Death · 1855"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    194,
+    195
+   ],
+   "partners": [
+    197
+   ],
+   "children": [
+    198
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Nepomuki János"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "197": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Kun",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ],
+    [
+     "Terézia Kun",
+     "Longer form at the start of the Megyefa chart.",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    196
+   ],
+   "children": [
+    198
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kun Teréz",
+    "Kun Terézia",
+    "Jeszenszky Nepomuki Jánosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "198": {
+   "sex": "M",
+   "names": [
+    [
+     "Zoltán Jeszenszky",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1885"
+   ],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [
+    196,
+    197
+   ],
+   "partners": [
+    199
+   ],
+   "children": [
+    164
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jeszenszky Zoltán"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "199": {
+   "sex": "F",
+   "names": [
+    [
+     "Júlianna Igmándy",
+     "",
+     [
+      "S98",
+      "S100"
+     ]
+    ],
+    [
+     "Julia Igmándy",
+     "Spelling in the county genealogy.",
+     [
+      "S100"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98",
+    "S100"
+   ],
+   "parents": [],
+   "partners": [
+    198
+   ],
+   "children": [
+    164
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Igmándy Júlianna",
+    "Igmándy Julia",
+    "Jeszenszky Zoltánné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "200": {
+   "sex": "F",
+   "names": [
+    [
+     "Krisztina Horváth",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    149,
+    150
+   ],
+   "partners": [
+    201
+   ],
+   "children": [
+    203,
+    204,
+    205,
+    206
+   ],
+   "siblings": [
+    146
+   ],
+   "other": [],
+   "queries": [
+    "Horváth Krisztina",
+    "Petrovszky Ferencné"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "201": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    202
+   ],
+   "partners": [
+    200
+   ],
+   "children": [
+    203,
+    204,
+    205,
+    206
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Petrovszky Ferenc"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "202": {
+   "sex": "M",
+   "names": [
+    [
+     "József Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S98"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    201
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Petrovszky József"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "203": {
+   "sex": "M",
+   "names": [
+    [
+     "Zsigmond Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1799"
+   ],
+   "notes": [
+    "The birth year in the chart is incomplete. Kiticsics credits him with building the Bükkösd house in 1786."
+   ],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    201,
+    200
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    204,
+    205,
+    206
+   ],
+   "other": [],
+   "queries": [
+    "Petrovszky Zsigmond"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "204": {
+   "sex": "F",
+   "names": [
+    [
+     "Katalin Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1759",
+    "Death · 1793"
+   ],
+   "notes": [
+    "Twin of János."
+   ],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    201,
+    200
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    203,
+    205,
+    206
+   ],
+   "other": [],
+   "queries": [
+    "Petrovszky Katalin"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "205": {
+   "sex": "M",
+   "names": [
+    [
+     "János Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1759",
+    "Death · 1803"
+   ],
+   "notes": [
+    "Twin of Katalin."
+   ],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    201,
+    200
+   ],
+   "partners": [
+    207
+   ],
+   "children": [],
+   "siblings": [
+    203,
+    204,
+    206
+   ],
+   "other": [],
+   "queries": [
+    "Petrovszky János"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "206": {
+   "sex": "M",
+   "names": [
+    [
+     "Sándor Petrovszky",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1760",
+    "Death · 1798"
+   ],
+   "notes": [],
+   "refs": [
+    "S98"
+   ],
+   "parents": [
+    201,
+    200
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    203,
+    204,
+    205
+   ],
+   "other": [],
+   "queries": [
+    "Petrovszky Sándor"
+   ],
+   "media": [],
+   "section": "bukkosd"
+  },
+  "207": {
+   "sex": "F",
+   "names": [
+    [
+     "Franciska Gaál",
+     "",
+     [
+      "S98"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1832"
+   ],
+   "notes": [
+    "Kiticsics identifies her as the younger sister of Zsófia Gaál. Their parents are not named in the chart."
+   ],
+   "refs": [
+    "S98"
+   ],
+   "parents": [],
+   "partners": [
+    205
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     195,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Gaál Franciska",
+    "Petrovszky Jánosné"
+   ],
+   "media": [],
+   "section": "bukkosd"
   }
  },
  "sources": {
@@ -6695,6 +10073,71 @@ window.familyArchive = {
    "Könyvtáros, June 1987, Pótlások a lexikonokhoz az 1986. évről. Fejér Artúr, PDF p. 3",
    [
     "https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3"
+   ]
+  ],
+  "S98": [
+   "Anikó Kiticsics, Bükkösd község helytörténete 1950-ig (1997), PDF pp. 21–23, 26–27 and 36–39",
+   [
+    "https://bukkosd.hu/images/doc/helytortenet.pdf#page=39",
+    "https://bukkosd.hu/images/doc/helytortenet.pdf#page=22"
+   ]
+  ],
+  "S99": [
+   "Mihály Ernyes, Akik a Magyar Királyi Rendőrség vidéki főkapitányai voltak 1932–1944 (2020), pp. 34–35, notes 434–445",
+   [
+    "https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=21",
+    "https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=39"
+   ]
+  ],
+  "S100": [
+   "József Andretzky, Baranyavármegye nemesei (Pécs, 1909), pp. 39–41. Jeszenszky Paulovitz and Jeszenszky",
+   [
+    "https://real-eod.mtak.hu/5724/1/000910906.pdf#page=41",
+    "https://real-eod.mtak.hu/5724/1/000910906.pdf#page=42"
+   ]
+  ],
+  "S101": [
+   "A Társaság, 5 March 1933, printed pp. 2 and 5. Somogyi and Jeszenszky wedding at Bükkösd, group and photographs",
+   [
+    "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=4",
+    "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5"
+   ]
+  ],
+  "S102": [
+   "A Társaság, 1 July 1934, p. 7. Captioned photograph of the Mándy and Nelky wedding",
+   [
+    "https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7"
+   ]
+  ],
+  "S103": [
+   "Életünk, December 1991, p. 7. Death notice for Somogyi Béláné, born Jeszenszky Maria",
+   [
+    "https://epa.oszk.hu/04000/04031/00485/pdf/EPA04031_eletunk_1991_12.pdf#page=7"
+   ]
+  ],
+  "S104": [
+   "Csorba Győző Library, Baranyai Digitár, biography 2258. Ferenc Jeszenszky of Ibafa, 1822–1891",
+   [
+    "https://baranyaidigitar.hu/neves-szemely/2258"
+   ]
+  ],
+  "S105": [
+   "József Gerő, A m. kir. belügyminiszter által igazolt nemesek 1867–1937, pp. 177 and 324. Jeszenszky and Somogyi",
+   [
+    "https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=177",
+    "https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=324"
+   ]
+  ],
+  "S106": [
+   "László Fodor, A kisjeszeni Jeszenszky család Szatmárban (2008), p. 40, note 48. Children in Kempelen’s earlier table",
+   [
+    "https://epa.oszk.hu/03300/03347/00017/pdf/EPA03347_szabolcsi_szemle_2008_1_029-048.pdf#page=12"
+   ]
+  ],
+  "S107": [
+   "Szombat, 21 May 2010. Benedek István Gábor’s Artúr, launch announcement and fictional character",
+   [
+    "https://szombat.org/kultura-muveszetek/3259-meghivo-benedek-istvan-gabor-uj-konyvenek-bemutatojara/"
    ]
   ]
  },
@@ -7299,6 +10742,78 @@ window.familyArchive = {
    "credit": "Egyenlőség · p. 2 · Cluj University Library",
    "url": "archive/sources/XLII-04-19230127.pdf#page=2",
    "license": "Historical newspaper"
+  },
+  {
+   "kind": "Wedding",
+   "file": "archive/images/jeszenszky-somogyi-1933.jpg",
+   "title": "Mária and Béla with their guests",
+   "date": "Published 5 Mar 1933",
+   "caption": "Bükkösd, 1933. Look at the seated row. Mária Jeszenszky sits between her mother, named Jeszenszky Ferencné, and her groom Béla Somogyi. Sámuel Mándy is on the other side of the groom’s mother. The original caption lists the guests by row.",
+   "ids": [
+    126,
+    133,
+    123,
+    117,
+    131,
+    121,
+    122,
+    127,
+    128,
+    153,
+    160,
+    156,
+    163
+   ],
+   "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+   "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=4",
+   "license": "Historical press photograph"
+  },
+  {
+   "kind": "Wedding",
+   "file": "archive/images/bukkosd-procession-1933.jpg",
+   "title": "The procession at Bükkösd",
+   "date": "Published 5 Mar 1933",
+   "caption": "The wedding party outside the house at Bükkösd. The magazine identifies the occasion but gives no individual names for this view.",
+   "ids": [
+    126,
+    133
+   ],
+   "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+   "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5",
+   "license": "Historical press photograph"
+  },
+  {
+   "kind": "Wedding",
+   "file": "archive/images/bukkosd-church-1933.jpg",
+   "title": "Leaving the church",
+   "date": "Published 5 Mar 1933",
+   "caption": "Mária Jeszenszky and Béla Somogyi emerge from the church at Bükkösd. The report names Béla Igaz as the officiant.",
+   "ids": [
+    126,
+    133
+   ],
+   "credit": "Károly Zelesny, Pécs · A Társaság · OSZK, EPA",
+   "url": "https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5",
+   "license": "Historical press photograph"
+  },
+  {
+   "kind": "Wedding",
+   "file": "archive/images/mandy-nelky-1934.jpg",
+   "title": "Hanna Jeszenszky and the Mándy family",
+   "date": "Published 1 Jul 1934",
+   "caption": "At Rózsi Mándy’s wedding, the caption names Hanna Jeszenszky first in the seated row and Sámuel Mándy first in the standing row. It also names Jeszenszky Ferencné, Mándy Sándorné, Tibor, Pál and Sándor Mándy. The bride’s parents remain unidentified.",
+   "ids": [
+    131,
+    117,
+    123,
+    122,
+    127,
+    128,
+    121
+   ],
+   "credit": "Csehi Foto, Pécs · A Társaság · OSZK, EPA",
+   "url": "https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7",
+   "license": "Historical press photograph"
   }
  ]
 };

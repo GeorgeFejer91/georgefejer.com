@@ -100,9 +100,37 @@ The [Szentendre register, PDF pages 86–91](https://mek.oszk.hu/16000/16026/160
 
 Two entries in the [name-change index, printed page 155](https://mtda.hu/books/szentivanyi_zoltan_szazadunk_nevvaltoztatasa_Optimized.pdf#page=157) use the intermediate spelling *Mándi*. One gives Ignácz Mandel of Kis-János and decree **16815/1893**. The second gives Sámuel Mandel of Kántor-Jánosi and decree **40266/1881**. It calls Géza his child, although Kempelen’s chart and the [family grave account](https://www.kozterkep.hu/30344/kantorjanosi-mandy-csalad-siremleke) make them brothers born seven years apart. The underlying decrees are needed before attributing either entry.
 
-**Sámuel and Paula.** Kempelen identifies Sámuel’s wife as Paula Mandel. The newspaper’s identification of her father, together with the evidence that Ignácz and Pál were brothers, makes Sámuel and Paula first cousins. The table links them to Sándor, Thyra, Tibor and Pál. [Nagyatád’s library](https://konyvtar.nksk.hu/encyclopedia/mandy-sandor-dr/) independently names Sámuel as Sándor’s father and Erzsébet Dévay as his wife. The current page gives 1948 for Sándor’s death. An earlier search result displayed 1955. His death entry remains to be checked.
+**Sámuel and Paula.** Kempelen identifies Sámuel’s wife as Paula Mandel. The newspaper’s identification of her father, together with the evidence that Ignácz and Pál were brothers, makes Sámuel and Paula first cousins. The table links them to Sándor, Thyra, Tibor and Pál. [Nagyatád’s library](https://konyvtar.nksk.hu/encyclopedia/mandy-sandor-dr/) independently names Sámuel as Sándor’s father and Erzsébet Dévay as his wife. It lists Erzsébet, Klára and László as his children. The current page gives 1948 for Sándor’s death. An earlier search result displayed 1955. His death entry remains to be checked.
 
 See the [portrait of Eduárd](images/eduard-mandel.jpg), [Sámuel’s signed portrait and studio imprint](https://fototer.oszk.hu/torteneti-fenykepek/k-mandy-samuel-kepmasa/) and the [family chart](images/mandy-genealogy.jpg). The Hungarian national library dates the portrait to 1926–27. The studio imprint includes 1917. The signature reads *K. Mándy Sámuel*.
+
+## The weddings at Bükkösd and the Jeszenszky family
+
+The bride in this photograph is **Mária Jeszenszky**, a granddaughter of Sámuel Mándy and Paula Mandel. Her mother, Thyra Mándy, was Sándor’s sister. The Jeszenszkys enter this tree through Thyra’s marriage. [See Mária’s family chart](../index.html#chart-126) or [follow the connections from Elemér](../index.html#path-2-126).
+
+[![Mária Jeszenszky and Béla Somogyi with their wedding guests at Bükkösd](images/jeszenszky-somogyi-1933.jpg)](images/jeszenszky-somogyi-1933.jpg)
+
+**Reading the photograph.** Start with the bride in the seated row. Her mother, named *Jeszenszky Ferencné*, sits immediately to her left as we look at the photograph. To the right are the groom Béla Somogyi, his mother and then Sámuel Mándy. The [original caption in A Társaság, 5 March 1933](https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=4) names the guests by row. Károly Zelesny also photographed [the procession outside the house](images/bukkosd-procession-1933.jpg) and [the couple leaving the church](images/bukkosd-church-1933.jpg).
+
+The [report on page 5](https://epa.oszk.hu/06300/06394/00901/pdf/EPA06394_a_tarsasag_1933_010.pdf#page=5) names the groom as *gyöngyösi Somogyi Béla*, a National Bank employee. It mentions the 19th in the past tense even though the issue appeared on 5 March. The tree records only the year. [Gerő, page 324](https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=324) lists two men of this name and designation without identifying Mária. A [December 1991 death notice](https://epa.oszk.hu/04000/04031/00485/pdf/EPA04031_eletunk_1991_12.pdf#page=7) for **Somogyi Béláné, born Jeszenszky Maria**, gives 15 September. Both names agree, but a second identifying detail is still needed before entering that date.
+
+**Three siblings.** [The early genealogy quoted by László Fodor](https://epa.oszk.hu/03300/03347/00017/pdf/EPA03347_szabolcsi_szemle_2008_1_029-048.pdf#page=12) names Ferenc, born in 1910, and Mária, born in 1911. [Anikó Kiticsics’s local history](https://bukkosd.hu/images/doc/helytortenet.pdf#page=39) also names Johanna, wife of Imre Ugron. [Mihály Ernyes, page 35](https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=21) calls her Hanna and gives her parents’ wedding date as 3 June 1909 in Budapest. His [note 439](https://epa.oszk.hu/02100/02176/00027/pdf/EPA02176_rendvedelem_59-60_015-090.pdf#page=39) points to her father’s 1919 death announcement. Hanna appears by name in both wedding photographs.
+
+[![Guests at Rózsi Mándy’s wedding, with Hanna Jeszenszky seated at the left](images/mandy-nelky-1934.jpg)](images/mandy-nelky-1934.jpg)
+
+**A second wedding.** In [A Társaság, 1 July 1934](https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7), the caption places Hanna first in the seated row and Sámuel Mándy first in the standing row. Csehi Foto of Pécs took the picture. The captions disagree on the groom’s given name. He is Ede in [the couple’s portrait](https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=4) and Elek on page 7. Neither identifies Rózsi Mándy’s parents. The guests’ surnames alone cannot supply that link.
+
+**Which Ferenc?** The village history numbers five generations starting with the husband of Teréz Kliegl. [József Andretzky’s 1909 county genealogy](https://real-eod.mtak.hu/5724/1/000910906.pdf#page=41) starts earlier and numbers them differently. The spouses and places give a safer way to follow the line.
+
+| Ferenc Jeszenszky | How to distinguish him |
+|---|---|
+| 1783–1835 | Husband of Teréz Kliegl. [The village chart](https://bukkosd.hu/images/doc/helytortenet.pdf#page=27) gives 1783. One passage gives 1738, before the birth of his father Emánuel. |
+| 1822–1891 | Husband of Ilona Siskovits or Siskovich. The [Baranya library](https://baranyaidigitar.hu/neves-szemely/2258) places his birth in Ibafa and his death in Bükkösd. |
+| 1846–1912 | Husband of Teréz Friebeisz, also called Riza. Member of parliament. |
+| 1872–1919 | Husband of Thyra Mándy, printed as Tyra in [Andretzky](https://real-eod.mtak.hu/5724/1/000910906.pdf#page=42). Born in Pécs. |
+| Born 1910 | Son of Thyra, born at Bükkösd. [His cousin born in Budapest in 1902](https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=177) was the son of Manó Jeszenszky and Ilona Náday. The wedding captions alone do not distinguish these cousins. |
+
+**Earlier generations.** Andretzky traces the line to Mátyás, his son Ferenc and his grandson János, who moved from Kis-Jeszen to Baranya and married Klára Horváth. The heading *Jeszenszky Paulovitz* describes the family. It cannot date an individual surname change. [Kiticsics’s tables](https://bukkosd.hu/images/doc/helytortenet.pdf#page=21) join the Horváth, Petrovszky and Jeszenszky families through sisters Klára and Krisztina. Her account and Andretzky disagree on the spouses of two women named Anna. Those marriages remain open. The additional Megyefa households and the printed family totals still need comparison with registers.
 
 ## József Fried and his children
 
@@ -179,6 +207,8 @@ The newspaper, directory and trade-register references in this section use Arcan
 
 A signed address of thanks, dated **November 1944** and preserved by the family, names **Dr. Fejér Arthur**. Jewish forced labourers at Bor thanked him for treating the sick and wounded. [Tamás Csapody’s history of the Bor labourers](https://mek.oszk.hu/16700/16705/16705.pdf#page=80), pp. 80–84 and 110, describes the doctor’s arrival on 16 June 1944, his continued medical work after liberation and his reported return to Budapest on 22 October. The letter’s date alone cannot place him at Bor in November.
 
+**A novel inspired by Dr. Fejér.** [Csapody, page 84 and note 282](https://mek.oszk.hu/16700/16705/16705.pdf#page=84) identifies the doctor as the inspiration for Benedek István Gábor’s 2010 novel *Artúr*. The [book launch announcement](https://szombat.org/kultura-muveszetek/3259-meghivo-benedek-istvan-gabor-uj-konyvenek-bemutatojara/) identifies the fictional physician as Artúr Fábián. That name belongs to the character. The novel cannot establish Gabrielle’s birth surname or the couple’s family relationships.
+
 ### The Békés family in Debrecen
 
 **How the branches meet.** Róza Mandel’s sister Margit married Lajos Békés. The [1899 family notice](sources/EPA05565_debreczen_1899_033.pdf#page=5) connects the households of Lajos, Emil and Adolf. [Emil’s own notice on 21 February 1924](sources/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf#page=4) names his widow **Békés Emilné, born Regina Frankovits**, their only son **Imre**, and siblings Márton, Adolf, Lajos, Gyula, Gizella, Ida and Lila. The first notice spells the last name Lilla. Emil was a wholesale merchant and chairman of Gebauer. He died on 20 February aged 53. The [English transcription of the Debrecen memorial book, p. 325](https://www.jewishgen.org/yizkor/Debrecen/deb321.html) lists several Békés names. Identifying them requires the additional family details in the original notices and individual records.
@@ -205,11 +235,13 @@ A [Page of Testimony for Ilona Rut, born Ber](https://collections.yadvashem.org/
 
 ### Scope and uncertain matches
 
-The search compared names across all 130 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). Its 10,025 dated rows include parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
+The search compared names across all 207 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). The first comparison covered 10,025 rows with complete dates, including parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
 
 - [Andor Fejer, 5850282](https://collections.yadvashem.org/en/names/5850282) was born in 1905 to Jenő and Sarolta Steinitz. Elemér’s brother, son of József, married in 1911. The Fried Andor in the Polgár entry in Elődeink has different parents and a different spouse.
 - [Róza Goldstein, born Reichmann, 14344127](https://collections.yadvashem.org/en/names/14344127) has a different husband. [Klára Kiss, born Fejér, 11115238](https://collections.yadvashem.org/en/names/11115238) lacks the parent names needed to connect her to Klárika.
 - [Adolf Békés, 10971263](https://collections.yadvashem.org/en/names/10971263) has too little identifying detail. [László Békés, 10971324](https://collections.yadvashem.org/en/names/10971324) has a different mother. [Sándor Békés, 10971337](https://collections.yadvashem.org/en/names/10971337) has a conflicting birthplace and year. [István Békés, 14962431](https://collections.yadvashem.org/en/names/14962431) has a mother named Margit. A single given name cannot identify her as Margit Mandel.
+
+The additional comparison covered every field in the local copy, including entries with incomplete dates. Two names from the Bükkösd branch matched. **Ignác Németh** appears as a father alongside Terézia Klein. The **Lajos Hirsch** listed as a victim at Karád has a different wife. Other hits name fathers or spouses. None establishes a match with the husbands of Teréz or Etelka Jeszenszky.
 
 ## Budapest and the family business
 
