@@ -5172,18 +5172,22 @@ window.familyArchive = {
     ]
    ],
    "events": [
-    "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · The report calls her József Fried’s daughter. No marriage to Ráhmer has been established."
+    "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established."
    ],
    "notes": [
-    "The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified."
+    "The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified.",
+    "In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia."
    ],
    "refs": [
     "S8",
     "S142",
     "S148",
     "S149",
+    "S196",
     "S143",
     "S144",
+    "S197",
+    "S198",
     "S145",
     "S146",
     "S147"
@@ -5207,7 +5211,10 @@ window.familyArchive = {
    ],
    "media": [
     50,
-    51
+    51,
+    90,
+    91,
+    92
    ],
    "section": "kornelia"
   },
@@ -16665,6 +16672,26 @@ window.familyArchive = {
    [
     "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13"
    ]
+  ],
+  "S196": [
+   "Debreczeni Ujság, 8 May 1902, no. 126, Eljegyzés, Kornélia Fried and Mihály Rahmer",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4",
+    "https://epa.oszk.hu/05500/05567/01468/pdf/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4"
+   ]
+  ],
+  "S197": [
+   "Debreczen, 13 December 1902, no. 241, company announcement and farewell signed by Mihály Ráhmer",
+   [
+    "archive/sources/EPA05565_debreczen_1902_241.pdf#page=6",
+    "https://epa.oszk.hu/05500/05565/08689/pdf/EPA05565_debreczen_1902_241.pdf#page=6"
+   ]
+  ],
+  "S198": [
+   "Lipót Bricht, A budapesti Kereskedelmi Akadémia története alapításától 1895-ig, Budapest, 1896, p. 181, no. 1573, Mihály Rahmer",
+   [
+    "https://mek.oszk.hu/15300/15351/15351.pdf#page=189"
+   ]
   ]
  },
  "album": [
@@ -18180,6 +18207,45 @@ window.familyArchive = {
    ],
    "credit": "A magyar orvosi szakirodalom 1895-ben · PDF p. 13 · National Széchényi Library, EPA",
    "url": "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13",
+   "license": "Historical publication excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-rahmer-peer.png",
+   "title": "Kornélia Fried and Mihály Rahmer",
+   "date": "8 May 1902",
+   "caption": "Debreczeni Ujság announced the engagement on the same day as Szabadság. Both newspapers give his employer, the First Hungarian Agricultural Machinery Factory.",
+   "ids": [
+    89
+   ],
+   "credit": "Debreczeni Ujság · PDF p. 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rahmer-dec.png",
+   "title": "Mihály Ráhmer leaves Debrecen",
+   "date": "13 Dec 1902",
+   "caption": "The firm recalled Kornélia’s fiancé to its Budapest headquarters. He signed the farewell beneath the announcement. The notice gives no information about the engagement.",
+   "ids": [
+    89
+   ],
+   "credit": "Debreczen · PDF p. 6 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05565_debreczen_1902_241.pdf#page=6",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rahmer-row.png",
+   "title": "Mihály Rahmer in the academy register",
+   "date": "1896",
+   "caption": "Entry 1573 in the 1888–89 school year lists Budapest and the same agricultural machinery factory named in both engagement announcements. The academy published this list in 1896.",
+   "ids": [
+    89
+   ],
+   "credit": "Budapest Commercial Academy · p. 181 · PDF p. 189 · Hungarian Electronic Library, MEK",
+   "url": "https://mek.oszk.hu/15300/15351/15351.pdf#page=189",
    "license": "Historical publication excerpt"
   }
  ],

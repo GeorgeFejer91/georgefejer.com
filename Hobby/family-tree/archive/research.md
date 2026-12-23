@@ -250,6 +250,16 @@ The [1920 family notice](https://adt.arcanum.com/hu/view/AzUjsag_1920_06/?pg=67)
 
 [![Kornélia and her father named in the engagement notice](images/fried-engagement-1902.png)](sources/EPA05511_szabadsag_1902_043.pdf#page=5)
 
+[Debreczeni Ujság](sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4) announced the engagement on the same day, **8 May 1902**. It spells his name **Mihály Rahmer**. Both newspapers name the First Hungarian Agricultural Machinery Factory. Only *Szabadság* gives Kornélia’s father and his town. The two reports may come from one announcement.
+
+[![Kornélia Fried and Mihály Rahmer in Debreczeni Ujság](images/fried-rahmer-peer.png)](sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4)
+
+In [a notice dated 13 December](sources/EPA05565_debreczen_1902_241.pdf#page=6), the firm recalled **Mihály Ráhmer**, head of its Debrecen depot, to Budapest. His signed farewell follows the company notice. The [Budapest Commercial Academy’s 1896 register, entry 1573](https://mek.oszk.hu/15300/15351/15351.pdf#page=189), also names a **Mihály Rahmer** at this firm. The job and employer help match the two spellings. Neither record tells us what happened to the engagement.
+
+[![Mihály Rahmer in the 1888–89 section of the academy register](images/rahmer-row.png)](https://mek.oszk.hu/15300/15351/15351.pdf#page=189)
+
+[![Company notice and Ráhmer’s signed farewell to Debrecen](images/rahmer-dec.png)](sources/EPA05565_debreczen_1902_241.pdf#page=6)
+
 The [1907 marriage contract](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/355160/) identifies Kornélia of Balkány and Károly Weisz, a Budapest merchant. The public text of [Budapesti Hírlap](https://adt.arcanum.com/hu/view/BudapestiHirlap_1907_12/?pg=428) and [Az Ujság](https://adt.arcanum.com/hu/view/AzUjsag_1907_12-1/?pg=419) identifies her father and describes Károly as a partner in Schnitzer és Weisz. Both announced a Debrecen wedding for **18 December 1907**. The marriage appears in the weekly lists of [Debreczen](sources/EPA05565_debreczen_1907_293.pdf#page=6), [Debreczeni Független Ujság](https://epa.oszk.hu/05500/05563/01391/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1907_293.pdf#page=5) and [Debreczeni Ujság](https://epa.oszk.hu/05500/05567/03428/pdf/EPA05567_debreczeni_ujsag_1907_293.pdf#page=6). The tree records December pending the civil entry.
 
 [![Weisz Károly and Fried Kornélia in the Debrecen marriage list](images/fried-weisz-1907.png)](sources/EPA05565_debreczen_1907_293.pdf#page=6)

@@ -1562,12 +1562,16 @@
 1 EVEN
 2 TYPE Engagement to Mihály Ráhmer reported
 2 DATE 8 MAY 1902
-2 NOTE The report calls her József Fried’s daughter. No marriage to Ráhmer has been established.
+2 NOTE Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established.
 2 SOUR @S149@
+2 SOUR @S196@
 1 NOTE The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified.
 1 SOUR @S143@
 1 SOUR @S144@
 1 SOUR @S149@
+1 NOTE In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia.
+1 SOUR @S197@
+1 SOUR @S198@
 0 @I90@ INDI
 1 NAME Károly /Weisz/
 2 SOUR @S142@
@@ -5801,4 +5805,15 @@
 0 @S195@ SOUR
 1 TITL Balázs Kenyeres, A magyar orvosi szakirodalom 1895-ben, p. 173. Publication by Dr. Henrik Schultz
 1 NOTE https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13
+0 @S196@ SOUR
+1 TITL Debreczeni Ujság, 8 May 1902, no. 126, Eljegyzés, Kornélia Fried and Mihály Rahmer
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4
+1 NOTE https://epa.oszk.hu/05500/05567/01468/pdf/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4
+0 @S197@ SOUR
+1 TITL Debreczen, 13 December 1902, no. 241, company announcement and farewell signed by Mihály Ráhmer
+1 NOTE archive/sources/EPA05565_debreczen_1902_241.pdf#page=6
+1 NOTE https://epa.oszk.hu/05500/05565/08689/pdf/EPA05565_debreczen_1902_241.pdf#page=6
+0 @S198@ SOUR
+1 TITL Lipót Bricht, A budapesti Kereskedelmi Akadémia története alapításától 1895-ig, Budapest, 1896, p. 181, no. 1573, Mihály Rahmer
+1 NOTE https://mek.oszk.hu/15300/15351/15351.pdf#page=189
 0 TRLR

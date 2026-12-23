@@ -1512,5 +1512,44 @@
     "credit": "A magyar orvosi szakirodalom 1895-ben · PDF p. 13 · National Széchényi Library, EPA",
     "url": "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13",
     "license": "Historical publication excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-rahmer-peer.png",
+    "title": "Kornélia Fried and Mihály Rahmer",
+    "date": "8 May 1902",
+    "caption": "Debreczeni Ujság announced the engagement on the same day as Szabadság. Both newspapers give his employer, the First Hungarian Agricultural Machinery Factory.",
+    "ids": [
+      89
+    ],
+    "credit": "Debreczeni Ujság · PDF p. 4 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05567_debreczeni_ujsag_1902_126.pdf#page=4",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rahmer-dec.png",
+    "title": "Mihály Ráhmer leaves Debrecen",
+    "date": "13 Dec 1902",
+    "caption": "The firm recalled Kornélia’s fiancé to its Budapest headquarters. He signed the farewell beneath the announcement. The notice gives no information about the engagement.",
+    "ids": [
+      89
+    ],
+    "credit": "Debreczen · PDF p. 6 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05565_debreczen_1902_241.pdf#page=6",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rahmer-row.png",
+    "title": "Mihály Rahmer in the academy register",
+    "date": "1896",
+    "caption": "Entry 1573 in the 1888–89 school year lists Budapest and the same agricultural machinery factory named in both engagement announcements. The academy published this list in 1896.",
+    "ids": [
+      89
+    ],
+    "credit": "Budapest Commercial Academy · p. 181 · PDF p. 189 · Hungarian Electronic Library, MEK",
+    "url": "https://mek.oszk.hu/15300/15351/15351.pdf#page=189",
+    "license": "Historical publication excerpt"
   }
 ]
