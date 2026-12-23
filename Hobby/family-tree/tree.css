@@ -182,6 +182,73 @@ dialog .picture span{font-size:1.05rem}
  #finder input,#finder select,#finder>button{padding-inline:6px}
 }
 @media(max-width:23rem){#pictures,dialog .pictures{grid-template-columns:1fr}.filters{column-gap:10px}}
+/* Compact navigation and touch targets. Browser zoom stays enabled. */
+html{scroll-padding-top:var(--header-size,0px)}
+#find-person,#menu{display:none}
+#detail{scroll-padding-top:4.5rem}
+#contents h2:focus{outline:none}
+@media (max-width:48rem),(max-width:60rem) and (pointer:coarse){
+ html{--header-size:calc(58px + env(safe-area-inset-top));text-size-adjust:100%;-webkit-text-size-adjust:100%}
+ body{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));padding-bottom:env(safe-area-inset-bottom)}
+ header{position:sticky;top:0;z-index:3;gap:0 6px;padding:calc(4px + env(safe-area-inset-top)) 0 4px;background:#0d0d0c;justify-content:space-between}
+ header .mark{gap:7px;letter-spacing:normal}
+ .mark svg{width:26px;height:26px}
+ #find-person,#menu{display:inline-flex;min-width:48px;min-height:48px;gap:6px;color:var(--accent)}
+ #find-person{margin-left:auto}
+ #find-person svg{flex:none}
+ #menu{padding-inline:6px}
+ #menu::after{content:"";width:7px;height:7px;flex:none;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin:0 2px 4px 3px}
+ #menu[aria-expanded=true]::after{transform:rotate(225deg);margin-block:4px 0}
+ #menu[aria-expanded=false]+nav{display:none}
+ nav{width:100%;justify-content:space-evenly;column-gap:12px;border-top:1px solid var(--rule);padding-block:4px}
+ nav a{min-width:48px}
+ h1{margin:10px auto 12px}
+ #finder{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px}
+ #finder :is(.search,.chooser){grid-template-rows:auto 1fr}
+ #finder :is(input,select,button,.pick span){min-height:48px}
+ #finder input,.pick span,#finder>button{padding-inline:9px}
+ .results{min-height:0}
+ .results:has(#jump[hidden]){padding-block:4px}
+ #total{font-size:.9rem}
+ .results #previous,.results #next{font-size:1.35rem}
+ .toggle,.cross,.person,button,.relative,.profile-actions a,#contents .imagebar button,header a{min-height:48px;min-width:min(100%,48px)}
+ .toggle,.cross,.profile-actions button,.profile-actions a,.relative,.imagebar button{padding:8px 10px}
+ .relative{width:100%;border-block-start:1px solid var(--rule);text-align:left;justify-content:flex-start}
+ .relations{gap:0;padding:4px 0;margin-top:8px;border-top:0}
+ .relations strong{width:100%;padding-block:8px}
+ dialog{position:fixed;inset:0;margin:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;overflow:auto;border:0}
+ #contents{padding:16px max(16px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+ #contents .profile-actions{gap:0 6px;justify-content:space-evenly;margin:10px 0 12px;border-block:1px solid var(--rule)}
+ .toolbar{padding:calc(3px + env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) 3px max(8px,env(safe-area-inset-left))}
+ .toolbar button{padding-inline:10px;color:var(--accent)}
+ #contents .variants p{padding:6px 0}
+ #contents .variants small,#contents .reference,#contents .relations,#contents .credits{font-size:1rem}
+ #contents .reference a,.variants small a,.credits a{display:inline-block;padding-block:10px;max-width:100%}
+ #contents .imagebar{gap:0 4px}
+ #contents .full img{max-height:58dvh}
+ .filters{justify-content:space-evenly;gap:0 8px}
+ .picture{padding:4px}
+ .return a{display:inline-flex;min-height:48px;align-items:center}
+}
+@media (max-width:38rem){
+ #finder:not(.stack) :is(.search,.chooser){grid-column:auto}
+}
+@media (max-width:48rem) and (max-height:28rem){
+ header:has(#menu[aria-expanded=true]){max-height:85dvh;overflow-y:auto}
+ #contents .full img{max-height:75dvh}
+}
+@media (max-width:48rem){
+ html.large-text header{position:static}
+ html.large-text{--header-size:0px}
+ html.large-text #finder :is(.search,.chooser){grid-column:1/-1}
+ html.large-text #menu{margin-inline:auto}
+ html.large-text .pair{display:flex;flex-direction:column;align-items:center}
+ html.large-text #couple>.node,html.large-text #younger>.node{width:100%}
+ html.large-text .fore{grid-column:1/-1}
+ html.large-text .fore::before,html.large-text .fore::after,html.large-text #couple .node::before,html.large-text #younger .node::before,html.large-text .stem::after,html.large-text .wedding::after{display:none}
+ html.large-text .fore{border-left:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:8px}
+ html.large-text .trunk{border-left:1px solid var(--line)}
+}
 @media print{
  :root{color-scheme:light;--ink:#111;--quiet:#333;--accent:#50391b;--line:#777}
  body{background:white;padding:0}

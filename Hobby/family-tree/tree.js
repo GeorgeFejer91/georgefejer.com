@@ -26,6 +26,37 @@
   let kind = 'All', moreImages = false;
   const pages = [];
   const modal = $('detail'), content = $('contents');
+  const menu=$('menu');
+  function closeMenu() { menu.setAttribute('aria-expanded','false'); }
+  menu.onclick=()=>menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded')!=='true');
+  document.addEventListener('click',e=>{if(!menu.contains(e.target))closeMenu();});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){
+      closeMenu();menu.focus();
+    }
+  });
+  $('find-person').onclick=()=>{
+    closeMenu();
+    $('lookup').focus({preventScroll:true});
+    $('finder').scrollIntoView({block:'start'});
+  };
+  // Only horizontal, single-finger swipes on the image turn the page.
+  // Leave native pinch zoom, vertical scrolling and taps on the scan intact.
+  let start;
+  content.addEventListener('touchstart',e=>{
+    start=e.touches.length===1 && e.target.closest('.full') && window.visualViewport?.scale===1
+      ? e.touches[0] : null;
+  },{passive:true});
+  content.addEventListener('touchcancel',()=>{start=null;});
+  content.addEventListener('touchend',e=>{
+    if(!start||e.touches.length || pages.at(-1)?.type!=='image')return;
+    const dx=e.changedTouches[0].clientX-start.clientX, dy=e.changedTouches[0].clientY-start.clientY;
+    start=null;
+    if(Math.abs(dx)>55 && Math.abs(dx)>2*Math.abs(dy) && pages.at(-1).sequence.length>1){
+      if(e.cancelable)e.preventDefault();
+      move(dx<0?1:-1);
+    }
+  },{passive:false});
   function open(type,id,sequence) {
     if (!modal.open) pages.length = 0;
     pages.push({type,id:Number(id),sequence});
@@ -104,7 +135,17 @@
     const p=people[id];
     const actions=el('div','','profile-actions');
     const locateButton=button('Show in tree',()=>{close();requestAnimationFrame(()=>locate(id));});
-    actions.append(locateButton,link('Direct link','#person-'+id));
+    const scrollTo = selector=>()=>{
+      const target=content.querySelector(selector);
+      if(!target)return;
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'center'});
+    };
+    actions.append(locateButton);
+    if(p.parents.length+p.partners.length+p.children.length+p.other.length)
+      actions.append(button('Family',scrollTo('.relations button')));
+    if(p.media.length)actions.append(button('Images ('+p.media.length+')',scrollTo('.pictures button')));
+    actions.append(link('Direct link','#person-'+id));
     content.append(actions);
     if(p.war) content.append(el('p',p.war,'war'));
     if(id===57)content.append(el('p','Her birth surname and parents are unknown. Her relationship to György Jr. is unconfirmed.'));
@@ -324,7 +365,7 @@
     for(const i of folds.keys())setOpen(i,false);
     for(const i of hits)reveal(i);
     showHit();
-    if(!active)$('total').textContent=all.length+' people · Select a name for records and photographs';
+    if(!active)$('total').textContent=all.length+' people · Select a name for details';
   }
   $('lookup').addEventListener('input',search);
   $('branches').addEventListener('change',search);
@@ -343,6 +384,8 @@
   }));
   filters('types',{All:'All',Portrait:'Portraits',Place:'Places',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
   $('album').hidden=$('people').hidden=false;
+  menu.hidden=$('find-person').hidden=false;
+  closeMenu();
   gallery();
   function showLinkedPerson() {
     const id=location.hash.match(/^#person-(\d+)$/)?.[1];
