@@ -151,8 +151,17 @@
 1 FAMS @F6@
 1 SOUR @S10@
 1 NAME Arthur Tivadar György /Fejér/
-2 NOTE Registered given names, in the order written in entry 337.
+2 NOTE Registered given names in entry 337. Two university indexes give the same order.
 2 SOUR @S46@
+2 SOUR @S57@
+2 SOUR @S58@
+1 EVEN
+2 TYPE University final certificate index, no. 124
+2 DATE FROM 1939 TO 1940
+2 PLAC Budapest, Hungary
+2 SOUR @S57@
+1 NOTE The medical examination index gives volume 117 page 163 and volume 76 page 369. The abbreviated Arthur Tivadar at 111/440 may be the same student.
+1 SOUR @S58@
 1 NAME Artur György /Fejér/
 2 NOTE Order in the Bor register.
 2 SOUR @S9@
@@ -176,6 +185,15 @@
 1 NOTE No legal change of surname is implied by the index variants.
 1 NOTE The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917.
 1 SOUR @S53@
+1 NAME Arthur György /Fejér/
+2 NOTE Name in the index of the first Bor volume.
+2 SOUR @S67@
+1 NAME György /Fejér/
+2 NOTE Alternate form in that index.
+2 SOUR @S67@
+1 NAME Gy. Artur /Fejér/
+2 NOTE Abbreviated by the Bor index.
+2 SOUR @S67@
 0 @I6@ INDI
 1 NAME Andor /Fejér/
 1 NAME Andor /Fried/
@@ -795,6 +813,13 @@
 2 SOUR @S39@
 1 NOTE Regina is identified as his widow. The circumstances of his death are unknown.
 1 SOUR @S54@
+1 OCCU Wholesale merchant and chairman of Gebauer
+2 SOUR @S56@
+1 DEAT
+2 DATE 20 FEB 1924
+2 NOTE His family reported his age as 53.
+2 SOUR @S56@
+1 SOUR @S56@
 0 @I64@ INDI
 1 NAME Sándor /Békés/
 1 SEX M
@@ -844,6 +869,9 @@
 1 FAMC @F27@
 0 @I68@ INDI
 1 NAME Lilla /Fried/
+1 NAME Lila /Fried/
+2 NOTE Printed as Lila in Emil’s death announcement, where only her given name appears.
+2 SOUR @S56@
 1 SEX F
 1 SOUR @S37@
 1 FAMC @F27@
@@ -860,6 +888,12 @@
 1 NAME Ilona /Erlich/
 2 NOTE Spelling in the Yad Vashem index for her son Kálmán.
 2 SOUR @S55@
+1 NAME Ilona /Erich/
+2 NOTE Variant in the Page of Testimony for Kálmán.
+2 SOUR @S62@
+1 NAME Ilona /Erikh/
+2 NOTE Transliteration in the same index.
+2 SOUR @S62@
 0 @I71@ INDI
 1 NAME Regina /Frankovits/
 1 SEX F
@@ -872,10 +906,16 @@
 2 DATE 1879
 2 PLAC Nagysomkut
 2 SOUR @S54@
-1 DEAT Y
-2 TYPE Murdered in the Shoah
-2 SOUR @S54@
-1 NOTE The surname, birth name, widowhood and husband Emil agree with the 1899 Debrecen family unit. Neither a death date nor a camp is assigned.
+1 NAME /Békés/ Emilné
+2 NOTE Married name in the 1924 notice, prefixed özv. for widow.
+2 SOUR @S56@
+1 NAME Regina /Frankovics/
+2 NOTE Her son’s memorial and labour battalion entries.
+2 SOUR @S59@
+2 SOUR @S60@
+1 NOTE Fate unresolved. The memorial book records her murder. A survivor card for Mrs Emil Bekes matches her year and city but has Nagyszombat as birthplace, not Nagysomkut, and lacks her birth name.
+1 SOUR @S56@
+1 SOUR @S61@
 1 SOUR @S54@
 1 FAMC @F36@
 0 @I72@ INDI
@@ -897,10 +937,41 @@
 2 SOUR @S55@
 1 OCCU Lawyer
 2 SOUR @S55@
-1 DEAT Y
+1 DEAT
+2 DATE MAY 1945
 2 TYPE Murdered in the Shoah
+2 NOTE Hillersleben is supported by testimony 636146 and the camp registry. Another testimony names Bergen-Belsen.
 2 SOUR @S55@
-1 NOTE Strong identification through name, town and mother Ilona Erlich, printed Ehrlich in the 1899 notice. Yad Vashem does not give a birth year.
+2 SOUR @S62@
+2 SOUR @S63@
+1 NAME Kalman /Bekes/
+2 NOTE Unaccented spelling
+2 SOUR @S62@
+1 NAME Kalman /Bekesh/
+2 NOTE Index transliteration
+2 SOUR @S62@
+1 NAME Kalman /Baks/
+2 NOTE Alternate indexing on testimony 636146. No legal change established.
+2 SOUR @S62@
+1 BIRT
+2 DATE 24 JUL 1886
+2 PLAC Gyöngyös, Hungary
+2 NOTE Three entries agree on July. One testimony gives 24 January 1886.
+2 SOUR @S62@
+1 EVEN
+2 TYPE Struck from the Debrecen bar under anti-Jewish measures
+2 DATE 1944
+2 SOUR @S63@
+1 EVEN
+2 TYPE Liberation after deportation from Bergen-Belsen
+2 DATE 13 APR 1945
+2 PLAC Farsleben, Germany
+2 SOUR @S62@
+1 FAMS @F38@
+1 NOTE Testimony identifies his parents as Adolf and Ilona. Both testimony pages give 21 May 1945. The Bergen-Belsen registry gives 22 May at Hillersleben. A January date conflicts with the April liberation record.
+1 SOUR @S62@
+1 SOUR @S63@
+1 SOUR @S64@
 1 SOUR @S55@
 0 @I75@ INDI
 1 NAME Jenny /Friedmann/
@@ -1053,6 +1124,93 @@
 1 SEX M
 1 FAMS @F37@
 1 SOUR @S8@
+0 @I91@ INDI
+1 NAME Imre /Békés/
+2 SOUR @S59@
+1 NAME Imre /Bekes/
+2 NOTE Unaccented spelling in the labour battalion index.
+2 SOUR @S60@
+1 SEX M
+1 FAMC @F30@
+1 BIRT
+2 DATE 1898
+2 PLAC Debrecen, Hungary
+2 SOUR @S59@
+2 SOUR @S60@
+1 EVEN
+2 TYPE Forced labour in unit 106/1 TMSZ
+2 SOUR @S60@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 SOUR @S59@
+1 NOTE His father’s 1924 death notice names Imre as the only son. He and his mother share the Debrecen address in the memorial book.
+1 NOTE The battalion list calls him missing. The memorial book records his murder. No exact date or site is established.
+1 SOUR @S56@
+1 SOUR @S59@
+1 SOUR @S60@
+0 @I92@ INDI
+1 NAME Erzsébet /Székács/
+2 NOTE Birth name in the Debrecen memorial book.
+2 SOUR @S65@
+1 NAME Erzsébet /Békés/
+2 NOTE Married name in the memorial book.
+2 SOUR @S65@
+1 NAME Erzsebet /Szekacs/
+2 NOTE Spelling in testimony concerning her husband.
+2 SOUR @S62@
+1 NAME Erzhebet /Szekacs/
+2 NOTE Alternate transcription in the same testimony.
+2 SOUR @S62@
+1 NAME Erzsebet /Bekes/
+2 SOUR @S65@
+1 NAME Erzsebet /Schvartz/
+2 NOTE Alternate surname in the Bergen-Belsen register associated by Yad Vashem. No legal change established.
+2 SOUR @S65@
+1 SEX F
+1 BIRT
+2 DATE 22 DEC 1890
+2 PLAC Kisvárda, Hungary
+2 SOUR @S65@
+1 OCCU Merchant
+2 SOUR @S65@
+1 EVEN
+2 TYPE Liberation after deportation from Bergen-Belsen
+2 DATE 13 APR 1945
+2 PLAC Farsleben, Germany
+2 SOUR @S65@
+1 FAMS @F38@
+1 FAMC @F39@
+1 SOUR @S62@
+1 SOUR @S65@
+0 @I93@ INDI
+1 NAME Karolin
+2 NOTE Given name alone in her daughter’s memorial book entries.
+2 SOUR @S65@
+1 SEX F
+1 FAMS @F39@
+1 SOUR @S65@
+0 @I94@ INDI
+1 NAME Dr. Ágnes /Békés/
+2 SOUR @S66@
+1 NAME Agnes /Bekes/
+2 NOTE Bergen-Belsen register spelling.
+2 SOUR @S66@
+1 SEX F
+1 BIRT
+2 DATE 18 JUN 1921
+2 PLAC Debrecen, Hungary
+2 SOUR @S66@
+1 EVEN
+2 TYPE Liberation after deportation from Bergen-Belsen
+2 DATE 13 APR 1945
+2 PLAC Farsleben, Germany
+2 SOUR @S66@
+1 ASSO @I92@
+2 RELA Probable mother
+2 SOUR @S65@
+2 SOUR @S66@
+1 NOTE Her mother’s given name, exact prewar address and transport history match Erzsébet. The entries do not give her mother’s birth surname or identify her father.
+1 SOUR @S66@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -1255,7 +1413,9 @@
 0 @F30@ FAM
 1 HUSB @I63@
 1 WIFE @I71@
+1 CHIL @I91@
 1 SOUR @S37@
+1 SOUR @S56@
 0 @F31@ FAM
 1 HUSB @I72@
 1 WIFE @I66@
@@ -1285,6 +1445,18 @@
 1 HUSB @I90@
 1 WIFE @I89@
 1 SOUR @S8@
+0 @F38@ FAM
+1 HUSB @I74@
+1 WIFE @I92@
+1 MARR Y
+2 SOUR @S62@
+2 SOUR @S65@
+1 SOUR @S62@
+1 SOUR @S65@
+0 @F39@ FAM
+1 WIFE @I93@
+1 CHIL @I92@
+1 SOUR @S65@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -1448,4 +1620,42 @@
 0 @S55@ SOUR
 1 TITL Yad Vashem, Debrecen memorial book, record 10971305, Dr. Kálmán Békés
 1 NOTE https://collections.yadvashem.org/en/names/10971305
+0 @S56@ SOUR
+1 TITL Debreczeni Független Újság, 21 February 1924, p. 4. Death announcement of Emil Békés
+1 NOTE archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf
+1 NOTE https://epa.oszk.hu/05500/05563/06306/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf#page=4
+0 @S57@ SOUR
+1 TITL Semmelweis University Archives, Végbizonyítványok névmutatója 1907–1952, p. 25. 124/1939–40
+1 NOTE https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25
+0 @S58@ SOUR
+1 TITL Semmelweis University Archives, Szigorlati jegyzőkönyvek 1811–1951, OUTPUT serial 12041. Vol. 117 p. 163 and vol. 76 p. 369
+1 NOTE https://semmelweis.hu/leveltar/sote-leveltar/sote-segedletek-mutatok/
+1 NOTE https://semmelweis.hu/leveltar/files/2014/03/osszesitett.xls
+0 @S59@ SOUR
+1 TITL Yad Vashem, Debrecen memorial book, 10971281. Imre Békés
+1 NOTE https://collections.yadvashem.org/en/names/10971281
+0 @S60@ SOUR
+1 TITL Yad Vashem, Nevek, Hungarian labour battalion record 5273989. Imre Bekes
+1 NOTE https://collections.yadvashem.org/en/names/5273989
+0 @S61@ SOUR
+1 TITL Yad Vashem, DEGOB card 7290222. Mrs Emil Bekes, possibly a different woman
+1 NOTE https://collections.yadvashem.org/en/names/7290222
+0 @S62@ SOUR
+1 TITL Yad Vashem 13742039. Pages of Testimony 1930961 and 636146, Bergen-Belsen register 16090820, card 6511121
+1 NOTE https://collections.yadvashem.org/en/names/13742039
+0 @S63@ SOUR
+1 TITL Debrecen Bar Association, 150-year history, pp. 45–47, members struck off and members who died
+1 NOTE https://debreceniugyvedikamara.hu/sites/default/files/letoltesek/tortenet/1_150_ev_A_DUK_tortenete_1875-2025.pdf#page=55
+0 @S64@ SOUR
+1 TITL Hungarian Jewish Cultural Association, 2018 Stolpersteine schedule, Debrecen. Dr. Kálmán Békés (1886–1945)
+1 NOTE https://mazsike.hu/egy-ko-egy-nev-egy-emlekezet-stolpersteine-botlatokovek-2018/
+0 @S65@ SOUR
+1 TITL Yad Vashem 13501830. Erzsébet Békés, records 11150183, 11171606 and 16077559
+1 NOTE https://collections.yadvashem.org/en/names/13501830
+0 @S66@ SOUR
+1 TITL Yad Vashem 14792047. Ágnes Békés, records 11150168, 11171597 and 16077558
+1 NOTE https://collections.yadvashem.org/en/names/14792047
+0 @S67@ SOUR
+1 TITL Tamás Csapody, Bortól Szombathelyig, volume I, PDF pp. 33, 45, 220. Fejér Arthur György
+1 NOTE https://mek.oszk.hu/16900/16957/pdf/16957_1.pdf#page=33
 0 TRLR

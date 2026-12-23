@@ -468,5 +468,40 @@
     "credit": "Debreczen · PDF p. 5",
     "url": "archive/sources/EPA05565_debreczen_1899_033.pdf#page=5",
     "license": "Historical newspaper"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bekes-emil.png",
+    "title": "Emil Békés and his family",
+    "date": "21 Feb 1924",
+    "caption": "Regina Frankovits, named here as Békés Emilné, announced her husband’s death with their son Imre. The house in this notice matches the memorial entries of mother and son.",
+    "ids": [
+      63,
+      71,
+      91,
+      61,
+      62,
+      55,
+      65,
+      66,
+      67,
+      68
+    ],
+    "credit": "Debreczeni Független Újság · p. 4",
+    "url": "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf#page=4",
+    "license": "Historical newspaper"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejer-arthur-index.png",
+    "title": "Arthur Tivadar György Fejér at university",
+    "date": "1939–40",
+    "caption": "The final certificate index preserves his three given names in the same order as the civil birth register. The archive reference is 124/1939–40.",
+    "ids": [
+      5
+    ],
+    "credit": "Semmelweis University Archives · Végbizonyítványok névmutatója · p. 25",
+    "url": "https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25",
+    "license": "Index entry"
   }
 ]

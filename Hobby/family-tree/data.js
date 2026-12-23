@@ -331,9 +331,11 @@ window.familyArchive = {
     ],
     [
      "Arthur Tivadar György Fejér",
-     "Registered given names, in the order written in entry 337.",
+     "Registered given names in entry 337. Two university indexes give the same order.",
      [
-      "S46"
+      "S46",
+      "S57",
+      "S58"
      ]
     ],
     [
@@ -370,6 +372,27 @@ window.familyArchive = {
      [
       "S53"
      ]
+    ],
+    [
+     "Arthur György Fejér",
+     "Name in the index of the first Bor volume.",
+     [
+      "S67"
+     ]
+    ],
+    [
+     "György Fejér",
+     "Alternate form in that index.",
+     [
+      "S67"
+     ]
+    ],
+    [
+     "Gy. Artur Fejér",
+     "Abbreviated by the Bor index.",
+     [
+      "S67"
+     ]
     ]
    ],
    "events": [
@@ -377,9 +400,11 @@ window.familyArchive = {
     "Death · 7 OCT 1986 · Budapest, Hungary",
     "Neurologist and psychiatrist",
     "Forced labour service as a physician · 1944 · Bor, Serbia",
-    "Chief physician at Lipótmező · 1973"
+    "Chief physician at Lipótmező · 1973",
+    "University final certificate index, no. 124 · FROM 1939 TO 1940 · Budapest, Hungary"
    ],
    "notes": [
+    "The medical examination index gives volume 117 page 163 and volume 76 page 369. The abbreviated Arthur Tivadar at 111/440 may be the same student.",
     "The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.",
     "No legal change of surname is implied by the index variants.",
     "The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917."
@@ -392,9 +417,12 @@ window.familyArchive = {
     "S26",
     "S10",
     "S46",
+    "S57",
+    "S58",
     "S52",
     "S47",
     "S53",
+    "S67",
     "S14",
     "S15",
     "S48"
@@ -421,6 +449,9 @@ window.familyArchive = {
     "Fejér Artur Elemér Tivadar György",
     "Fejér Arthur",
     "Fejer Artur Tivadar Gorgy",
+    "Fejér Arthur György",
+    "Fejér György",
+    "Fejér Gy. Artur",
     "Feier Artur",
     "Fejer Tivodor"
    ],
@@ -428,7 +459,8 @@ window.familyArchive = {
     1,
     5,
     6,
-    8
+    8,
+    28
    ],
    "section": "gyorgy",
    "war": "Survived the Shoah · physician in forced labour at Bor, 1944"
@@ -2623,7 +2655,8 @@ window.familyArchive = {
    ],
    "media": [
     17,
-    26
+    26,
+    27
    ]
   },
   "56": {
@@ -2854,7 +2887,8 @@ window.familyArchive = {
     "Fried Márton"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "62": {
@@ -2906,7 +2940,8 @@ window.familyArchive = {
     "Fried Adolf"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "63": {
@@ -2932,7 +2967,9 @@ window.familyArchive = {
     ]
    ],
    "events": [
-    "Surname change from Fried to Békes (probable match) · 1887 · Ministry decree 15076/1887."
+    "Surname change from Fried to Békes (probable match) · 1887 · Ministry decree 15076/1887.",
+    "Wholesale merchant and chairman of Gebauer",
+    "Death · 20 FEB 1924 · His family reported his age as 53."
    ],
    "notes": [
     "Regina is identified as his widow. The circumstances of his death are unknown."
@@ -2940,7 +2977,8 @@ window.familyArchive = {
    "refs": [
     "S37",
     "S39",
-    "S54"
+    "S54",
+    "S56"
    ],
    "parents": [
     59,
@@ -2949,7 +2987,9 @@ window.familyArchive = {
    "partners": [
     71
    ],
-   "children": [],
+   "children": [
+    91
+   ],
    "siblings": [
     61,
     62,
@@ -2967,7 +3007,8 @@ window.familyArchive = {
     "Békes Emil"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "64": {
@@ -3066,7 +3107,8 @@ window.familyArchive = {
     "Fried Gyula"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "66": {
@@ -3106,7 +3148,8 @@ window.familyArchive = {
     "Mandel Lipótné"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "67": {
@@ -3143,7 +3186,8 @@ window.familyArchive = {
     "Fried Ida"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "68": {
@@ -3152,11 +3196,19 @@ window.familyArchive = {
      "Lilla Fried",
      "",
      []
+    ],
+    [
+     "Lila Fried",
+     "Printed as Lila in Emil’s death announcement, where only her given name appears.",
+     [
+      "S56"
+     ]
     ]
    ],
    "events": [],
    "notes": [],
    "refs": [
+    "S56",
     "S37"
    ],
    "parents": [
@@ -3177,10 +3229,12 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Fried Lilla"
+    "Fried Lilla",
+    "Fried Lila"
    ],
    "media": [
-    26
+    26,
+    27
    ]
   },
   "69": {
@@ -3226,13 +3280,28 @@ window.familyArchive = {
      [
       "S55"
      ]
+    ],
+    [
+     "Ilona Erich",
+     "Variant in the Page of Testimony for Kálmán.",
+     [
+      "S62"
+     ]
+    ],
+    [
+     "Ilona Erikh",
+     "Transliteration in the same index.",
+     [
+      "S62"
+     ]
     ]
    ],
    "events": [],
    "notes": [],
    "refs": [
     "S37",
-    "S55"
+    "S55",
+    "S62"
    ],
    "parents": [],
    "partners": [
@@ -3246,6 +3315,8 @@ window.familyArchive = {
    "queries": [
     "Ehrlich Ilona",
     "Erlich Ilona",
+    "Erich Ilona",
+    "Erikh Ilona",
     "Békés Adolfné"
    ],
    "media": [
@@ -3265,18 +3336,36 @@ window.familyArchive = {
      [
       "S54"
      ]
+    ],
+    [
+     "Békés Emilné",
+     "Married name in the 1924 notice, prefixed özv. for widow.",
+     [
+      "S56"
+     ]
+    ],
+    [
+     "Regina Frankovics",
+     "Her son’s memorial and labour battalion entries.",
+     [
+      "S59",
+      "S60"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1879 · Nagysomkut",
-    "Murdered in the Shoah"
+    "Birth · 1879 · Nagysomkut"
    ],
    "notes": [
-    "The surname, birth name, widowhood and husband Emil agree with the 1899 Debrecen family unit. Neither a death date nor a camp is assigned."
+    "Fate unresolved. The memorial book records her murder. A survivor card for Mrs Emil Bekes matches her year and city but has Nagyszombat as birthplace, not Nagysomkut, and lacks her birth name."
    ],
    "refs": [
     "S37",
-    "S54"
+    "S54",
+    "S56",
+    "S59",
+    "S60",
+    "S61"
    ],
    "parents": [
     88
@@ -3284,19 +3373,23 @@ window.familyArchive = {
    "partners": [
     63
    ],
-   "children": [],
+   "children": [
+    91
+   ],
    "siblings": [],
    "other": [],
    "queries": [
     "Frankovits Regina",
     "Békés Regina",
-    "Békés Emilné"
+    "Békés Emilné",
+    "Frankovics Regina"
    ],
    "media": [
-    26
+    26,
+    27
    ],
    "section": "shoah",
-   "war": "Murdered in the Shoah · Yad Vashem 10971271"
+   "war": "Fate unresolved · conflicting memorial and survivor records"
   },
   "72": {
    "names": [
@@ -3366,36 +3459,69 @@ window.familyArchive = {
      [
       "S55"
      ]
+    ],
+    [
+     "Kalman Bekes",
+     "Unaccented spelling",
+     [
+      "S62"
+     ]
+    ],
+    [
+     "Kalman Bekesh",
+     "Index transliteration",
+     [
+      "S62"
+     ]
+    ],
+    [
+     "Kalman Baks",
+     "Alternate indexing on testimony 636146. No legal change established.",
+     [
+      "S62"
+     ]
     ]
    ],
    "events": [
     "Lawyer",
-    "Murdered in the Shoah"
+    "Death · MAY 1945 · Hillersleben is supported by testimony 636146 and the camp registry. Another testimony names Bergen-Belsen.",
+    "Birth · 24 JUL 1886 · Gyöngyös, Hungary · Three entries agree on July. One testimony gives 24 January 1886.",
+    "Struck from the Debrecen bar under anti-Jewish measures · 1944",
+    "Liberation after deportation from Bergen-Belsen · 13 APR 1945 · Farsleben, Germany"
    ],
    "notes": [
-    "Strong identification through name, town and mother Ilona Erlich, printed Ehrlich in the 1899 notice. Yad Vashem does not give a birth year."
+    "Testimony identifies his parents as Adolf and Ilona. Both testimony pages give 21 May 1945. The Bergen-Belsen registry gives 22 May at Hillersleben. A January date conflicts with the April liberation record."
    ],
    "refs": [
     "S37",
-    "S55"
+    "S55",
+    "S62",
+    "S63",
+    "S64",
+    "S65"
    ],
    "parents": [
     62,
     70
    ],
-   "partners": [],
+   "partners": [
+    92
+   ],
    "children": [],
    "siblings": [],
    "other": [],
    "queries": [
     "Békés Kálmán",
-    "Békés Dr. Kálmán"
+    "Békés Dr. Kálmán",
+    "Bekes Kalman",
+    "Bekesh Kalman",
+    "Baks Kalman"
    ],
    "media": [
     26
    ],
    "section": "shoah",
-   "war": "Murdered in the Shoah · strong identification · Yad Vashem 10971305"
+   "war": "Shoah victim · died in May 1945 after liberation · Yad Vashem 13742039"
   },
   "75": {
    "names": [
@@ -3943,6 +4069,210 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "fried"
+  },
+  "91": {
+   "names": [
+    [
+     "Imre Békés",
+     "",
+     [
+      "S59"
+     ]
+    ],
+    [
+     "Imre Bekes",
+     "Unaccented spelling in the labour battalion index.",
+     [
+      "S60"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1898 · Debrecen, Hungary",
+    "Forced labour in unit 106/1 TMSZ",
+    "Murdered in the Shoah"
+   ],
+   "notes": [
+    "His father’s 1924 death notice names Imre as the only son. He and his mother share the Debrecen address in the memorial book.",
+    "The battalion list calls him missing. The memorial book records his murder. No exact date or site is established."
+   ],
+   "refs": [
+    "S59",
+    "S60",
+    "S56",
+    "S37"
+   ],
+   "parents": [
+    63,
+    71
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Békés Imre",
+    "Bekes Imre"
+   ],
+   "media": [
+    27
+   ],
+   "section": "shoah",
+   "war": "Murdered in the Shoah · Yad Vashem 10971281"
+  },
+  "92": {
+   "names": [
+    [
+     "Erzsébet Székács",
+     "Birth name in the Debrecen memorial book.",
+     [
+      "S65"
+     ]
+    ],
+    [
+     "Erzsébet Békés",
+     "Married name in the memorial book.",
+     [
+      "S65"
+     ]
+    ],
+    [
+     "Erzsebet Szekacs",
+     "Spelling in testimony concerning her husband.",
+     [
+      "S62"
+     ]
+    ],
+    [
+     "Erzhebet Szekacs",
+     "Alternate transcription in the same testimony.",
+     [
+      "S62"
+     ]
+    ],
+    [
+     "Erzsebet Bekes",
+     "",
+     [
+      "S65"
+     ]
+    ],
+    [
+     "Erzsebet Schvartz",
+     "Alternate surname in the Bergen-Belsen register associated by Yad Vashem. No legal change established.",
+     [
+      "S65"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 22 DEC 1890 · Kisvárda, Hungary",
+    "Merchant",
+    "Liberation after deportation from Bergen-Belsen · 13 APR 1945 · Farsleben, Germany"
+   ],
+   "notes": [],
+   "refs": [
+    "S65",
+    "S62"
+   ],
+   "parents": [
+    93
+   ],
+   "partners": [
+    74
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     94,
+     "Probable daughter"
+    ]
+   ],
+   "queries": [
+    "Székács Erzsébet",
+    "Békés Erzsébet",
+    "Szekacs Erzsebet",
+    "Szekacs Erzhebet",
+    "Bekes Erzsebet",
+    "Schvartz Erzsebet",
+    "Békés Kálmánné"
+   ],
+   "media": [],
+   "section": "shoah",
+   "war": "Survived the Shoah · liberated at Farsleben · Yad Vashem 13501830"
+  },
+  "93": {
+   "names": [
+    [
+     "Karolin",
+     "Given name alone in her daughter’s memorial book entries.",
+     [
+      "S65"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S65"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    92
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [],
+   "media": [],
+   "section": "shoah"
+  },
+  "94": {
+   "names": [
+    [
+     "Dr. Ágnes Békés",
+     "",
+     [
+      "S66"
+     ]
+    ],
+    [
+     "Agnes Bekes",
+     "Bergen-Belsen register spelling.",
+     [
+      "S66"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 18 JUN 1921 · Debrecen, Hungary",
+    "Liberation after deportation from Bergen-Belsen · 13 APR 1945 · Farsleben, Germany"
+   ],
+   "notes": [
+    "Her mother’s given name, exact prewar address and transport history match Erzsébet. The entries do not give her mother’s birth surname or identify her father."
+   ],
+   "refs": [
+    "S66",
+    "S65"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     92,
+     "Probable mother"
+    ]
+   ],
+   "queries": [
+    "Békés Dr. Ágnes",
+    "Bekes Agnes"
+   ],
+   "media": [],
+   "section": "shoah",
+   "war": "Survived the Shoah · family link probable · Yad Vashem 14792047"
   }
  },
  "sources": {
@@ -4265,6 +4595,80 @@ window.familyArchive = {
    "Yad Vashem, Debrecen memorial book, record 10971305, Dr. Kálmán Békés",
    [
     "https://collections.yadvashem.org/en/names/10971305"
+   ]
+  ],
+  "S56": [
+   "Debreczeni Független Újság, 21 February 1924, p. 4. Death announcement of Emil Békés",
+   [
+    "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf",
+    "https://epa.oszk.hu/05500/05563/06306/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf#page=4"
+   ]
+  ],
+  "S57": [
+   "Semmelweis University Archives, Végbizonyítványok névmutatója 1907–1952, p. 25. 124/1939–40",
+   [
+    "https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25"
+   ]
+  ],
+  "S58": [
+   "Semmelweis University Archives, Szigorlati jegyzőkönyvek 1811–1951, OUTPUT serial 12041. Vol. 117 p. 163 and vol. 76 p. 369",
+   [
+    "https://semmelweis.hu/leveltar/sote-leveltar/sote-segedletek-mutatok/",
+    "https://semmelweis.hu/leveltar/files/2014/03/osszesitett.xls"
+   ]
+  ],
+  "S59": [
+   "Yad Vashem, Debrecen memorial book, 10971281. Imre Békés",
+   [
+    "https://collections.yadvashem.org/en/names/10971281"
+   ]
+  ],
+  "S60": [
+   "Yad Vashem, Nevek, Hungarian labour battalion record 5273989. Imre Bekes",
+   [
+    "https://collections.yadvashem.org/en/names/5273989"
+   ]
+  ],
+  "S61": [
+   "Yad Vashem, DEGOB card 7290222. Mrs Emil Bekes, possibly a different woman",
+   [
+    "https://collections.yadvashem.org/en/names/7290222"
+   ]
+  ],
+  "S62": [
+   "Yad Vashem 13742039. Pages of Testimony 1930961 and 636146, Bergen-Belsen register 16090820, card 6511121",
+   [
+    "https://collections.yadvashem.org/en/names/13742039"
+   ]
+  ],
+  "S63": [
+   "Debrecen Bar Association, 150-year history, pp. 45–47, members struck off and members who died",
+   [
+    "https://debreceniugyvedikamara.hu/sites/default/files/letoltesek/tortenet/1_150_ev_A_DUK_tortenete_1875-2025.pdf#page=55"
+   ]
+  ],
+  "S64": [
+   "Hungarian Jewish Cultural Association, 2018 Stolpersteine schedule, Debrecen. Dr. Kálmán Békés (1886–1945)",
+   [
+    "https://mazsike.hu/egy-ko-egy-nev-egy-emlekezet-stolpersteine-botlatokovek-2018/"
+   ]
+  ],
+  "S65": [
+   "Yad Vashem 13501830. Erzsébet Békés, records 11150183, 11171606 and 16077559",
+   [
+    "https://collections.yadvashem.org/en/names/13501830"
+   ]
+  ],
+  "S66": [
+   "Yad Vashem 14792047. Ágnes Békés, records 11150168, 11171597 and 16077558",
+   [
+    "https://collections.yadvashem.org/en/names/14792047"
+   ]
+  ],
+  "S67": [
+   "Tamás Csapody, Bortól Szombathelyig, volume I, PDF pp. 33, 45, 220. Fejér Arthur György",
+   [
+    "https://mek.oszk.hu/16900/16957/pdf/16957_1.pdf#page=33"
    ]
   ]
  },
@@ -4738,6 +5142,41 @@ window.familyArchive = {
    "credit": "Debreczen · PDF p. 5",
    "url": "archive/sources/EPA05565_debreczen_1899_033.pdf#page=5",
    "license": "Historical newspaper"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bekes-emil.png",
+   "title": "Emil Békés and his family",
+   "date": "21 Feb 1924",
+   "caption": "Regina Frankovits, named here as Békés Emilné, announced her husband’s death with their son Imre. The house in this notice matches the memorial entries of mother and son.",
+   "ids": [
+    63,
+    71,
+    91,
+    61,
+    62,
+    55,
+    65,
+    66,
+    67,
+    68
+   ],
+   "credit": "Debreczeni Független Újság · p. 4",
+   "url": "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1924_043.pdf#page=4",
+   "license": "Historical newspaper"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-arthur-index.png",
+   "title": "Arthur Tivadar György Fejér at university",
+   "date": "1939–40",
+   "caption": "The final certificate index preserves his three given names in the same order as the civil birth register. The archive reference is 124/1939–40.",
+   "ids": [
+    5
+   ],
+   "credit": "Semmelweis University Archives · Végbizonyítványok névmutatója · p. 25",
+   "url": "https://semmelweis.hu/leveltar/files/2024/04/Vegbizonyitvanyok-mutatoja-1907-1952.-2.0.pdf#page=25",
+   "license": "Index entry"
   }
  ]
 };

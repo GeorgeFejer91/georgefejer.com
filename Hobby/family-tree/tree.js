@@ -111,7 +111,7 @@
         for(const [pos,key] of refs.entries()) {
           const [name,paths]=sources[key];
           if(pos)cites.append(' · ');
-          cites.append(paths.length?link(name,paths.at(-1)):name);
+          cites.append(paths.length?link(name,paths[0].startsWith('archive/')?paths.at(-1):paths[0]):name);
         }
         row.append(cites);
       }
@@ -142,7 +142,7 @@
       const row=el('p','','reference');
       const path=refs[0];
       row.append(path?link(name,path):name);
-      if(refs[1])row.append(' · ',link('Online source',refs[1]));
+      if(refs[1])row.append(' · ',link(refs[1].endsWith('.xls')?'Download index (XLS)':'Online source',refs[1]));
       content.append(row);
     }
   }
@@ -171,7 +171,7 @@
         branch==='Core'&&(b<=10||[56,57,89,90].includes(b)) ||
         branch==='Arthur'&&([3,4,8].includes(b)||b>=11&&b<=27) ||
         branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58) ||
-        branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88) ||
+        branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94) ||
         branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87));
     });
     const limit=morePeople?ids.length:12;
