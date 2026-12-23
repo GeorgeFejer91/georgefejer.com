@@ -36,9 +36,10 @@
   $('close').onclick = close;
   modal.addEventListener('close', () => {
     if (modal.open) return;
+    const wasLinked = location.hash === '#person-' + pages[0]?.id;
     pages.length=0;
     content.replaceChildren();
-    if(/^#person-\d+$/.test(location.hash)) history.replaceState(null,'',location.pathname+location.search);
+    if(wasLinked) history.replaceState(null,'',location.pathname+location.search);
   });
   $('back').onclick = () => {pages.pop(); render();};
   modal.addEventListener('click',e => {
