@@ -1551,5 +1551,58 @@
     "credit": "Budapest Commercial Academy · p. 181 · PDF p. 189 · Hungarian Electronic Library, MEK",
     "url": "https://mek.oszk.hu/15300/15351/15351.pdf#page=189",
     "license": "Historical publication excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/goldner-1893.png",
+    "title": "An appointment in Esztergom",
+    "date": "1 Dec 1893",
+    "caption": "Egyenlőség reports that a law graduate named Fülöp Goldner joined the county guardianship office. The town and profession fit the later lawyer. The notice gives no family names.",
+    "ids": [
+      101
+    ],
+    "credit": "Egyenlőség · PDF p. 12 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/XII-48-18931201.pdf#page=12",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/goldner-1906.png",
+    "title": "Dr. Fülöp Goldner, lawyer",
+    "date": "28 Jan 1906",
+    "caption": "The Esztergom paper names the lawyer as a proposed witness. A later birth list names a lawyer’s son, István Goldner, in the same town.",
+    "ids": [
+      101
+    ],
+    "credit": "Esztergomi Lapok · PDF p. 3 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/goldner-1910.png",
+    "title": "István Goldner in the Esztergom birth list",
+    "date": "14 Jun 1910",
+    "caption": "The weekly report from the civil registry lists István Goldner as the son of a Jewish lawyer. It covers 5–12 June and omits the exact day and the parents’ names.",
+    "ids": [
+      108,
+      101
+    ],
+    "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/goldner-1915.png",
+    "title": "Dr. Goldner Fülöpné in Esztergom",
+    "date": "2 Dec 1915",
+    "caption": "A women’s association thanked volunteers who worked with yarn. The list includes Angela’s married name and an Erzsi Róth. It gives no relationship between the women.",
+    "ids": [
+      100
+    ],
+    "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1",
+    "license": "Historical newspaper excerpt"
   }
 ]

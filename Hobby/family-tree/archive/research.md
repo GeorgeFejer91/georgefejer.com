@@ -321,9 +321,21 @@ The [trade register of 12 December 1907](https://adt.arcanum.com/hu/view/Kozpont
 
 **The family in Lőcse, now Levoča in Slovakia.** A [family notice on 27 February 1915](https://adt.arcanum.com/hu/view/SzepesiErtesito_1915/?pg=37) names Margit’s mother **Jeanette Kuffler**, also known as **Janka Kuffler** and **Dr. Beer Mórné**. She died on 21 February. Her four named daughters were Ilona, wife of Dr. Márk Róth, Angella or Angela, widow of Dr. Fülöp Goldner, Mariska, and Margit, wife of Tivadar. [Mór’s obituary](https://adt.arcanum.com/hu/view/SzepesiErtesito_1917/?pg=186) reports his death on 14 June 1917 and says six daughters were born to the couple. Two remain unidentified.
 
-The notice names six grandchildren together. They were Erzsi, Imre, Károly and Magda Róth, and Marianne and Pista Goldner. The tree links them to their grandparents. Their surnames suggest which daughters were their mothers, but the notice does not specify those relationships.
+The six grandchildren named together in 1915 were Erzsi, Imre, Károly and Magda Róth, and Marianne and Pista Goldner. The notice omits the names of each child’s parents. [Two later testimonies](https://collections.yadvashem.org/en/names/14962453) identify **Pista** as the son of **Fülöp Goldner and Angela Beer**. The other five grandchildren remain linked to their grandparents.
 
-The newspaper, directory and trade-register references in this section use Arcanum’s public text previews. The linked pages identify the issues. Some page images require a subscription.
+**The Goldners in Esztergom.** [Egyenlőség, 1 December 1893](sources/XII-48-18931201.pdf#page=12) reported the appointment of a law graduate named Fülöp Goldner to the Esztergom county guardianship office. A [local court report in 1906](sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3) names Dr. Fülöp Goldner as a lawyer. The name, profession and town support the identification. The 1893 appointment notice gives no relatives.
+
+[![Fülöp Goldner in the Esztergom county office](images/goldner-1893.png)](sources/XII-48-18931201.pdf#page=12)
+
+[![Dr. Fülöp Goldner named as a lawyer in Esztergom](images/goldner-1906.png)](sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3)
+
+[Esztergomi Friss Ujság, 14 June 1910](sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1) lists **Goldner István**, the son of a Jewish lawyer, among the births reported by the registry for 5–12 June. The individual birth date is missing. In the [2 December 1915 issue](sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1), a women’s association thanked **Dr. Goldner Fülöpné** and others who worked with yarn. **Róth Erzsi** appears several lines below her. The list alone cannot identify that Erzsi with Jeanette’s granddaughter.
+
+[![The birth list names István Goldner as a lawyer’s son](images/goldner-1910.png)](sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1)
+
+[![Dr. Goldner Fülöpné and Erzsi Róth in the women’s association report](images/goldner-1915.png)](sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1)
+
+The Lőcse family notices, Budapest directories and trade records here rely on Arcanum’s public text previews. Some full pages require a subscription. The four Esztergom items above link to the original scans.
 
 ## The Shoah and the family
 
@@ -374,11 +386,27 @@ The [1915 death notice for Jeanette Kuffler](https://adt.arcanum.com/hu/view/Sze
 
 [Record 6802448](https://collections.yadvashem.org/en/names/6802448) agrees on the year and town of birth, father, husband and murder, but gives her mother as Aranka Kueffer. It places her in Debrecen and dates her death to **15 August 1944**. The tree records her murder in **1944**, leaving the day and place open.
 
-A [Page of Testimony for Ilona Rut, born Ber](https://collections.yadvashem.org/en/names/981006) has a similar age, birthplace and parents. The husband’s name, residence in Mezőcsát and account of death in Auschwitz in June differ. That testimony remains separate. Two further Roth Ilona entries from Baja and Püspökladány have different ages and fathers. A Mándy Géza entry at Somogyudvarhely names Gyula Mandel as his father and gives age 55 in 1945. That rules out Ignácz’s son, born in 1867.
+The original [declaration of death card](https://collections.yadvashem.org/en/names/6802448) identifies the widow of Dr. Márk Róth by her birth name. The card cites a 1948 Debrecen court order and leaves the place of death blank. The date comes from a legal declaration. The underlying case file may explain the basis for it.
+
+A [great-niece’s testimony for Ilona Rut, born Ber](https://collections.yadvashem.org/en/names/981006) gives the same birthplace, a similar age, and parents called Mor and Janet. The handwritten address includes both Mezőcsát and Debrecen. It gives **Marcel** as husband and Auschwitz in June 1944. [A separate form for Dr. Martzel Rot](https://collections.yadvashem.org/en/names/5591171) mentions both towns and the same month of death. The widow’s status in the other records and the husband’s given name still conflict. These testimonies remain separate leads. Two further Roth Ilona entries from Baja and Püspökladány have different ages and fathers. A Mándy Géza entry at Somogyudvarhely names Gyula Mandel as his father and gives age 55 in 1945. That rules out Ignácz’s son, born in 1867.
+
+### Margit Beer and the Goldner family
+
+**Margit Beer**, wife of Tivadar Szőllősy, appears as **Margot Szolosy** and **Margot Soloshi** in [Yad Vashem 5591165](https://collections.yadvashem.org/en/names/5591165). The handwritten Page of Testimony gives Lőcse, age 60, parents Mor and Zhinet Kufler, husband Todor and residence in Budapest. The 1906 marriage report, the 1915 family notice and the directory support this identification. The testimony calls her married, while the directory calls her a widow. The handwritten account describes a **death march toward Austria**. The index puts her death in Austria, but the form leaves the date and place of death blank. Her profile records that she was murdered in the Shoah and leaves both fields open.
+
+**Angella Beer**, also Angela Ber, Angela Goldner and Angi, was Margit’s sister. [Yad Vashem 14908581](https://collections.yadvashem.org/en/names/14908581) brings together two sources. The **Košice list** (10674689) gives Levoča as her birthplace, Moric as her father, Košice as her home and Auschwitz as the place of her murder. **Her granddaughter’s testimony** (393985) gives **26 June 1878**, parents Moritz and Chanet, and her status as a widow. Her son’s records supply the birth surname Ber and the name of her husband, Filip. These details connect her to the widow named in the Lőcse notice. The date of her murder remains unknown.
+
+**István Goldner**, known as Pista, appears as Ishtvan and Pishta in [Yad Vashem 14962453](https://collections.yadvashem.org/en/names/14962453). His niece’s first account (303928) gives 1910, Esztergom, parents Filip and Angela, wife Bela and work as a bookkeeper. The second (5591182) names his mother as Angela Ber, gives his age as 33 and places his death at Auschwitz in June 1944. These are two accounts from the same family witness.
+
+**A conflicting death record.** The [Buchenwald memorial book, entry 23865](https://totenbuch.buchenwald.de/names/details/person/23865), lists a **Stefan Goldner** born on **2 June 1910 in Esztergom** who died at **Ohrdruf on 21 January 1945**. [Yad Vashem 17329831](https://collections.yadvashem.org/en/names/17329831) reproduces the memorial data. The birthplace, year and equivalent given name make this a strong candidate. The weekly birth report covers 5–12 June and omits the day. The memorial entry names no parents. A civil birth entry and a prisoner card naming a relative could settle the question. The tree marks István’s murder and leaves the precise date and place unresolved.
+
+**Bela Goldner**, István’s wife, was 30 according to [her Page of Testimony](https://collections.yadvashem.org/en/names/5591177). She was born in Bratislava and lived in Vásárút. Her birth surname is unknown. The family records also give Komárom. Her son **Ivan Goldner** was one month old on the child line of his father’s testimony. [Yad Vashem 13738545](https://collections.yadvashem.org/en/names/13738545) brings together that entry (8693098) and a separate form (5591185) naming both parents. The form mentions Vásárút and Komárom. The family reported that **Bela and Ivan were murdered at Auschwitz in June 1944**.
+
+The original testimony forms remain at Yad Vashem. The links open the records, including the scans and alternate accounts where available.
 
 ### Scope and uncertain matches
 
-The search compared names across all 318 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). The first comparison covered 10,025 rows with complete dates, including parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
+The search compared names across all 320 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). The first comparison covered 10,025 rows with complete dates, including parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
 
 The compilation lists **Júlia Fuchs** as the mother of Leopoldina Eisler of Barcs. The name alone cannot identify her with the sister-in-law of Dr. Pál Mandel or establish that relative’s wartime fate.
 

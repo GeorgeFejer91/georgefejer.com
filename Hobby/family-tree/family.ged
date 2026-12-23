@@ -302,6 +302,11 @@
 1 SOUR @S151@
 1 SOUR @S153@
 1 SOUR @S154@
+1 NOTE The testimony for Margot Szolosy renders the name of her husband as Todor. It identifies no other husband.
+1 SOUR @S203@
+1 NAME Todor /Szőllősy/
+2 NOTE Todor is the indexed given name of Margot’s husband. Surname supplied from the marriage record.
+2 SOUR @S203@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -1698,6 +1703,17 @@
 2 SOUR @S114@
 1 NOTE Felsőmagyarországi Hírlap reports that the wedding took place on 11 December 1906 in Lőcse, now Levoča in Slovakia.
 1 SOUR @S183@
+1 NAME Margot /Szolosy/
+2 NOTE Married surname handwritten in Latin letters. The index also gives Soloshi.
+2 SOUR @S203@
+1 NAME Margot /Soloshi/
+2 NOTE Transliteration in the Yad Vashem index.
+2 SOUR @S203@
+1 DEAT Y
+2 NOTE Murdered in the Shoah. The testimony describes a death march toward Austria. The place and date of death are blank on the form.
+2 SOUR @S203@
+1 NOTE The testimony gives age 60, Lőcse, parents Mor and Zhinet Kufler, husband Todor and residence in Budapest. The form calls her married. An earlier directory describes her as a widow.
+1 SOUR @S203@
 0 @I96@ INDI
 1 NAME Dr. Mór /Beer/
 2 SOUR @S74@
@@ -1710,6 +1726,15 @@
 2 SOUR @S68@
 1 NOTE His obituary mentions six daughters. The family notices identify four by name.
 1 FAMS @F41@
+1 NAME Mor /Beer/
+2 NOTE Father named Mor in the memorial record for Ilona. His family name comes from the family notice.
+2 SOUR @S75@
+1 NAME Moric /Beer/
+2 NOTE Košice list for Angela. Her father’s given name appears as Moric.
+2 SOUR @S204@
+1 NAME Moritz /Beer/
+2 NOTE Given name from the family testimony about Angela.
+2 SOUR @S204@
 0 @I97@ INDI
 1 NAME Jeanette /Kuffler/
 2 SOUR @S73@
@@ -1726,6 +1751,14 @@
 2 NOTE Married name.
 2 SOUR @S73@
 1 FAMS @F41@
+1 NAME Zhinet /Kufler/
+2 NOTE Mother named in the testimony for Margot Szolosy.
+2 SOUR @S203@
+1 NAME Chanet /Kuffler/
+2 NOTE Given name in the testimony for Angela. Surname from the 1915 notice.
+2 SOUR @S204@
+1 NOTE Ilona’s declaration of death card gives Aranka Kueffer in the index. The family notice and other memorial records support Jeanette or Janka Kuffler. The conflicting entry remains separate.
+1 SOUR @S76@
 0 @I98@ INDI
 1 NAME Ilona /Beer/
 2 SOUR @S73@
@@ -1750,6 +1783,10 @@
 2 SOUR @S75@
 1 FAMC @F41@
 1 FAMS @F42@
+1 NOTE The 1948 Debrecen card for the widow of Dr. Márk Róth records 15 August 1944. The death location field is empty. The card documents a legal declaration of death.
+1 SOUR @S76@
+1 NOTE Testimony 981006 mentions both Mezőcsát and Debrecen. A great-niece names Marcel. A separate form for Dr. Martzel Rot gives Mezőcsát and Debrecen as well. The conflict with the widow’s record remains.
+1 SOUR @S209@
 0 @I99@ INDI
 1 NAME Dr. Márk /Róth/
 2 SOUR @S73@
@@ -1772,6 +1809,30 @@
 2 SOUR @S73@
 1 FAMC @F41@
 1 FAMS @F43@
+1 NAME Angela /Goldner/
+2 NOTE Married name in the Košice list and family testimony.
+2 SOUR @S204@
+1 NAME Angi /Goldner/
+2 NOTE Familiar name recorded in the Page of Testimony.
+2 SOUR @S204@
+1 NAME Angela /Ber/
+2 NOTE Birth surname as transcribed from the second testimony about her son.
+2 SOUR @S205@
+1 BIRT
+2 DATE 26 JUN 1878
+2 PLAC Lőcse, Szepes, Hungary (Levoča, Slovakia)
+2 SOUR @S204@
+1 DEAT
+2 PLAC Auschwitz
+2 NOTE Murdered in the Shoah. The Košice list and the testimony of her granddaughter identify Auschwitz. Neither gives a date.
+2 SOUR @S204@
+1 NOTE The granddaughter’s testimony names Moritz and Chanet, describes Angela as a widow and places her in Košice. The testimony about her son names Angela Ber and Filip as his parents.
+1 SOUR @S205@
+1 NOTE A 1915 report in Esztergom names Dr. Goldner Fülöpné among women who worked with yarn for a local association. Erzsi Róth also appears. The list gives no relationships.
+1 SOUR @S202@
+1 NAME אנגלה גולדנר
+2 NOTE Hebrew spelling on the typed family testimony, given name first.
+2 SOUR @S204@
 0 @I101@ INDI
 1 NAME Dr. Fülöp /Goldner/
 2 SOUR @S73@
@@ -1780,6 +1841,14 @@
 2 DATE BEF 27 FEB 1915
 2 SOUR @S73@
 1 FAMS @F43@
+1 NAME Filip /Goldner/
+2 NOTE Father’s name in the testimony for István.
+2 SOUR @S205@
+1 OCCU Lawyer in Esztergom
+2 SOUR @S200@
+2 SOUR @S201@
+1 NOTE A legal graduate of this name joined the Esztergom county guardianship office in 1893. A local paper names Dr. Fülöp Goldner as a lawyer in 1906. A lawyer’s son István Goldner appears in the 1910 birth list.
+1 SOUR @S199@
 0 @I102@ INDI
 1 NAME Mariska /Beer/
 2 SOUR @S73@
@@ -1841,6 +1910,8 @@
 2 SOUR @S73@
 1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
 0 @I108@ INDI
+1 NAME István /Goldner/
+2 SOUR @S201@
 1 NAME Pista /Goldner/
 2 SOUR @S73@
 1 SEX M
@@ -1850,7 +1921,31 @@
 1 ASSO @I96@
 2 RELA Grandfather
 2 SOUR @S73@
-1 NOTE The 1915 notice groups the grandchildren together. Their individual parents still need confirmation.
+1 NOTE The 1915 notice names Pista as a grandchild. The later testimony gives both parents, Filip Goldner and Angela Ber.
+1 NAME Ishtvan /Goldner/
+2 NOTE Transliteration in the first testimony.
+2 SOUR @S205@
+1 NAME Pishta /Goldner/
+2 NOTE Familiar name in the second testimony.
+2 SOUR @S205@
+1 BIRT
+2 DATE 1910
+2 PLAC Esztergom, Hungary
+2 SOUR @S205@
+2 SOUR @S201@
+1 FAMC @F43@
+1 OCCU Bookkeeper
+2 SOUR @S205@
+1 DEAT Y
+2 NOTE Murdered in the Shoah. Family testimony gives Auschwitz in June 1944. A possible Buchenwald match gives Ohrdruf on 21 January 1945. Date and place unresolved.
+2 SOUR @S205@
+2 SOUR @S208@
+1 NOTE The Buchenwald record names Stefan Goldner, born 2 June 1910 in Esztergom. The weekly birth list covers 5–12 June and omits the day. The memorial entry gives no parents.
+1 SOUR @S208@
+1 FAMS @F129@
+1 NAME אישטבן גולדנר
+2 NOTE Hebrew spelling on the typed family testimony, given name first.
+2 SOUR @S205@
 0 @I109@ INDI
 1 NAME Simon /Mandel/
 2 SOUR @S78@
@@ -4278,6 +4373,41 @@
 1 ASSO @I33@
 2 RELA Sister-in-law
 2 SOUR @S188@
+0 @I319@ INDI
+1 NAME Bela /Goldner/
+2 SOUR @S206@
+2 SOUR @S205@
+1 SEX F
+1 BIRT
+2 PLAC Bratislava (Pozsony)
+2 SOUR @S206@
+1 DEAT
+2 DATE JUN 1944
+2 PLAC Auschwitz
+2 SOUR @S206@
+1 NOTE Murdered in the Shoah. A relative gives her age as 30, birthplace as Bratislava, home as Vásárút and husband as Ishtvan. Goldner is her married surname. Her birth surname is unknown.
+1 FAMS @F129@
+1 NAME בלה גולדנר
+2 NOTE Hebrew spelling on the typed family testimony, given name first.
+2 SOUR @S205@
+0 @I320@ INDI
+1 NAME Ivan /Goldner/
+2 SOUR @S207@
+2 SOUR @S205@
+1 SEX M
+1 BIRT
+2 DATE ABT 1944
+2 NOTE His father’s form gives age one month. The index gives Komárom. The handwritten form also mentions Vásárút. The precise birth locality is uncertain.
+2 SOUR @S207@
+1 DEAT
+2 DATE JUN 1944
+2 PLAC Auschwitz
+2 SOUR @S207@
+1 NOTE Murdered in the Shoah as an infant. The testimony for Ivan names Ishtvan and Bela. The child line on his father’s testimony gives his age as one month.
+1 FAMC @F129@
+1 NAME איוון גולדנר
+2 NOTE Hebrew spelling on the typed family testimony, given name first.
+2 SOUR @S205@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -4588,6 +4718,8 @@
 1 HUSB @I101@
 1 WIFE @I100@
 1 SOUR @S73@
+1 CHIL @I108@
+1 SOUR @S205@
 0 @F44@ FAM
 1 HUSB @I109@
 1 CHIL @I30@
@@ -5156,6 +5288,16 @@
 1 WIFE @I303@
 1 SOUR @S188@
 1 SOUR @S177@
+0 @F129@ FAM
+1 HUSB @I108@
+1 WIFE @I319@
+1 CHIL @I320@
+1 SOUR @S205@
+1 SOUR @S206@
+1 SOUR @S207@
+1 MARR Y
+2 SOUR @S205@
+2 SOUR @S206@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -5816,4 +5958,42 @@
 0 @S198@ SOUR
 1 TITL Lipót Bricht, A budapesti Kereskedelmi Akadémia története alapításától 1895-ig, Budapest, 1896, p. 181, no. 1573, Mihály Rahmer
 1 NOTE https://mek.oszk.hu/15300/15351/15351.pdf#page=189
+0 @S199@ SOUR
+1 TITL Egyenlőség, 1 December 1893, Az első fecske. Appointment of Fülöp Goldner to the Esztergom county guardianship office
+1 NOTE archive/sources/XII-48-18931201.pdf#page=12
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/90946/1/XII-48-18931201.pdf#page=12
+0 @S200@ SOUR
+1 TITL Esztergomi Lapok, 28 January 1906, p. 3. Dr. Fülöp Goldner, lawyer
+1 NOTE archive/sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3
+1 NOTE https://epa.oszk.hu/05600/05690/01322/pdf/EPA05960_esztergomi_lapok_1906_007.pdf#page=3
+0 @S201@ SOUR
+1 TITL Esztergomi Friss Ujság, 14 June 1910, p. 1. Registration summary for 5–12 June, birth of István Goldner
+1 NOTE archive/sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1
+1 NOTE https://epa.oszk.hu/05900/05946/00740/pdf/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1
+0 @S202@ SOUR
+1 TITL Esztergomi Friss Ujság, 2 December 1915, p. 1. Dr. Goldner Fülöpné and Erzsi Róth among the women’s association volunteers
+1 NOTE archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1
+1 NOTE https://epa.oszk.hu/05900/05946/02380/pdf/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1
+0 @S203@ SOUR
+1 TITL Yad Vashem 5591165. Margot Soloshi, Szolosy. Page of Testimony, handwritten account of a death march toward Austria
+1 NOTE https://collections.yadvashem.org/en/names/5591165
+0 @S204@ SOUR
+1 TITL Yad Vashem 14908581. Angela Goldner. Košice memorial list, item 10674689, and Page of Testimony, item 393985
+1 NOTE https://collections.yadvashem.org/en/names/14908581
+0 @S205@ SOUR
+1 TITL Yad Vashem 14962453. István Goldner. Family testimony, items 303928 and 5591182, with parents, wife and child
+1 NOTE https://collections.yadvashem.org/en/names/14962453
+0 @S206@ SOUR
+1 TITL Yad Vashem 5591177. Bela Goldner, wife of Ishtvan. Page of Testimony
+1 NOTE https://collections.yadvashem.org/en/names/5591177
+0 @S207@ SOUR
+1 TITL Yad Vashem 13738545. Ivan Goldner. Page of Testimony 5591185 and child entry 8693098 on his father’s form
+1 NOTE https://collections.yadvashem.org/en/names/13738545
+0 @S208@ SOUR
+1 TITL Buchenwald Memorial, Totenbuch, Stefan Goldner 23865. Possible match to István Goldner, conflicting date and place of death
+1 NOTE https://totenbuch.buchenwald.de/names/details/person/23865
+1 NOTE https://collections.yadvashem.org/en/names/17329831
+0 @S209@ SOUR
+1 TITL Yad Vashem 5591171. Dr. Martzel Rot, a separate lead for the husband in testimony 981006. His identity with Dr. Márk Róth remains unproved
+1 NOTE https://collections.yadvashem.org/en/names/5591171
 0 TRLR

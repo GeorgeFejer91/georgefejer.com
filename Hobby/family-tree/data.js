@@ -687,6 +687,13 @@ window.familyArchive = {
      [
       "S114"
      ]
+    ],
+    [
+     "Todor Szőllősy",
+     "Todor is the indexed given name of Margot’s husband. Surname supplied from the marriage record.",
+     [
+      "S203"
+     ]
     ]
    ],
    "events": [
@@ -695,7 +702,8 @@ window.familyArchive = {
    ],
    "notes": [
     "The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75.",
-    "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings."
+    "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
+    "The testimony for Margot Szolosy renders the name of her husband as Todor. It identifies no other husband."
    ],
    "refs": [
     "S12",
@@ -711,6 +719,7 @@ window.familyArchive = {
     "S151",
     "S153",
     "S154",
+    "S203",
     "S18",
     "S183",
     "S70",
@@ -733,7 +742,8 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Szőllősy Tivadar",
-    "Szőllősi Tivadar"
+    "Szőllősi Tivadar",
+    "Szőllősy Todor"
    ],
    "media": [
     1,
@@ -5512,14 +5522,30 @@ window.familyArchive = {
      [
       "S114"
      ]
+    ],
+    [
+     "Margot Szolosy",
+     "Married surname handwritten in Latin letters. The index also gives Soloshi.",
+     [
+      "S203"
+     ]
+    ],
+    [
+     "Margot Soloshi",
+     "Transliteration in the Yad Vashem index.",
+     [
+      "S203"
+     ]
     ]
    ],
    "events": [
-    "Owner of Szőllősy Tivadar utóda, a wine and spirits business"
+    "Owner of Szőllősy Tivadar utóda, a wine and spirits business",
+    "Death · Murdered in the Shoah. The testimony describes a death march toward Austria. The place and date of death are blank on the form."
    ],
    "notes": [
     "The 1907 register gives her birth and married names together. Tivadar could sign for the firm. In 1908 she appears in a partnership with Albert Friedmann and Herman Rübner.",
-    "Felsőmagyarországi Hírlap reports that the wedding took place on 11 December 1906 in Lőcse, now Levoča in Slovakia."
+    "Felsőmagyarországi Hírlap reports that the wedding took place on 11 December 1906 in Lőcse, now Levoča in Slovakia.",
+    "The testimony gives age 60, Lőcse, parents Mor and Zhinet Kufler, husband Todor and residence in Budapest. The form calls her married. An earlier directory describes her as a widow."
    ],
    "refs": [
     "S68",
@@ -5530,6 +5556,7 @@ window.familyArchive = {
     "S73",
     "S114",
     "S183",
+    "S203",
     "S70",
     "S69",
     "S74"
@@ -5552,13 +5579,16 @@ window.familyArchive = {
     "Beer Margit",
     "Szőllősy Tivadarné",
     "Szöllösy Tivadarné",
-    "Szőllősi Tivadarné"
+    "Szőllősi Tivadarné",
+    "Szolosy Margot",
+    "Soloshi Margot"
    ],
    "media": [
     46,
     72
    ],
-   "section": "beer"
+   "section": "beer-goldner",
+   "war": "Murdered in the Shoah · death march toward Austria · Yad Vashem 5591165"
   },
   "96": {
    "sex": "M",
@@ -5568,6 +5598,27 @@ window.familyArchive = {
      "",
      [
       "S74"
+     ]
+    ],
+    [
+     "Mor Beer",
+     "Father named Mor in the memorial record for Ilona. His family name comes from the family notice.",
+     [
+      "S75"
+     ]
+    ],
+    [
+     "Moric Beer",
+     "Košice list for Angela. Her father’s given name appears as Moric.",
+     [
+      "S204"
+     ]
+    ],
+    [
+     "Moritz Beer",
+     "Given name from the family testimony about Angela.",
+     [
+      "S204"
      ]
     ]
    ],
@@ -5581,6 +5632,8 @@ window.familyArchive = {
    "refs": [
     "S74",
     "S68",
+    "S75",
+    "S204",
     "S73"
    ],
    "parents": [],
@@ -5622,6 +5675,9 @@ window.familyArchive = {
    ],
    "queries": [
     "Beer Dr. Mór",
+    "Beer Mor",
+    "Beer Moric",
+    "Beer Moritz",
     "Beer Mór",
     "Beer Mór"
    ],
@@ -5653,17 +5709,35 @@ window.familyArchive = {
      [
       "S73"
      ]
+    ],
+    [
+     "Zhinet Kufler",
+     "Mother named in the testimony for Margot Szolosy.",
+     [
+      "S203"
+     ]
+    ],
+    [
+     "Chanet Kuffler",
+     "Given name in the testimony for Angela. Surname from the 1915 notice.",
+     [
+      "S204"
+     ]
     ]
    ],
    "events": [
     "Death · 21 FEB 1915"
    ],
    "notes": [
-    "The obituary gives her age as 62. Her daughter Ilona’s Budapest memorial record also calls her Janka."
+    "The obituary gives her age as 62. Her daughter Ilona’s Budapest memorial record also calls her Janka.",
+    "Ilona’s declaration of death card gives Aranka Kueffer in the index. The family notice and other memorial records support Jeanette or Janka Kuffler. The conflicting entry remains separate."
    ],
    "refs": [
     "S73",
     "S75",
+    "S203",
+    "S204",
+    "S76",
     "S68",
     "S74"
    ],
@@ -5708,6 +5782,8 @@ window.familyArchive = {
     "Kuffler Jeanette",
     "Kuffler Janka",
     "Beer Dr. Mórné",
+    "Kufler Zhinet",
+    "Kuffler Chanet",
     "Beer Mórné"
    ],
    "media": [],
@@ -5744,13 +5820,16 @@ window.familyArchive = {
    ],
    "notes": [
     "Her mother’s 1915 notice names Dr. Márk Róth as her husband. Yad Vashem 5801190 gives 2 July in Bécs (Vienna). Record 6802448 gives 15 August and a different form of her mother’s name.",
-    "A testimony for Ilona Rut née Ber names a different husband and residence. It remains a separate lead."
+    "A testimony for Ilona Rut née Ber names a different husband and residence. It remains a separate lead.",
+    "The 1948 Debrecen card for the widow of Dr. Márk Róth records 15 August 1944. The death location field is empty. The card documents a legal declaration of death.",
+    "Testimony 981006 mentions both Mezőcsát and Debrecen. A great-niece names Marcel. A separate form for Dr. Martzel Rot gives Mezőcsát and Debrecen as well. The conflict with the widow’s record remains."
    ],
    "refs": [
     "S73",
     "S75",
     "S76",
     "S77",
+    "S209",
     "S68",
     "S74"
    ],
@@ -5844,15 +5923,51 @@ window.familyArchive = {
      [
       "S73"
      ]
+    ],
+    [
+     "Angela Goldner",
+     "Married name in the Košice list and family testimony.",
+     [
+      "S204"
+     ]
+    ],
+    [
+     "Angi Goldner",
+     "Familiar name recorded in the Page of Testimony.",
+     [
+      "S204"
+     ]
+    ],
+    [
+     "Angela Ber",
+     "Birth surname as transcribed from the second testimony about her son.",
+     [
+      "S205"
+     ]
+    ],
+    [
+     "אנגלה גולדנר",
+     "Hebrew spelling on the typed family testimony, given name first.",
+     [
+      "S204"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · 26 JUN 1878 · Lőcse, Szepes, Hungary (Levoča, Slovakia)",
+    "Death · Auschwitz · Murdered in the Shoah. The Košice list and the testimony of her granddaughter identify Auschwitz. Neither gives a date."
+   ],
    "notes": [
-    "Already widowed by February 1915."
+    "Already widowed by February 1915.",
+    "The granddaughter’s testimony names Moritz and Chanet, describes Angela as a widow and places her in Košice. The testimony about her son names Angela Ber and Filip as his parents.",
+    "A 1915 report in Esztergom names Dr. Goldner Fülöpné among women who worked with yarn for a local association. Erzsi Róth also appears. The list gives no relationships."
    ],
    "refs": [
     "S73",
     "S74",
+    "S204",
+    "S205",
+    "S202",
     "S68"
    ],
    "parents": [
@@ -5862,7 +5977,9 @@ window.familyArchive = {
    "partners": [
     101
    ],
-   "children": [],
+   "children": [
+    108
+   ],
    "siblings": [
     98,
     102,
@@ -5873,10 +5990,16 @@ window.familyArchive = {
     "Beer Angella",
     "Beer Angela",
     "Goldner Dr. Fülöpné",
+    "Goldner Angela",
+    "Goldner Angi",
+    "Ber Angela",
     "Goldner Fülöpné"
    ],
-   "media": [],
-   "section": "beer"
+   "media": [
+    96
+   ],
+   "section": "beer-goldner",
+   "war": "Murdered in the Shoah · Auschwitz · Yad Vashem 14908581"
   },
   "101": {
    "sex": "M",
@@ -5887,29 +6010,50 @@ window.familyArchive = {
      [
       "S73"
      ]
+    ],
+    [
+     "Filip Goldner",
+     "Father’s name in the testimony for István.",
+     [
+      "S205"
+     ]
     ]
    ],
    "events": [
-    "Death · BEF 27 FEB 1915"
+    "Death · BEF 27 FEB 1915",
+    "Lawyer in Esztergom"
    ],
-   "notes": [],
+   "notes": [
+    "A legal graduate of this name joined the Esztergom county guardianship office in 1893. A local paper names Dr. Fülöp Goldner as a lawyer in 1906. A lawyer’s son István Goldner appears in the 1910 birth list."
+   ],
    "refs": [
-    "S73"
+    "S73",
+    "S205",
+    "S200",
+    "S201",
+    "S199"
    ],
    "parents": [],
    "partners": [
     100
    ],
-   "children": [],
+   "children": [
+    108
+   ],
    "siblings": [],
    "other": [],
    "queries": [
     "Goldner Dr. Fülöp",
+    "Goldner Filip",
     "Goldner Fülöp",
     "Goldner Fülöp"
    ],
-   "media": [],
-   "section": "beer"
+   "media": [
+    93,
+    94,
+    95
+   ],
+   "section": "beer-goldner"
   },
   "102": {
    "sex": "F",
@@ -6141,23 +6285,68 @@ window.familyArchive = {
    "sex": "M",
    "names": [
     [
+     "István Goldner",
+     "",
+     [
+      "S201"
+     ]
+    ],
+    [
      "Pista Goldner",
      "",
      [
       "S73"
      ]
+    ],
+    [
+     "Ishtvan Goldner",
+     "Transliteration in the first testimony.",
+     [
+      "S205"
+     ]
+    ],
+    [
+     "Pishta Goldner",
+     "Familiar name in the second testimony.",
+     [
+      "S205"
+     ]
+    ],
+    [
+     "אישטבן גולדנר",
+     "Hebrew spelling on the typed family testimony, given name first.",
+     [
+      "S205"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · 1910 · Esztergom, Hungary",
+    "Bookkeeper",
+    "Death · Murdered in the Shoah. Family testimony gives Auschwitz in June 1944. A possible Buchenwald match gives Ohrdruf on 21 January 1945. Date and place unresolved."
+   ],
    "notes": [
-    "The 1915 notice groups the grandchildren together. Their individual parents still need confirmation."
+    "The 1915 notice names Pista as a grandchild. The later testimony gives both parents, Filip Goldner and Angela Ber.",
+    "The Buchenwald record names Stefan Goldner, born 2 June 1910 in Esztergom. The weekly birth list covers 5–12 June and omits the day. The memorial entry gives no parents."
    ],
    "refs": [
-    "S73"
+    "S201",
+    "S73",
+    "S205",
+    "S208",
+    "S206",
+    "S207"
    ],
-   "parents": [],
-   "partners": [],
-   "children": [],
+   "parents": [
+    101,
+    100
+   ],
+   "partners": [
+    319
+   ],
+   "children": [
+    320
+   ],
    "siblings": [],
    "other": [
     [
@@ -6170,10 +6359,16 @@ window.familyArchive = {
     ]
    ],
    "queries": [
-    "Goldner Pista"
+    "Goldner István",
+    "Goldner Pista",
+    "Goldner Ishtvan",
+    "Goldner Pishta"
    ],
-   "media": [],
-   "section": "beer"
+   "media": [
+    95
+   ],
+   "section": "beer-goldner",
+   "war": "Murdered in the Shoah · date and place disputed · Yad Vashem 14962453"
   },
   "109": {
    "sex": "M",
@@ -15443,6 +15638,100 @@ window.familyArchive = {
     79
    ],
    "section": "mandy"
+  },
+  "319": {
+   "sex": "F",
+   "names": [
+    [
+     "Bela Goldner",
+     "",
+     [
+      "S206",
+      "S205"
+     ]
+    ],
+    [
+     "בלה גולדנר",
+     "Hebrew spelling on the typed family testimony, given name first.",
+     [
+      "S205"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · Bratislava (Pozsony)",
+    "Death · JUN 1944 · Auschwitz"
+   ],
+   "notes": [
+    "Murdered in the Shoah. A relative gives her age as 30, birthplace as Bratislava, home as Vásárút and husband as Ishtvan. Goldner is her married surname. Her birth surname is unknown."
+   ],
+   "refs": [
+    "S206",
+    "S205",
+    "S207"
+   ],
+   "parents": [],
+   "partners": [
+    108
+   ],
+   "children": [
+    320
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Goldner Bela",
+    "Goldner Istvánné"
+   ],
+   "media": [],
+   "section": "beer-goldner",
+   "war": "Murdered in the Shoah · Auschwitz · June 1944 · Yad Vashem 5591177"
+  },
+  "320": {
+   "sex": "M",
+   "names": [
+    [
+     "Ivan Goldner",
+     "",
+     [
+      "S207",
+      "S205"
+     ]
+    ],
+    [
+     "איוון גולדנר",
+     "Hebrew spelling on the typed family testimony, given name first.",
+     [
+      "S205"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1944 · His father’s form gives age one month. The index gives Komárom. The handwritten form also mentions Vásárút. The precise birth locality is uncertain.",
+    "Death · JUN 1944 · Auschwitz"
+   ],
+   "notes": [
+    "Murdered in the Shoah as an infant. The testimony for Ivan names Ishtvan and Bela. The child line on his father’s testimony gives his age as one month."
+   ],
+   "refs": [
+    "S207",
+    "S205",
+    "S206"
+   ],
+   "parents": [
+    108,
+    319
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Goldner Ivan"
+   ],
+   "media": [],
+   "section": "beer-goldner",
+   "war": "Murdered in the Shoah · Auschwitz · June 1944 · Yad Vashem 13738545"
   }
  },
  "sources": {
@@ -16691,6 +16980,77 @@ window.familyArchive = {
    "Lipót Bricht, A budapesti Kereskedelmi Akadémia története alapításától 1895-ig, Budapest, 1896, p. 181, no. 1573, Mihály Rahmer",
    [
     "https://mek.oszk.hu/15300/15351/15351.pdf#page=189"
+   ]
+  ],
+  "S199": [
+   "Egyenlőség, 1 December 1893, Az első fecske. Appointment of Fülöp Goldner to the Esztergom county guardianship office",
+   [
+    "archive/sources/XII-48-18931201.pdf#page=12",
+    "https://dspace.bcucluj.ro/bitstream/123456789/90946/1/XII-48-18931201.pdf#page=12"
+   ]
+  ],
+  "S200": [
+   "Esztergomi Lapok, 28 January 1906, p. 3. Dr. Fülöp Goldner, lawyer",
+   [
+    "archive/sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3",
+    "https://epa.oszk.hu/05600/05690/01322/pdf/EPA05960_esztergomi_lapok_1906_007.pdf#page=3"
+   ]
+  ],
+  "S201": [
+   "Esztergomi Friss Ujság, 14 June 1910, p. 1. Registration summary for 5–12 June, birth of István Goldner",
+   [
+    "archive/sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1",
+    "https://epa.oszk.hu/05900/05946/00740/pdf/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1"
+   ]
+  ],
+  "S202": [
+   "Esztergomi Friss Ujság, 2 December 1915, p. 1. Dr. Goldner Fülöpné and Erzsi Róth among the women’s association volunteers",
+   [
+    "archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1",
+    "https://epa.oszk.hu/05900/05946/02380/pdf/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1"
+   ]
+  ],
+  "S203": [
+   "Yad Vashem 5591165. Margot Soloshi, Szolosy. Page of Testimony, handwritten account of a death march toward Austria",
+   [
+    "https://collections.yadvashem.org/en/names/5591165"
+   ]
+  ],
+  "S204": [
+   "Yad Vashem 14908581. Angela Goldner. Košice memorial list, item 10674689, and Page of Testimony, item 393985",
+   [
+    "https://collections.yadvashem.org/en/names/14908581"
+   ]
+  ],
+  "S205": [
+   "Yad Vashem 14962453. István Goldner. Family testimony, items 303928 and 5591182, with parents, wife and child",
+   [
+    "https://collections.yadvashem.org/en/names/14962453"
+   ]
+  ],
+  "S206": [
+   "Yad Vashem 5591177. Bela Goldner, wife of Ishtvan. Page of Testimony",
+   [
+    "https://collections.yadvashem.org/en/names/5591177"
+   ]
+  ],
+  "S207": [
+   "Yad Vashem 13738545. Ivan Goldner. Page of Testimony 5591185 and child entry 8693098 on his father’s form",
+   [
+    "https://collections.yadvashem.org/en/names/13738545"
+   ]
+  ],
+  "S208": [
+   "Buchenwald Memorial, Totenbuch, Stefan Goldner 23865. Possible match to István Goldner, conflicting date and place of death",
+   [
+    "https://totenbuch.buchenwald.de/names/details/person/23865",
+    "https://collections.yadvashem.org/en/names/17329831"
+   ]
+  ],
+  "S209": [
+   "Yad Vashem 5591171. Dr. Martzel Rot, a separate lead for the husband in testimony 981006. His identity with Dr. Márk Róth remains unproved",
+   [
+    "https://collections.yadvashem.org/en/names/5591171"
    ]
   ]
  },
@@ -18247,6 +18607,59 @@ window.familyArchive = {
    "credit": "Budapest Commercial Academy · p. 181 · PDF p. 189 · Hungarian Electronic Library, MEK",
    "url": "https://mek.oszk.hu/15300/15351/15351.pdf#page=189",
    "license": "Historical publication excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/goldner-1893.png",
+   "title": "An appointment in Esztergom",
+   "date": "1 Dec 1893",
+   "caption": "Egyenlőség reports that a law graduate named Fülöp Goldner joined the county guardianship office. The town and profession fit the later lawyer. The notice gives no family names.",
+   "ids": [
+    101
+   ],
+   "credit": "Egyenlőség · PDF p. 12 · Lucian Blaga Central University Library, Cluj-Napoca",
+   "url": "archive/sources/XII-48-18931201.pdf#page=12",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/goldner-1906.png",
+   "title": "Dr. Fülöp Goldner, lawyer",
+   "date": "28 Jan 1906",
+   "caption": "The Esztergom paper names the lawyer as a proposed witness. A later birth list names a lawyer’s son, István Goldner, in the same town.",
+   "ids": [
+    101
+   ],
+   "credit": "Esztergomi Lapok · PDF p. 3 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05960_esztergomi_lapok_1906_007.pdf#page=3",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/goldner-1910.png",
+   "title": "István Goldner in the Esztergom birth list",
+   "date": "14 Jun 1910",
+   "caption": "The weekly report from the civil registry lists István Goldner as the son of a Jewish lawyer. It covers 5–12 June and omits the exact day and the parents’ names.",
+   "ids": [
+    108,
+    101
+   ],
+   "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1910_133.pdf#page=1",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/goldner-1915.png",
+   "title": "Dr. Goldner Fülöpné in Esztergom",
+   "date": "2 Dec 1915",
+   "caption": "A women’s association thanked volunteers who worked with yarn. The list includes Angela’s married name and an Erzsi Róth. It gives no relationship between the women.",
+   "ids": [
+    100
+   ],
+   "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1",
+   "license": "Historical newspaper excerpt"
   }
  ],
  "timeline": [
@@ -19482,6 +19895,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    100,
+    101
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 43
+  },
+  {
+   "ids": [
     155,
     162
    ],
@@ -19489,6 +19912,11 @@ window.familyArchive = {
    "place": "",
    "date": "1913",
    "family": 60
+  },
+  {
+   "ids": [
+    102
+   ]
   },
   {
    "ids": [
@@ -19529,21 +19957,6 @@ window.familyArchive = {
    "place": "Lőcse, Szepes, Hungary",
    "date": "11 December 1906",
    "family": 40
-  },
-  {
-   "ids": [
-    101,
-    100
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 43
-  },
-  {
-   "ids": [
-    102
-   ]
   },
   {
    "ids": [
@@ -19747,11 +20160,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    108
-   ]
-  },
-  {
-   "ids": [
     217,
     218
    ],
@@ -19774,6 +20182,16 @@ window.familyArchive = {
    "ids": [
     77
    ]
+  },
+  {
+   "ids": [
+    108,
+    319
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 129
   },
   {
    "ids": [
@@ -19853,6 +20271,11 @@ window.familyArchive = {
   {
    "ids": [
     10
+   ]
+  },
+  {
+   "ids": [
+    320
    ]
   }
  ],
@@ -21913,6 +22336,20 @@ window.familyArchive = {
   {
    "key": [
     1878,
+    6,
+    26
+   ],
+   "date": "26 June 1878",
+   "kind": "Birth",
+   "ids": [
+    100
+   ],
+   "place": "Lőcse, Szepes, Hungary (Levoča, Slovakia)",
+   "group": null
+  },
+  {
+   "key": [
+    1878,
     9,
     9
    ],
@@ -22738,6 +23175,20 @@ window.familyArchive = {
    "date": "1910",
    "kind": "Birth",
    "ids": [
+    108
+   ],
+   "place": "Esztergom, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1910,
+    0,
+    0
+   ],
+   "date": "1910",
+   "kind": "Birth",
+   "ids": [
     125
    ],
    "place": "Bükkösd, Hungary",
@@ -23390,6 +23841,48 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     214
+   ],
+   "place": "Auschwitz",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "c. 1944",
+   "kind": "Birth",
+   "ids": [
+    320
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    0
+   ],
+   "date": "June 1944",
+   "kind": "Death",
+   "ids": [
+    319
+   ],
+   "place": "Auschwitz",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    0
+   ],
+   "date": "June 1944",
+   "kind": "Death",
+   "ids": [
+    320
    ],
    "place": "Auschwitz",
    "group": null

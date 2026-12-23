@@ -259,7 +259,9 @@
   }
   // Timeline layout and profile buttons
   const years = p => {
-    const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.match(/\b(\d{4})\b/)?.[1];
+    // Only read the date field. A note can mention conflicting years.
+    const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.split(' · ')[1]
+      ?.match(/^(?:(?:AFT|BEF|ABT|CAL|EST) )?(?:(?:\d\d? )?[A-Z]{3} )?(\d{4})$/)?.[1];
     const b=year('Birth'),d=year('Death')||year('Murdered in the Shoah');
     if(b&&d)return (p.events.some(x=>x.startsWith('Birth · ABT'))?'c. ':'')+b+' – '+d;
     return b?'Born '+b:d?'Died '+d:'';
@@ -563,7 +565,7 @@
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
-      branch==='Beer'&&(b===8||b>=95&&b<=108)||
+      branch==='Beer'&&(b===8||b>=95&&b<=108||b===319||b===320)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||
       branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87);
   }
