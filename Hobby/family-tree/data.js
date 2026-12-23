@@ -547,6 +547,7 @@ window.familyArchive = {
     "Fejér A.Gy.",
     "Fejer A",
     "Fejér Gy. Artur",
+    "Fejér György Artur",
     "Feier Artur",
     "Fejer Tivodor"
    ],
@@ -972,7 +973,8 @@ window.familyArchive = {
     "Schon Vilma",
     "Szőllősi Bernátné",
     "Schön Mina",
-    "Szőllősy Özv. Bernátné"
+    "Szőllősy Özv. Bernátné",
+    "Szőllősy Bernátné"
    ],
    "media": [
     1,
@@ -1650,7 +1652,9 @@ window.familyArchive = {
     "Szőllőssy Dr. Móric",
     "Szöllössy Dr. Móric",
     "Szöllősy Móric",
-    "Szöllősy Dr. Móric"
+    "Szöllősy Dr. Móric",
+    "Szőllőssy Móric",
+    "Szöllössy Móric"
    ],
    "media": [
     15,
@@ -1929,7 +1933,8 @@ window.familyArchive = {
    "queries": [
     "Szőllősi Oszkár",
     "Szőllőssy Dr. Oszkár",
-    "Szöllősy Oszkár"
+    "Szöllősy Oszkár",
+    "Szőllőssy Oszkár"
    ],
    "media": [
     15
@@ -2307,6 +2312,13 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Dr. Pál Mandl",
+     "Spelling in the account of his wife’s death.",
+     [
+      "S189"
+     ]
     ]
    ],
    "events": [
@@ -2331,11 +2343,14 @@ window.familyArchive = {
     "S179",
     "S181",
     "S182",
+    "S189",
     "S23",
     "S29",
     "S30",
+    "S188",
     "S83",
-    "S84"
+    "S84",
+    "S190"
    ],
    "parents": [
     30,
@@ -2401,7 +2416,9 @@ window.familyArchive = {
    ],
    "queries": [
     "Mandel Pál",
-    "Mandel Dr. Pál"
+    "Mandel Dr. Pál",
+    "Mandl Dr. Pál",
+    "Mandl Pál"
    ],
    "media": [
     0,
@@ -2414,7 +2431,13 @@ window.familyArchive = {
     65,
     66,
     68,
-    70
+    70,
+    79,
+    80,
+    81,
+    83,
+    84,
+    87
    ],
    "section": "mandy"
   },
@@ -2422,30 +2445,99 @@ window.familyArchive = {
    "sex": "F",
    "names": [
     [
-     "Fuchs",
+     "Berta Fuchs",
      "",
-     []
+     [
+      "S188",
+      "S189"
+     ]
+    ],
+    [
+     "Dr. Mandel Pálné",
+     "Married name in her husband’s announcement and in the 1899 Schultz notice.",
+     [
+      "S188"
+     ]
+    ],
+    [
+     "Dr. Mandl Pálné",
+     "Married spelling in Egyenlőség.",
+     [
+      "S189"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Death · 27 JUN 1906 · Svábhegy, Budapest, Hungary",
+    "Burial · 29 JUN 1906 · Jewish cemetery by Kerepesi Road, Budapest, Hungary"
+   ],
    "notes": [
-    "OCR of the 1890 notice suggests Barta or Berta. Given name uncertain."
+    "Two accounts in 1906 resolve the unclear given name in the 1890 notice. Both name Berta Fuchs.",
+    "Her family said she was in her 60th year and the 42nd year of marriage. The paper announced burial on 29 June at 11 am. A later account confirms the burial and names Rabbi Sámuel Kohn."
    ],
    "refs": [
-    "S21"
+    "S188",
+    "S189",
+    "S21",
+    "S83",
+    "S84",
+    "S177",
+    "S190"
    ],
    "parents": [],
    "partners": [
     32
    ],
-   "children": [],
-   "siblings": [],
-   "other": [],
-   "queries": [
-    "Fuchs",
-    "Mandel Pálné"
+   "children": [
+    119,
+    291,
+    292,
+    293,
+    294
    ],
-   "media": []
+   "siblings": [],
+   "other": [
+    [
+     299,
+     "Brother"
+    ],
+    [
+     301,
+     "Brother"
+    ],
+    [
+     302,
+     "Brother"
+    ],
+    [
+     303,
+     "Sister"
+    ],
+    [
+     305,
+     "Sister"
+    ],
+    [
+     317,
+     "Brother"
+    ],
+    [
+     318,
+     "Brother-in-law"
+    ]
+   ],
+   "queries": [
+    "Fuchs Berta",
+    "Mandel Dr. Pálné",
+    "Mandl Dr. Pálné",
+    "Mandel Pálné",
+    "Mandl Pálné"
+   ],
+   "media": [
+    79,
+    80,
+    81
+   ]
   },
   "34": {
    "sex": "M",
@@ -2815,10 +2907,13 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "A brother of Berta Fuchs appears as Hermann Fuchs in 1906. A shared name is insufficient to identify him as Sarolta’s husband."
+   ],
    "refs": [
     "S19",
-    "S160"
+    "S160",
+    "S188"
    ],
    "parents": [],
    "partners": [
@@ -3255,7 +3350,8 @@ window.familyArchive = {
    "queries": [
     "Berkovits Miklós",
     "Berkovits Dr. Miklós",
-    "Berkovics Dr. Miklós"
+    "Berkovics Dr. Miklós",
+    "Berkovics Miklós"
    ],
    "media": [
     17,
@@ -5372,7 +5468,8 @@ window.familyArchive = {
    ],
    "queries": [
     "Békés Dr. Ágnes",
-    "Bekes Agnes"
+    "Bekes Agnes",
+    "Békés Ágnes"
    ],
    "media": [],
    "section": "shoah",
@@ -5518,6 +5615,7 @@ window.familyArchive = {
    ],
    "queries": [
     "Beer Dr. Mór",
+    "Beer Mór",
     "Beer Mór"
    ],
    "media": [
@@ -5602,7 +5700,8 @@ window.familyArchive = {
    "queries": [
     "Kuffler Jeanette",
     "Kuffler Janka",
-    "Beer Dr. Mórné"
+    "Beer Dr. Mórné",
+    "Beer Mórné"
    ],
    "media": [],
    "section": "beer"
@@ -5665,7 +5764,8 @@ window.familyArchive = {
    "queries": [
     "Beer Ilona",
     "Róth Dr. Márkné",
-    "Roth Ilona"
+    "Roth Ilona",
+    "Róth Márkné"
    ],
    "media": [],
    "section": "ilona-beer",
@@ -5708,6 +5808,7 @@ window.familyArchive = {
    "queries": [
     "Róth Dr. Márk",
     "Roth Mark",
+    "Róth Márk",
     "Róth Márk"
    ],
    "media": [],
@@ -5764,7 +5865,8 @@ window.familyArchive = {
    "queries": [
     "Beer Angella",
     "Beer Angela",
-    "Goldner Dr. Fülöpné"
+    "Goldner Dr. Fülöpné",
+    "Goldner Fülöpné"
    ],
    "media": [],
    "section": "beer"
@@ -5796,6 +5898,7 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Goldner Dr. Fülöp",
+    "Goldner Fülöp",
     "Goldner Fülöp"
    ],
    "media": [],
@@ -6455,6 +6558,13 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Kántorjánosi Mándi Samu",
+     "Spelling printed in his mother-in-law’s notice.",
+     [
+      "S188"
+     ]
     ]
    ],
    "events": [
@@ -6477,6 +6587,8 @@ window.familyArchive = {
     "S102",
     "S177",
     "S187",
+    "S188",
+    "S190",
     "S89"
    ],
    "parents": [
@@ -6503,6 +6615,7 @@ window.familyArchive = {
     "Mándy K. Sámuel",
     "Mandel Sámuel",
     "Mándy Kántorjánosi Samu",
+    "Mándi Kántorjánosi Samu",
     "Mándi Sámuel"
    ],
    "media": [
@@ -6514,7 +6627,9 @@ window.familyArchive = {
     35,
     38,
     63,
-    76
+    76,
+    79,
+    81
    ],
    "section": "mandy"
   },
@@ -6582,22 +6697,34 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Kántorjánosi Mándi Samuné",
+     "Married name printed with a final i in 1906. Her father’s 1908 notice uses y.",
+     [
+      "S188"
+     ]
     ]
    ],
    "events": [
     "Birth · 1867 · Budapest, Hungary"
    ],
    "notes": [
-    "Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Paula’s mother has yet to be verified."
+    "Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Her mother Berta’s 1906 notice names Paula by her married name."
    ],
    "refs": [
     "S84",
     "S83",
     "S177",
+    "S188",
+    "S21",
+    "S189",
+    "S190",
     "S89"
    ],
    "parents": [
-    32
+    32,
+    33
    ],
    "partners": [
     117
@@ -6618,11 +6745,14 @@ window.familyArchive = {
    "queries": [
     "Mandel Paula",
     "Mándy Kántorjánosi Samuné",
+    "Mándi Kántorjánosi Samuné",
     "Mándy Sámuelné"
    ],
    "media": [
     32,
-    63
+    63,
+    79,
+    81
    ],
    "section": "mandy"
   },
@@ -8356,7 +8486,8 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Jeszenszky Dr. Andor"
+    "Jeszenszky Dr. Andor",
+    "Jeszenszky Andor"
    ],
    "media": [],
    "section": "bukkosd"
@@ -8662,7 +8793,8 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Szomy Mária",
-    "Jeszenszky Dr. Andorné"
+    "Jeszenszky Dr. Andorné",
+    "Jeszenszky Andorné"
    ],
    "media": [],
    "section": "bukkosd"
@@ -10611,7 +10743,8 @@ window.familyArchive = {
    "queries": [
     "Szőllősy Olga",
     "Szőllőssy Olga",
-    "Balla Dr. Ignácné"
+    "Balla Dr. Ignácné",
+    "Balla Ignácné"
    ],
    "media": [
     47
@@ -10691,7 +10824,10 @@ window.familyArchive = {
     "Balla Dr. Ignác",
     "Bettelheim Ignác",
     "Bettelheim Dr. Ignácz",
-    "Bálla Dr. Ignác"
+    "Bálla Dr. Ignác",
+    "Balla Ignác",
+    "Bettelheim Ignácz",
+    "Bálla Ignác"
    ],
    "media": [
     47,
@@ -10845,7 +10981,8 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Bettelheim Dr. Jakab Sr."
+    "Bettelheim Dr. Jakab Sr.",
+    "Bettelheim Jakab Sr."
    ],
    "media": [
     48
@@ -11005,7 +11142,8 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Gerenday Alice",
-    "Lukácsy Dr. Istvánné"
+    "Lukácsy Dr. Istvánné",
+    "Lukácsy Istvánné"
    ],
    "media": [],
    "section": "gerenday"
@@ -11034,7 +11172,8 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Lukácsy Dr. István"
+    "Lukácsy Dr. István",
+    "Lukácsy István"
    ],
    "media": [],
    "section": "gerenday"
@@ -14048,6 +14187,13 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Béla Mándy",
+     "Spelling in Henrik Schultz’s family notice. The later notice spells it Mándi.",
+     [
+      "S190"
+     ]
     ]
    ],
    "events": [],
@@ -14058,11 +14204,16 @@ window.familyArchive = {
    "refs": [
     "S177",
     "S187",
+    "S190",
+    "S188",
+    "S21",
     "S83",
-    "S84"
+    "S84",
+    "S189"
    ],
    "parents": [
-    32
+    32,
+    33
    ],
    "partners": [],
    "children": [],
@@ -14074,11 +14225,14 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mándi Béla"
+    "Mándi Béla",
+    "Mándy Béla"
    ],
    "media": [
     63,
-    76
+    76,
+    79,
+    81
    ],
    "section": "mandy"
   },
@@ -14098,22 +14252,47 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Özv. Dr. Schultz Henrikné",
+     "Widowed married form in her husband’s death announcement, next to Mandel Margit.",
+     [
+      "S190"
+     ]
+    ],
+    [
+     "Özv. Dr. Schulcz Henrikné",
+     "Spelling used in her mother’s 1906 death announcement.",
+     [
+      "S188"
+     ]
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "In 1899 Margit named Lili as her daughter with Henrik Schultz. Still a widow in June 1906, she was married to Dr. Soma Fenyő by February 1908."
+   ],
    "refs": [
     "S177",
+    "S190",
+    "S188",
+    "S21",
     "S83",
-    "S84"
+    "S84",
+    "S189",
+    "S191"
    ],
    "parents": [
-    32
+    32,
+    33
    ],
    "partners": [
-    295
+    295,
+    306
    ],
-   "children": [],
+   "children": [
+    296
+   ],
    "siblings": [
     119,
     291,
@@ -14124,10 +14303,21 @@ window.familyArchive = {
    "queries": [
     "Mandel Margit",
     "Fenyő Dr. Sománé",
-    "Fenyő Dr. Somané"
+    "Schultz Özv. Dr. Henrikné",
+    "Schulcz Özv. Dr. Henrikné",
+    "Fenyő Dr. Somané",
+    "Schultz Dr. Henrikné",
+    "Fenyő Sománé",
+    "Schultz Henrikné",
+    "Schulcz Henrikné",
+    "Fenyő Somané"
    ],
    "media": [
-    63
+    63,
+    79,
+    81,
+    83,
+    87
    ],
    "section": "mandy"
   },
@@ -14140,20 +14330,34 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Sándor Mandel",
+     "Earlier surname in the Schultz family notice.",
+     [
+      "S190"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Surname change from Mandel to Mándi · BET 25 FEB 1899 AND 9 FEB 1908 · Interval between printed names. The decree has yet to be located."
+   ],
    "notes": [
     "The notice names him among the children. Dr. Sándor Mándy appears separately among the grandchildren.",
-    "His father used Mandel. His own earlier surname has yet to be verified."
+    "The 1899 list of brothers-in-law gives Mandel. The 1908 list of children gives Mándi. The legal change date remains unknown."
    ],
    "refs": [
     "S177",
+    "S190",
+    "S188",
+    "S21",
     "S83",
-    "S84"
+    "S84",
+    "S189"
    ],
    "parents": [
-    32
+    32,
+    33
    ],
    "partners": [],
    "children": [],
@@ -14165,10 +14369,14 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mándi Dr. Sándor"
+    "Mándi Dr. Sándor",
+    "Mandel Sándor",
+    "Mándi Sándor"
    ],
    "media": [
-    63
+    63,
+    79,
+    81
    ],
    "section": "mandy"
   },
@@ -14181,19 +14389,33 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "György Mandel",
+     "Earlier surname in the Schultz family notice.",
+     [
+      "S190"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Surname change from Mandel to Mándi · BET 25 FEB 1899 AND 9 FEB 1908 · Interval between printed names. The decree has yet to be located."
+   ],
    "notes": [
-    "His father used Mandel. His own earlier surname has yet to be verified."
+    "The 1899 list of brothers-in-law gives Mandel. The 1908 list of children gives Mándi. The legal change date remains unknown."
    ],
    "refs": [
     "S177",
+    "S190",
+    "S188",
+    "S21",
     "S83",
-    "S84"
+    "S84",
+    "S189"
    ],
    "parents": [
-    32
+    32,
+    33
    ],
    "partners": [],
    "children": [],
@@ -14205,10 +14427,13 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Mándi György"
+    "Mándi György",
+    "Mandel György"
    ],
    "media": [
-    63
+    63,
+    79,
+    81
    ],
    "section": "mandy"
   },
@@ -14226,7 +14451,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [
@@ -14236,7 +14462,8 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Fenyő Dr. Soma"
+    "Fenyő Dr. Soma",
+    "Fenyő Soma"
    ],
    "media": [
     63
@@ -14252,16 +14479,29 @@ window.familyArchive = {
      [
       "S177"
      ]
+    ],
+    [
+     "Lili Schultz",
+     "Form in her father’s family notice.",
+     [
+      "S190"
+     ]
     ]
    ],
    "events": [],
    "notes": [
-    "The 1908 notice identifies Pál Mandel as a grandfather. It leaves the intervening parent unnamed."
+    "Her mother’s 1899 announcement names Lili as the daughter of Margit Mandel and Dr. Henrik Schultz. Pál’s 1908 notice spells her name Lilly."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S190",
+    "S191",
+    "S188"
    ],
-   "parents": [],
+   "parents": [
+    306,
+    292
+   ],
    "partners": [],
    "children": [],
    "siblings": [],
@@ -14272,10 +14512,12 @@ window.familyArchive = {
     ]
    ],
    "queries": [
-    "Schultz Lilly"
+    "Schultz Lilly",
+    "Schultz Lili"
    ],
    "media": [
-    63
+    63,
+    81
    ],
    "section": "mandy"
   },
@@ -14329,13 +14571,16 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
-   "partners": [],
+   "partners": [
+    303
+   ],
    "children": [],
    "siblings": [],
    "other": [
@@ -14345,10 +14590,12 @@ window.familyArchive = {
     ]
    ],
    "queries": [
-    "Dévai Dr. Ignácz"
+    "Dévai Dr. Ignácz",
+    "Dévai Ignácz"
    ],
    "media": [
-    63
+    63,
+    79
    ],
    "section": "mandy"
   },
@@ -14365,10 +14612,11 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [],
@@ -14378,13 +14626,18 @@ window.familyArchive = {
     [
      32,
      "Brother-in-law"
+    ],
+    [
+     33,
+     "Sister"
     ]
    ],
    "queries": [
     "Fuchs Vilmos"
    ],
    "media": [
-    63
+    63,
+    79
    ],
    "section": "mandy"
   },
@@ -14401,10 +14654,12 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.",
+    "Berta’s notice names a brother Hermann. Pál’s notice names a brother-in-law Ármin. The two records do not establish that they refer to one man."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [],
@@ -14437,10 +14692,11 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [],
@@ -14450,13 +14706,18 @@ window.familyArchive = {
     [
      32,
      "Brother-in-law"
+    ],
+    [
+     33,
+     "Sister"
     ]
    ],
    "queries": [
     "Fuchs Emánuel"
    ],
    "media": [
-    63
+    63,
+    79
    ],
    "section": "mandy"
   },
@@ -14473,10 +14734,11 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a brother-in-law of Dr. Pál Mandel in his family’s notice."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [],
@@ -14486,13 +14748,18 @@ window.familyArchive = {
     [
      32,
      "Brother-in-law"
+    ],
+    [
+     33,
+     "Sister"
     ]
    ],
    "queries": [
     "Fuchs Sándor"
    ],
    "media": [
-    63
+    63,
+    79
    ],
    "section": "mandy"
   },
@@ -14500,36 +14767,60 @@ window.familyArchive = {
    "sex": "F",
    "names": [
     [
+     "Emma Fuchs",
+     "",
+     [
+      "S188"
+     ]
+    ],
+    [
      "Dr. Dévai Ignáczné",
      "",
      [
       "S177"
      ]
+    ],
+    [
+     "Dévai Ignáczné",
+     "Married form without the title in 1906.",
+     [
+      "S188"
+     ]
     ]
    ],
    "events": [],
    "notes": [
-    "Named as a sister-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.",
-    "Only the Hungarian married name is recorded here. Birth name unknown."
+    "Named as a sister-in-law of Dr. Pál Mandel in his family’s notice.",
+    "Berta’s 1906 announcement names Emma Fuchs and gives her married name next to it."
    ],
    "refs": [
+    "S188",
     "S177"
    ],
    "parents": [],
-   "partners": [],
+   "partners": [
+    298
+   ],
    "children": [],
    "siblings": [],
    "other": [
     [
      32,
      "Brother-in-law"
+    ],
+    [
+     33,
+     "Sister"
     ]
    ],
    "queries": [
-    "Dévai Dr. Ignáczné"
+    "Fuchs Emma",
+    "Dévai Dr. Ignáczné",
+    "Dévai Ignáczné"
    ],
    "media": [
-    63
+    63,
+    79
    ],
    "section": "mandy"
   },
@@ -14583,10 +14874,11 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Named as a sister-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified."
+    "Named as a sister-in-law of Dr. Pál Mandel in his family’s notice."
    ],
    "refs": [
-    "S177"
+    "S177",
+    "S188"
    ],
    "parents": [],
    "partners": [],
@@ -14596,13 +14888,552 @@ window.familyArchive = {
     [
      32,
      "Brother-in-law"
+    ],
+    [
+     33,
+     "Sister"
     ]
    ],
    "queries": [
     "Fuchs Júlia"
    ],
    "media": [
-    63
+    63,
+    79
+   ],
+   "section": "mandy"
+  },
+  "306": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Henrik Schultz",
+     "",
+     [
+      "S190",
+      "S191"
+     ]
+    ],
+    [
+     "Dr. Henrik Schulcz",
+     "Surname spelling in his widow’s married name.",
+     [
+      "S188"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 23 FEB 1899 · Budapest, Hungary",
+    "Gynaecologist and head of the women’s department at St. Margaret’s Hospital, Budapest",
+    "Chief physician of the Hungarian branch of the Standard Life Assurance Company",
+    "First assistant to Vilmos Tauffer at the second university clinic for obstetrics and gynaecology · Listed for the 1893–94 academic year.",
+    "Burial · 26 FEB 1899 · Jewish cemetery by Kerepesi Road, Budapest, Hungary"
+   ],
+   "notes": [
+    "The family reported death at 11.30 pm in his 36th year, the fourth year of marriage. Medical notices give his age as 36. His family announced the funeral for 26 February from Andrássy út 4.",
+    "A bibliography of Hungarian medical literature for 1895 lists his article on obstetric techniques in Gyógyászat, issue 44."
+   ],
+   "refs": [
+    "S190",
+    "S191",
+    "S188",
+    "S193",
+    "S194",
+    "S195",
+    "S192"
+   ],
+   "parents": [
+    307,
+    308
+   ],
+   "partners": [
+    292
+   ],
+   "children": [
+    296
+   ],
+   "siblings": [],
+   "other": [
+    [
+     309,
+     "Sister"
+    ],
+    [
+     310,
+     "Sister"
+    ],
+    [
+     311,
+     "Brother"
+    ],
+    [
+     312,
+     "Sister"
+    ],
+    [
+     313,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Schultz Dr. Henrik",
+    "Schulcz Dr. Henrik",
+    "Schultz Henrik",
+    "Schulcz Henrik"
+   ],
+   "media": [
+    79,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "section": "mandy"
+  },
+  "307": {
+   "sex": "M",
+   "names": [
+    [
+     "Jakab Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    308
+   ],
+   "children": [
+    306
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schultz Jakab"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "308": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Schmideg",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    307
+   ],
+   "children": [
+    306
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schmideg Ilona",
+    "Schultz Jakabné"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "309": {
+   "sex": "F",
+   "names": [
+    [
+     "Regina Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ],
+    [
+     "Kohn Árminné",
+     "Married name in Hungarian order. Her husband is listed among the brothers-in-law.",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik."
+   ],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    314
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     306,
+     "Brother"
+    ]
+   ],
+   "queries": [
+    "Schultz Regina",
+    "Kohn Árminné"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "310": {
+   "sex": "F",
+   "names": [
+    [
+     "Mari Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ],
+    [
+     "Stern Bélané",
+     "Married name in Hungarian order. Her husband is listed among the brothers-in-law.",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik."
+   ],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    315
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     306,
+     "Brother"
+    ]
+   ],
+   "queries": [
+    "Schultz Mari",
+    "Stern Bélané"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "311": {
+   "sex": "M",
+   "names": [
+    [
+     "Ármin Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik."
+   ],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     306,
+     "Brother"
+    ]
+   ],
+   "queries": [
+    "Schultz Ármin"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "312": {
+   "sex": "F",
+   "names": [
+    [
+     "Franciska Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ],
+    [
+     "Gróf Vilmosné",
+     "Married name in Hungarian order. Her husband is listed among the brothers-in-law.",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik."
+   ],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    316
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     306,
+     "Brother"
+    ]
+   ],
+   "queries": [
+    "Schultz Franciska",
+    "Gróf Vilmosné"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "313": {
+   "sex": "F",
+   "names": [
+    [
+     "Vilma Schultz",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik."
+   ],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     306,
+     "Brother"
+    ]
+   ],
+   "queries": [
+    "Schultz Vilma"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "314": {
+   "sex": "M",
+   "names": [
+    [
+     "Ármin Kohn",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    309
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kohn Ármin"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "315": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Stern",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    310
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Stern Béla"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "316": {
+   "sex": "M",
+   "names": [
+    [
+     "Vilmos Gróf",
+     "",
+     [
+      "S190"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S190"
+   ],
+   "parents": [],
+   "partners": [
+    312
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gróf Vilmos"
+   ],
+   "media": [
+    81
+   ],
+   "section": "mandy"
+  },
+  "317": {
+   "sex": "M",
+   "names": [
+    [
+     "Hermann Fuchs",
+     "",
+     [
+      "S188"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Berta’s brother. His identity with Sarolta Mandel’s husband Herman Fuchs or with Ármin Fuchs is unverified. These profiles remain separate."
+   ],
+   "refs": [
+    "S188"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     33,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Fuchs Hermann"
+   ],
+   "media": [
+    79
+   ],
+   "section": "mandy"
+  },
+  "318": {
+   "sex": "M",
+   "names": [
+    [
+     "Lipót W. Heidlberg",
+     "",
+     [
+      "S188"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as a brother-in-law in Berta’s notice. The marriage linking him to her family remains unknown."
+   ],
+   "refs": [
+    "S188"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     33,
+     "Sister-in-law"
+    ]
+   ],
+   "queries": [
+    "Heidlberg Lipót W."
+   ],
+   "media": [
+    79
    ],
    "section": "mandy"
   }
@@ -15780,6 +16611,59 @@ window.familyArchive = {
     "https://mek.oszk.hu/07400/07431/07431.pdf#page=148",
     "https://mek.oszk.hu/07400/07431/07431.pdf#page=161",
     "https://mek.oszk.hu/07400/07431/07431.pdf#page=230"
+   ]
+  ],
+  "S188": [
+   "Szabolcs, 30 June 1906, p. 4. Death announcement for Dr. Mandel Pálné, born Berta Fuchs",
+   [
+    "archive/sources/EPA03659_szabolcs_1906_26.pdf#page=4",
+    "https://epa.oszk.hu/03600/03659/00128/pdf/EPA03659_szabolcs_1906_26.pdf#page=4"
+   ]
+  ],
+  "S189": [
+   "Egyenlőség, 1 July 1906, PDF p. 12. Berta Fuchs and Pál Mandl",
+   [
+    "archive/sources/XXV-26-19060701.pdf#page=12",
+    "https://dspace.bcucluj.ro/bitstream/123456789/91574/1/XXV-26-19060701.pdf#page=12"
+   ]
+  ],
+  "S190": [
+   "Budapesti Napló, 25 February 1899, p. 11. Henrik Schultz’s family and employer announcements. See also pp. 6–7",
+   [
+    "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11",
+    "https://epa.oszk.hu/04300/04337/00056/pdf/EPA04337_budapesti_naplo_1899_056.pdf#page=11"
+   ]
+  ],
+  "S191": [
+   "Egyenlőség, 26 February 1899, PDF p. 10. Death of Dr. Henrik Schultz, husband of Pál Mandel’s daughter",
+   [
+    "archive/sources/XVIII-09-18990226.pdf#page=10",
+    "https://dspace.bcucluj.ro/bitstream/123456789/91209/1/XVIII-09-18990226.pdf#page=10"
+   ]
+  ],
+  "S192": [
+   "Egyenlőség, 5 March 1899, PDF p. 10. Funeral of Dr. Henrik Schultz",
+   [
+    "archive/sources/XVIII-10-18990305.pdf#page=10",
+    "https://dspace.bcucluj.ro/bitstream/123456789/91210/1/XVIII-10-18990305.pdf#page=10"
+   ]
+  ],
+  "S193": [
+   "Orvosi Hetilap, 5 March 1899, PDF p. 8. Dr. Henrik Schultz, Budapest gynaecologist",
+   [
+    "https://real-j.mtak.hu/11158/3/650.1899.03.05.pdf#page=8"
+   ]
+  ],
+  "S194": [
+   "Budapest Royal Hungarian University almanac, 1893–94, PDF pp. 30 and 50. Staff of the second obstetrics and gynaecology clinic",
+   [
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201893-94_.pdf#page=50"
+   ]
+  ],
+  "S195": [
+   "Balázs Kenyeres, A magyar orvosi szakirodalom 1895-ben, p. 173. Publication by Dr. Henrik Schultz",
+   [
+    "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13"
    ]
   ]
  },
@@ -17113,6 +17997,190 @@ window.familyArchive = {
    "credit": "Századunk névváltoztatásai · PDF p. 230 · National Széchényi Library, MEK",
    "url": "https://mek.oszk.hu/07400/07431/07431.pdf#page=230",
    "license": "Historical name index excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fuchs-1906.png",
+   "title": "Berta Fuchs and her five children",
+   "date": "30 Jun 1906",
+   "caption": "Pál Mandel names Paula, Béla, Margit, Sándor and György. The notice lists six siblings of Berta, including Emma Fuchs with her married name Dévai Ignáczné.",
+   "ids": [
+    33,
+    32,
+    119,
+    117,
+    291,
+    292,
+    293,
+    294,
+    298,
+    299,
+    301,
+    302,
+    303,
+    305,
+    306,
+    317,
+    318
+   ],
+   "credit": "Szabolcs · PDF p. 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA03659_szabolcs_1906_26.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/berta-death.png",
+   "title": "Berta’s death in Svábhegy",
+   "date": "1 Jul 1906",
+   "caption": "The writer uses Mandl for Pál and Dr. Mandl Pálné for Berta. Rabbi Sámuel Kohn spoke at her funeral.",
+   "ids": [
+    33,
+    32
+   ],
+   "credit": "Egyenlőség · PDF p. 12 · Lucian Blaga Central University Library, Cluj-Napoca",
+   "url": "archive/sources/XXV-26-19060701.pdf#page=12",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-family.png",
+   "title": "Margit names her daughter Lili",
+   "date": "25 Feb 1899",
+   "caption": "Margit Mandel, widow of Dr. Henrik Schultz, announced his death on behalf of herself and their daughter Lili. Both sets of parents, five siblings and relatives by marriage appear below.",
+   "ids": [
+    306,
+    292,
+    296,
+    32,
+    33,
+    117,
+    119,
+    291,
+    293,
+    294,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316
+   ],
+   "credit": "Budapesti Napló · PDF p. 11 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-firm.png",
+   "title": "A second notice for Dr. Henrik Schultz",
+   "date": "25 Feb 1899",
+   "caption": "The Hungarian branch of the Standard Life Assurance Company remembered its chief physician. The announcement gives the same time of death and address as the family’s notice.",
+   "ids": [
+    306
+   ],
+   "credit": "Budapesti Napló · PDF p. 11 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-1899.png",
+   "title": "From Tauffer’s clinic to St. Margaret’s Hospital",
+   "date": "26 Feb 1899",
+   "caption": "Henrik was a gynaecologist. The report names his wife as a daughter of the member of parliament Pál Mandel.",
+   "ids": [
+    306,
+    292,
+    32
+   ],
+   "credit": "Egyenlőség · PDF p. 10 · Lucian Blaga Central University Library, Cluj-Napoca",
+   "url": "archive/sources/XVIII-09-18990226.pdf#page=10",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-funeral.png",
+   "title": "Two doctors bid Henrik farewell",
+   "date": "5 Mar 1899",
+   "caption": "The funeral report names Pál Mandel as Henrik’s father-in-law. Dr. Gusztáv Engel and Dr. Gyula Fejér spoke. The shared Fejér surname alone establishes no relationship.",
+   "ids": [
+    306,
+    32
+   ],
+   "credit": "Egyenlőség · PDF p. 10 · Lucian Blaga Central University Library, Cluj-Napoca",
+   "url": "archive/sources/XVIII-10-18990305.pdf#page=10",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/henrik-med.png",
+   "title": "A notice in the medical press",
+   "date": "5 Mar 1899",
+   "caption": "Orvosi Hetilap names Henrik Schultz as a Budapest gynaecologist and gives his age as 36. His family placed him in his 36th year.",
+   "ids": [
+    306
+   ],
+   "credit": "Orvosi Hetilap · PDF p. 8 · Library and Information Centre, Hungarian Academy of Sciences",
+   "url": "https://real-j.mtak.hu/11158/3/650.1899.03.05.pdf#page=8",
+   "license": "Historical publication excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-bp6.png",
+   "title": "Henrik’s medical career",
+   "date": "25 Feb 1899",
+   "caption": "A brief obituary traces Henrik’s work from Professor Tauffer’s clinic to St. Margaret’s Hospital. The date implied by “yesterday” conflicts with the two signed notices on page 11.",
+   "ids": [
+    306
+   ],
+   "credit": "Budapesti Napló · PDF p. 6 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=6",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-bp7.png",
+   "title": "Pál’s daughter and her first marriage",
+   "date": "25 Feb 1899",
+   "caption": "The obituary continues on the next page. It identifies Henrik’s wife as Pál Mandel’s daughter and places the wedding about four years earlier.",
+   "ids": [
+    306,
+    292,
+    32
+   ],
+   "credit": "Budapesti Napló · PDF p. 7 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=7",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-clinic.png",
+   "title": "Henrik at the university clinic",
+   "date": "1893–94",
+   "caption": "The second obstetrics and gynaecology clinic lists Vilmos Tauffer as director and Dr. Henrik Schultz as first assistant. The address was Rökk-Szilárd utca 33.",
+   "ids": [
+    306
+   ],
+   "credit": "Budapest university almanac · PDF p. 50 · Semmelweis University Library",
+   "url": "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201893-94_.pdf#page=50",
+   "license": "Historical publication excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schultz-pub.png",
+   "title": "An article on obstetrics",
+   "date": "1895",
+   "caption": "The annual bibliography credits Henrik Schultz with an article published in Gyógyászat, issue 44.",
+   "ids": [
+    306
+   ],
+   "credit": "A magyar orvosi szakirodalom 1895-ben · PDF p. 13 · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13",
+   "license": "Historical publication excerpt"
   }
  ],
  "timeline": [
@@ -17693,6 +18761,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    307,
+    308
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 124
+  },
+  {
+   "ids": [
     35,
     116
    ],
@@ -17731,10 +18809,60 @@ window.familyArchive = {
     32,
     33
    ],
-   "union": "Married · date unknown",
+   "union": "Married · 42nd year in 1906",
    "place": "",
    "date": "",
    "family": 13
+  },
+  {
+   "ids": [
+    298,
+    303
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 128
+  },
+  {
+   "ids": [
+    299
+   ]
+  },
+  {
+   "ids": [
+    300
+   ]
+  },
+  {
+   "ids": [
+    301
+   ]
+  },
+  {
+   "ids": [
+    302
+   ]
+  },
+  {
+   "ids": [
+    304
+   ]
+  },
+  {
+   "ids": [
+    305
+   ]
+  },
+  {
+   "ids": [
+    317
+   ]
+  },
+  {
+   "ids": [
+    318
+   ]
   },
   {
    "ids": [
@@ -18018,13 +19146,73 @@ window.familyArchive = {
   },
   {
    "ids": [
-    295,
-    292
+    306,
+    292,
+    295
+   ],
+   "unions": [
+    {
+     "ids": [
+      306,
+      292
+     ],
+     "union": "First marriage · by 1899",
+     "place": "",
+     "date": "",
+     "family": 123
+    },
+    {
+     "ids": [
+      295,
+      292
+     ],
+     "union": "Remarried by 1908",
+     "place": "",
+     "date": "",
+     "family": 122
+    }
+   ],
+   "family": 123
+  },
+  {
+   "ids": [
+    311
+   ]
+  },
+  {
+   "ids": [
+    313
+   ]
+  },
+  {
+   "ids": [
+    314,
+    309
    ],
    "union": "Married · date unknown",
    "place": "",
    "date": "",
-   "family": 122
+   "family": 125
+  },
+  {
+   "ids": [
+    315,
+    310
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 126
+  },
+  {
+   "ids": [
+    316,
+    312
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 127
   },
   {
    "ids": [
@@ -18084,46 +19272,6 @@ window.familyArchive = {
   {
    "ids": [
     21
-   ]
-  },
-  {
-   "ids": [
-    298
-   ]
-  },
-  {
-   "ids": [
-    299
-   ]
-  },
-  {
-   "ids": [
-    300
-   ]
-  },
-  {
-   "ids": [
-    301
-   ]
-  },
-  {
-   "ids": [
-    302
-   ]
-  },
-  {
-   "ids": [
-    303
-   ]
-  },
-  {
-   "ids": [
-    304
-   ]
-  },
-  {
-   "ids": [
-    305
    ]
   },
   {
@@ -21274,6 +22422,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1899,
+    2,
+    23
+   ],
+   "date": "23 February 1899",
+   "kind": "Death",
+   "ids": [
+    306
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1900,
     0,
     0
@@ -21411,6 +22573,20 @@ window.familyArchive = {
     29
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1906,
+    6,
+    27
+   ],
+   "date": "27 June 1906",
+   "kind": "Death",
+   "ids": [
+    33
+   ],
+   "place": "Svábhegy, Budapest, Hungary",
    "group": null
   },
   {

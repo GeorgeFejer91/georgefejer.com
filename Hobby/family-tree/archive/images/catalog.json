@@ -1328,5 +1328,189 @@
     "credit": "Századunk névváltoztatásai · PDF p. 230 · National Széchényi Library, MEK",
     "url": "https://mek.oszk.hu/07400/07431/07431.pdf#page=230",
     "license": "Historical name index excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fuchs-1906.png",
+    "title": "Berta Fuchs and her five children",
+    "date": "30 Jun 1906",
+    "caption": "Pál Mandel names Paula, Béla, Margit, Sándor and György. The notice lists six siblings of Berta, including Emma Fuchs with her married name Dévai Ignáczné.",
+    "ids": [
+      33,
+      32,
+      119,
+      117,
+      291,
+      292,
+      293,
+      294,
+      298,
+      299,
+      301,
+      302,
+      303,
+      305,
+      306,
+      317,
+      318
+    ],
+    "credit": "Szabolcs · PDF p. 4 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA03659_szabolcs_1906_26.pdf#page=4",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/berta-death.png",
+    "title": "Berta’s death in Svábhegy",
+    "date": "1 Jul 1906",
+    "caption": "The writer uses Mandl for Pál and Dr. Mandl Pálné for Berta. Rabbi Sámuel Kohn spoke at her funeral.",
+    "ids": [
+      33,
+      32
+    ],
+    "credit": "Egyenlőség · PDF p. 12 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/XXV-26-19060701.pdf#page=12",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-family.png",
+    "title": "Margit names her daughter Lili",
+    "date": "25 Feb 1899",
+    "caption": "Margit Mandel, widow of Dr. Henrik Schultz, announced his death on behalf of herself and their daughter Lili. Both sets of parents, five siblings and relatives by marriage appear below.",
+    "ids": [
+      306,
+      292,
+      296,
+      32,
+      33,
+      117,
+      119,
+      291,
+      293,
+      294,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316
+    ],
+    "credit": "Budapesti Napló · PDF p. 11 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-firm.png",
+    "title": "A second notice for Dr. Henrik Schultz",
+    "date": "25 Feb 1899",
+    "caption": "The Hungarian branch of the Standard Life Assurance Company remembered its chief physician. The announcement gives the same time of death and address as the family’s notice.",
+    "ids": [
+      306
+    ],
+    "credit": "Budapesti Napló · PDF p. 11 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-1899.png",
+    "title": "From Tauffer’s clinic to St. Margaret’s Hospital",
+    "date": "26 Feb 1899",
+    "caption": "Henrik was a gynaecologist. The report names his wife as a daughter of the member of parliament Pál Mandel.",
+    "ids": [
+      306,
+      292,
+      32
+    ],
+    "credit": "Egyenlőség · PDF p. 10 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/XVIII-09-18990226.pdf#page=10",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-funeral.png",
+    "title": "Two doctors bid Henrik farewell",
+    "date": "5 Mar 1899",
+    "caption": "The funeral report names Pál Mandel as Henrik’s father-in-law. Dr. Gusztáv Engel and Dr. Gyula Fejér spoke. The shared Fejér surname alone establishes no relationship.",
+    "ids": [
+      306,
+      32
+    ],
+    "credit": "Egyenlőség · PDF p. 10 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/XVIII-10-18990305.pdf#page=10",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/henrik-med.png",
+    "title": "A notice in the medical press",
+    "date": "5 Mar 1899",
+    "caption": "Orvosi Hetilap names Henrik Schultz as a Budapest gynaecologist and gives his age as 36. His family placed him in his 36th year.",
+    "ids": [
+      306
+    ],
+    "credit": "Orvosi Hetilap · PDF p. 8 · Library and Information Centre, Hungarian Academy of Sciences",
+    "url": "https://real-j.mtak.hu/11158/3/650.1899.03.05.pdf#page=8",
+    "license": "Historical publication excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-bp6.png",
+    "title": "Henrik’s medical career",
+    "date": "25 Feb 1899",
+    "caption": "A brief obituary traces Henrik’s work from Professor Tauffer’s clinic to St. Margaret’s Hospital. The date implied by “yesterday” conflicts with the two signed notices on page 11.",
+    "ids": [
+      306
+    ],
+    "credit": "Budapesti Napló · PDF p. 6 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=6",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-bp7.png",
+    "title": "Pál’s daughter and her first marriage",
+    "date": "25 Feb 1899",
+    "caption": "The obituary continues on the next page. It identifies Henrik’s wife as Pál Mandel’s daughter and places the wedding about four years earlier.",
+    "ids": [
+      306,
+      292,
+      32
+    ],
+    "credit": "Budapesti Napló · PDF p. 7 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=7",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-clinic.png",
+    "title": "Henrik at the university clinic",
+    "date": "1893–94",
+    "caption": "The second obstetrics and gynaecology clinic lists Vilmos Tauffer as director and Dr. Henrik Schultz as first assistant. The address was Rökk-Szilárd utca 33.",
+    "ids": [
+      306
+    ],
+    "credit": "Budapest university almanac · PDF p. 50 · Semmelweis University Library",
+    "url": "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201893-94_.pdf#page=50",
+    "license": "Historical publication excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schultz-pub.png",
+    "title": "An article on obstetrics",
+    "date": "1895",
+    "caption": "The annual bibliography credits Henrik Schultz with an article published in Gyógyászat, issue 44.",
+    "ids": [
+      306
+    ],
+    "credit": "A magyar orvosi szakirodalom 1895-ben · PDF p. 13 · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13",
+    "license": "Historical publication excerpt"
   }
 ]

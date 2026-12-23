@@ -816,7 +816,6 @@
 2 FILE archive/images/pal-mandel-1896.jpeg
 3 FORM jpeg
 2 TITL Pál Mandel, parliamentarian
-1 FAMS @F49@
 1 BURI
 2 DATE 9 FEB 1908
 2 PLAC Jewish cemetery by Kerepesi Road, Budapest, Hungary
@@ -831,12 +830,35 @@
 1 SOUR @S177@
 1 SOUR @S181@
 1 SOUR @S182@
+1 NAME Dr. Pál /Mandl/
+2 NOTE Spelling in the account of his wife’s death.
+2 SOUR @S189@
 0 @I33@ INDI
-1 NAME /Fuchs/
+1 NAME Berta /Fuchs/
+2 SOUR @S188@
+2 SOUR @S189@
 1 SEX F
-1 NOTE OCR of the 1890 notice suggests Barta or Berta. Given name uncertain.
+1 NOTE Two accounts in 1906 resolve the unclear given name in the 1890 notice. Both name Berta Fuchs.
 1 FAMS @F13@
 1 SOUR @S21@
+1 NAME Dr. /Mandel/ Pálné
+2 NOTE Married name in her husband’s announcement and in the 1899 Schultz notice.
+2 SOUR @S188@
+1 NAME Dr. /Mandl/ Pálné
+2 NOTE Married spelling in Egyenlőség.
+2 SOUR @S189@
+1 DEAT
+2 DATE 27 JUN 1906
+2 PLAC Svábhegy, Budapest, Hungary
+2 SOUR @S188@
+2 SOUR @S189@
+1 BURI
+2 DATE 29 JUN 1906
+2 PLAC Jewish cemetery by Kerepesi Road, Budapest, Hungary
+2 SOUR @S188@
+2 SOUR @S189@
+1 NOTE Her family said she was in her 60th year and the 42nd year of marriage. The paper announced burial on 29 June at 11 am. A later account confirms the burial and names Rabbi Sámuel Kohn.
+1 SOUR @S189@
 0 @I34@ INDI
 1 NAME Mór /Mandel/
 1 SEX M
@@ -923,6 +945,8 @@
 1 NAME Hermann /Fuchs/
 2 NOTE Variant given name in the newspaper.
 2 SOUR @S160@
+1 NOTE A brother of Berta Fuchs appears as Hermann Fuchs in 1906. A shared name is insufficient to identify him as Sarolta’s husband.
+1 SOUR @S188@
 0 @I42@ INDI
 1 NAME Mihály /Mandel/
 1 SEX M
@@ -1966,6 +1990,10 @@
 2 NOTE Form used as Pál Mandel’s son-in-law.
 2 SOUR @S177@
 1 SOUR @S187@
+1 NAME Kántorjánosi /Mándi/ Samu
+2 NOTE Spelling printed in his mother-in-law’s notice.
+2 SOUR @S188@
+1 SOUR @S190@
 0 @I118@ INDI
 1 NAME Géza /Mándy/
 2 SOUR @S84@
@@ -1988,13 +2016,16 @@
 2 DATE 1867
 2 PLAC Budapest, Hungary
 2 SOUR @S84@
-1 NOTE Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Paula’s mother has yet to be verified.
+1 NOTE Kempelen names her as Sámuel’s wife. Egyenlőség identifies his father-in-law as Pál Mandel, the MP. Her mother Berta’s 1906 notice names Paula by her married name.
 1 SOUR @S83@
-1 FAMC @F49@
+1 FAMC @F13@
 1 FAMS @F50@
 1 NAME Kántorjánosi /Mándy/ Samuné
 2 NOTE Married name in Hungarian order. The notice also names her as Paula Mandel.
 2 SOUR @S177@
+1 NAME Kántorjánosi /Mándi/ Samuné
+2 NOTE Married name printed with a final i in 1906. Her father’s 1908 notice uses y.
+2 SOUR @S188@
 0 @I120@ INDI
 1 NAME Margit /Fischer/
 2 SOUR @S84@
@@ -3941,10 +3972,13 @@
 1 NAME Béla /Mándi/
 2 SOUR @S177@
 1 SEX M
-1 FAMC @F49@
+1 FAMC @F13@
 1 NOTE His father used Mandel. His own earlier surname has yet to be verified.
 1 NOTE The name index lists a Béla Mandl of Budapest who became Mándi under decree 76792/1891. It gives no parent. Identification is uncertain.
 1 SOUR @S187@
+1 NAME Béla /Mándy/
+2 NOTE Spelling in Henrik Schultz’s family notice. The later notice spells it Mándi.
+2 SOUR @S190@
 0 @I292@ INDI
 1 NAME Margit /Mandel/
 2 SOUR @S177@
@@ -3952,21 +3986,48 @@
 1 NAME Dr. /Fenyő/ Sománé
 2 NOTE Married name in Hungarian order. Her husband appears among the sons-in-law.
 2 SOUR @S177@
+1 FAMC @F13@
+1 NAME Özv. Dr. /Schultz/ Henrikné
+2 NOTE Widowed married form in her husband’s death announcement, next to Mandel Margit.
+2 SOUR @S190@
+1 NAME Özv. Dr. /Schulcz/ Henrikné
+2 NOTE Spelling used in her mother’s 1906 death announcement.
+2 SOUR @S188@
+1 NOTE In 1899 Margit named Lili as her daughter with Henrik Schultz. Still a widow in June 1906, she was married to Dr. Soma Fenyő by February 1908.
+1 SOUR @S190@
+1 FAMS @F123@
 1 FAMS @F122@
-1 FAMC @F49@
 0 @I293@ INDI
 1 NAME Dr. Sándor /Mándi/
 2 SOUR @S177@
 1 SEX M
 1 NOTE The notice names him among the children. Dr. Sándor Mándy appears separately among the grandchildren.
-1 FAMC @F49@
-1 NOTE His father used Mandel. His own earlier surname has yet to be verified.
+1 FAMC @F13@
+1 NOTE The 1899 list of brothers-in-law gives Mandel. The 1908 list of children gives Mándi. The legal change date remains unknown.
+1 NAME Sándor /Mandel/
+2 NOTE Earlier surname in the Schultz family notice.
+2 SOUR @S190@
+1 EVEN
+2 TYPE Surname change from Mandel to Mándi
+2 DATE BET 25 FEB 1899 AND 9 FEB 1908
+2 NOTE Interval between printed names. The decree has yet to be located.
+2 SOUR @S190@
+2 SOUR @S177@
 0 @I294@ INDI
 1 NAME György /Mándi/
 2 SOUR @S177@
 1 SEX M
-1 FAMC @F49@
-1 NOTE His father used Mandel. His own earlier surname has yet to be verified.
+1 FAMC @F13@
+1 NOTE The 1899 list of brothers-in-law gives Mandel. The 1908 list of children gives Mándi. The legal change date remains unknown.
+1 NAME György /Mandel/
+2 NOTE Earlier surname in the Schultz family notice.
+2 SOUR @S190@
+1 EVEN
+2 TYPE Surname change from Mandel to Mándi
+2 DATE BET 25 FEB 1899 AND 9 FEB 1908
+2 NOTE Interval between printed names. The decree has yet to be located.
+2 SOUR @S190@
+2 SOUR @S177@
 0 @I295@ INDI
 1 NAME Dr. Soma /Fenyő/
 2 SOUR @S177@
@@ -3976,10 +4037,14 @@
 1 NAME Lilly /Schultz/
 2 SOUR @S177@
 1 SEX F
-1 NOTE The 1908 notice identifies Pál Mandel as a grandfather. It leaves the intervening parent unnamed.
+1 NOTE Her mother’s 1899 announcement names Lili as the daughter of Margit Mandel and Dr. Henrik Schultz. Pál’s 1908 notice spells her name Lilly.
 1 ASSO @I32@
 2 RELA Grandfather
 2 SOUR @S177@
+1 NAME Lili /Schultz/
+2 NOTE Form in her father’s family notice.
+2 SOUR @S190@
+1 FAMC @F123@
 0 @I297@ INDI
 1 NAME Pál /Mándi/
 2 SOUR @S177@
@@ -3993,18 +4058,24 @@
 1 NAME Dr. Ignácz /Dévai/
 2 SOUR @S177@
 1 SEX M
-1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 SOUR @S188@
+1 FAMS @F128@
 0 @I299@ INDI
 1 NAME Vilmos /Fuchs/
 2 SOUR @S177@
 1 SEX M
-1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 SOUR @S188@
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
 0 @I300@ INDI
 1 NAME Ármin /Fuchs/
 2 SOUR @S177@
@@ -4013,31 +4084,51 @@
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 NOTE Berta’s notice names a brother Hermann. Pál’s notice names a brother-in-law Ármin. The two records do not establish that they refer to one man.
+1 SOUR @S188@
 0 @I301@ INDI
 1 NAME Emánuel /Fuchs/
 2 SOUR @S177@
 1 SEX M
-1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 SOUR @S188@
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
 0 @I302@ INDI
 1 NAME Sándor /Fuchs/
 2 SOUR @S177@
 1 SEX M
-1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a brother-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 SOUR @S188@
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
 0 @I303@ INDI
+1 NAME Emma /Fuchs/
+2 SOUR @S188@
 1 NAME Dr. /Dévai/ Ignáczné
 2 SOUR @S177@
 1 SEX F
-1 NOTE Named as a sister-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a sister-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
-1 NOTE Only the Hungarian married name is recorded here. Birth name unknown.
+1 NOTE Berta’s 1906 announcement names Emma Fuchs and gives her married name next to it.
+1 SOUR @S188@
+1 NAME /Dévai/ Ignáczné
+2 NOTE Married form without the title in 1906.
+2 SOUR @S188@
+1 FAMS @F128@
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
 0 @I304@ INDI
 1 NAME /Mandel/ Józsefné
 2 SOUR @S177@
@@ -4051,10 +4142,138 @@
 1 NAME Júlia /Fuchs/
 2 SOUR @S177@
 1 SEX F
-1 NOTE Named as a sister-in-law of Dr. Pál Mandel in his family’s notice. The precise connection is unverified.
+1 NOTE Named as a sister-in-law of Dr. Pál Mandel in his family’s notice.
 1 ASSO @I32@
 2 RELA Brother-in-law
 2 SOUR @S177@
+1 SOUR @S188@
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
+0 @I306@ INDI
+1 NAME Dr. Henrik /Schultz/
+2 SOUR @S190@
+2 SOUR @S191@
+1 SEX M
+1 DEAT
+2 DATE 23 FEB 1899
+2 PLAC Budapest, Hungary
+2 SOUR @S190@
+1 NAME Dr. Henrik /Schulcz/
+2 NOTE Surname spelling in his widow’s married name.
+2 SOUR @S188@
+1 OCCU Gynaecologist and head of the women’s department at St. Margaret’s Hospital, Budapest
+2 SOUR @S191@
+2 SOUR @S193@
+1 OCCU Chief physician of the Hungarian branch of the Standard Life Assurance Company
+2 SOUR @S190@
+1 NOTE The family reported death at 11.30 pm in his 36th year, the fourth year of marriage. Medical notices give his age as 36. His family announced the funeral for 26 February from Andrássy út 4.
+1 SOUR @S190@
+1 OCCU First assistant to Vilmos Tauffer at the second university clinic for obstetrics and gynaecology
+2 NOTE Listed for the 1893–94 academic year.
+2 SOUR @S194@
+1 NOTE A bibliography of Hungarian medical literature for 1895 lists his article on obstetric techniques in Gyógyászat, issue 44.
+1 SOUR @S195@
+1 BURI
+2 DATE 26 FEB 1899
+2 PLAC Jewish cemetery by Kerepesi Road, Budapest, Hungary
+2 SOUR @S190@
+2 SOUR @S192@
+1 FAMS @F123@
+1 FAMC @F124@
+0 @I307@ INDI
+1 NAME Jakab /Schultz/
+2 SOUR @S190@
+1 SEX M
+1 FAMS @F124@
+0 @I308@ INDI
+1 NAME Ilona /Schmideg/
+2 SOUR @S190@
+1 SEX F
+1 FAMS @F124@
+0 @I309@ INDI
+1 NAME Regina /Schultz/
+2 SOUR @S190@
+1 SEX F
+1 NOTE Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik.
+1 ASSO @I306@
+2 RELA Brother
+2 SOUR @S190@
+1 NAME /Kohn/ Árminné
+2 NOTE Married name in Hungarian order. Her husband is listed among the brothers-in-law.
+2 SOUR @S190@
+1 FAMS @F125@
+0 @I310@ INDI
+1 NAME Mari /Schultz/
+2 SOUR @S190@
+1 SEX F
+1 NOTE Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik.
+1 ASSO @I306@
+2 RELA Brother
+2 SOUR @S190@
+1 NAME /Stern/ Bélané
+2 NOTE Married name in Hungarian order. Her husband is listed among the brothers-in-law.
+2 SOUR @S190@
+1 FAMS @F126@
+0 @I311@ INDI
+1 NAME Ármin /Schultz/
+2 SOUR @S190@
+1 SEX M
+1 NOTE Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik.
+1 ASSO @I306@
+2 RELA Brother
+2 SOUR @S190@
+0 @I312@ INDI
+1 NAME Franciska /Schultz/
+2 SOUR @S190@
+1 SEX F
+1 NOTE Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik.
+1 ASSO @I306@
+2 RELA Brother
+2 SOUR @S190@
+1 NAME /Gróf/ Vilmosné
+2 NOTE Married name in Hungarian order. Her husband is listed among the brothers-in-law.
+2 SOUR @S190@
+1 FAMS @F127@
+0 @I313@ INDI
+1 NAME Vilma /Schultz/
+2 SOUR @S190@
+1 SEX F
+1 NOTE Named among Henrik’s siblings in the 1899 family notice. The parents are named specifically for Henrik.
+1 ASSO @I306@
+2 RELA Brother
+2 SOUR @S190@
+0 @I314@ INDI
+1 NAME Ármin /Kohn/
+2 SOUR @S190@
+1 SEX M
+1 FAMS @F125@
+0 @I315@ INDI
+1 NAME Béla /Stern/
+2 SOUR @S190@
+1 SEX M
+1 FAMS @F126@
+0 @I316@ INDI
+1 NAME Vilmos /Gróf/
+2 SOUR @S190@
+1 SEX M
+1 FAMS @F127@
+0 @I317@ INDI
+1 NAME Hermann /Fuchs/
+2 SOUR @S188@
+1 SEX M
+1 NOTE Berta’s brother. His identity with Sarolta Mandel’s husband Herman Fuchs or with Ármin Fuchs is unverified. These profiles remain separate.
+1 ASSO @I33@
+2 RELA Sister
+2 SOUR @S188@
+0 @I318@ INDI
+1 NAME Lipót W. /Heidlberg/
+2 SOUR @S188@
+1 SEX M
+1 NOTE Named as a brother-in-law in Berta’s notice. The marriage linking him to her family remains unknown.
+1 ASSO @I33@
+2 RELA Sister-in-law
+2 SOUR @S188@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -4161,7 +4380,21 @@
 0 @F13@ FAM
 1 HUSB @I32@
 1 WIFE @I33@
+1 CHIL @I119@
+1 CHIL @I291@
+1 CHIL @I292@
+1 CHIL @I293@
+1 CHIL @I294@
+1 MARR Y
+2 NOTE In their 42nd year of marriage in June 1906.
+2 SOUR @S188@
 1 SOUR @S21@
+1 SOUR @S83@
+1 SOUR @S84@
+1 SOUR @S177@
+1 SOUR @S188@
+1 SOUR @S189@
+1 SOUR @S190@
 0 @F14@ FAM
 1 HUSB @I34@
 1 WIFE @I37@
@@ -4388,16 +4621,6 @@
 1 SOUR @S83@
 1 SOUR @S84@
 1 SOUR @S88@
-0 @F49@ FAM
-1 HUSB @I32@
-1 CHIL @I119@
-1 CHIL @I291@
-1 CHIL @I292@
-1 CHIL @I293@
-1 CHIL @I294@
-1 SOUR @S83@
-1 SOUR @S84@
-1 SOUR @S177@
 0 @F50@ FAM
 1 HUSB @I117@
 1 WIFE @I119@
@@ -4892,6 +5115,42 @@
 0 @F122@ FAM
 1 HUSB @I295@
 1 WIFE @I292@
+1 MARR Y
+2 NOTE Margit was widowed in June 1906 and remarried by February 1908.
+2 SOUR @S188@
+2 SOUR @S177@
+1 SOUR @S177@
+0 @F123@ FAM
+1 HUSB @I306@
+1 WIFE @I292@
+1 CHIL @I296@
+1 MARR Y
+2 NOTE In their fourth year of marriage in February 1899.
+2 SOUR @S190@
+1 SOUR @S190@
+1 SOUR @S191@
+1 SOUR @S188@
+0 @F124@ FAM
+1 HUSB @I307@
+1 WIFE @I308@
+1 CHIL @I306@
+1 SOUR @S190@
+0 @F125@ FAM
+1 HUSB @I314@
+1 WIFE @I309@
+1 SOUR @S190@
+0 @F126@ FAM
+1 HUSB @I315@
+1 WIFE @I310@
+1 SOUR @S190@
+0 @F127@ FAM
+1 HUSB @I316@
+1 WIFE @I312@
+1 SOUR @S190@
+0 @F128@ FAM
+1 HUSB @I298@
+1 WIFE @I303@
+1 SOUR @S188@
 1 SOUR @S177@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
@@ -5513,4 +5772,33 @@
 1 NOTE https://mek.oszk.hu/07400/07431/07431.pdf#page=148
 1 NOTE https://mek.oszk.hu/07400/07431/07431.pdf#page=161
 1 NOTE https://mek.oszk.hu/07400/07431/07431.pdf#page=230
+0 @S188@ SOUR
+1 TITL Szabolcs, 30 June 1906, p. 4. Death announcement for Dr. Mandel Pálné, born Berta Fuchs
+1 NOTE archive/sources/EPA03659_szabolcs_1906_26.pdf#page=4
+1 NOTE https://epa.oszk.hu/03600/03659/00128/pdf/EPA03659_szabolcs_1906_26.pdf#page=4
+0 @S189@ SOUR
+1 TITL Egyenlőség, 1 July 1906, PDF p. 12. Berta Fuchs and Pál Mandl
+1 NOTE archive/sources/XXV-26-19060701.pdf#page=12
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91574/1/XXV-26-19060701.pdf#page=12
+0 @S190@ SOUR
+1 TITL Budapesti Napló, 25 February 1899, p. 11. Henrik Schultz’s family and employer announcements. See also pp. 6–7
+1 NOTE archive/sources/EPA04337_budapesti_naplo_1899_056.pdf#page=11
+1 NOTE https://epa.oszk.hu/04300/04337/00056/pdf/EPA04337_budapesti_naplo_1899_056.pdf#page=11
+0 @S191@ SOUR
+1 TITL Egyenlőség, 26 February 1899, PDF p. 10. Death of Dr. Henrik Schultz, husband of Pál Mandel’s daughter
+1 NOTE archive/sources/XVIII-09-18990226.pdf#page=10
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91209/1/XVIII-09-18990226.pdf#page=10
+0 @S192@ SOUR
+1 TITL Egyenlőség, 5 March 1899, PDF p. 10. Funeral of Dr. Henrik Schultz
+1 NOTE archive/sources/XVIII-10-18990305.pdf#page=10
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91210/1/XVIII-10-18990305.pdf#page=10
+0 @S193@ SOUR
+1 TITL Orvosi Hetilap, 5 March 1899, PDF p. 8. Dr. Henrik Schultz, Budapest gynaecologist
+1 NOTE https://real-j.mtak.hu/11158/3/650.1899.03.05.pdf#page=8
+0 @S194@ SOUR
+1 TITL Budapest Royal Hungarian University almanac, 1893–94, PDF pp. 30 and 50. Staff of the second obstetrics and gynaecology clinic
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201893-94_.pdf#page=50
+0 @S195@ SOUR
+1 TITL Balázs Kenyeres, A magyar orvosi szakirodalom 1895-ben, p. 173. Publication by Dr. Henrik Schultz
+1 NOTE https://epa.oszk.hu/01400/01495/00016/pdf/161-184.pdf#page=13
 0 TRLR

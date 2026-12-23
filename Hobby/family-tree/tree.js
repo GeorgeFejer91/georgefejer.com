@@ -29,9 +29,10 @@
     224:'born 1780',229:'botanist',255:'minister',242:'born 1765',243:'born 1767',
     248:'born 1782',250:'born 1787',256:'born 1710',258:'born before 1740',
     259:'born 1742',260:'born 1744',261:'born 1746',264:'born 1754',262:'born 1749',270:'born 1796',
-    274:'notary in Császár',275:'minister in Dömsöd',279:'born 1792'
+    274:'notary in Császár',275:'minister in Dömsöd',279:'born 1792',
+    41:'husband of Sarolta Mandel',317:'brother of Berta Fuchs'
   };
-  const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
+  const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
   let kind = 'All', moreImages = false;
   const pages = [];
@@ -190,16 +191,17 @@
     content.append(variants);
     for(const s of [...p.events,...p.notes])content.append(el('p',s));
     const household=home.get(id);
-    if(household?.union){
-      const other=household.ids.find(i=>i!==id);
+    const marriages=unionsOf(household).filter(g=>g.ids.includes(id));
+    for(const g of marriages){
+      const other=g.ids.find(i=>i!==id);
       const marriage=el('div','','relations');
-      marriage.append(el('strong',household.union),related(other));
+      marriage.append(el('strong',g.union),related(other));
       content.append(marriage);
     }
     if(p.section)content.append(link('Read the family history →','archive/research.html#'+p.section));
     if(id===4 || id===13)content.append(el('p','Arthur was Ilona’s father. Róza’s maternity for Ilona is unverified.'));
     for(const [key,label] of [['parents','Parents recorded'],['partners','Spouse'],['children','Children'],['siblings','Shared parent']]) {
-      if(!p[key].length||key==='partners'&&household?.union)continue;
+      if(!p[key].length||key==='partners'&&marriages.length)continue;
       const row=el('div','','relations');
       row.append(el('strong',label),...p[key].map(related));content.append(row);
     }
@@ -290,13 +292,14 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases[0];
   }
   // A row is a documented couple, a pair of parents, or one person.
   // Never join a child to the second spouse just because the pair is shown.
   const {timeline,events}=window.familyArchive;
+  function unionsOf(g){return g?.unions||(g?.union?[g]:[]);}
   const nodes=new Map(),home=new Map(),rowFor=new Map();
   const births=new Map(events.filter(e=>e.kind==='Birth').map(e=>[e.ids[0],e]));
   const principal=new Set([1,56,11,12,3,13,2,4,5,57,10]);
@@ -319,16 +322,24 @@
   };
   function addPartners(host,g,forEvent=false){
     const paired=g.ids.length===2;
-    const pair=el('div','',paired?'partners':'individual');
+    const pair=el('div','',paired?'partners':g.unions?'marriages':'individual');
     if(g.family===3&&!forEvent)pair.id='couple';
     for(const id of g.ids){
+      if(g.unions&&pair.childElementCount){
+        const union=g.unions[g.ids.indexOf(id)-1];
+        const line=el('div','','union');
+        line.append(el('span','','rings'),el('span',union.union));
+        pair.append(line);
+      }
       if(forEvent){
         pair.append(related(id));
       }else{
         const node=person(id);node.dataset.id=id;
         const p=people[id];
         if(p.parents.length)node.prepend(arrows(p.parents));
-        const other=p.other.filter(([,role])=>/father|mother|^sister$/i.test(role)||role==='Brother-in-law'&&!p.parents.length);
+        const sibling=p.other.some(([j,role])=>/^(Sister|Brother)$/.test(role)&&j<id);
+        const other=p.other.filter(([j,role])=>/father|mother/i.test(role)&&!p.parents.length ||
+          j<id&&(/^(Sister|Brother)$/.test(role)||!sibling&&/^(Brother|Sister)-in-law$/.test(role)));
         for(const [j,label] of other){
           const a=jumpLink(label+' · '+familyName(j),j,'connection');
           if(/probable|possible/i.test(label))a.classList.add('tentative');
@@ -352,7 +363,7 @@
     const row=el('div','','household');
     if(g.family)row.dataset.family=g.family;
     if(g.ids.some(i=>principal.has(i)))row.classList.add('main-line');
-    const first=births.get(g.ids[0]);
+    const first=g.ids.map(id=>births.get(id)).filter(Boolean).sort((a,b)=>a.key[0]-b.key[0])[0];
     const when=el('div',first?first.date.replace(/.*?(\d{4})$/,'$1'):'','time');
     if(first?.date.startsWith('c.')){
       when.classList.add('approximate');
@@ -365,13 +376,13 @@
     // Keep solo and joint children in separate groups, including the two
     // different lines from Arthur and from Dr. György Artur Fejér.
     const childIds=[...new Set(g.ids.flatMap(i=>people[i].children))];
-    for(const subset of [g.ids,...(g.ids.length===2?g.ids.map(id=>[id]):[])]){
+    for(const subset of [...unionsOf(g).map(u=>u.ids),...g.ids.map(id=>[id])]){
       const ids=childIds.filter(i=>people[i].parents.length===subset.length&&subset.every(k=>people[i].parents.includes(k)));
       if(!ids.length)continue;
       const nav=arrows(ids,'down');
       const partial=subset.length!==g.ids.length;
       const kin=ids.length===1?'Child':'Children';
-      const text=partial?kin+' of '+familyName(subset[0]):kin;
+      const text=partial?kin+' of '+subset.map(familyName).join(' and '):kin;
       nav.prepend(el('span',text,'kin'));
       if(partial)nav.classList.add('one-parent');
       box.append(nav);
@@ -448,7 +459,7 @@
     const what=victim?'Murdered in the Shoah':({88:'Wedding announced for'})[e.group]||e.kind;
     box.append(el('span',[what,day].filter(Boolean).join(' · '),'event-kind'));
     if(e.kind==='Marriage'){
-      addPartners(box,home.get(e.ids[0]),true);
+      addPartners(box,unionsOf(home.get(e.ids[0])).find(g=>g.family===e.group),true);
       const media=(weddingMedia.get(e.group)||[]).map(file=>album.findIndex(a=>a.file===file)).filter(n=>n>=0);
       if(media.length){
         const view=button('',()=>open('image',media[0],media),'event-image');
@@ -489,7 +500,9 @@
         const {row:next,ids}=item;
         const current=prev;
         prev=item;
-        if(!current)continue;
+        // A remarriage has two different child connectors. Retain the
+        // named links instead of drawing a single line from the middle.
+        if(!current||current.ids.length>2||ids.length>2)continue;
         const {row}=current;
         const navs=row.querySelectorAll('.down:not([hidden])');
         if(navs.length!==1)continue;
@@ -548,7 +561,7 @@
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=305)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||
