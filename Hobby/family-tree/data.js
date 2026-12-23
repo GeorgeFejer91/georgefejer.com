@@ -599,7 +599,12 @@ window.familyArchive = {
     89,
     2
    ],
-   "other": [],
+   "other": [
+    [
+     84,
+     "Probable daughter"
+    ]
+   ],
    "queries": [
     "Fejér Andor",
     "Fried Andor"
@@ -640,11 +645,14 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "The wartime list identifies another Róza Reichmann as the wife of József Goldstein. A shared surname and town do not establish this as Rózsika."
+   ],
    "refs": [
     "S11",
     "S42",
     "S41",
+    "S218",
     "S8"
    ],
    "parents": [
@@ -661,7 +669,12 @@ window.familyArchive = {
     80,
     76
    ],
-   "other": [],
+   "other": [
+    [
+     84,
+     "Probable daughter"
+    ]
+   ],
    "queries": [
     "Reichmann Rózsika",
     "Reichman Rózsi",
@@ -818,7 +831,8 @@ window.familyArchive = {
     "Reichmann József",
     "Reichman József"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "10": {
    "sex": "M",
@@ -4691,7 +4705,8 @@ window.familyArchive = {
     "Friedmann Jenny",
     "Reichmann Józsefné"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "76": {
    "sex": "M",
@@ -4699,26 +4714,44 @@ window.familyArchive = {
     [
      "Béla Rákosi",
      "",
-     []
+     [
+      "S213"
+     ]
     ],
     [
      "Béla Reichmann",
      "Earlier surname",
      [
-      "S44"
+      "S44",
+      "S212"
+     ]
+    ],
+    [
+     "Béla Reichman",
+     "Spelling of the earlier surname in the 1913–14 class list.",
+     [
+      "S211"
      ]
     ]
    ],
    "events": [
-    "Surname change from Reichmann to Rákosi · 1916 · Ministry decree 167033/1916.",
+    "Surname change from Reichmann to Rákosi · 1916 · Ministry decree 167033/1916. School lists use Reichmann in 1915–16 and Rákosi in 1916–17.",
     "Birth · 1900 · Nyíregyháza, Hungary",
     "Death · 7 AUG 1920",
     "Medical student"
    ],
-   "notes": [],
+   "notes": [
+    "The 1911–12 school register lists Béla Reichmann, born in Nyíregyháza in 1900. In 1916–17 Béla Rákosi is in class VIII and contributes five crowns to the school memorial fund.",
+    "Two men called Béla Reichmann in the wartime Nyíregyháza list have different mothers. This medical student died in 1920."
+   ],
    "refs": [
+    "S213",
     "S43",
-    "S44"
+    "S44",
+    "S212",
+    "S211",
+    "S210",
+    "S218"
    ],
    "parents": [
     9,
@@ -4736,9 +4769,17 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Rákosi Béla",
-    "Reichmann Béla"
+    "Reichmann Béla",
+    "Reichman Béla"
    ],
-   "media": []
+   "media": [
+    97,
+    99,
+    101,
+    102,
+    104
+   ],
+   "section": "reichmann"
   },
   "77": {
    "sex": "M",
@@ -4746,24 +4787,43 @@ window.familyArchive = {
     [
      "Ernő Rákosi",
      "",
-     []
+     [
+      "S213"
+     ]
     ],
     [
      "Ernő Reichmann",
      "Earlier surname",
      [
-      "S44"
+      "S44",
+      "S212"
+     ]
+    ],
+    [
+     "Ernő Reichman",
+     "Spelling of the earlier surname in the 1913–14 class list.",
+     [
+      "S211"
      ]
     ]
    ],
    "events": [
-    "Surname change from Reichmann to Rákosi · 1916 · Ministry decree 167033/1916.",
+    "Surname change from Reichmann to Rákosi · 1916 · Ministry decree 167033/1916. School lists use Reichmann in 1915–16 and Rákosi in 1916–17.",
     "Birth · 1903 · Nyíregyháza, Hungary"
    ],
-   "notes": [],
+   "notes": [
+    "In 1916–17 Ernő Rákosi received a book prize in class IV. The next report records the same birthplace and year as his earlier Reichmann entries.",
+    "The combined 1918–20 report lists Ernő in class VII. The 1920–21 report names him in class VIII and records his contribution of 500 crowns."
+   ],
    "refs": [
+    "S213",
     "S42",
     "S44",
+    "S212",
+    "S211",
+    "S214",
+    "S215",
+    "S216",
     "S11"
    ],
    "parents": [
@@ -4781,9 +4841,19 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Rákosi Ernő",
-    "Reichmann Ernő"
+    "Reichmann Ernő",
+    "Reichman Ernő"
    ],
-   "media": []
+   "media": [
+    98,
+    100,
+    102,
+    103,
+    105,
+    106,
+    107
+   ],
+   "section": "reichmann"
   },
   "78": {
    "sex": "F",
@@ -4803,10 +4873,15 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Birth surname inferred from her father. The notice gives her personal and married names."
+    "Birth surname inferred from her father. The notice gives her personal and married names.",
+    "The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.",
+    "Possible Budapest census match in 1945. Özv. Friss Manóné, born 28 April 1890. Her own given name and birth surname are absent.",
+    "The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice."
    ],
    "refs": [
     "S42",
+    "S218",
+    "S217",
     "S11"
    ],
    "parents": [
@@ -4823,12 +4898,20 @@ window.familyArchive = {
     80,
     76
    ],
-   "other": [],
+   "other": [
+    [
+     85,
+     "Probable daughter"
+    ]
+   ],
    "queries": [
     "Reichman Erzsi",
-    "Friss Manóné"
+    "Friss Manóné",
+    "Özv. Friss Manóné"
    ],
-   "media": []
+   "media": [],
+   "section": "friss",
+   "war": "Possible 1945 census match · Özv. Friss Manóné · Yad Vashem 11694342. Identification unconfirmed."
   },
   "79": {
    "sex": "F",
@@ -4873,7 +4956,8 @@ window.familyArchive = {
     "Reichman Anna",
     "Kertész Béláné"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "80": {
    "sex": "F",
@@ -4918,7 +5002,8 @@ window.familyArchive = {
     "Reichman Ilona",
     "Miklós Ödönné"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "81": {
    "sex": "M",
@@ -4940,11 +5025,17 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [],
-   "other": [],
+   "other": [
+    [
+     85,
+     "Probable daughter"
+    ]
+   ],
    "queries": [
     "Friss Manó"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "82": {
    "sex": "M",
@@ -4970,7 +5061,8 @@ window.familyArchive = {
    "queries": [
     "Kertész Béla"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "83": {
    "sex": "M",
@@ -4996,7 +5088,8 @@ window.familyArchive = {
    "queries": [
     "Miklós Ödön"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "84": {
    "sex": "F",
@@ -5010,11 +5103,14 @@ window.familyArchive = {
    "events": [],
    "notes": [
     "Listed as a grandchild. The notice does not specify the parents.",
-    "The two lists strongly suggest Andor and Rózsi as parents. Await a direct record."
+    "The two lists strongly suggest Andor and Rózsi as parents. Await a direct record.",
+    "Possible Budapest census match in 1945. Kiss Elemérné, born Klára Fejér, 29 June 1913. The census lists her as divorced.",
+    "She was the principal tenant. The census identifies two Friss relatives. That combination fits the 1921 family notice, but the form gives no parents."
    ],
    "refs": [
     "S42",
-    "S8"
+    "S8",
+    "S217"
    ],
    "parents": [],
    "partners": [],
@@ -5028,12 +5124,25 @@ window.familyArchive = {
     [
      1,
      "Probable grandfather"
+    ],
+    [
+     6,
+     "Probable father"
+    ],
+    [
+     7,
+     "Probable mother"
     ]
    ],
    "queries": [
-    "Fejér Klárika"
+    "Fejér Klárika",
+    "Klára Fejér",
+    "Kiss Elemérné",
+    "Klára Kiss"
    ],
-   "media": []
+   "media": [],
+   "section": "friss",
+   "war": "Possible 1945 census match · Klára Fejér · Kiss Elemérné · Klára Kiss · Yad Vashem 11115238. Identification unconfirmed."
   },
   "85": {
    "sex": "F",
@@ -5046,10 +5155,14 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Listed as a grandchild. The notice does not specify the parents."
+    "Listed as a grandchild. The notice does not specify the parents.",
+    "The 1921 notice lists only one Friss couple, Manó and Erzsi. Lilike is a likely daughter. The grandchildren are grouped together.",
+    "Possible Budapest census match in 1945. Dr. Fáy Endréné, born Lívia Friss, 19 October 1909. Yad Vashem indexes her as Lívia Fáy.",
+    "The form places Lívia with the widow of Manó Friss as relatives of Klára Fejér. It gives no parentage and does not use the familiar name Lilike."
    ],
    "refs": [
-    "S42"
+    "S42",
+    "S217"
    ],
    "parents": [],
    "partners": [],
@@ -5059,12 +5172,25 @@ window.familyArchive = {
     [
      9,
      "Grandfather"
+    ],
+    [
+     81,
+     "Probable father"
+    ],
+    [
+     78,
+     "Probable mother"
     ]
    ],
    "queries": [
-    "Friss Lilike"
+    "Friss Lilike",
+    "Lívia Friss",
+    "Dr. Fáy Endréné",
+    "Lívia Fáy"
    ],
-   "media": []
+   "media": [],
+   "section": "friss",
+   "war": "Possible 1945 census match · Lívia Friss · Dr. Fáy Endréné · Lívia Fáy · Yad Vashem 11694344. Identification unconfirmed."
   },
   "86": {
    "sex": "F",
@@ -5095,7 +5221,8 @@ window.familyArchive = {
    "queries": [
     "Kertész Évike"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "87": {
    "sex": "F",
@@ -5126,7 +5253,8 @@ window.familyArchive = {
    "queries": [
     "Miklós Sárika"
    ],
-   "media": []
+   "media": [],
+   "section": "reichmann"
   },
   "88": {
    "sex": "F",
@@ -17052,6 +17180,68 @@ window.familyArchive = {
    [
     "https://collections.yadvashem.org/en/names/5591171"
    ]
+  ],
+  "S210": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1911–1912 (PDF p. 90)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1911_1912.pdf#page=90"
+   ]
+  ],
+  "S211": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1913–1914 (PDF pp. 82, 89)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=82",
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=89"
+   ]
+  ],
+  "S212": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1915–1916 (PDF pp. 63, 71)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=63",
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=71"
+   ]
+  ],
+  "S213": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1916–1917 (PDF pp. 28, 36, 41)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=28",
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=36",
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=41"
+   ]
+  ],
+  "S214": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1917–1918 (PDF p. 44)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1917_1918.pdf#page=44"
+   ]
+  ],
+  "S215": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1918–1920 (PDF p. 15)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1918_1920.pdf#page=15"
+   ]
+  ],
+  "S216": [
+   "Nyíregyháza Lutheran Gymnasium, annual report 1920–1921 (PDF pp. 12, 18)",
+   [
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12",
+    "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=18"
+   ]
+  ],
+  "S217": [
+   "Budapest census, 1945, return by Kiss Elemérné, born Fejér Klára. Both images and three entries for the same form, Yad Vashem",
+   [
+    "https://collections.yadvashem.org/en/names/11115238",
+    "https://collections.yadvashem.org/en/names/11694342",
+    "https://collections.yadvashem.org/en/names/11694344"
+   ]
+  ],
+  "S218": [
+   "Hungarian National Archives, Nyíregyháza list, entries 1383 and 3379–3382 (printed pp. 210, 280). Namesakes under review.",
+   [
+    "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=120",
+    "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=50"
+   ]
   ]
  },
  "album": [
@@ -18660,6 +18850,150 @@ window.familyArchive = {
    "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
    "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1",
    "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reich-bela-1911.png",
+   "title": "Béla Reichmann in class III",
+   "date": "1911–12",
+   "caption": "Entry 50 lists Béla as Jewish, born in Nyíregyháza in 1900. The class heading appears on the preceding page.",
+   "ids": [
+    76
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 90 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1911_1912.pdf#page=90",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reich-erno-1913.png",
+   "title": "Ernő enters class I",
+   "date": "1913–14",
+   "caption": "The school prints the surname as Reichman, with one final n. It gives Ernő’s year and place of birth as 1903, Nyíregyháza.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 82 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=82",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reich-bela-1913.png",
+   "title": "Béla Reichman in class V",
+   "date": "1913–14",
+   "caption": "Béla’s entry uses the same spelling as his brother’s. His birth year and town match the earlier entry for Béla Reichmann.",
+   "ids": [
+    76
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 89 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=89",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reich-erno.png",
+   "title": "Ernő before the name change",
+   "date": "1915–16",
+   "caption": "Entry 45 lists Ernő Reichmann in class III. Zoltán Popini immediately precedes him under both surnames in successive years.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 63 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=63",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reich-bela.png",
+   "title": "Béla before the name change",
+   "date": "1915–16",
+   "caption": "Béla Reichmann is in class VII. István Ruttkay follows him in this list and again in the class VIII register under Rákosi.",
+   "ids": [
+    76
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 71 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=71",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-both.png",
+   "title": "The two brothers as Rákosi",
+   "date": "1916–17",
+   "caption": "Ernő received a book prize from the Fillér association. Béla contributed five crowns to the memorial fund for those who took the school leaving examination.",
+   "ids": [
+    76,
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 28 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=28",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-erno.png",
+   "title": "Ernő Rákosi in class IV",
+   "date": "1916–17",
+   "caption": "In the right column, Ernő Rákosi follows Zoltán Popini. Compare the 1915–16 register under Reichmann.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 36 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=36",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-bela.png",
+   "title": "Béla Rákosi in class VIII",
+   "date": "1916–17",
+   "caption": "Entry 25 places Béla Rákosi immediately before István Ruttkay. The school used Reichmann for Béla the previous year.",
+   "ids": [
+    76
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 41 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=41",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-erno-1917.png",
+   "title": "Ernő’s birth year under Rákosi",
+   "date": "1917–18",
+   "caption": "The report gives 1903 beside Ernő Rákosi. Ditto marks repeat Nyíregyháza from the first line. Both match the earlier Reichman and Reichmann entries.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 44 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1917_1918.pdf#page=44",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-erno-1919.png",
+   "title": "Ernő in the class VII register",
+   "date": "1918–20",
+   "caption": "The combined report lists Ernő Rákosi between Jenő Pál and József Reiner. They appear in that order again in the next report.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 15 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1918_1920.pdf#page=15",
+   "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rac-erno-1920.png",
+   "title": "Ernő supports the school",
+   "date": "1920–21",
+   "caption": "The school’s list of donations records 500 crowns from Ernő Rákosi, a class VIII pupil. The class list continues on PDF page 18.",
+   "ids": [
+    77
+   ],
+   "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 12 · MEDiT, Hungarian Lutheran Digital Library",
+   "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12",
+   "license": "Historical school report excerpt"
   }
  ],
  "timeline": [
@@ -20130,11 +20464,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    84
-   ]
-  },
-  {
-   "ids": [
     103
    ]
   },
@@ -20225,7 +20554,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    85
+    84
    ]
   },
   {
@@ -20266,6 +20595,11 @@ window.familyArchive = {
   {
    "ids": [
     166
+   ]
+  },
+  {
+   "ids": [
+    85
    ]
   },
   {

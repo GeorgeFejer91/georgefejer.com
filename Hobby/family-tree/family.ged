@@ -278,6 +278,8 @@
 1 NAME /Fejér/ Andorné
 2 NOTE Married name in Hungarian order
 2 SOUR @S42@
+1 NOTE The wartime list identifies another Róza Reichmann as the wife of József Goldstein. A shared surname and town do not establish this as Rózsika.
+1 SOUR @S218@
 0 @I8@ INDI
 1 NAME Tivadar /Szőllősy/
 1 SEX M
@@ -1427,43 +1429,70 @@
 1 FAMS @F32@
 0 @I76@ INDI
 1 NAME Béla /Rákosi/
+2 SOUR @S213@
 1 SEX M
 1 SOUR @S43@
 1 NAME Béla /Reichmann/
 2 NOTE Earlier surname
 2 SOUR @S44@
+2 SOUR @S212@
 1 EVEN
 2 TYPE Surname change from Reichmann to Rákosi
 2 DATE 1916
-2 NOTE Ministry decree 167033/1916.
+2 NOTE Ministry decree 167033/1916. School lists use Reichmann in 1915–16 and Rákosi in 1916–17.
 2 SOUR @S44@
+2 SOUR @S212@
+2 SOUR @S213@
 1 BIRT
 2 DATE 1900
 2 PLAC Nyíregyháza, Hungary
 2 SOUR @S44@
+2 SOUR @S211@
+2 SOUR @S212@
 1 DEAT
 2 DATE 7 AUG 1920
 2 SOUR @S43@
 1 OCCU Medical student
 2 SOUR @S43@
 1 FAMC @F32@
+1 NAME Béla /Reichman/
+2 NOTE Spelling of the earlier surname in the 1913–14 class list.
+2 SOUR @S211@
+1 NOTE The 1911–12 school register lists Béla Reichmann, born in Nyíregyháza in 1900. In 1916–17 Béla Rákosi is in class VIII and contributes five crowns to the school memorial fund.
+1 SOUR @S210@
+1 NOTE Two men called Béla Reichmann in the wartime Nyíregyháza list have different mothers. This medical student died in 1920.
+1 SOUR @S218@
 0 @I77@ INDI
 1 NAME Ernő /Rákosi/
+2 SOUR @S213@
 1 SEX M
 1 SOUR @S42@
 1 NAME Ernő /Reichmann/
 2 NOTE Earlier surname
 2 SOUR @S44@
+2 SOUR @S212@
 1 EVEN
 2 TYPE Surname change from Reichmann to Rákosi
 2 DATE 1916
-2 NOTE Ministry decree 167033/1916.
+2 NOTE Ministry decree 167033/1916. School lists use Reichmann in 1915–16 and Rákosi in 1916–17.
 2 SOUR @S44@
+2 SOUR @S212@
+2 SOUR @S213@
 1 BIRT
 2 DATE 1903
 2 PLAC Nyíregyháza, Hungary
 2 SOUR @S44@
+2 SOUR @S211@
+2 SOUR @S212@
 1 FAMC @F5@
+1 NAME Ernő /Reichman/
+2 NOTE Spelling of the earlier surname in the 1913–14 class list.
+2 SOUR @S211@
+1 NOTE In 1916–17 Ernő Rákosi received a book prize in class IV. The next report records the same birthplace and year as his earlier Reichmann entries.
+1 SOUR @S214@
+1 NOTE The combined 1918–20 report lists Ernő in class VII. The 1920–21 report names him in class VIII and records his contribution of 500 crowns.
+1 SOUR @S215@
+1 SOUR @S216@
 0 @I78@ INDI
 1 NAME Erzsi /Reichman/
 1 SEX F
@@ -1474,6 +1503,12 @@
 1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
 1 FAMC @F5@
 1 FAMS @F33@
+1 NOTE The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.
+1 SOUR @S218@
+1 NOTE Possible Budapest census match in 1945. Özv. Friss Manóné, born 28 April 1890. Her own given name and birth surname are absent.
+2 SOUR @S217@
+1 NOTE The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice.
+2 SOUR @S217@
 0 @I79@ INDI
 1 NAME Anna /Reichman/
 1 SEX F
@@ -1521,6 +1556,18 @@
 2 RELA Probable grandfather
 2 SOUR @S8@
 1 NOTE The two lists strongly suggest Andor and Rózsi as parents. Await a direct record.
+1 ASSO @I6@
+2 RELA Probable father
+2 SOUR @S42@
+2 SOUR @S8@
+1 ASSO @I7@
+2 RELA Probable mother
+2 SOUR @S42@
+2 SOUR @S8@
+1 NOTE Possible Budapest census match in 1945. Kiss Elemérné, born Klára Fejér, 29 June 1913. The census lists her as divorced.
+2 SOUR @S217@
+1 NOTE She was the principal tenant. The census identifies two Friss relatives. That combination fits the 1921 family notice, but the form gives no parents.
+2 SOUR @S217@
 0 @I85@ INDI
 1 NAME Lilike /Friss/
 1 SEX F
@@ -1529,6 +1576,17 @@
 2 RELA Grandfather
 2 SOUR @S42@
 1 NOTE Listed as a grandchild. The notice does not specify the parents.
+1 ASSO @I81@
+2 RELA Probable father
+2 SOUR @S42@
+1 ASSO @I78@
+2 RELA Probable mother
+2 SOUR @S42@
+1 NOTE The 1921 notice lists only one Friss couple, Manó and Erzsi. Lilike is a likely daughter. The grandchildren are grouped together.
+1 NOTE Possible Budapest census match in 1945. Dr. Fáy Endréné, born Lívia Friss, 19 October 1909. Yad Vashem indexes her as Lívia Fáy.
+2 SOUR @S217@
+1 NOTE The form places Lívia with the widow of Manó Friss as relatives of Klára Fejér. It gives no parentage and does not use the familiar name Lilike.
+2 SOUR @S217@
 0 @I86@ INDI
 1 NAME Évike /Kertész/
 1 SEX F
@@ -5996,4 +6054,39 @@
 0 @S209@ SOUR
 1 TITL Yad Vashem 5591171. Dr. Martzel Rot, a separate lead for the husband in testimony 981006. His identity with Dr. Márk Róth remains unproved
 1 NOTE https://collections.yadvashem.org/en/names/5591171
+0 @S210@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1911–1912 (PDF p. 90)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1911_1912.pdf#page=90
+0 @S211@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1913–1914 (PDF pp. 82, 89)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=82
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=89
+0 @S212@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1915–1916 (PDF pp. 63, 71)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=63
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=71
+0 @S213@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1916–1917 (PDF pp. 28, 36, 41)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=28
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=36
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=41
+0 @S214@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1917–1918 (PDF p. 44)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1917_1918.pdf#page=44
+0 @S215@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1918–1920 (PDF p. 15)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1918_1920.pdf#page=15
+0 @S216@ SOUR
+1 TITL Nyíregyháza Lutheran Gymnasium, annual report 1920–1921 (PDF pp. 12, 18)
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12
+1 NOTE https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=18
+0 @S217@ SOUR
+1 TITL Budapest census, 1945, return by Kiss Elemérné, born Fejér Klára. Both images and three entries for the same form, Yad Vashem
+1 NOTE https://collections.yadvashem.org/en/names/11115238
+1 NOTE https://collections.yadvashem.org/en/names/11694342
+1 NOTE https://collections.yadvashem.org/en/names/11694344
+0 @S218@ SOUR
+1 TITL Hungarian National Archives, Nyíregyháza list, entries 1383 and 3379–3382 (printed pp. 210, 280). Namesakes under review.
+1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=120
+1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=50
 0 TRLR

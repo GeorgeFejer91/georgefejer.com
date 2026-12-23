@@ -1604,5 +1604,149 @@
     "credit": "Esztergomi Friss Ujság · PDF p. 1 · National Széchényi Library, EPA",
     "url": "archive/sources/EPA05946_esztergomi_friss_ujsag_1915_277.pdf#page=1",
     "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/reich-bela-1911.png",
+    "title": "Béla Reichmann in class III",
+    "date": "1911–12",
+    "caption": "Entry 50 lists Béla as Jewish, born in Nyíregyháza in 1900. The class heading appears on the preceding page.",
+    "ids": [
+      76
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 90 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1911_1912.pdf#page=90",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/reich-erno-1913.png",
+    "title": "Ernő enters class I",
+    "date": "1913–14",
+    "caption": "The school prints the surname as Reichman, with one final n. It gives Ernő’s year and place of birth as 1903, Nyíregyháza.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 82 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=82",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/reich-bela-1913.png",
+    "title": "Béla Reichman in class V",
+    "date": "1913–14",
+    "caption": "Béla’s entry uses the same spelling as his brother’s. His birth year and town match the earlier entry for Béla Reichmann.",
+    "ids": [
+      76
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 89 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1913_1914.pdf#page=89",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/reich-erno.png",
+    "title": "Ernő before the name change",
+    "date": "1915–16",
+    "caption": "Entry 45 lists Ernő Reichmann in class III. Zoltán Popini immediately precedes him under both surnames in successive years.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 63 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=63",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/reich-bela.png",
+    "title": "Béla before the name change",
+    "date": "1915–16",
+    "caption": "Béla Reichmann is in class VII. István Ruttkay follows him in this list and again in the class VIII register under Rákosi.",
+    "ids": [
+      76
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 71 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1915_1916.pdf#page=71",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-both.png",
+    "title": "The two brothers as Rákosi",
+    "date": "1916–17",
+    "caption": "Ernő received a book prize from the Fillér association. Béla contributed five crowns to the memorial fund for those who took the school leaving examination.",
+    "ids": [
+      76,
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 28 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=28",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-erno.png",
+    "title": "Ernő Rákosi in class IV",
+    "date": "1916–17",
+    "caption": "In the right column, Ernő Rákosi follows Zoltán Popini. Compare the 1915–16 register under Reichmann.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 36 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=36",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-bela.png",
+    "title": "Béla Rákosi in class VIII",
+    "date": "1916–17",
+    "caption": "Entry 25 places Béla Rákosi immediately before István Ruttkay. The school used Reichmann for Béla the previous year.",
+    "ids": [
+      76
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 41 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1916_1917.pdf#page=41",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-erno-1917.png",
+    "title": "Ernő’s birth year under Rákosi",
+    "date": "1917–18",
+    "caption": "The report gives 1903 beside Ernő Rákosi. Ditto marks repeat Nyíregyháza from the first line. Both match the earlier Reichman and Reichmann entries.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 44 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1917_1918.pdf#page=44",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-erno-1919.png",
+    "title": "Ernő in the class VII register",
+    "date": "1918–20",
+    "caption": "The combined report lists Ernő Rákosi between Jenő Pál and József Reiner. They appear in that order again in the next report.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 15 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1918_1920.pdf#page=15",
+    "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rac-erno-1920.png",
+    "title": "Ernő supports the school",
+    "date": "1920–21",
+    "caption": "The school’s list of donations records 500 crowns from Ernő Rákosi, a class VIII pupil. The class list continues on PDF page 18.",
+    "ids": [
+      77
+    ],
+    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 12 · MEDiT, Hungarian Lutheran Digital Library",
+    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12",
+    "license": "Historical school report excerpt"
   }
 ]

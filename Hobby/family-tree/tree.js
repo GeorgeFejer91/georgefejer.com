@@ -294,7 +294,7 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases[0];
   }
