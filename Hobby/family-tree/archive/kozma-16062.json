@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "16062",
+    "id_old": "",
+    "ev": "1927",
+    "modh": "N",
+    "parcella": "11",
+    "sor": "7",
+    "sir": "12",
+    "prefix": "",
+    "nev": "Fehér Elemér",
+    "hd": "1927-06-30",
+    "kor": "44",
+    "szul": "1883",
+    "nev_s": "Feher Elemer"
+  },
+  "others": [
+    {
+      "id": "16061",
+      "id_old": "",
+      "ev": "1920",
+      "modh": "N",
+      "parcella": "11",
+      "sor": "7",
+      "sir": "12",
+      "prefix": "",
+      "nev": "Fried József",
+      "hd": "1920-06-15",
+      "kor": "70",
+      "szul": "1850",
+      "nev_s": "Fried Jozsef"
+    },
+    {
+      "id": "16062",
+      "id_old": "",
+      "ev": "1927",
+      "modh": "N",
+      "parcella": "11",
+      "sor": "7",
+      "sir": "12",
+      "prefix": "",
+      "nev": "Fehér Elemér",
+      "hd": "1927-06-30",
+      "kor": "44",
+      "szul": "1883",
+      "nev_s": "Feher Elemer"
+    }
+  ]
+}

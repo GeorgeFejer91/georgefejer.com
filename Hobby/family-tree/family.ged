@@ -1,0 +1,204 @@
+0 HEAD
+1 SOUR FEJER
+2 NAME Fejér family archive
+1 SUBM @SUB1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @SUB1@ SUBM
+1 NAME Fejér family archive
+0 @I1@ INDI
+1 NAME József /Fried/
+1 SEX M
+1 BIRT
+2 DATE ABT 1850
+2 SOUR @S1@
+1 DEAT
+2 DATE 15 JUN 1920
+2 SOUR @S1@
+2 SOUR @S2@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 11, row 7, grave 12.
+2 SOUR @S1@
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Elemér /Fejér/
+1 NAME Elemér /Fried/
+1 SEX M
+1 BIRT
+2 DATE 1883
+2 PLAC Tasnádszarvad, Szilágy, Hungary
+2 SOUR @S3@
+3 PAGE Microfilm 30792, image 874, card 2
+1 EVEN
+2 TYPE Surname change from Fried to Fejér
+2 DATE 1914
+2 SOUR @S3@
+3 PAGE Decree 4823/1914
+1 OCCU Bank chief accountant
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S4@
+1 OCCU Company director at Budapesti Élelmezési Rt.
+2 PLAC Budapest, Hungary
+2 SOUR @S5@
+1 DEAT
+2 DATE 30 JUN 1927
+2 SOUR @S6@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 11, row 7, grave 12. Indexed as Fehér in error according to the family.
+2 SOUR @S1@
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I3@ INDI
+1 NAME Arthur /Szőllősy/
+1 SEX M
+1 OCCU Bank director
+2 SOUR @S4@
+1 DEAT
+2 DATE 15 JUL 1915
+2 SOUR @S7@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Ilona /Szőllősy/
+2 NICK Ilonka
+1 SEX F
+1 NOTE Also printed as Szőllősi in the marriage announcement. A biographical register of her son gives Szolling.
+1 FAMC @F2@
+1 FAMS @F3@
+1 SOUR @S8@
+0 @I5@ INDI
+1 NAME Dr. György Artur /Fejér/
+2 NPFX Dr.
+2 GIVN György Artur
+2 SURN Fejér
+1 SEX M
+1 BIRT
+2 DATE 19 OCT 1917
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S9@
+1 DEAT
+2 DATE 7 OCT 1986
+2 PLAC Budapest, Hungary
+2 SOUR @S9@
+1 OCCU Neurologist and psychiatrist
+2 SOUR @S9@
+1 FAMC @F3@
+1 FAMS @F6@
+1 SOUR @S10@
+0 @I6@ INDI
+1 NAME Andor /Fejér/
+1 NAME Andor /Fried/
+1 SEX M
+1 NOTE A likely match in the surname register was born in Nyírmihálydi in 1885. Decree 82122/1917.
+1 FAMC @F1@
+1 FAMS @F4@
+1 SOUR @S8@
+1 SOUR @S11@
+0 @I7@ INDI
+1 NAME Rózsika /Reichmann/
+1 SEX F
+1 FAMC @F5@
+1 FAMS @F4@
+1 SOUR @S11@
+0 @I8@ INDI
+1 NAME Tivadar /Szőllősy/
+1 SEX M
+1 OCCU Company director at Budapesti Élelmezési Rt.
+2 SOUR @S12@
+1 FAMC @F2@
+1 SOUR @S13@
+0 @I9@ INDI
+1 NAME József /Reichmann/
+1 SEX M
+1 FAMS @F5@
+1 SOUR @S11@
+0 @I10@ INDI
+1 NAME György /Fejér/ Jr.
+2 GIVN György
+2 SURN Fejér
+2 NSFX Jr.
+1 SEX M
+1 FAMC @F6@
+1 SOUR @S15@
+0 @F1@ FAM
+1 HUSB @I1@
+1 CHIL @I2@
+1 CHIL @I6@
+1 SOUR @S8@
+0 @F2@ FAM
+1 HUSB @I3@
+1 CHIL @I4@
+1 CHIL @I8@
+1 SOUR @S13@
+1 SOUR @S14@
+0 @F3@ FAM
+1 HUSB @I2@
+1 WIFE @I4@
+1 MARR
+2 DATE 18 FEB 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S14@
+1 CHIL @I5@
+1 SOUR @S10@
+0 @F4@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 MARR
+2 DATE 11 JUL 1911
+2 SOUR @S11@
+1 SOUR @S8@
+0 @F5@ FAM
+1 HUSB @I9@
+1 CHIL @I7@
+1 SOUR @S11@
+0 @F6@ FAM
+1 HUSB @I5@
+1 CHIL @I10@
+1 SOUR @S15@
+0 @S1@ SOUR
+1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
+1 NOTE archive/kozma-16062.json
+0 @S2@ SOUR
+1 TITL Budapest City Archives, HU BFL VII.12.b, 1920, 187360
+1 NOTE https://archives.hungaricana.hu/hu/lear/Hagyateki/1019/
+0 @S3@ SOUR
+1 TITL MACSE surname changes, Hungarian National Archives
+1 NOTE https://macse.hu/db/names/names.php
+0 @S4@ SOUR
+1 TITL Zemplén, 13 March 1915, page 4
+1 NOTE archive/sources/EPA04772_zemplen_1915_023.pdf
+0 @S5@ SOUR
+1 TITL Budapest directory, 1928, page 370, posthumous listing
+1 NOTE https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396
+0 @S6@ SOUR
+1 TITL Az Est, 3 July 1927, page 10
+1 NOTE archive/sources/AzEst_1927_07-1591300874__pages42-42.pdf
+0 @S7@ SOUR
+1 TITL Zemplén, 17 July 1915, page 3
+1 NOTE archive/sources/EPA04772_zemplen_1915_059.pdf
+0 @S8@ SOUR
+1 TITL Az Ujság, 17 June 1920, issue 144, family notice, indexed preview
+1 NOTE https://adt.arcanum.com/hu/view/AzUjsag_1920_06/?pg=67
+0 @S9@ SOUR
+1 TITL Bortól Szombathelyig, biographical register, page 50
+1 NOTE https://mek.oszk.hu/16900/16957/pdf/16957_2.pdf#page=50
+0 @S10@ SOUR
+1 TITL Family confirmation of György's parents, December 2026
+0 @S11@ SOUR
+1 TITL Nyírvidék, 16 July 1911, issue 29
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1911_07-12/?pg=31
+0 @S12@ SOUR
+1 TITL Budapest City Archives, HU BFL VII.179.a, 1921, 0005
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/140767/
+0 @S13@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 28 March 1903, wine advertisement
+1 NOTE https://library.hungaricana.hu/hu/view/SatoraljaujhelyiLeveltar_FelsomagyarorszagiHirlap_1903_1/?pg=140
+0 @S14@ SOUR
+1 TITL Zemplén, 18 February 1914, page 2
+1 NOTE archive/sources/EPA04772_zemplen_1914_014.pdf
+0 @S15@ SOUR
+1 TITL Family confirmation that György Fejér Jr. is the son of Dr. György Artur Fejér, December 2026
+0 TRLR
