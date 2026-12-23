@@ -294,7 +294,7 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases[0];
   }
@@ -340,7 +340,7 @@
         const p=people[id];
         if(p.parents.length)node.prepend(arrows(p.parents));
         const sibling=p.other.some(([j,role])=>/^(Sister|Brother)$/.test(role)&&j<id);
-        const other=p.other.filter(([j,role])=>/father|mother/i.test(role)&&!p.parents.length ||
+        const other=p.other.filter(([j,role])=>role==='Probable match' || /father|mother/i.test(role)&&!p.parents.length ||
           j<id&&(/^(Sister|Brother)$/.test(role)||!sibling&&/^(Brother|Sister)-in-law$/.test(role)));
         for(const [j,label] of other){
           const a=jumpLink(label+' · '+familyName(j),j,'connection');
@@ -561,7 +561,7 @@
   function inBranch(b,branch) {
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
-      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217)||
+      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||

@@ -1763,5 +1763,90 @@
     "credit": "Szabolcs · p. 4 · National Széchényi Library, EPA",
     "url": "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
     "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-1917.png",
+    "title": "Cornell Szollosy in New York",
+    "date": "1917",
+    "caption": "A salesman at 1921 Andrews Avenue. The surname resembles the groom’s name in the 1911 marriage index. This identification remains tentative.",
+    "ids": [
+      321,
+      14
+    ],
+    "credit": "Trow’s New York directory · p. 1898 · Internet Archive",
+    "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n1877/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-1922.png",
+    "title": "Cornell Emery and his firm",
+    "date": "1922–23",
+    "caption": "The firm sold ship equipment on East 40th Street. Cornell’s home at 320 Central Park West matches two Budapest notarial entries. The quotation marks repeat the surname Emery.",
+    "ids": [
+      321
+    ],
+    "credit": "Trow’s New York directory · p. 658 · Internet Archive",
+    "url": "https://archive.org/details/trowsgenerald192223p1trow/page/n589/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-weill-1925.png",
+    "title": "Cornell Emery and Jean Weill",
+    "date": "27 Feb 1925",
+    "caption": "Two entries on separate pages of the Manhattan license index share number 5348. The groom is above, the bride below. The marriage certificate index gives two April dates.",
+    "ids": [
+      321,
+      324
+    ],
+    "credit": "New York City Clerk · vol. 3 · Reclaim The Records · scans 515 and 1836",
+    "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n514/mode/1up",
+    "license": "Two historical index excerpts"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-1929.png",
+    "title": "Cornell Emery in the state death index",
+    "date": "27 Sep 1929",
+    "caption": "The middle entry names Larchmont and certificate 60706. The index gives no parents.",
+    "ids": [
+      321
+    ],
+    "credit": "New York State Death Index · 1929 · scan 362 · Internet Archive",
+    "url": "https://archive.org/details/New_York_State_Death_Index_1929/page/n361/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-1930.png",
+    "title": "Jean and the three children at Larchmont",
+    "date": "1930",
+    "caption": "Jean heads the household. Arthur B. and Theodore E. are her stepsons. Leonore is her daughter. The last two columns in this detail record the birthplaces of each person’s father and mother.",
+    "ids": [
+      323,
+      324,
+      325,
+      326
+    ],
+    "credit": "US census · Westchester · ED 60-177 · sheet 1B · lines 93–96",
+    "url": "https://archive.org/details/newyorkcensus00reel1661/page/n285/mode/1up",
+    "license": "US federal census excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-amherst-1939.png",
+    "title": "Arthur Bernard Emery’s parents",
+    "date": "1939",
+    "caption": "Amherst names Cornell and Leonor Mary Bracamonte. The entry continues on the next page with Arthur’s birthplace, school and address. The two excerpts meet at the white gap.",
+    "ids": [
+      321,
+      322,
+      323
+    ],
+    "credit": "Amherst College · Biographical Record · pp. 770–771 · Internet Archive",
+    "url": "https://archive.org/details/biographicalreco00unse/page/n831/mode/1up",
+    "license": "Two short biographical excerpts"
   }
 ]

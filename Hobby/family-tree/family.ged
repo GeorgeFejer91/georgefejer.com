@@ -412,7 +412,7 @@
 1 SEX M
 1 FAMC @F8@
 1 SOUR @S16@
-1 NOTE Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname.
+1 NOTE The Bracamonte marriage and the Amherst record connect a New York groom indexed as Szolloy with the Emery family. The trust list and Budapest deeds make this a probable match. Cornell’s parents remain unknown.
 1 SOUR @S136@
 1 SOUR @S137@
 1 SOUR @S138@
@@ -434,6 +434,9 @@
 1 SOUR @S155@
 1 SOUR @S156@
 1 SOUR @S157@
+1 SOUR @S220@
+1 SOUR @S221@
+1 SOUR @S222@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -4486,6 +4489,120 @@
 1 NAME איוון גולדנר
 2 NOTE Hebrew spelling on the typed family testimony, given name first.
 2 SOUR @S205@
+0 @I321@ INDI
+1 NAME Cornell /Emery/
+2 SOUR @S157@
+2 SOUR @S136@
+2 SOUR @S137@
+2 SOUR @S138@
+2 SOUR @S139@
+2 SOUR @S140@
+2 SOUR @S141@
+2 SOUR @S155@
+2 SOUR @S156@
+2 SOUR @S221@
+2 SOUR @S223@
+2 SOUR @S225@
+2 SOUR @S228@
+1 SEX M
+1 DEAT
+2 DATE 27 SEP 1929
+2 PLAC Larchmont, Westchester, New York, USA
+2 SOUR @S157@
+1 NOTE Probable match to Kornél Szőllősi. No parentage is assigned here. US passport 411655, the 1911 marriage certificate and the 1929 death certificate may identify the parents.
+1 NAME Kornél /Emery/
+2 NOTE Hungarian forename in the Budapest notarial index at the same New York address.
+2 SOUR @S139@
+1 NAME Cornell E. /Szolloy/
+2 NOTE Earlier surname in the marriage index. The match rests on the Bracamonte name in the Amherst entry. Check the original spelling.
+2 SOUR @S220@
+1 NAME Cornell /Szollosy/
+2 NOTE Probable earlier surname in the 1917 New York directory. The date and legal basis of the switch to Emery are unknown.
+2 SOUR @S222@
+1 ASSO @I14@
+2 RELA Probable match
+2 SOUR @S136@
+2 SOUR @S139@
+2 SOUR @S220@
+2 SOUR @S221@
+1 OCCU Ship equipment, Emery Cornell Co.
+2 SOUR @S223@
+1 FAMS @F130@
+1 FAMS @F131@
+0 @I322@ INDI
+1 NAME Leonor Mary /Bracamonte/
+2 SOUR @S221@
+2 SOUR @S220@
+1 SEX F
+1 NOTE The 1911 marriage index and Arthur’s college entry agree on the couple once the husband’s surname variation is taken into account.
+1 NAME Lenor M. /Bracamonte/
+2 NOTE Bride as indexed in Manhattan, certificate 4100.
+2 SOUR @S220@
+1 NAME Leonor M. /Emery/
+2 NOTE Possible married name in the Queens death index. The entry gives no birth surname or spouse.
+2 SOUR @S224@
+1 NOTE A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date.
+1 SOUR @S224@
+1 FAMS @F130@
+0 @I323@ INDI
+1 NAME Arthur Bernard /Emery/
+2 SOUR @S221@
+2 SOUR @S226@
+2 SOUR @S227@
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1911
+2 PLAC New York City, New York, USA
+2 SOUR @S221@
+1 NOTE Amherst names both parents and places Arthur at 34 Larchmont Avenue. He attended from 1929 to 1931. In 1930 he was Jean’s stepson.
+1 NAME Arthur B. /Emery/
+2 NOTE Recorded as a stepson in the 1930 census.
+2 SOUR @S226@
+1 NAME Arthur /Emery/
+2 NOTE Listed as Mr. Arthur Emery in the 1930 Blue Book.
+2 SOUR @S227@
+1 FAMC @F130@
+0 @I324@ INDI
+1 NAME Jean /Weill/
+2 SOUR @S225@
+2 SOUR @S226@
+2 SOUR @S227@
+2 SOUR @S228@
+1 SEX F
+1 NOTE The 1930 census describes Arthur and Theodore as her stepsons and Leonore as her daughter. Jean is marked M for married although the Larchmont death index places Cornell’s death in 1929.
+1 NAME Jean /Emery/
+2 NOTE Married name in the 1930 Larchmont census.
+2 SOUR @S226@
+1 NAME Mrs. Cornell /Emery/
+2 NOTE Probable married form in the 1930 Blue Book. The entry names Arthur at the same address.
+2 SOUR @S227@
+1 FAMS @F131@
+1 FAMS @F132@
+0 @I325@ INDI
+1 NAME Theodore E. /Emery/
+2 SOUR @S226@
+1 SEX M
+1 NOTE Age 12 in 1930. The entry gives Jean as his stepmother. His parents’ birthplaces match those of Arthur’s parents. The household suggests the same parents, whose names need independent confirmation.
+1 ASSO @I321@
+2 RELA Probable father
+2 SOUR @S226@
+2 SOUR @S225@
+1 ASSO @I322@
+2 RELA Probable mother
+2 SOUR @S226@
+2 SOUR @S221@
+0 @I326@ INDI
+1 NAME Leonore /Emery/
+2 SOUR @S226@
+1 SEX F
+1 NOTE Age three in 1930. The initial after Leonore is uncertain. Jean is her recorded mother. The father was born in Hungary. Cornell is a probable father, pending a birth record.
+1 ASSO @I321@
+2 RELA Probable father
+2 SOUR @S226@
+2 SOUR @S225@
+1 FAMC @F132@
+1 NOTE Possible match to sculptor Lin Emery, also called Lenore. The ages, Larchmont and a Hungarian father agree. Seek a record that names her parents. No dates or relationships have been transferred from the artist’s biography.
+1 SOUR @S229@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -5378,6 +5495,32 @@
 1 MARR Y
 2 SOUR @S205@
 2 SOUR @S206@
+0 @F130@ FAM
+1 HUSB @I321@
+1 WIFE @I322@
+1 CHIL @I323@
+1 MARR
+2 DATE 6 FEB 1911
+2 PLAC Manhattan, New York, USA
+2 SOUR @S220@
+1 SOUR @S220@
+1 SOUR @S221@
+1 NOTE The certificate index names Cornell E Szolloy and Lenor M Bracamonte. Amherst gives Arthur’s parents as Cornell and Leonor Mary Bracamonte under Emery.
+0 @F131@ FAM
+1 HUSB @I321@
+1 WIFE @I324@
+1 MARR
+2 DATE 1925
+2 PLAC Manhattan, New York, USA
+2 SOUR @S225@
+1 SOUR @S225@
+1 SOUR @S228@
+1 NOTE The same couple appears under Manhattan 11603 on 18 April and 11490 on 27 April 1925. The license index gives a separate February date. Only the year is assigned.
+0 @F132@ FAM
+1 WIFE @I324@
+1 CHIL @I326@
+1 SOUR @S226@
+1 NOTE The census identifies Jean as Leonore’s mother. It omits the father’s name.
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -6115,4 +6258,40 @@
 1 TITL Szabolcs, 15 August 1908, year VII, no. 33, p. 4, Eljegyzések. Manó Frisch of Ajak and Erzsike, daughter of József Reichmann.
 1 NOTE archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4
 1 NOTE https://epa.oszk.hu/03600/03659/00233/pdf/EPA03659_szabolcs_1908_33.pdf#page=4
+0 @S220@ SOUR
+1 TITL German Genealogy Group, NYC marriage certificate index. Manhattan 4100, 6 February 1911. Szolloy, Cornell E (1307955) and Bracamonte, Lenor M (1309768)
+1 NOTE https://www.germangenealogygroup.com/records-search/grooms.php
+1 NOTE https://www.germangenealogygroup.com/records-search/brides.php
+0 @S221@ SOUR
+1 TITL Amherst College, Biographical Record, 1821–1939, pp. 770–771. Arthur Bernard Emery, non-graduate, class of 1933
+1 NOTE https://archive.org/details/biographicalreco00unse/page/n831/mode/1up
+1 NOTE https://archive.org/details/biographicalreco00unse/page/n832/mode/1up
+1 NOTE https://www.bibamh.org/alumni/1933/emery-arthur-bernard/
+0 @S222@ SOUR
+1 TITL Trow’s directory of Manhattan and the Bronx, 1917, p. 1898. Szollosy, Cornell, salesman, 1921 Andrews Avenue
+1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n1877/mode/1up
+0 @S223@ SOUR
+1 TITL Trow’s directory of Manhattan and the Bronx, 1922–23, p. 658. Cornell Emery and Emery Cornell Co., home at 320 Central Park West
+1 NOTE https://archive.org/details/trowsgenerald192223p1trow/page/n589/mode/1up
+0 @S224@ SOUR
+1 TITL German Genealogy Group, NYC death index. Queens 618, 24 January 1919. Leonor M Emery, age 27 (3025792). Possible match
+1 NOTE https://www.germangenealogygroup.com/records-search/deaths.php
+0 @S225@ SOUR
+1 TITL German Genealogy Group, NYC marriage certificate index. Manhattan 11603 (18 April) and 11490 (27 April), 1925. Cornell Emery and Jean Weill in both entries
+1 NOTE https://www.germangenealogygroup.com/records-search/grooms.php
+1 NOTE https://www.germangenealogygroup.com/records-search/brides.php
+0 @S226@ SOUR
+1 TITL 1930 US census, New York, Westchester County, Larchmont. T626, roll 1661, ED 60-177, sheet 1B, dwelling 18, family 21, lines 93–96
+1 NOTE https://archive.org/details/newyorkcensus00reel1661/page/n285/mode/1up
+0 @S227@ SOUR
+1 TITL New York Blue Book, 1930, E, transcription. Mrs. Cornell Emery and Mr. Arthur Emery at 34 Larchmont Avenue
+1 NOTE https://bklyn-genealogy-info.stevemorse.org/Directory/Blue/1930.BlueE.html
+0 @S228@ SOUR
+1 TITL New York City Clerk, Manhattan marriage license index, 1925, roll 18, vol. 3, no. 5348, 27 February. Cornell Emery and Jean Weill, separate groom and bride pages
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n514/mode/1up
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n1835/mode/1up
+0 @S229@ SOUR
+1 TITL Possible identification only. Lin Emery, biographical sketch and The Historic New Orleans Collection, Quarterly, Winter 2023, p. 19, Lin Emery Papers, 2022.0005
+1 NOTE https://en.wikipedia.org/wiki/Lin_Emery
+1 NOTE https://cdn.craft.cloud/97cd51c5-b816-4a93-aea9-fd7e2c5e47da/assets/pdfs/2023-Winter-Quarterly-Archive-lo-res.pdf.pdf#page=19
 0 TRLR

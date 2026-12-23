@@ -1140,7 +1140,7 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname.",
+    "The Bracamonte marriage and the Amherst record connect a New York groom indexed as Szolloy with the Emery family. The trust list and Budapest deeds make this a probable match. Cornell’s parents remain unknown.",
     "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
     "A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.",
     "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s."
@@ -1161,6 +1161,9 @@ window.familyArchive = {
     "S155",
     "S156",
     "S157",
+    "S220",
+    "S221",
+    "S222",
     "S18",
     "S13"
    ],
@@ -1175,7 +1178,12 @@ window.familyArchive = {
     8,
     15
    ],
-   "other": [],
+   "other": [
+    [
+     321,
+     "Probable match"
+    ]
+   ],
    "queries": [
     "Szőllősi Kornél",
     "Szőllősy Kornél"
@@ -1185,7 +1193,8 @@ window.familyArchive = {
     5,
     6,
     15,
-    24
+    24,
+    109
    ],
    "section": "kornel"
   },
@@ -15892,6 +15901,373 @@ window.familyArchive = {
    "media": [],
    "section": "beer-goldner",
    "war": "Murdered in the Shoah · Auschwitz · June 1944 · Yad Vashem 13738545"
+  },
+  "321": {
+   "sex": "M",
+   "names": [
+    [
+     "Cornell Emery",
+     "",
+     [
+      "S157",
+      "S136",
+      "S137",
+      "S138",
+      "S139",
+      "S140",
+      "S141",
+      "S155",
+      "S156",
+      "S221",
+      "S223",
+      "S225",
+      "S228"
+     ]
+    ],
+    [
+     "Kornél Emery",
+     "Hungarian forename in the Budapest notarial index at the same New York address.",
+     [
+      "S139"
+     ]
+    ],
+    [
+     "Cornell E. Szolloy",
+     "Earlier surname in the marriage index. The match rests on the Bracamonte name in the Amherst entry. Check the original spelling.",
+     [
+      "S220"
+     ]
+    ],
+    [
+     "Cornell Szollosy",
+     "Probable earlier surname in the 1917 New York directory. The date and legal basis of the switch to Emery are unknown.",
+     [
+      "S222"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 27 SEP 1929 · Larchmont, Westchester, New York, USA",
+    "Ship equipment, Emery Cornell Co."
+   ],
+   "notes": [
+    "Probable match to Kornél Szőllősi. No parentage is assigned here. US passport 411655, the 1911 marriage certificate and the 1929 death certificate may identify the parents."
+   ],
+   "refs": [
+    "S157",
+    "S136",
+    "S137",
+    "S138",
+    "S139",
+    "S140",
+    "S141",
+    "S155",
+    "S156",
+    "S221",
+    "S223",
+    "S225",
+    "S228",
+    "S220",
+    "S222"
+   ],
+   "parents": [],
+   "partners": [
+    322,
+    324
+   ],
+   "children": [
+    323
+   ],
+   "siblings": [],
+   "other": [
+    [
+     14,
+     "Probable match"
+    ],
+    [
+     325,
+     "Probable son"
+    ],
+    [
+     326,
+     "Probable daughter"
+    ]
+   ],
+   "queries": [
+    "Emery Cornell",
+    "Emery Kornél",
+    "Szolloy Cornell E.",
+    "Szollosy Cornell"
+   ],
+   "media": [
+    109,
+    110,
+    111,
+    112,
+    114
+   ],
+   "section": "kornel"
+  },
+  "322": {
+   "sex": "F",
+   "names": [
+    [
+     "Leonor Mary Bracamonte",
+     "",
+     [
+      "S221",
+      "S220"
+     ]
+    ],
+    [
+     "Lenor M. Bracamonte",
+     "Bride as indexed in Manhattan, certificate 4100.",
+     [
+      "S220"
+     ]
+    ],
+    [
+     "Leonor M. Emery",
+     "Possible married name in the Queens death index. The entry gives no birth surname or spouse.",
+     [
+      "S224"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1911 marriage index and Arthur’s college entry agree on the couple once the husband’s surname variation is taken into account.",
+    "A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date."
+   ],
+   "refs": [
+    "S221",
+    "S220",
+    "S224"
+   ],
+   "parents": [],
+   "partners": [
+    321
+   ],
+   "children": [
+    323
+   ],
+   "siblings": [],
+   "other": [
+    [
+     325,
+     "Probable son"
+    ]
+   ],
+   "queries": [
+    "Bracamonte Leonor Mary",
+    "Bracamonte Lenor M.",
+    "Emery Leonor M."
+   ],
+   "media": [
+    114
+   ],
+   "section": "kornel"
+  },
+  "323": {
+   "sex": "M",
+   "names": [
+    [
+     "Arthur Bernard Emery",
+     "",
+     [
+      "S221",
+      "S226",
+      "S227"
+     ]
+    ],
+    [
+     "Arthur B. Emery",
+     "Recorded as a stepson in the 1930 census.",
+     [
+      "S226"
+     ]
+    ],
+    [
+     "Arthur Emery",
+     "Listed as Mr. Arthur Emery in the 1930 Blue Book.",
+     [
+      "S227"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 2 DEC 1911 · New York City, New York, USA"
+   ],
+   "notes": [
+    "Amherst names both parents and places Arthur at 34 Larchmont Avenue. He attended from 1929 to 1931. In 1930 he was Jean’s stepson."
+   ],
+   "refs": [
+    "S221",
+    "S226",
+    "S227",
+    "S220"
+   ],
+   "parents": [
+    321,
+    322
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Emery Arthur Bernard",
+    "Emery Arthur B.",
+    "Emery Arthur"
+   ],
+   "media": [
+    113,
+    114
+   ],
+   "section": "kornel"
+  },
+  "324": {
+   "sex": "F",
+   "names": [
+    [
+     "Jean Weill",
+     "",
+     [
+      "S225",
+      "S226",
+      "S227",
+      "S228"
+     ]
+    ],
+    [
+     "Jean Emery",
+     "Married name in the 1930 Larchmont census.",
+     [
+      "S226"
+     ]
+    ],
+    [
+     "Mrs. Cornell Emery",
+     "Probable married form in the 1930 Blue Book. The entry names Arthur at the same address.",
+     [
+      "S227"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1930 census describes Arthur and Theodore as her stepsons and Leonore as her daughter. Jean is marked M for married although the Larchmont death index places Cornell’s death in 1929."
+   ],
+   "refs": [
+    "S225",
+    "S226",
+    "S227",
+    "S228"
+   ],
+   "parents": [],
+   "partners": [
+    321
+   ],
+   "children": [
+    326
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Weill Jean",
+    "Emery Jean",
+    "Emery Mrs. Cornell"
+   ],
+   "media": [
+    111,
+    113
+   ],
+   "section": "kornel"
+  },
+  "325": {
+   "sex": "M",
+   "names": [
+    [
+     "Theodore E. Emery",
+     "",
+     [
+      "S226"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Age 12 in 1930. The entry gives Jean as his stepmother. His parents’ birthplaces match those of Arthur’s parents. The household suggests the same parents, whose names need independent confirmation."
+   ],
+   "refs": [
+    "S226",
+    "S225",
+    "S221"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     321,
+     "Probable father"
+    ],
+    [
+     322,
+     "Probable mother"
+    ]
+   ],
+   "queries": [
+    "Emery Theodore E."
+   ],
+   "media": [
+    113
+   ],
+   "section": "kornel"
+  },
+  "326": {
+   "sex": "F",
+   "names": [
+    [
+     "Leonore Emery",
+     "",
+     [
+      "S226"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Age three in 1930. The initial after Leonore is uncertain. Jean is her recorded mother. The father was born in Hungary. Cornell is a probable father, pending a birth record.",
+    "Possible match to sculptor Lin Emery, also called Lenore. The ages, Larchmont and a Hungarian father agree. Seek a record that names her parents. No dates or relationships have been transferred from the artist’s biography."
+   ],
+   "refs": [
+    "S226",
+    "S225",
+    "S229"
+   ],
+   "parents": [
+    324
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     321,
+     "Probable father"
+    ]
+   ],
+   "queries": [
+    "Emery Leonore",
+    "Lin Emery",
+    "Lenore Emery"
+   ],
+   "media": [
+    113
+   ],
+   "section": "kornel"
   }
  },
  "sources": {
@@ -17280,6 +17656,72 @@ window.familyArchive = {
    [
     "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
     "https://epa.oszk.hu/03600/03659/00233/pdf/EPA03659_szabolcs_1908_33.pdf#page=4"
+   ]
+  ],
+  "S220": [
+   "German Genealogy Group, NYC marriage certificate index. Manhattan 4100, 6 February 1911. Szolloy, Cornell E (1307955) and Bracamonte, Lenor M (1309768)",
+   [
+    "https://www.germangenealogygroup.com/records-search/grooms.php",
+    "https://www.germangenealogygroup.com/records-search/brides.php"
+   ]
+  ],
+  "S221": [
+   "Amherst College, Biographical Record, 1821–1939, pp. 770–771. Arthur Bernard Emery, non-graduate, class of 1933",
+   [
+    "https://archive.org/details/biographicalreco00unse/page/n831/mode/1up",
+    "https://archive.org/details/biographicalreco00unse/page/n832/mode/1up",
+    "https://www.bibamh.org/alumni/1933/emery-arthur-bernard/"
+   ]
+  ],
+  "S222": [
+   "Trow’s directory of Manhattan and the Bronx, 1917, p. 1898. Szollosy, Cornell, salesman, 1921 Andrews Avenue",
+   [
+    "https://archive.org/details/trowsgeneraldire1917trow/page/n1877/mode/1up"
+   ]
+  ],
+  "S223": [
+   "Trow’s directory of Manhattan and the Bronx, 1922–23, p. 658. Cornell Emery and Emery Cornell Co., home at 320 Central Park West",
+   [
+    "https://archive.org/details/trowsgenerald192223p1trow/page/n589/mode/1up"
+   ]
+  ],
+  "S224": [
+   "German Genealogy Group, NYC death index. Queens 618, 24 January 1919. Leonor M Emery, age 27 (3025792). Possible match",
+   [
+    "https://www.germangenealogygroup.com/records-search/deaths.php"
+   ]
+  ],
+  "S225": [
+   "German Genealogy Group, NYC marriage certificate index. Manhattan 11603 (18 April) and 11490 (27 April), 1925. Cornell Emery and Jean Weill in both entries",
+   [
+    "https://www.germangenealogygroup.com/records-search/grooms.php",
+    "https://www.germangenealogygroup.com/records-search/brides.php"
+   ]
+  ],
+  "S226": [
+   "1930 US census, New York, Westchester County, Larchmont. T626, roll 1661, ED 60-177, sheet 1B, dwelling 18, family 21, lines 93–96",
+   [
+    "https://archive.org/details/newyorkcensus00reel1661/page/n285/mode/1up"
+   ]
+  ],
+  "S227": [
+   "New York Blue Book, 1930, E, transcription. Mrs. Cornell Emery and Mr. Arthur Emery at 34 Larchmont Avenue",
+   [
+    "https://bklyn-genealogy-info.stevemorse.org/Directory/Blue/1930.BlueE.html"
+   ]
+  ],
+  "S228": [
+   "New York City Clerk, Manhattan marriage license index, 1925, roll 18, vol. 3, no. 5348, 27 February. Cornell Emery and Jean Weill, separate groom and bride pages",
+   [
+    "https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n514/mode/1up",
+    "https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n1835/mode/1up"
+   ]
+  ],
+  "S229": [
+   "Possible identification only. Lin Emery, biographical sketch and The Historic New Orleans Collection, Quarterly, Winter 2023, p. 19, Lin Emery Papers, 2022.0005",
+   [
+    "https://en.wikipedia.org/wiki/Lin_Emery",
+    "https://cdn.craft.cloud/97cd51c5-b816-4a93-aea9-fd7e2c5e47da/assets/pdfs/2023-Winter-Quarterly-Archive-lo-res.pdf.pdf#page=19"
    ]
   ]
  },
@@ -19048,6 +19490,91 @@ window.familyArchive = {
    "credit": "Szabolcs · p. 4 · National Széchényi Library, EPA",
    "url": "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
    "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-1917.png",
+   "title": "Cornell Szollosy in New York",
+   "date": "1917",
+   "caption": "A salesman at 1921 Andrews Avenue. The surname resembles the groom’s name in the 1911 marriage index. This identification remains tentative.",
+   "ids": [
+    321,
+    14
+   ],
+   "credit": "Trow’s New York directory · p. 1898 · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n1877/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-1922.png",
+   "title": "Cornell Emery and his firm",
+   "date": "1922–23",
+   "caption": "The firm sold ship equipment on East 40th Street. Cornell’s home at 320 Central Park West matches two Budapest notarial entries. The quotation marks repeat the surname Emery.",
+   "ids": [
+    321
+   ],
+   "credit": "Trow’s New York directory · p. 658 · Internet Archive",
+   "url": "https://archive.org/details/trowsgenerald192223p1trow/page/n589/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-weill-1925.png",
+   "title": "Cornell Emery and Jean Weill",
+   "date": "27 Feb 1925",
+   "caption": "Two entries on separate pages of the Manhattan license index share number 5348. The groom is above, the bride below. The marriage certificate index gives two April dates.",
+   "ids": [
+    321,
+    324
+   ],
+   "credit": "New York City Clerk · vol. 3 · Reclaim The Records · scans 515 and 1836",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1925/page/n514/mode/1up",
+   "license": "Two historical index excerpts"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-1929.png",
+   "title": "Cornell Emery in the state death index",
+   "date": "27 Sep 1929",
+   "caption": "The middle entry names Larchmont and certificate 60706. The index gives no parents.",
+   "ids": [
+    321
+   ],
+   "credit": "New York State Death Index · 1929 · scan 362 · Internet Archive",
+   "url": "https://archive.org/details/New_York_State_Death_Index_1929/page/n361/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-1930.png",
+   "title": "Jean and the three children at Larchmont",
+   "date": "1930",
+   "caption": "Jean heads the household. Arthur B. and Theodore E. are her stepsons. Leonore is her daughter. The last two columns in this detail record the birthplaces of each person’s father and mother.",
+   "ids": [
+    323,
+    324,
+    325,
+    326
+   ],
+   "credit": "US census · Westchester · ED 60-177 · sheet 1B · lines 93–96",
+   "url": "https://archive.org/details/newyorkcensus00reel1661/page/n285/mode/1up",
+   "license": "US federal census excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-amherst-1939.png",
+   "title": "Arthur Bernard Emery’s parents",
+   "date": "1939",
+   "caption": "Amherst names Cornell and Leonor Mary Bracamonte. The entry continues on the next page with Arthur’s birthplace, school and address. The two excerpts meet at the white gap.",
+   "ids": [
+    321,
+    322,
+    323
+   ],
+   "credit": "Amherst College · Biographical Record · pp. 770–771 · Internet Archive",
+   "url": "https://archive.org/details/biographicalreco00unse/page/n831/mode/1up",
+   "license": "Two short biographical excerpts"
   }
  ],
  "timeline": [
@@ -20428,6 +20955,36 @@ window.familyArchive = {
   },
   {
    "ids": [
+    322,
+    321,
+    324
+   ],
+   "unions": [
+    {
+     "ids": [
+      321,
+      322
+     ],
+     "union": "Married 6 February 1911 · Manhattan",
+     "place": "Manhattan, New York, USA",
+     "date": "6 February 1911",
+     "family": 130
+    },
+    {
+     "ids": [
+      321,
+      324
+     ],
+     "union": "Married 1925 · day disputed · Manhattan",
+     "place": "Manhattan, New York, USA",
+     "date": "1925",
+     "family": 131
+    }
+   ],
+   "family": 130
+  },
+  {
+   "ids": [
     22
    ]
   },
@@ -20608,6 +21165,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    323
+   ]
+  },
+  {
+   "ids": [
     84
    ]
   },
@@ -20630,6 +21192,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 54
+  },
+  {
+   "ids": [
+    325
+   ]
+  },
+  {
+   "ids": [
+    326
+   ]
   },
   {
    "ids": [
@@ -23613,6 +24185,21 @@ window.familyArchive = {
   {
    "key": [
     1911,
+    2,
+    6
+   ],
+   "date": "6 February 1911",
+   "kind": "Marriage",
+   "ids": [
+    321,
+    322
+   ],
+   "place": "Manhattan, New York, USA",
+   "group": 130
+  },
+  {
+   "key": [
+    1911,
     7,
     11
    ],
@@ -23624,6 +24211,20 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 4
+  },
+  {
+   "key": [
+    1911,
+    12,
+    2
+   ],
+   "date": "2 December 1911",
+   "kind": "Birth",
+   "ids": [
+    323
+   ],
+   "place": "New York City, New York, USA",
+   "group": null
   },
   {
    "key": [
@@ -24024,6 +24625,21 @@ window.familyArchive = {
   },
   {
    "key": [
+    1925,
+    0,
+    0
+   ],
+   "date": "1925",
+   "kind": "Marriage",
+   "ids": [
+    321,
+    324
+   ],
+   "place": "Manhattan, New York, USA",
+   "group": 131
+  },
+  {
+   "key": [
     1927,
     6,
     30
@@ -24034,6 +24650,20 @@ window.familyArchive = {
     2
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1929,
+    9,
+    27
+   ],
+   "date": "27 September 1929",
+   "kind": "Death",
+   "ids": [
+    321
+   ],
+   "place": "Larchmont, Westchester, New York, USA",
    "group": null
   },
   {

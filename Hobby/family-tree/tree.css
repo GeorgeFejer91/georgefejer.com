@@ -393,7 +393,7 @@ html{scroll-padding-top:var(--header-size,0px)}
 .remarriage>.leaf:nth-child(2){grid-column:3/5}
 .remarriage>.leaf:nth-child(3){grid-column:5/7}
 .remarriage>.leaf-union{grid-column:1/4;grid-row:2;padding-inline:12px}
-.remarriage>.leaf-union+.leaf-union{grid-column:4/7;border-left:1px solid #655c4c}
+.remarriage>.leaf-union+.leaf-union{grid-column:4/7;border-left:1px solid #655c4c;padding-right:24px}
 .marriages{display:grid;grid-template-columns:1fr;gap:6px;justify-items:center}
 .marriages>.node{width:100%}
 .marriages>.union{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--accent)}
