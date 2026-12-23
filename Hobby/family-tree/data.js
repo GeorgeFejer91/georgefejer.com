@@ -19,6 +19,9 @@ window.familyArchive = {
    "refs": [
     "S1",
     "S2",
+    "S143",
+    "S144",
+    "S149",
     "S8",
     "S45"
    ],
@@ -28,6 +31,7 @@ window.familyArchive = {
    ],
    "children": [
     6,
+    89,
     2
    ],
    "siblings": [],
@@ -35,10 +39,6 @@ window.familyArchive = {
     [
      84,
      "Probable grandchild"
-    ],
-    [
-     89,
-     "Possible daughter"
     ]
    ],
    "queries": [
@@ -46,7 +46,8 @@ window.familyArchive = {
    ],
    "media": [
     9,
-    10
+    10,
+    50
    ],
    "section": "fried"
   },
@@ -106,7 +107,8 @@ window.familyArchive = {
     5
    ],
    "siblings": [
-    6
+    6,
+    89
    ],
    "other": [],
    "queries": [
@@ -566,6 +568,7 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
+    89,
     2
    ],
    "other": [],
@@ -663,7 +666,8 @@ window.familyArchive = {
     "Wine wholesaler and sparkling wine producer in Sátoraljaújhely"
    ],
    "notes": [
-    "The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75."
+    "The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75.",
+    "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings."
    ],
    "refs": [
     "S12",
@@ -675,6 +679,10 @@ window.familyArchive = {
     "S92",
     "S114",
     "S138",
+    "S150",
+    "S151",
+    "S153",
+    "S154",
     "S18",
     "S70",
     "S69",
@@ -1021,11 +1029,22 @@ window.familyArchive = {
      "Kornél Szőllősi",
      "",
      []
+    ],
+    [
+     "Kornél Szőllősy",
+     "Spelling in two consecutive Sátoraljaújhely school lists.",
+     [
+      "S150",
+      "S151"
+     ]
     ]
    ],
    "events": [],
    "notes": [
-    "Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname."
+    "Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname.",
+    "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
+    "A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.",
+    "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s."
    ],
    "refs": [
     "S16",
@@ -1035,6 +1054,14 @@ window.familyArchive = {
     "S139",
     "S140",
     "S141",
+    "S150",
+    "S151",
+    "S153",
+    "S154",
+    "S152",
+    "S155",
+    "S156",
+    "S157",
     "S18",
     "S13"
    ],
@@ -1051,7 +1078,8 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Szőllősi Kornél"
+    "Szőllősi Kornél",
+    "Szőllősy Kornél"
    ],
    "media": [
     1,
@@ -1208,6 +1236,57 @@ window.familyArchive = {
     15
    ]
   },
+  "17": {
+   "sex": "M",
+   "names": [
+    [
+     "Frigyes Kun",
+     "",
+     []
+    ],
+    [
+     "Frigyes Kohn",
+     "Earlier surname",
+     [
+      "S34"
+     ]
+    ],
+    [
+     "Frigyes Kún",
+     "Spelling in name-change index",
+     [
+      "S34"
+     ]
+    ]
+   ],
+   "events": [
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+   ],
+   "notes": [],
+   "refs": [
+    "S16",
+    "S34"
+   ],
+   "parents": [],
+   "partners": [
+    16
+   ],
+   "children": [
+    22,
+    23,
+    24
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kun Frigyes",
+    "Kohn Frigyes",
+    "Kún Frigyes"
+   ],
+   "media": [
+    15
+   ]
+  },
   "18": {
    "sex": "M",
    "names": [
@@ -1277,6 +1356,39 @@ window.familyArchive = {
    "media": [
     15,
     43
+   ]
+  },
+  "19": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Barna",
+     "",
+     []
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S16"
+   ],
+   "parents": [],
+   "partners": [
+    18
+   ],
+   "children": [
+    25,
+    26,
+    27
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Barna Amália",
+    "Szőllősi Gyulané"
+   ],
+   "media": [
+    15
    ]
   },
   "20": {
@@ -1458,6 +1570,140 @@ window.familyArchive = {
    ],
    "section": "bettelheim"
   },
+  "22": {
+   "sex": "M",
+   "names": [
+    [
+     "Viktor Kun",
+     "",
+     []
+    ],
+    [
+     "Viktor Kohn",
+     "Earlier surname",
+     [
+      "S34"
+     ]
+    ],
+    [
+     "Viktor Kún",
+     "Spelling in name-change index",
+     [
+      "S34"
+     ]
+    ]
+   ],
+   "events": [
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+   ],
+   "notes": [],
+   "refs": [
+    "S16",
+    "S34"
+   ],
+   "parents": [
+    17,
+    16
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    23,
+    24
+   ],
+   "other": [],
+   "queries": [
+    "Kun Viktor",
+    "Kohn Viktor",
+    "Kún Viktor"
+   ],
+   "media": [
+    15
+   ]
+  },
+  "23": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Kun",
+     "",
+     []
+    ],
+    [
+     "Béla Kohn",
+     "Earlier surname",
+     [
+      "S34"
+     ]
+    ],
+    [
+     "Béla Kún",
+     "Spelling in name-change index",
+     [
+      "S34"
+     ]
+    ]
+   ],
+   "events": [
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+   ],
+   "notes": [],
+   "refs": [
+    "S16",
+    "S34"
+   ],
+   "parents": [
+    17,
+    16
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    22,
+    24
+   ],
+   "other": [],
+   "queries": [
+    "Kun Béla",
+    "Kohn Béla",
+    "Kún Béla"
+   ],
+   "media": [
+    15
+   ]
+  },
+  "24": {
+   "sex": "M",
+   "names": [
+    [
+     "Géza Kun",
+     "",
+     []
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S16"
+   ],
+   "parents": [
+    17,
+    16
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    22,
+    23
+   ],
+   "other": [],
+   "queries": [
+    "Kun Géza"
+   ],
+   "media": [
+    15
+   ]
+  },
   "25": {
    "sex": "F",
    "names": [
@@ -1638,224 +1884,6 @@ window.familyArchive = {
     15
    ],
    "section": "gerenday"
-  },
-  "17": {
-   "sex": "M",
-   "names": [
-    [
-     "Frigyes Kun",
-     "",
-     []
-    ],
-    [
-     "Frigyes Kohn",
-     "Earlier surname",
-     [
-      "S34"
-     ]
-    ],
-    [
-     "Frigyes Kún",
-     "Spelling in name-change index",
-     [
-      "S34"
-     ]
-    ]
-   ],
-   "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
-   ],
-   "notes": [],
-   "refs": [
-    "S16",
-    "S34"
-   ],
-   "parents": [],
-   "partners": [
-    16
-   ],
-   "children": [
-    22,
-    23,
-    24
-   ],
-   "siblings": [],
-   "other": [],
-   "queries": [
-    "Kun Frigyes",
-    "Kohn Frigyes",
-    "Kún Frigyes"
-   ],
-   "media": [
-    15
-   ]
-  },
-  "19": {
-   "sex": "F",
-   "names": [
-    [
-     "Amália Barna",
-     "",
-     []
-    ]
-   ],
-   "events": [],
-   "notes": [],
-   "refs": [
-    "S16"
-   ],
-   "parents": [],
-   "partners": [
-    18
-   ],
-   "children": [
-    25,
-    26,
-    27
-   ],
-   "siblings": [],
-   "other": [],
-   "queries": [
-    "Barna Amália",
-    "Szőllősi Gyulané"
-   ],
-   "media": [
-    15
-   ]
-  },
-  "22": {
-   "sex": "M",
-   "names": [
-    [
-     "Viktor Kun",
-     "",
-     []
-    ],
-    [
-     "Viktor Kohn",
-     "Earlier surname",
-     [
-      "S34"
-     ]
-    ],
-    [
-     "Viktor Kún",
-     "Spelling in name-change index",
-     [
-      "S34"
-     ]
-    ]
-   ],
-   "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
-   ],
-   "notes": [],
-   "refs": [
-    "S16",
-    "S34"
-   ],
-   "parents": [
-    17,
-    16
-   ],
-   "partners": [],
-   "children": [],
-   "siblings": [
-    23,
-    24
-   ],
-   "other": [],
-   "queries": [
-    "Kun Viktor",
-    "Kohn Viktor",
-    "Kún Viktor"
-   ],
-   "media": [
-    15
-   ]
-  },
-  "23": {
-   "sex": "M",
-   "names": [
-    [
-     "Béla Kun",
-     "",
-     []
-    ],
-    [
-     "Béla Kohn",
-     "Earlier surname",
-     [
-      "S34"
-     ]
-    ],
-    [
-     "Béla Kún",
-     "Spelling in name-change index",
-     [
-      "S34"
-     ]
-    ]
-   ],
-   "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
-   ],
-   "notes": [],
-   "refs": [
-    "S16",
-    "S34"
-   ],
-   "parents": [
-    17,
-    16
-   ],
-   "partners": [],
-   "children": [],
-   "siblings": [
-    22,
-    24
-   ],
-   "other": [],
-   "queries": [
-    "Kun Béla",
-    "Kohn Béla",
-    "Kún Béla"
-   ],
-   "media": [
-    15
-   ]
-  },
-  "24": {
-   "sex": "M",
-   "names": [
-    [
-     "Géza Kun",
-     "",
-     []
-    ]
-   ],
-   "events": [],
-   "notes": [],
-   "refs": [
-    "S16"
-   ],
-   "parents": [
-    17,
-    16
-   ],
-   "partners": [],
-   "children": [],
-   "siblings": [
-    22,
-    23
-   ],
-   "other": [],
-   "queries": [
-    "Kun Géza"
-   ],
-   "media": [
-    15
-   ]
   },
   "28": {
    "sex": "M",
@@ -4492,53 +4520,105 @@ window.familyArchive = {
    "sex": "F",
    "names": [
     [
+     "Kornélia Fried",
+     "",
+     [
+      "S8",
+      "S142",
+      "S148"
+     ]
+    ],
+    [
+     "Weisz Károlyné",
+     "Married name in Hungarian order. The 1911 deed gives both her birth and married names.",
+     [
+      "S148"
+     ]
+    ],
+    [
      "Weiss Károlyné",
-     "Married name in Hungarian order. Birth surname and given name unverified.",
+     "Married name in the searchable text of the 1920 family notice.",
      [
       "S8"
      ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · The report calls her József Fried’s daughter. No marriage to Ráhmer has been established."
+   ],
    "notes": [
-    "Listed with her husband in the indexed text of the 1920 family announcement. The apparent relationship needs verification against the full notice."
+    "The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified."
    ],
    "refs": [
-    "S8"
+    "S8",
+    "S142",
+    "S148",
+    "S149",
+    "S143",
+    "S144",
+    "S145",
+    "S146",
+    "S147"
    ],
-   "parents": [],
+   "parents": [
+    1
+   ],
    "partners": [
     90
    ],
    "children": [],
-   "siblings": [],
-   "other": [
-    [
-     1,
-     "Possible father"
-    ]
+   "siblings": [
+    6,
+    2
    ],
+   "other": [],
    "queries": [
+    "Fried Kornélia",
+    "Weisz Károlyné",
     "Weiss Károlyné"
    ],
-   "media": [],
-   "section": "fried"
+   "media": [
+    50,
+    51
+   ],
+   "section": "kornelia"
   },
   "90": {
    "sex": "M",
    "names": [
     [
+     "Károly Weisz",
+     "",
+     [
+      "S142",
+      "S145",
+      "S148"
+     ]
+    ],
+    [
      "Károly Weiss",
-     "Name inferred from his wife’s married form.",
+     "Spelling inferred from his wife’s married name in the preview of the 1920 notice.",
      [
       "S8"
      ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Merchant and partner in Schnitzer és Weisz · Budapest, Hungary"
+   ],
+   "notes": [
+    "The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified."
+   ],
    "refs": [
-    "S8"
+    "S142",
+    "S145",
+    "S148",
+    "S8",
+    "S143",
+    "S158",
+    "S144",
+    "S146",
+    "S147"
    ],
    "parents": [],
    "partners": [
@@ -4548,10 +4628,13 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
+    "Weisz Károly",
     "Weiss Károly"
    ],
-   "media": [],
-   "section": "fried"
+   "media": [
+    51
+   ],
+   "section": "kornelia"
   },
   "91": {
    "sex": "M",
@@ -13900,6 +13983,114 @@ window.familyArchive = {
    [
     "https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396"
    ]
+  ],
+  "S142": [
+   "Budapest City Archives, HU BFL VII.186.a 1907/1163, marriage contract of Károly Weisz and Kornélia Fried",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/355160/"
+   ]
+  ],
+  "S143": [
+   "Budapesti Hírlap, 15 December 1907, wedding announcement, public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/BudapestiHirlap_1907_12/?pg=428"
+   ]
+  ],
+  "S144": [
+   "Az Ujság, 15 December 1907, wedding announcement, public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/AzUjsag_1907_12-1/?pg=419"
+   ]
+  ],
+  "S145": [
+   "Debreczen, 22 December 1907, page 6, marriages of the week",
+   [
+    "https://epa.oszk.hu/05500/05565/10142/pdf/EPA05565_debreczen_1907_293.pdf#page=6",
+    "archive/sources/EPA05565_debreczen_1907_293.pdf#page=6"
+   ]
+  ],
+  "S146": [
+   "Debreczeni Független Ujság, 22 December 1907, page 5",
+   [
+    "https://epa.oszk.hu/05500/05563/01391/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1907_293.pdf#page=5"
+   ]
+  ],
+  "S147": [
+   "Debreczeni Ujság, 22 December 1907, page 6",
+   [
+    "https://epa.oszk.hu/05500/05567/03428/pdf/EPA05567_debreczeni_ujsag_1907_293.pdf#page=6"
+   ]
+  ],
+  "S148": [
+   "Budapest City Archives, HU BFL VII.173.a 1911/3721, signature certification of 27 November 1911",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/view/?image=0"
+   ]
+  ],
+  "S149": [
+   "Szabadság, 8 May 1902, page 5, engagement of Kornélia Fried and Mihály Ráhmer",
+   [
+    "https://epa.oszk.hu/05500/05511/00045/pdf/EPA05511_szabadsag_1902_043.pdf#page=5",
+    "archive/sources/EPA05511_szabadsag_1902_043.pdf#page=5"
+   ]
+  ],
+  "S150": [
+   "Sátoraljaújhely Piarist school yearbook, 1891–92, page 79, Kornél and Tivadar Szőllősy",
+   [
+    "https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30354_1891/?pg=80"
+   ]
+  ],
+  "S151": [
+   "Sátoraljaújhely Piarist school yearbook, 1892–93, page 65, Kornél and Tivadar Szőllősy",
+   [
+    "https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30355_1892/?pg=66"
+   ]
+  ],
+  "S152": [
+   "Homonna commercial school yearbook, 1897, page 92, possible match for Kornél, public preview",
+   [
+    "https://adt.arcanum.com/hu/view/Homonna_11820_AllamiKereskedelmiPolgariIskola_11835_1897/?pg=91"
+   ]
+  ],
+  "S153": [
+   "Magyar Compass, 1902, Sátoraljaújhely staff list, public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/MagyarCompass_1902_1/?pg=661"
+   ]
+  ],
+  "S154": [
+   "Magyar Compass, 1903, Sátoraljaújhely staff list, public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/MagyarCompass_1903_1/?pg=686"
+   ]
+  ],
+  "S155": [
+   "Budapest City Archives, 1924/1063, image 8, passport details of Cornell Emery, research lead",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0&pg=7"
+   ]
+  ],
+  "S156": [
+   "US National Archives, M1490 passport application roll list, page 61, roll 2508",
+   [
+    "https://www.archives.gov/files/research/microfilm/m1490.pdf#page=61",
+    "https://www.familysearch.org/en/search/collection/2185145"
+   ]
+  ],
+  "S157": [
+   "New York State Death Index, 1929, page 362, Cornell Emery, certificate 60706, research lead",
+   [
+    "https://archive.org/details/New_York_State_Death_Index_1929/page/n361/mode/1up",
+    "https://www.newyorkdeathindex.com/people/cornell-emery-1929-255547"
+   ]
+  ],
+  "S158": [
+   "Pester Lloyd, October 1908, Schnitzer family death notice, public previews, possible Weisz relatives",
+   [
+    "https://adt.arcanum.com/hu/view/PesterLloyd_1908_10_a/?pg=81",
+    "https://adt.arcanum.com/hu/view/PesterLloyd_1908_10-2/?pg=105"
+   ]
   ]
  },
  "album": [
@@ -14734,6 +14925,34 @@ window.familyArchive = {
    "credit": "US Federal Register · Vesting Order 2779",
    "url": "https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=41",
    "license": "US government publication"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-engagement-1902.png",
+   "title": "Kornélia, daughter of József Fried",
+   "date": "8 May 1902",
+   "caption": "An engagement to Mihály Ráhmer was announced. Her father is identified as a tenant farmer in Nyírbalkány.",
+   "ids": [
+    1,
+    89
+   ],
+   "credit": "Szabadság · page 5 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05511_szabadsag_1902_043.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-weisz-1907.png",
+   "title": "Kornélia Fried and Károly Weisz",
+   "date": "22 Dec 1907",
+   "caption": "Their names appear on adjacent lines in the Debrecen list of marriages for the week. The report gives no exact wedding day.",
+   "ids": [
+    89,
+    90
+   ],
+   "credit": "Debreczen · page 6 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05565_debreczen_1907_293.pdf#page=6",
+   "license": "Historical newspaper excerpt"
   }
  ],
  "timeline": [
@@ -15764,16 +15983,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    90,
-    89
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 37
-  },
-  {
-   "ids": [
     115
    ]
   },
@@ -15876,6 +16085,16 @@ window.familyArchive = {
    "ids": [
     14
    ]
+  },
+  {
+   "ids": [
+    90,
+    89
+   ],
+   "union": "Married December 1907 · Debrecen",
+   "place": "Debrecen, Hungary",
+   "date": "December 1907",
+   "family": 37
   },
   {
    "ids": [
@@ -18924,6 +19143,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 40
+  },
+  {
+   "key": [
+    1907,
+    12,
+    0
+   ],
+   "date": "December 1907",
+   "kind": "Marriage",
+   "ids": [
+    90,
+    89
+   ],
+   "place": "Debrecen, Hungary",
+   "group": 37
   },
   {
    "key": [

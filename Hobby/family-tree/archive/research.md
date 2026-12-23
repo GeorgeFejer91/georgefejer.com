@@ -75,6 +75,14 @@ The combination fits Paula, János, Róza and Ilona. A [1920 power of attorney](
 
 Was **Kornél Szőllősi** also Cornell Emery? The records establish business connections. The trust list gives no kinship, proof of survival in 1943 or evidence of Ilona’s maternity. The tree keeps Emery separate. The [Westchester index](https://recordcenter.westchestergov.com/SurrogatesSearch.aspx) timed out before the will could be located. Look for file D-34-90, E.T. sec. 1874 in the federal records and compare the US passport dated 10 May 1924 in [a Budapest deed](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0) with [US passport applications](https://www.archives.gov/research/genealogy/passports/online-resources).
 
+### Kornél Szőllősi and the New York records
+
+**Kornél and Tivadar Szőllősy** appear together in the same class in the Sátoraljaújhely Piarist school registers for [1891–92, page 79](https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30354_1891/?pg=80) and [1892–93, page 65](https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30355_1892/?pg=66). The [Homonna school list](https://adt.arcanum.com/hu/view/Homonna_11820_AllamiKereskedelmiPolgariIskola_11835_1897/?pg=91) suggests 1882 as a possible birth year for Kornél. Staff lists in the [1902](https://adt.arcanum.com/hu/view/MagyarCompass_1902_1/?pg=661) and [1903](https://adt.arcanum.com/hu/view/MagyarCompass_1903_1/?pg=686) editions of Magyar Compass place Kornél and Tivadar with Arthur Szőllősy and Bertalan Havas. The latter three publications were checked in public previews.
+
+**Cornell Emery remains a separate lead.** [Image 8 of the 1924 deed](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0&pg=7) records US passport **411655**, issued in Washington on 10 May 1924. The number falls in the range 411350–411849 on [NARA M1490, roll 2508](https://www.archives.gov/files/research/microfilm/m1490.pdf#page=61). The next comparison is with the [application itself](https://www.familysearch.org/en/search/collection/2185145), which could give a birthplace and father.
+
+The [1929 New York State death index](https://archive.org/details/New_York_State_Death_Index_1929/page/n361/mode/1up) lists Cornell Emery in Larchmont on **27 September 1929**, [certificate 60706](https://www.newyorkdeathindex.com/people/cornell-emery-1929-255547). The index omits his parents. [Emery Cornell in Oneonta](https://www.newyorkdeathindex.com/people/emery-cornell-1930-329121) is a different entry. Seek the Larchmont certificate and the probate papers using the [Westchester County Archives guide](https://www.newyorkfamilyhistory.org/knowledgebase/westchester-county-archives), series 171 for the index and series 132 for wills. Searches of local newspaper text yielded no conclusive family notice.
+
 ## Olga Szőllősy and the Bettelheim brothers
 
 Two family notices connect several branches. **Dr. Móric Szőllőssy**, also *Szöllössy*, died on **2 November 1930** in Miskolc in his 69th year. The [Magyar Jövő family notice](https://adt.arcanum.com/hu/view/MiskolciMagyarJovo_1930_11-12/?pg=16) names Oszkár, Aurél, Alice, Olga, Paula and Ilona together. [Reggeli Hirlap](https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=19) and the [Gerenday papers](https://bparchiv.hu/wp-content/uploads/2023/10/248051795.pdf#page=2) identify the retired chief physician of Erzsébet Hospital and uncle of Alice and Oszkár. These details connect him to Bernát’s son **Mór Weinberger**. The public text previews need checking against the subscription scans, especially Ilona’s spelling *özv. Feyér Elemérné* and the name of Móric’s wife. The godson Lacika has no established parentage here.
@@ -190,13 +198,29 @@ This makes Elemér **43** when he died, six weeks short of his 44th birthday. Th
 
 | Person in the notice | Evidence and interpretation |
 |---|---|
-| Weiss Károlyné and husband | Apparent daughter of József, identified by her married name, Mrs Károly Weiss. Her given name remains unknown. |
+| Fried Kornélia, Weiss Károlyné and husband | Daughter of József. The marriage contract and a later deed give her husband’s surname as Weisz. |
 | Fejér Elemér and wife Szőllősy Ilona | Son and daughter-in-law. The bride’s name matches the 1914 engagement and wedding records. |
 | Fejér Andor and wife Reichmann Rózsika | Son and daughter-in-law. [Nyírvidék, 16 July 1911](https://library.hungaricana.hu/hu/view/Nyirvidek_1911_07-12/?pg=31) reports the 11 July marriage of Fried Andor and Rózsika, daughter of József Reichmann, in the local synagogue. |
 
 The same [MACSE register](https://macse.hu/db/names/names.php) has an entry for Fried Andor → Fejér Andor, born in Nyírmihálydi in 1885, decree **82122/1917**, microfilm 30792, image 880, card 2. This is a strong candidate for Elemér’s brother. The index does not state their relationship.
 
 József died **15 June 1920**, aged 70 according to the cemetery. His [Budapest probate record](https://archives.hungaricana.hu/hu/lear/Hagyateki/1019/) matches that date exactly and lists Budapest as his residence. The file is **HU BFL – VII.12.b – 1920 – 187360**. Its catalogue entry lists no will, death report or estate inventory and does not name heirs. The family link comes from the newspaper and burial records.
+
+### Kornélia Fried and Károly Weisz
+
+The [1920 family notice](https://adt.arcanum.com/hu/view/AzUjsag_1920_06/?pg=67) names **Fried Kornélia** with the married form **Weiss Károlyné** alongside Elemér and Andor. An earlier [engagement announcement in Szabadság](sources/EPA05511_szabadsag_1902_043.pdf#page=5) names her father as József Fried of Nyírbalkány. It reports an engagement to Mihály Ráhmer in May 1902. Whether that marriage took place remains unknown.
+
+[![Kornélia and her father named in the engagement notice](images/fried-engagement-1902.png)](sources/EPA05511_szabadsag_1902_043.pdf#page=5)
+
+The [1907 marriage contract](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/355160/) identifies Kornélia of Balkány and Károly Weisz, a Budapest merchant. The public text of [Budapesti Hírlap](https://adt.arcanum.com/hu/view/BudapestiHirlap_1907_12/?pg=428) and [Az Ujság](https://adt.arcanum.com/hu/view/AzUjsag_1907_12-1/?pg=419) identifies her father and describes Károly as a partner in Schnitzer és Weisz. Both announced a Debrecen wedding for **18 December 1907**. The marriage appears in the weekly lists of [Debreczen](sources/EPA05565_debreczen_1907_293.pdf#page=6), [Debreczeni Független Ujság](https://epa.oszk.hu/05500/05563/01391/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1907_293.pdf#page=5) and [Debreczeni Ujság](https://epa.oszk.hu/05500/05567/03428/pdf/EPA05567_debreczeni_ujsag_1907_293.pdf#page=6). The tree records December pending the civil entry.
+
+[![Weisz Károly and Fried Kornélia in the Debrecen marriage list](images/fried-weisz-1907.png)](sources/EPA05565_debreczen_1907_293.pdf#page=6)
+
+A [1911 notarized signature](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/view/?image=0) gives both forms together, **Weisz Károlyné szül. Fried Kornélia**. The [catalogue](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/) gives the same Budapest address for the spouses. Weisz and Weiss are recorded spelling variants. There is no evidence here of a further legal surname change.
+
+**Open questions.** The Schnitzer notice in [Pester Lloyd](https://adt.arcanum.com/hu/view/PesterLloyd_1908_10_a/?pg=81) lists Károly and his wife among the grandchildren. The [second edition](https://adt.arcanum.com/hu/view/PesterLloyd_1908_10-2/?pg=105) also merits checking against the full scan. His parents and the parents of the grandchild whose name resembles Margit Weiss in the 1920 preview remain open.
+
+**Wartime records.** The birth years in the entries for [Kornelia Schwarcz](https://collections.yadvashem.org/en/names/8035482) and [Kornelia Schwarz](https://collections.yadvashem.org/en/names/5829114) rule out this bride. [Kornelia Weiss of Cabaj](https://collections.yadvashem.org/en/names/462455) has different parents. [Károlyné Weisz](https://collections.yadvashem.org/en/names/16659910) has a different birth surname. The [Érsekújvár memorial entry](https://nevek.hdke.hu/en/person/140902) lacks identifying details. Four of the five matches for Weisz Károly in the Elődeink text are in parent fields. The fifth is a child. Neither spouse’s fate has been established.
 
 ### Rózsika Reichmann and the Rákosi brothers
 

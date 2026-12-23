@@ -47,6 +47,7 @@
   });
   $('find-person').onclick=()=>{
     closeMenu();
+    if(!$('grove').hidden){$('tree-query').focus();return;}
     $('lookup').focus({preventScroll:true});
     $('finder').scrollIntoView({block:'start'});
   };
@@ -144,7 +145,7 @@
   function personView(id) {
     const p=people[id];
     const actions=el('div','','profile-actions');
-    const locateButton=button('Show in tree',()=>{close();requestAnimationFrame(()=>locate(id));});
+    const locateButton=button('Show in tree',()=>{close();requestAnimationFrame(()=>window.treeUI.grow ? window.treeUI.grow(id) : locate(id));});
     const scrollTo = selector=>()=>{
       const target=content.querySelector(selector);
       if(!target)return;
@@ -152,6 +153,7 @@
       target.scrollIntoView({block:'center'});
     };
     actions.append(locateButton);
+    if(!$('people').hidden)actions.append(button('Show in timeline',()=>{close();requestAnimationFrame(()=>locate(id));}));
     if(window.treeUI?.chart)actions.append(button('Family chart',()=>{close();window.treeUI.chart(id);}));
     if(p.parents.length+p.partners.length+p.children.length+p.other.length)
       actions.append(button('Family',scrollTo('.relations button')));
@@ -262,18 +264,21 @@
     const heading=datedLabel&&year.includes(datedLabel[1])?names(p)[0]:title(i);
     card.append(el('span',heading,'name'));
     if(year)card.append(el('span',year,'life'));
-    const aliases=names(p).slice(1);
-    // Keep surname changes and married forms in view. Full readings, with
-    // uncertain spellings and citations, open on the name.
-    const short={28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
-    const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
-    const other=short||forms.join(' · ')||aliases[0];
+    const other=alias(i);
     if(other)card.append(el('span',other,'aliases'));
     if(p.war)card.append(el('span',p.war.split(' · ')[0],'war'));
     if(p.media.length&&!photo)card.append(el('span',p.media.length+(p.media.length===1?' image':' images'),'counter'));
     nodes.set(i,card);
     box.append(card);
     return box;
+  }
+  function alias(i){
+    const p=people[i],aliases=names(p).slice(1);
+    // Keep surname changes and married forms in view. Full readings, with
+    // uncertain spellings and citations, open on the name.
+    const short={28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
+    return short||forms.join(' · ')||aliases[0];
   }
   // A row is a documented couple, a pair of parents, or one person.
   // Never join a child to the second spouse just because the pair is shown.
@@ -407,6 +412,7 @@
   // with the wedding of the identified couple.
   const weddingMedia=new Map([
     [3,['archive/sources/wedding.png']],
+    [37,['archive/images/fried-weisz-1907.png']],
     [87,['archive/images/paul-note.png']],
     [88,['archive/images/sipos-note.png']],
     [91,['archive/images/alice-note.png']],
@@ -433,7 +439,7 @@
         const view=button('',()=>open('image',media[0],media),'event-image');
         const img=el('img');
         img.loading='lazy';img.src=album[media[0]].file;img.alt='';
-        [img.width,img.height]=({3:[657,255],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
+        [img.width,img.height]=({3:[657,255],37:[811,190],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
         view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+' wedding photos'));
         box.append(view);
       }
@@ -629,12 +635,12 @@
   function showLinkedPerson() {
     const id=location.hash.match(/^#person-(\d+)$/)?.[1];
     if(id && people[id]) {
-      locate(Number(id));
+      if(!window.treeUI?.grow)locate(Number(id));
       pages.length=0;
       open('person',id);
     } else if (modal.open) close();
   }
-  window.treeUI={title,years,clean,profile:i=>open('person',i)};
+  window.treeUI={title,years,clean,alias,profile:i=>open('person',i)};
   window.addEventListener('hashchange',showLinkedPerson);
   showLinkedPerson();
 })();

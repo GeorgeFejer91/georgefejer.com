@@ -24,6 +24,9 @@
 2 SOUR @S1@
 1 FAMS @F1@
 1 FAMS @F24@
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S149@
 0 @I2@ INDI
 1 NAME Elemér /Fejér/
 1 NAME Elemér /Fried/
@@ -283,6 +286,11 @@
 2 NOTE Spelling in the cited record.
 2 SOUR @S114@
 1 SOUR @S138@
+1 NOTE Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.
+1 SOUR @S150@
+1 SOUR @S151@
+1 SOUR @S153@
+1 SOUR @S154@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -375,6 +383,21 @@
 1 SOUR @S139@
 1 SOUR @S140@
 1 SOUR @S141@
+1 NAME Kornél /Szőllősy/
+2 NOTE Spelling in two consecutive Sátoraljaújhely school lists.
+2 SOUR @S150@
+2 SOUR @S151@
+1 NOTE Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.
+1 SOUR @S150@
+1 SOUR @S151@
+1 SOUR @S153@
+1 SOUR @S154@
+1 NOTE A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.
+1 SOUR @S152@
+1 NOTE Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s.
+1 SOUR @S155@
+1 SOUR @S156@
+1 SOUR @S157@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -415,6 +438,22 @@
 2 NOTE Ministry decree 20021/1868.
 2 SOUR @S32@
 1 SOUR @S33@
+0 @I17@ INDI
+1 NAME Frigyes /Kun/
+1 SEX M
+1 FAMS @F9@
+1 SOUR @S16@
+1 NAME Frigyes /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Frigyes /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
 0 @I18@ INDI
 1 NAME Gyula /Szőllősi/
 1 SEX M
@@ -436,6 +475,11 @@
 1 NAME Gyula /Szöllősi/
 2 NOTE Spelling in the cited record.
 2 SOUR @S112@
+0 @I19@ INDI
+1 NAME Amália /Barna/
+1 SEX F
+1 FAMS @F10@
+1 SOUR @S16@
 0 @I20@ INDI
 1 NAME Sándor /Szőllősi/
 1 SEX M
@@ -498,6 +542,43 @@
 1 NAME Móric /Szöllősy/
 2 NOTE Spelling in the cited record.
 2 SOUR @S127@
+0 @I22@ INDI
+1 NAME Viktor /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
+1 NAME Viktor /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Viktor /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
+0 @I23@ INDI
+1 NAME Béla /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
+1 NAME Béla /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Béla /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
+0 @I24@ INDI
+1 NAME Géza /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
 0 @I25@ INDI
 1 NAME Alice /Szőllősi/
 1 SEX F
@@ -553,64 +634,6 @@
 1 NAME Aurél /Szőllőssy/
 2 NOTE Spelling in the cited record.
 2 SOUR @S117@
-0 @I17@ INDI
-1 NAME Frigyes /Kun/
-1 SEX M
-1 FAMS @F9@
-1 SOUR @S16@
-1 NAME Frigyes /Kohn/
-2 NOTE Earlier surname
-2 SOUR @S34@
-1 NAME Frigyes /Kún/
-2 NOTE Spelling in name-change index
-2 SOUR @S34@
-1 EVEN
-2 TYPE Surname change from Kohn to Kún
-2 DATE 1862
-2 NOTE Ministry decree 19399/1862.
-2 SOUR @S34@
-0 @I19@ INDI
-1 NAME Amália /Barna/
-1 SEX F
-1 FAMS @F10@
-1 SOUR @S16@
-0 @I22@ INDI
-1 NAME Viktor /Kun/
-1 SEX M
-1 FAMC @F9@
-1 SOUR @S16@
-1 NAME Viktor /Kohn/
-2 NOTE Earlier surname
-2 SOUR @S34@
-1 NAME Viktor /Kún/
-2 NOTE Spelling in name-change index
-2 SOUR @S34@
-1 EVEN
-2 TYPE Surname change from Kohn to Kún
-2 DATE 1862
-2 NOTE Ministry decree 19399/1862.
-2 SOUR @S34@
-0 @I23@ INDI
-1 NAME Béla /Kun/
-1 SEX M
-1 FAMC @F9@
-1 SOUR @S16@
-1 NAME Béla /Kohn/
-2 NOTE Earlier surname
-2 SOUR @S34@
-1 NAME Béla /Kún/
-2 NOTE Spelling in name-change index
-2 SOUR @S34@
-1 EVEN
-2 TYPE Surname change from Kohn to Kún
-2 DATE 1862
-2 NOTE Ministry decree 19399/1862.
-2 SOUR @S34@
-0 @I24@ INDI
-1 NAME Géza /Kun/
-1 SEX M
-1 FAMC @F9@
-1 SOUR @S16@
 0 @I28@ INDI
 1 NAME Jakab /Mandel/
 1 SEX M
@@ -1287,23 +1310,44 @@
 1 FAMS @F36@
 1 SOUR @S54@
 0 @I89@ INDI
+1 NAME Kornélia /Fried/
+2 SOUR @S8@
+2 SOUR @S142@
+2 SOUR @S148@
+1 NAME /Weisz/ Károlyné
+2 NOTE Married name in Hungarian order. The 1911 deed gives both her birth and married names.
+2 SOUR @S148@
 1 NAME /Weiss/ Károlyné
-2 NOTE Married name in Hungarian order. Birth surname and given name unverified.
+2 NOTE Married name in the searchable text of the 1920 family notice.
 2 SOUR @S8@
 1 SEX F
-1 NOTE Listed with her husband in the indexed text of the 1920 family announcement. The apparent relationship needs verification against the full notice.
-1 ASSO @I1@
-2 RELA Possible father
-2 SOUR @S8@
+1 FAMC @F1@
 1 FAMS @F37@
-1 SOUR @S8@
+1 EVEN
+2 TYPE Engagement to Mihály Ráhmer reported
+2 DATE 8 MAY 1902
+2 NOTE The report calls her József Fried’s daughter. No marriage to Ráhmer has been established.
+2 SOUR @S149@
+1 NOTE The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified.
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S149@
 0 @I90@ INDI
+1 NAME Károly /Weisz/
+2 SOUR @S142@
+2 SOUR @S145@
+2 SOUR @S148@
 1 NAME Károly /Weiss/
-2 NOTE Name inferred from his wife’s married form.
+2 NOTE Spelling inferred from his wife’s married name in the preview of the 1920 notice.
 2 SOUR @S8@
 1 SEX M
 1 FAMS @F37@
-1 SOUR @S8@
+1 OCCU Merchant and partner in Schnitzer és Weisz
+2 PLAC Budapest, Hungary
+2 SOUR @S142@
+2 SOUR @S143@
+1 NOTE The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified.
+1 SOUR @S158@
 0 @I91@ INDI
 1 NAME Imre /Békés/
 2 SOUR @S59@
@@ -3577,8 +3621,9 @@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
+1 CHIL @I89@
 1 SOUR @S8@
-1 NOTE Only József is known to be Andor’s parent. See F24 for Elemér.
+1 NOTE Only József is known to be a parent of Andor and Kornélia. See F24 for Elemér.
 0 @F2@ FAM
 1 HUSB @I3@
 1 CHIL @I4@
@@ -3807,7 +3852,18 @@
 0 @F37@ FAM
 1 HUSB @I90@
 1 WIFE @I89@
+1 MARR Y
+2 DATE DEC 1907
+2 PLAC Debrecen, Hungary
+2 NOTE Announced for 18 December. The weekly lists confirm the marriage without specifying the civil day.
+2 SOUR @S143@
+2 SOUR @S144@
+2 SOUR @S145@
+2 SOUR @S146@
+2 SOUR @S147@
 1 SOUR @S8@
+1 SOUR @S142@
+1 SOUR @S148@
 0 @F38@ FAM
 1 HUSB @I74@
 1 WIFE @I92@
@@ -4801,4 +4857,61 @@
 0 @S141@ SOUR
 1 TITL Budapest directory, 1928, part 1, p. 370. Cornell Emery, Háner János and Fejér Elemér on the same board
 1 NOTE https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396
+0 @S142@ SOUR
+1 TITL Budapest City Archives, HU BFL VII.186.a 1907/1163, marriage contract of Károly Weisz and Kornélia Fried
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/355160/
+0 @S143@ SOUR
+1 TITL Budapesti Hírlap, 15 December 1907, wedding announcement, public text preview
+1 NOTE https://adt.arcanum.com/hu/view/BudapestiHirlap_1907_12/?pg=428
+0 @S144@ SOUR
+1 TITL Az Ujság, 15 December 1907, wedding announcement, public text preview
+1 NOTE https://adt.arcanum.com/hu/view/AzUjsag_1907_12-1/?pg=419
+0 @S145@ SOUR
+1 TITL Debreczen, 22 December 1907, page 6, marriages of the week
+1 NOTE https://epa.oszk.hu/05500/05565/10142/pdf/EPA05565_debreczen_1907_293.pdf#page=6
+1 NOTE archive/sources/EPA05565_debreczen_1907_293.pdf#page=6
+0 @S146@ SOUR
+1 TITL Debreczeni Független Ujság, 22 December 1907, page 5
+1 NOTE https://epa.oszk.hu/05500/05563/01391/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1907_293.pdf#page=5
+0 @S147@ SOUR
+1 TITL Debreczeni Ujság, 22 December 1907, page 6
+1 NOTE https://epa.oszk.hu/05500/05567/03428/pdf/EPA05567_debreczeni_ujsag_1907_293.pdf#page=6
+0 @S148@ SOUR
+1 TITL Budapest City Archives, HU BFL VII.173.a 1911/3721, signature certification of 27 November 1911
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/253829/view/?image=0
+0 @S149@ SOUR
+1 TITL Szabadság, 8 May 1902, page 5, engagement of Kornélia Fried and Mihály Ráhmer
+1 NOTE https://epa.oszk.hu/05500/05511/00045/pdf/EPA05511_szabadsag_1902_043.pdf#page=5
+1 NOTE archive/sources/EPA05511_szabadsag_1902_043.pdf#page=5
+0 @S150@ SOUR
+1 TITL Sátoraljaújhely Piarist school yearbook, 1891–92, page 79, Kornél and Tivadar Szőllősy
+1 NOTE https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30354_1891/?pg=80
+0 @S151@ SOUR
+1 TITL Sátoraljaújhely Piarist school yearbook, 1892–93, page 65, Kornél and Tivadar Szőllősy
+1 NOTE https://library.hungaricana.hu/hu/view/Satoraljaujhely_30326_KegyesTanitorendiNagygimnazium_30355_1892/?pg=66
+0 @S152@ SOUR
+1 TITL Homonna commercial school yearbook, 1897, page 92, possible match for Kornél, public preview
+1 NOTE https://adt.arcanum.com/hu/view/Homonna_11820_AllamiKereskedelmiPolgariIskola_11835_1897/?pg=91
+0 @S153@ SOUR
+1 TITL Magyar Compass, 1902, Sátoraljaújhely staff list, public text preview
+1 NOTE https://adt.arcanum.com/hu/view/MagyarCompass_1902_1/?pg=661
+0 @S154@ SOUR
+1 TITL Magyar Compass, 1903, Sátoraljaújhely staff list, public text preview
+1 NOTE https://adt.arcanum.com/hu/view/MagyarCompass_1903_1/?pg=686
+0 @S155@ SOUR
+1 TITL Budapest City Archives, 1924/1063, image 8, passport details of Cornell Emery, research lead
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0&pg=7
+0 @S156@ SOUR
+1 TITL US National Archives, M1490 passport application roll list, page 61, roll 2508
+1 NOTE https://www.archives.gov/files/research/microfilm/m1490.pdf#page=61
+1 NOTE https://www.familysearch.org/en/search/collection/2185145
+0 @S157@ SOUR
+1 TITL New York State Death Index, 1929, page 362, Cornell Emery, certificate 60706, research lead
+1 NOTE https://archive.org/details/New_York_State_Death_Index_1929/page/n361/mode/1up
+1 NOTE https://www.newyorkdeathindex.com/people/cornell-emery-1929-255547
+0 @S158@ SOUR
+1 TITL Pester Lloyd, October 1908, Schnitzer family death notice, public previews, possible Weisz relatives
+1 NOTE https://adt.arcanum.com/hu/view/PesterLloyd_1908_10_a/?pg=81
+1 NOTE https://adt.arcanum.com/hu/view/PesterLloyd_1908_10-2/?pg=105
 0 TRLR

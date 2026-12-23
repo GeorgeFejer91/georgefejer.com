@@ -830,5 +830,33 @@
     "credit": "US Federal Register · Vesting Order 2779",
     "url": "https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=41",
     "license": "US government publication"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-engagement-1902.png",
+    "title": "Kornélia, daughter of József Fried",
+    "date": "8 May 1902",
+    "caption": "An engagement to Mihály Ráhmer was announced. Her father is identified as a tenant farmer in Nyírbalkány.",
+    "ids": [
+      1,
+      89
+    ],
+    "credit": "Szabadság · page 5 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05511_szabadsag_1902_043.pdf#page=5",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-weisz-1907.png",
+    "title": "Kornélia Fried and Károly Weisz",
+    "date": "22 Dec 1907",
+    "caption": "Their names appear on adjacent lines in the Debrecen list of marriages for the week. The report gives no exact wedding day.",
+    "ids": [
+      89,
+      90
+    ],
+    "credit": "Debreczen · page 6 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA05565_debreczen_1907_293.pdf#page=6",
+    "license": "Historical newspaper excerpt"
   }
 ]

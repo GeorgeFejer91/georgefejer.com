@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fried &amp; Fejér · Family tree</title>
 <meta name="description" content="The family of Elemér Fejér, Ilona Szőllősy and György Artur Fejér, with original Hungarian newspaper scans and research notes.">
-<link rel="stylesheet" href="tree.css?v=chronology-3">
+<link rel="stylesheet" href="tree.css?v=branches-1">
 </head>
 <body>
 <header>
@@ -24,11 +24,39 @@
   <h1>Fried <i>&amp;</i> Fejér</h1>
   <noscript><p>Open the <a href="archive/research.html">illustrated history</a> or <a href="family.ged">download the family tree</a>. Enable JavaScript for the interactive branches and album.</p></noscript>
   <div id="views" role="group" aria-label="Family tree views" hidden>
-    <a href="#people" data-view="tree" aria-current="true" aria-label="Family tree"><span class="wide-label">Family </span>Tree</a>
+    <a href="#tree" data-view="tree" aria-current="true" aria-label="Family tree"><span class="wide-label">Family </span>Tree</a>
+    <a href="#people" data-view="people">Timeline</a>
     <a href="#chart-5" data-view="chart" aria-label="Family chart"><span class="wide-label">Family </span>Chart</a>
     <a href="#fan-5" data-view="fan" aria-label="Ancestor fan"><span class="wide-label">Ancestor </span>Fan</a>
     <a href="#path-2-98" data-view="path">Connections</a>
   </div>
+  <section id="grove" hidden aria-label="Expandable family tree">
+    <div class="grow-tools">
+      <form role="search" id="tree-search">
+        <input id="tree-query" type="search" placeholder="Find a relative" aria-label="Find a name or place in the tree" autocomplete="off" spellcheck="false" aria-controls="tree-hits" enterkeyhint="search">
+        <div id="tree-hits" hidden></div>
+      </form>
+      <button id="tree-all" type="button">Expand all</button>
+      <button id="tree-reset" type="button">Reset</button>
+    </div>
+    <div id="tree-frame">
+      <div id="tree-map" tabindex="0" role="region" aria-label="Family tree. Drag or use arrow keys to pan. Pinch or use plus and minus to zoom. Zero fits the tree.">
+        <div id="tree-world"></div>
+      </div>
+      <button id="tree-overview" type="button" aria-label="Tree overview. Tap a branch to move there or press Enter to return to Elemér." title="Tap to move to a branch" hidden></button>
+      <div class="map-bar">
+        <span id="tree-count" role="status"></span>
+        <div class="map-zoom" role="group" aria-label="Tree zoom">
+          <button type="button" aria-label="Zoom out" id="tree-minus">−</button>
+          <button type="button" aria-label="Actual size" id="tree-scale">100%</button>
+          <button type="button" aria-label="Zoom in" id="tree-plus">+</button>
+          <button type="button" id="tree-fit">Fit</button>
+          <button type="button" id="tree-full" aria-label="Full screen" aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" width="18" height="18" aria-hidden="true"><path d="M2 7V2H7M13 2H18V7M18 13V18H13M7 18H2V13"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p id="grow-hint">Use + and − on a branch to open or close it. Drag to move, pinch or scroll to zoom. Select a name for records and images.</p>
+  </section>
   <section id="charts" hidden aria-label="Interactive family charts">
     <div class="chart-tools">
       <label class="picker"><span id="focus-label">Center on</span>
@@ -88,7 +116,7 @@
   </section>
   <section id="album" class="chapter" hidden aria-labelledby="gallery-title">
     <h2 id="gallery-title">Family album</h2>
-    <p>Five portraits, four wedding photographs, eleven views of places and thirty historical documents. Select an image for a closer look and its source.</p>
+    <p>Five portraits, four wedding photographs, eleven views of places and thirty-two historical documents. Select an image for a closer look and its source.</p>
     <div class="filters" id="types" role="group" aria-label="Filter images"></div>
     <div id="pictures" class="pictures"></div>
     <button type="button" class="wide" id="expand">Show all images</button>
@@ -120,8 +148,10 @@
       <li><a href="archive/sources/EPA04772_zemplen_1898_12.pdf#page=6"><span>20 Mar 1898</span>Alice and Béla · Zemplén</a></li>
       <li><a href="archive/sources/EPA05565_debreczen_1899_033.pdf#page=5"><span>15 Feb 1899</span>Fried and Békés · Debreczen</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1900_22.pdf#page=4"><span>3 Jun 1900</span>Vilma Schön · Zemplén</a></li>
+      <li><a href="archive/sources/EPA05511_szabadsag_1902_043.pdf#page=5"><span>8 May 1902</span>Kornélia Fried’s engagement · Szabadság</a></li>
       <li><a href="archive/sources/EPA05565_debreczen_1904_092.pdf#page=4"><span>10 May 1904</span>Amália Nagy · Debreczen</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1907_101.pdf#page=2"><span>18 Dec 1907</span>Paula’s wedding announcement · Zemplén</a></li>
+      <li><a href="archive/sources/EPA05565_debreczen_1907_293.pdf#page=6"><span>22 Dec 1907</span>Kornélia and Károly marry · Debreczen</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1907_103.pdf#page=3"><span>25 Dec 1907</span>Paula and János marry · Zemplén</a></li>
       <li><a href="archive/sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf#page=3"><span>2 Nov 1910</span>Olga and Ignác · Felsőmagyarországi Hírlap</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1912_003.pdf#page=4"><span>10 Jan 1912</span>Hitelbank accounts · Zemplén</a></li>
@@ -147,8 +177,8 @@
   <div class="toolbar"><button id="back" type="button">← Back</button><button type="button" id="close" aria-label="Close details">Close ×</button></div>
   <div id="contents"></div>
 </dialog>
-<script src="data.js?v=chronology-3" defer></script>
-<script src="tree.js?v=chronology-3" defer></script>
-<script src="measure.min.js?v=chronology-3" defer></script>
+<script src="data.js?v=branches-1" defer></script>
+<script src="tree.js?v=branches-1" defer></script>
+<script src="measure.min.js?v=branches-1" defer></script>
 </body>
 </html>
