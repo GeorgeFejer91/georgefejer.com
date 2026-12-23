@@ -1070,5 +1070,263 @@
     "credit": "Felsőmagyarországi Hírlap · page 4 · National Széchényi Library, EPA",
     "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4",
     "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-pal-notice.png",
+    "title": "Dr. Pál Mandel’s family notice",
+    "date": "9 Feb 1908",
+    "caption": "The signatories are grouped by relationship. Both Dr. Sándor and Pál appear twice, once as Mándi and once as Mándy.",
+    "ids": [
+      32,
+      34,
+      35,
+      36,
+      117,
+      119,
+      121,
+      123,
+      128,
+      127,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "credit": "Egyenlőség · PDF p. 22 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/XXVII-06-19080209.pdf#page=22",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/pal-press.png",
+    "title": "A disputed birth year",
+    "date": "8 Feb 1908",
+    "caption": "Egyetértés gives 6 January 1840 for Pál’s birth in Nyírbátor. A later history gives 1839.",
+    "ids": [
+      32
+    ],
+    "credit": "Egyetértés · PDF p. 9 · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/06000/06048/11287/pdf/EPA06048_egyetertes_1908_035.pdf#page=9",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/pal-funeral.png",
+    "title": "Pál’s funeral in Budapest",
+    "date": "11 Feb 1908",
+    "caption": "The funeral procession went from Nádor utca 14 to the Jewish cemetery by Kerepesi Road.",
+    "ids": [
+      32
+    ],
+    "credit": "Egyetértés · PDF p. 11 · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/06000/06048/11289/pdf/EPA06048_egyetertes_1908_037.pdf#page=11",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/johanna-note.png",
+    "title": "Johanna Kepes of Nyírbátor",
+    "date": "24 Jan 1886",
+    "caption": "The report calls her Ábrahám Mandel’s wife and Pál Mandel’s mother. It gives the burial date as 19 January.",
+    "ids": [
+      31,
+      30,
+      32
+    ],
+    "credit": "Egyenlőség · PDF p. 7 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/V-04-18860124.pdf#page=7",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/jakab-note.png",
+    "title": "Jakab Mandel of Derecske",
+    "date": "19 Jan 1890",
+    "caption": "The obituary identifies Jakab as Ábrahám’s son and a member of the Bihar county committee. It continues on the following page.",
+    "ids": [
+      28,
+      30
+    ],
+    "credit": "Egyenlőség · PDF p. 11 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/IX-03-18900119.pdf#page=11",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/jakab-note2.png",
+    "title": "Jakab and his brother Pál",
+    "date": "19 Jan 1890",
+    "caption": "The continuation names Pál, a Budapest lawyer and former member of parliament, as Jakab’s brother.",
+    "ids": [
+      28,
+      32
+    ],
+    "credit": "Egyenlőség · PDF p. 12 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/IX-03-18900119.pdf#page=12",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/jakab-funeral.png",
+    "title": "A funeral in Derecske",
+    "date": "26 Jan 1890",
+    "caption": "People from ten villages came to pay their respects to Jakab. The paper points readers to the separate report on his father.",
+    "ids": [
+      28,
+      30
+    ],
+    "credit": "Egyenlőség · PDF p. 13 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/IX-04-18900126.pdf#page=13",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/abraham-note.png",
+    "title": "Ábrahám Mandel’s diary and his family",
+    "date": "26 Jan 1890",
+    "caption": "The heading prints the wrong year. The account recalls his last diary entry and names Janka Kepes, his sons and his brother Ede. The ancestry claim about Kopel Tében needs more evidence.",
+    "ids": [
+      30,
+      31,
+      28,
+      32,
+      34,
+      35,
+      36,
+      109,
+      110
+    ],
+    "credit": "Egyenlőség · PDF p. 9 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/IX-04-18900126.pdf#page=9",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/abraham-two.png",
+    "title": "A friend of sixty years",
+    "date": "26 Jan 1890",
+    "caption": "Reformed minister József Szikszai spoke about his neighbour and friend. The procession continued to the synagogue, where Ábrahám had served as community president.",
+    "ids": [
+      30
+    ],
+    "credit": "Egyenlőség · PDF p. 9 · Lucian Blaga Central University Library, Cluj-Napoca",
+    "url": "archive/sources/IX-04-18900126.pdf#page=9",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/tivadar-1906.png",
+    "title": "Tivadar and Margit marry in Lőcse",
+    "date": "12 Dec 1906",
+    "caption": "The paper reports the wedding on 11 December. It describes Tivadar as a local sparkling wine producer and Margit as the daughter of a lawyer in Lőcse.",
+    "ids": [
+      8,
+      95,
+      96
+    ],
+    "credit": "Felsőmagyarországi Hírlap · PDF p. 2 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1906_098.pdf#page=2",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mina-1900.png",
+    "title": "Mina Schön, widow of Bernát",
+    "date": "2 Jun 1900",
+    "caption": "The local paper gives the name Mina and age 82. Zemplén gives Vilma and age 84.",
+    "ids": [
+      12,
+      11
+    ],
+    "credit": "Felsőmagyarországi Hírlap · PDF p. 3 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1900_044.pdf#page=3",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/vilma-cont.png",
+    "title": "The end of Vilma’s funeral notice",
+    "date": "3 Jun 1900",
+    "caption": "The next column announces a funeral from Kazinczi Street at 2 pm on 4 June.",
+    "ids": [
+      12
+    ],
+    "credit": "Zemplén · PDF p. 4 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04772_zemplen_1900_22.pdf#page=4",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/moric-1930.png",
+    "title": "Dr. Móric Szöllősy in Miskolc",
+    "date": "5 Nov 1930",
+    "caption": "Zemplén reports his death at dawn on Sunday and funeral on Tuesday, 4 November.",
+    "ids": [
+      21
+    ],
+    "credit": "Zemplén · PDF p. 3 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA04772_zemplen_1930_72.pdf#page=3",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandi-reg.png",
+    "title": "Three entries for Mándi",
+    "date": "1895",
+    "caption": "The index lists Béla Mandl, Ignácz Mandel and Sámuel Mandel with Géza. Each identification is provisional. The printed relationship between Sámuel and Géza conflicts with the family table.",
+    "ids": [
+      291,
+      35,
+      117,
+      118
+    ],
+    "credit": "Századunk névváltoztatásai · PDF p. 161 · National Széchényi Library, MEK",
+    "url": "https://mek.oszk.hu/07400/07431/07431.pdf#page=161",
+    "license": "Historical name index excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-reg.png",
+    "title": "Kohn to Kún",
+    "date": "1862",
+    "caption": "Entry 19399 lists Frigyes with his children Viktor and Béla in Sátoraljaújhely.",
+    "ids": [
+      17,
+      22,
+      23
+    ],
+    "credit": "Századunk névváltoztatásai · PDF p. 148 · National Széchényi Library, MEK",
+    "url": "https://mek.oszk.hu/07400/07431/07431.pdf#page=148",
+    "license": "Historical name index excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/weinberger-reg.png",
+    "title": "Weinberger to Szőllősi",
+    "date": "1868",
+    "caption": "Entry 20021 names Bernát and five children together. They are Gyula, Ottilia, Arthur, Sándor and Mór.",
+    "ids": [
+      11,
+      18,
+      16,
+      3,
+      20,
+      21
+    ],
+    "credit": "Századunk névváltoztatásai · PDF p. 230 · National Széchényi Library, MEK",
+    "url": "https://mek.oszk.hu/07400/07431/07431.pdf#page=230",
+    "license": "Historical name index excerpt"
   }
 ]

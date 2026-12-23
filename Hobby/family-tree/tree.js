@@ -290,7 +290,7 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases[0];
   }
@@ -328,7 +328,7 @@
         const node=person(id);node.dataset.id=id;
         const p=people[id];
         if(p.parents.length)node.prepend(arrows(p.parents));
-        const other=p.other.filter(([,role])=>/father|mother|sister/i.test(role));
+        const other=p.other.filter(([,role])=>/father|mother|^sister$/i.test(role)||role==='Brother-in-law'&&!p.parents.length);
         for(const [j,label] of other){
           const a=jumpLink(label+' · '+familyName(j),j,'connection');
           if(/probable|possible/i.test(label))a.classList.add('tentative');
@@ -425,6 +425,7 @@
   // Guests may also be named in the caption. Only associate a photograph
   // with the wedding of the identified couple.
   const weddingMedia=new Map([
+    [40,['archive/images/tivadar-1906.png']],
     [3,['archive/sources/wedding.png']],
     [37,['archive/images/fried-weisz-1907.png']],
     [87,['archive/images/paul-note.png']],
@@ -444,7 +445,7 @@
     row.append(stamp);
     const box=el('div','','house');
     const victim=e.kind==='Death'&&people[e.ids[0]].war?.startsWith('Murdered in the Shoah');
-    const what=victim?'Murdered in the Shoah':({40:'Marriage reported',88:'Wedding announced for'})[e.group]||e.kind;
+    const what=victim?'Murdered in the Shoah':({88:'Wedding announced for'})[e.group]||e.kind;
     box.append(el('span',[what,day].filter(Boolean).join(' · '),'event-kind'));
     if(e.kind==='Marriage'){
       addPartners(box,home.get(e.ids[0]),true);
@@ -453,7 +454,8 @@
         const view=button('',()=>open('image',media[0],media),'event-image');
         const img=el('img');
         img.loading='lazy';img.src=album[media[0]].file;img.alt='';
-        [img.width,img.height]=({3:[657,255],37:[811,190],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
+        const size=({3:[657,255],37:[811,190],40:[741,186],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
+        if(size)[img.width,img.height]=size;
         view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+' wedding photos'));
         box.append(view);
       }
@@ -546,7 +548,7 @@
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=305)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||
