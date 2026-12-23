@@ -789,11 +789,14 @@ window.familyArchive = {
    "events": [
     "Death · 10 FEB 1921"
    ],
-   "notes": [],
+   "notes": [
+    "The engagement announcement for his daughter Erzsike describes József as a local landowner in Nyíregyháza."
+   ],
    "refs": [
     "S11",
     "S40",
     "S42",
+    "S219",
     "S43"
    ],
    "parents": [],
@@ -831,7 +834,9 @@ window.familyArchive = {
     "Reichmann József",
     "Reichman József"
    ],
-   "media": [],
+   "media": [
+    108
+   ],
    "section": "reichmann"
   },
   "10": {
@@ -4869,11 +4874,20 @@ window.familyArchive = {
      [
       "S42"
      ]
+    ],
+    [
+     "Erzsike Reichmann",
+     "The 1908 notice names her as Erzsike, daughter of József Reichmann.",
+     [
+      "S219"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Engagement reported · 15 AUG 1908 · Szabolcs, Nyíregyháza. Publication date only."
+   ],
    "notes": [
-    "Birth surname inferred from her father. The notice gives her personal and married names.",
+    "Her father is named in both notices. The 1908 engagement gives Erzsike and the family spelling Reichmann. In 1921 she is Erzsi, Friss Manóné.",
     "The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.",
     "Possible Budapest census match in 1945. Özv. Friss Manóné, born 28 April 1890. Her own given name and birth surname are absent.",
     "The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice."
@@ -4882,6 +4896,7 @@ window.familyArchive = {
     "S42",
     "S218",
     "S217",
+    "S219",
     "S11"
    ],
    "parents": [
@@ -4907,9 +4922,12 @@ window.familyArchive = {
    "queries": [
     "Reichman Erzsi",
     "Friss Manóné",
+    "Reichmann Erzsike",
     "Özv. Friss Manóné"
    ],
-   "media": [],
+   "media": [
+    108
+   ],
    "section": "friss",
    "war": "Possible 1945 census match · Özv. Friss Manóné · Yad Vashem 11694342. Identification unconfirmed."
   },
@@ -5012,12 +5030,23 @@ window.familyArchive = {
      "Manó Friss",
      "",
      []
+    ],
+    [
+     "Manó Frisch",
+     "Earlier spelling in 1908. The 1921 notice uses Friss. A formal name change remains unverified.",
+     [
+      "S219"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Landowner in Ajak",
+    "Engagement reported · 15 AUG 1908 · Szabolcs, Nyíregyháza. Publication date only."
+   ],
    "notes": [],
    "refs": [
-    "S42"
+    "S42",
+    "S219"
    ],
    "parents": [],
    "partners": [
@@ -5032,9 +5061,12 @@ window.familyArchive = {
     ]
    ],
    "queries": [
-    "Friss Manó"
+    "Friss Manó",
+    "Frisch Manó"
    ],
-   "media": [],
+   "media": [
+    108
+   ],
    "section": "reichmann"
   },
   "82": {
@@ -17242,6 +17274,13 @@ window.familyArchive = {
     "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=120",
     "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=50"
    ]
+  ],
+  "S219": [
+   "Szabolcs, 15 August 1908, year VII, no. 33, p. 4, Eljegyzések. Manó Frisch of Ajak and Erzsike, daughter of József Reichmann.",
+   [
+    "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
+    "https://epa.oszk.hu/03600/03659/00233/pdf/EPA03659_szabolcs_1908_33.pdf#page=4"
+   ]
   ]
  },
  "album": [
@@ -18994,6 +19033,21 @@ window.familyArchive = {
    "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 12 · MEDiT, Hungarian Lutheran Digital Library",
    "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12",
    "license": "Historical school report excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/frisch-1908.png",
+   "title": "Erzsike and Manó announce their engagement",
+   "date": "15 Aug 1908",
+   "caption": "Szabolcs names Erzsike as the daughter of József Reichmann of Nyíregyháza. Her fiancé, Manó Frisch, owned land in Ajak. In 1921 the family calls her Erzsi and uses the married name Friss Manóné.",
+   "ids": [
+    78,
+    81,
+    9
+   ],
+   "credit": "Szabolcs · p. 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
+   "license": "Historical newspaper excerpt"
   }
  ],
  "timeline": [

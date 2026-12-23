@@ -321,6 +321,8 @@
 2 DATE 10 FEB 1921
 2 SOUR @S42@
 1 FAMS @F32@
+1 NOTE The engagement announcement for his daughter Erzsike describes József as a local landowner in Nyíregyháza.
+1 SOUR @S219@
 0 @I10@ INDI
 1 NAME György /Fejér/ Jr.
 2 GIVN György
@@ -1500,7 +1502,7 @@
 1 NAME /Friss/ Manóné
 2 NOTE Married name in Hungarian order
 2 SOUR @S42@
-1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
+1 NOTE Her father is named in both notices. The 1908 engagement gives Erzsike and the family spelling Reichmann. In 1921 she is Erzsi, Friss Manóné.
 1 FAMC @F5@
 1 FAMS @F33@
 1 NOTE The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.
@@ -1509,6 +1511,14 @@
 2 SOUR @S217@
 1 NOTE The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice.
 2 SOUR @S217@
+1 NAME Erzsike /Reichmann/
+2 NOTE The 1908 notice names her as Erzsike, daughter of József Reichmann.
+2 SOUR @S219@
+1 EVEN
+2 TYPE Engagement reported
+2 DATE 15 AUG 1908
+2 NOTE Szabolcs, Nyíregyháza. Publication date only.
+2 SOUR @S219@
 0 @I79@ INDI
 1 NAME Anna /Reichman/
 1 SEX F
@@ -1534,6 +1544,16 @@
 1 SEX M
 1 SOUR @S42@
 1 FAMS @F33@
+1 NAME Manó /Frisch/
+2 NOTE Earlier spelling in 1908. The 1921 notice uses Friss. A formal name change remains unverified.
+2 SOUR @S219@
+1 OCCU Landowner in Ajak
+2 SOUR @S219@
+1 EVEN
+2 TYPE Engagement reported
+2 DATE 15 AUG 1908
+2 NOTE Szabolcs, Nyíregyháza. Publication date only.
+2 SOUR @S219@
 0 @I82@ INDI
 1 NAME Béla /Kertész/
 1 SEX M
@@ -4701,6 +4721,8 @@
 1 HUSB @I81@
 1 WIFE @I78@
 1 SOUR @S42@
+1 NOTE The 1908 engagement and the 1921 married form concern the same couple. The wedding date is unknown.
+1 SOUR @S219@
 0 @F34@ FAM
 1 HUSB @I82@
 1 WIFE @I79@
@@ -6089,4 +6111,8 @@
 1 TITL Hungarian National Archives, Nyíregyháza list, entries 1383 and 3379–3382 (printed pp. 210, 280). Namesakes under review.
 1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=120
 1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=50
+0 @S219@ SOUR
+1 TITL Szabolcs, 15 August 1908, year VII, no. 33, p. 4, Eljegyzések. Manó Frisch of Ajak and Erzsike, daughter of József Reichmann.
+1 NOTE archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4
+1 NOTE https://epa.oszk.hu/03600/03659/00233/pdf/EPA03659_szabolcs_1908_33.pdf#page=4
 0 TRLR

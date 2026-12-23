@@ -1748,5 +1748,20 @@
     "credit": "Nyíregyháza Lutheran Gymnasium · PDF p. 12 · MEDiT, Hungarian Lutheran Digital Library",
     "url": "https://medit.lutheran.hu/files/ertesito_nyiregyhaza_1920_1921.pdf#page=12",
     "license": "Historical school report excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/frisch-1908.png",
+    "title": "Erzsike and Manó announce their engagement",
+    "date": "15 Aug 1908",
+    "caption": "Szabolcs names Erzsike as the daughter of József Reichmann of Nyíregyháza. Her fiancé, Manó Frisch, owned land in Ajak. In 1921 the family calls her Erzsi and uses the married name Friss Manóné.",
+    "ids": [
+      78,
+      81,
+      9
+    ],
+    "credit": "Szabolcs · p. 4 · National Széchényi Library, EPA",
+    "url": "archive/sources/EPA03659_szabolcs_1908_33.pdf#page=4",
+    "license": "Historical newspaper excerpt"
   }
 ]
