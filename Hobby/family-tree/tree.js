@@ -25,7 +25,11 @@
     125:'born 1910',126:'wife of Béla Somogyi',137:'born 1846',139:'born 1822',141:'died 1835',
     143:'born 1749',147:'father of János',151:'born 1882',158:'born 1902',159:'daughter of Manó',
     166:'died 1922',167:'wife of Ignác Németh',169:'wife of Kálmán Nádosy',177:'wife of Richárd Stefaics',
-    183:'wife of Adolf Wieser',187:'husband of Lara',189:'son of Imre',191:'son of Emánuel',192:'died 1815',193:'daughter of Franciska'
+    183:'wife of Adolf Wieser',187:'husband of Lara',189:'son of Imre',191:'son of Emánuel',192:'died 1815',193:'daughter of Franciska',
+    224:'born 1780',229:'botanist',255:'minister',242:'born 1765',243:'born 1767',
+    248:'born 1782',250:'born 1787',256:'born 1710',258:'born before 1740',
+    259:'born 1742',260:'born 1744',261:'born 1746',264:'born 1754',262:'born 1749',270:'born 1796',
+    274:'notary in Császár',275:'minister in Dömsöd',279:'born 1792'
   };
   const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',33:'Fuchs · given name uncertain',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
@@ -231,7 +235,7 @@
   // Timeline layout and profile buttons
   const years = p => {
     const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.match(/\b(\d{4})\b/)?.[1];
-    const b=year('Birth'),d=year('Death');
+    const b=year('Birth'),d=year('Death')||year('Murdered in the Shoah');
     if(b&&d)return (p.events.some(x=>x.startsWith('Birth · ABT'))?'c. ':'')+b+' – '+d;
     return b?'Born '+b:d?'Died '+d:'';
   };
@@ -245,8 +249,11 @@
       const img=el('img'); img.src=photo.file;img.alt='';img.loading='lazy';
       card.append(img);
     }
-    card.append(el('span',title(i),'name'));
     const year=years(p);
+    // Keep repeated names distinct in links without printing a life year twice.
+    const datedLabel=branchLabels[i]?.match(/^(?:born|died) (\d{4})$/);
+    const heading=datedLabel&&year.includes(datedLabel[1])?names(p)[0]:title(i);
+    card.append(el('span',heading,'name'));
     if(year)card.append(el('span',year,'life'));
     const aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
@@ -278,7 +285,10 @@
     const nav=el('div','','generation '+side);
     nav.setAttribute('role','group');
     nav.setAttribute('aria-label',side==='up'?'Parents':'Children');
-    for(const id of ids)nav.append(jumpLink((side==='up'?'↑ ':'↓ ')+familyName(id),id,'connection'));
+    for(const id of ids){
+      const repeated=ids.some(j=>j!==id&&familyName(j)===familyName(id));
+      nav.append(jumpLink((side==='up'?'↑ ':'↓ ')+(repeated?title(id):familyName(id)),id,'connection'));
+    }
     return nav;
   };
   function addPartners(host,g,forEvent=false){
@@ -318,7 +328,10 @@
     if(g.ids.some(i=>principal.has(i)))row.classList.add('main-line');
     const first=births.get(g.ids[0]);
     const when=el('div',first?first.date.replace(/.*?(\d{4})$/,'$1'):'','time');
-    if(first?.date.startsWith('c.'))when.textContent='c. '+when.textContent;
+    if(first?.date.startsWith('c.')){
+      when.classList.add('approximate');
+      when.textContent='c. '+when.textContent;
+    }
     if(!first){when.classList.add('undated');when.setAttribute('aria-label','Birth year unknown');}
     row.append(when);
     const box=el('div','','house');
@@ -387,6 +400,9 @@
   // with the wedding of the identified couple.
   const weddingMedia=new Map([
     [3,['archive/sources/wedding.png']],
+    [87,['archive/images/paul-note.png']],
+    [88,['archive/images/sipos-note.png']],
+    [91,['archive/images/alice-note.png']],
     [55,['archive/images/jeszenszky-somogyi-1933.jpg','archive/images/bukkosd-procession-1933.jpg','archive/images/bukkosd-church-1933.jpg']]
   ]);
   const datedRows=events.map(e=>{
@@ -394,12 +410,14 @@
     const [year]=e.key;
     row.dataset.year=year;
     const stamp=el('div','','time');
+    if(e.date.startsWith('c.'))stamp.classList.add('approximate');
     stamp.append(el('strong',e.date.startsWith('c.')?'c. '+year:String(year)));
     const day=e.date.replace(/(?:c\. )?\d{4}$/,'').trim();
     if(day)stamp.title=e.date;
     row.append(stamp);
     const box=el('div','','house');
-    const what=e.group===40?'Marriage reported':e.kind;
+    const victim=e.kind==='Death'&&people[e.ids[0]].war?.startsWith('Murdered in the Shoah');
+    const what=victim?'Murdered in the Shoah':({40:'Marriage reported',88:'Wedding announced for'})[e.group]||e.kind;
     box.append(el('span',[what,day].filter(Boolean).join(' · '),'event-kind'));
     if(e.kind==='Marriage'){
       addPartners(box,home.get(e.ids[0]),true);
@@ -408,7 +426,7 @@
         const view=button('',()=>open('image',media[0],media),'event-image');
         const img=el('img');
         img.loading='lazy';img.src=album[media[0]].file;img.alt='';
-        [img.width,img.height]=e.group===3?[657,255]:[2138,956];
+        [img.width,img.height]=({3:[657,255],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
         view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+' wedding photos'));
         box.append(view);
       }
@@ -499,7 +517,8 @@
   function inBranch(b,branch) {
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
-      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27)||
+      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217)||
+      branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108)||

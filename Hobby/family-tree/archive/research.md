@@ -59,6 +59,52 @@ The MACSE index also records **Frigyes Kohn → Kún**, with **Viktor** and **B�
 
 The [town’s register of graves, entry 101](https://njt.jog.gov.hu/jogszabaly/2023-3-SP-5Y1162) dates Arthur to 1848–1915 and describes him as a lawyer and bank director. His death notice puts him in his 68th year. Ilona’s 1914 notices establish Arthur as her father. They do not name her mother.
 
+## Paula Szőllősy and János Háner
+
+The [18 December 1907 announcement](sources/EPA04772_zemplen_1907_101.pdf#page=2) identifies **Paula** as the daughter of bank director Arthur Szőllősy and **János Háner** as the municipal engineer in Fogaras, now Făgăraș. The [wedding report](sources/EPA04772_zemplen_1907_103.pdf#page=3) spells his surname *Haner*. On **22 December 1907** they married at the Sátoraljaújhely town hall, then at the Lutheran church. On [page 5 of the same issue](sources/EPA04772_zemplen_1907_103.pdf#page=5), a commercial notice names Paula’s sister-in-law as *Szőllősi Tivadarné*, born **Margit Beer**.
+
+[![Newspaper clipping of the two ceremonies in 1907](images/paul-note.png)](sources/EPA04772_zemplen_1907_103.pdf#page=3)
+
+### Four names in the Cornell Emery trusts
+
+The [US Federal Register, 29 December 1943, pp. 17434–35](https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=40) names **Paula Haner, John Haner, Rose Szollosy, Ilona Fejer** and Ilona’s unnamed descendants in Vesting Order 2779. The order concerns trusts under the will of Cornell Emery. Chase National Bank administered them under the supervision of the Surrogate’s Court of Westchester County, New York.
+
+[![Four names listed together in Vesting Order 2779](images/trust-note.png)](https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=41)
+
+The combination fits Paula, János, Róza and Ilona. A [1920 power of attorney](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/140580/view/?image=0) links János Haner to Cornell Emery in New York. [Emery represented the food company](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83669/) and [Tivadar acted for Emery](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/570088/). The [1924](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/574346/) and [1925](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/576661/) entries place **Cornell** and **Kornél Emery** at the same New York address. A [1928 directory](https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396) lists Emery, Háner and Fejér on the same board. Elemér had already died by publication.
+
+Was **Kornél Szőllősi** also Cornell Emery? The records establish business connections. The trust list gives no kinship, proof of survival in 1943 or evidence of Ilona’s maternity. The tree keeps Emery separate. The [Westchester index](https://recordcenter.westchestergov.com/SurrogatesSearch.aspx) timed out before the will could be located. Look for file D-34-90, E.T. sec. 1874 in the federal records and compare the US passport dated 10 May 1924 in [a Budapest deed](https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0) with [US passport applications](https://www.archives.gov/research/genealogy/passports/online-resources).
+
+## Olga Szőllősy and the Bettelheim brothers
+
+Two family notices connect several branches. **Dr. Móric Szőllőssy**, also *Szöllössy*, died on **2 November 1930** in Miskolc in his 69th year. The [Magyar Jövő family notice](https://adt.arcanum.com/hu/view/MiskolciMagyarJovo_1930_11-12/?pg=16) names Oszkár, Aurél, Alice, Olga, Paula and Ilona together. [Reggeli Hirlap](https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=19) and the [Gerenday papers](https://bparchiv.hu/wp-content/uploads/2023/10/248051795.pdf#page=2) identify the retired chief physician of Erzsébet Hospital and uncle of Alice and Oszkár. These details connect him to Bernát’s son **Mór Weinberger**. The public text previews need checking against the subscription scans, especially Ilona’s spelling *özv. Feyér Elemérné* and the name of Móric’s wife. The godson Lacika has no established parentage here.
+
+[Zemplén on 10 November 1889](sources/EPA04772_zemplen_1889_45.pdf#page=4) says **Sándor Szöllősi** was to marry **Margit Sipos** that day in Szolnok. Her [1932 death notice](https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1932_06/?pg=79) identifies her as Sándor’s widow and **Olga** as the wife of Miskolc lawyer **Dr. Ignác Balla**. Their [1910 engagement notice](sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf#page=3) identifies Olga as Sándor’s daughter and gives the lawyer’s earlier name, **Dr. Bettelheim Ignácz**. Their wedding date is still unknown.
+
+The [MACSE name-change index](https://macse.hu/db/names/names.php) records **Ignác Bettelheim → Ignác Balla** under **70574/1920**, MNL-OL film 30789, image 1355, card 2. The [official gazette preview](https://adt.arcanum.com/hu/view/BudapestiKozlony_1920_11/?pg=44) indexes *Bálla*. On **24 August 1938** the widow of Miksa Bettelheim died in Sátoraljaújhely. [Her notice](sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf#page=2) names both sons, the lawyers **Dr. Jakab Bettelheim** and **Dr. Ignác Balla**.
+
+[![Their mother’s death notice naming the two brothers](images/nina-note.png)](sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf#page=2)
+
+### In memory of Ignác and Jakab
+
+The Hungarian Holocaust Memorial Center names **Miksa Bettelheim and Nina Groszman** as the parents of [Ignác](https://nevek.hdke.hu/en/person/61971) and [Jakab](https://nevek.hdke.hu/en/person/64293). It records the deportation and death of the elder **Dr. Jakab Bettelheim**, born in 1880 in Pusztaliget, at Auschwitz in 1944. [Yad Vashem 5847990](https://collections.yadvashem.org/en/names/5847990) indexes the same collection.
+
+**Ignác**, born **2 September 1884**, was murdered during forced labour. [Memorial entry 59138](https://nevek.hdke.hu/en/person/59138) traces him through Jolsva and Bakonysárkány to **Pusztavám on 16 October 1944**. A [Hungarian labour battalion victim card](https://collections.yadvashem.org/en/names/6485329) gives the same date, place and birthday. Nina’s name also appears as *Goszmann Nina* and *Mina Groszmann*. The Miskolc entry gives **2 June 1944**. [One Yad Vashem index](https://collections.yadvashem.org/en/names/5808813) lists him as missing then, while [the other](https://collections.yadvashem.org/en/names/5815837) records the October killing. Both draw on the Budapest collection. The October account has stronger support. The tree gives only **1944**. His birthplace also differs between MACSE and the memorial records, Sátoraljaújhely or Mezőlaborc.
+
+The [merchant born in 1886](https://collections.yadvashem.org/en/names/14796307) and [lawyer born in 1892](https://collections.yadvashem.org/en/names/7557416) remain separate. Searches for Olga under Szőllősy, Bettelheim and Balla, the Háner couple under both spellings and Alice under Szöllősi and Gerenday yielded no additional confirmed wartime fate.
+
+## Alice Szöllősi and the Gerenday family
+
+**Alice**, daughter of Gyula and Amália, married sculptor **Béla Gerenday** at the Reformed church on Kálvin tér in Budapest on **12 March 1898**. The [wedding report](sources/EPA04772_zemplen_1898_12.pdf#page=6) names Gyula. [Budapest City Archives, XIII.54](https://bparchiv.hu/wp-content/uploads/2023/10/248051795.pdf#page=1) identifies the couple, their children **Antal (Totó)** and **Alice**, and the elder Alice’s brother Oszkár. [András Lukácsy’s family account](https://www.holmi.org/2009/04/lukacsy-andras-lex-gerenday-2) identifies the younger Alice as **Dr. Lukácsy Istvánné**. The elder Alice died in 1944. The inventory gives no cause.
+
+[![Portrait of Béla Gerenday published in March 1918](images/gerenday-1918.jpg)](https://necropolium.grgtth.com/szemelyek/gerenday-bela)
+
+The portrait appeared in *Ország-Világ*, 10 March 1918. [Explore the family’s holiday albums and diaries at Budapest City Archives](https://budapestnyaral.bparchiv.hu/gerenday/gerenday.html). Only identified people are linked to portraits here.
+
+The [ELTE genealogy of the botanist József Gerenday](https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=208), printed pages 207–210, connects his brother **Antal** to Béla. It follows their father **József** through **János Gerendai and Anna Moóry** (also *Móré*) to **István Gerendai**, born in Császár in **1710**. The Váradi line through their mother **Johanna Várady** reaches Gödöllő around the same year. These are ancestors of Ilona’s cousin’s husband. The elder József started using a final *y* in Gerenday. A proposed connection with the noble family remains unproven.
+
+Several dates differ. The [portrait catalogue](https://necropolium.grgtth.com/szemelyek/gerenday-bela) and ELTE give different birth months for Béla. ELTE and the archive inventory give 1829 or 1834 for Rozália Borhy and 1786 or 1789 for Johanna Várady. [Semmelweis University](https://semmelweis.hu/baratikor/galeria/teljes-nevlista/gerenday-jozsef/) and ELTE agree that the botanist died on 8 April 1862 but give different birth years. The inventory gives 1859 for his death. These conflicts remain in the individual records.
+
 ## Róza Mandel and the family in Derecske
 
 The [5 January 1879 engagement announcement](sources/Debreczen_Nagyvaradi_Ertesito_1879_engagement.pdf#page=2) calls the bride **Róza Mandel**, daughter of **Jakab Mandel**, a Derecske landowner. Her fiancé was Dr. Arthur Szőllősy, lawyer of Sátoraljaújhely. The reference to the 24th within that issue is ambiguous. A [second report appeared on 18 January](https://adt.arcanum.com/hu/view/FovarosiLapok_1879_01/?pg=70).
@@ -209,6 +255,8 @@ The newspaper, directory and trade-register references in this section use Arcan
 
 ## The Shoah and the family
 
+See [the Bettelheim brothers](#olga-szőllősy-and-the-bettelheim-brothers) for the evidence linking Olga Szőllősy’s husband Dr. Ignác Balla and his brother Dr. Jakab Bettelheim to the 1944 victim records.
+
 ### Dr. Fejér at Bor
 
 [Yad Vashem’s survivor registration 9136268](https://collections.yadvashem.org/en/names/9136268) records **Artur Tivadar Gorgy Fejer**. The index also supplies *Feier* and *Tivodor*. These are spelling variants in the index. His birthplace, mother Ilona, medical profession, forced labour at Bor and death in Budapest in 1986 identify him. The registration gives **17 September 1917**. The civil extract and the published Bor register agree on **19 October 1917**, the date used in the tree.
@@ -243,7 +291,7 @@ A [Page of Testimony for Ilona Rut, born Ber](https://collections.yadvashem.org/
 
 ### Scope and uncertain matches
 
-The search compared names across all 207 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). The first comparison covered 10,025 rows with complete dates, including parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
+The search compared names across all 283 profiles, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). The first comparison covered 10,025 rows with complete dates, including parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
 
 - [Andor Fejer, 5850282](https://collections.yadvashem.org/en/names/5850282) was born in 1905 to Jenő and Sarolta Steinitz. Elemér’s brother, son of József, married in 1911. The Fried Andor in the Polgár entry in Elődeink has different parents and a different spouse.
 - [Róza Goldstein, born Reichmann, 14344127](https://collections.yadvashem.org/en/names/14344127) has a different husband. [Klára Kiss, born Fejér, 11115238](https://collections.yadvashem.org/en/names/11115238) lacks the parent names needed to connect her to Klárika.

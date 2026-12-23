@@ -697,5 +697,138 @@
     "credit": "Orvosi Hetilap · p. 535 · REAL-J",
     "url": "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
     "license": "Historical journal heading"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/gerenday-1918.jpg",
+    "title": "Béla Gerenday",
+    "date": "10 Mar 1918",
+    "caption": "The sculptor married Alice Szöllősi in Budapest in March 1898. Their children were Antal and Alice.",
+    "ids": [
+      215
+    ],
+    "credit": "Ország-Világ · no. 11 · via Necropolium",
+    "url": "https://necropolium.grgtth.com/szemelyek/gerenday-bela",
+    "license": "Historical press portrait, photographer unidentified"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/sipos-note.png",
+    "title": "Sándor and Margit in Szolnok",
+    "date": "10 Nov 1889",
+    "caption": "The local paper announces that Sándor Szöllősi, a glass and porcelain merchant, is to marry Margit Sipos that day.",
+    "ids": [
+      20,
+      209
+    ],
+    "credit": "Zemplén · p. 4",
+    "url": "archive/sources/EPA04772_zemplen_1889_45.pdf#page=4",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/alice-note.png",
+    "title": "Alice Szöllősi and Béla Gerenday",
+    "date": "20 Mar 1898",
+    "caption": "The wedding report names Alice’s father Gyula. The couple married on 12 March at the Kálvin tér church in Budapest.",
+    "ids": [
+      18,
+      25,
+      215
+    ],
+    "credit": "Zemplén · p. 6",
+    "url": "archive/sources/EPA04772_zemplen_1898_12.pdf#page=6",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/pannounce.png",
+    "title": "Paula and the engineer from Fogaras",
+    "date": "18 Dec 1907",
+    "caption": "The paper announces the wedding of bank director Arthur’s daughter. The groom appears here as Háner János.",
+    "ids": [
+      3,
+      15,
+      208
+    ],
+    "credit": "Zemplén · p. 2",
+    "url": "archive/sources/EPA04772_zemplen_1907_101.pdf#page=2",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/paul-note.png",
+    "title": "Paula Szőllősy and János Haner",
+    "date": "25 Dec 1907",
+    "caption": "They married on 22 December. A civil ceremony at the town hall preceded the church wedding.",
+    "ids": [
+      3,
+      15,
+      208
+    ],
+    "credit": "Zemplén · p. 3",
+    "url": "archive/sources/EPA04772_zemplen_1907_103.pdf#page=3",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/beer-note.png",
+    "title": "Margit Beer and the firm",
+    "date": "25 Dec 1907",
+    "caption": "The notice identifies Margit Beer under her married name, Szőllősi Tivadarné. Tivadar had authority to sign for the firm.",
+    "ids": [
+      8,
+      95
+    ],
+    "credit": "Zemplén · p. 5",
+    "url": "archive/sources/EPA04772_zemplen_1907_103.pdf#page=5",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/olga-note.png",
+    "title": "Olga and Ignác announce their engagement",
+    "date": "2 Nov 1910",
+    "caption": "Dr. Ignác Bettelheim, later Balla, and Olga Szőllősy. Her father Sándor is named in the notice.",
+    "ids": [
+      20,
+      210,
+      211
+    ],
+    "credit": "Felsőmagyarországi Hírlap · p. 3",
+    "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf#page=3",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/nina-note.png",
+    "title": "Two brothers with different surnames",
+    "date": "27 Aug 1938",
+    "caption": "The death notice for Bettelheim Miksáné names both her sons, Dr. Jakab Bettelheim in Sátoraljaújhely and Dr. Ignác Balla in Miskolc.",
+    "ids": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "credit": "Felsőmagyarországi Hírlap · p. 2",
+    "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf#page=2",
+    "license": "Historical newspaper excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/trust-note.png",
+    "title": "Four names in a New York trust",
+    "date": "29 Dec 1943",
+    "caption": "Possible matches for Paula, János, Róza and Ilona. This list gives no kinship to Cornell Emery and does not establish anyone’s fate.",
+    "ids": [
+      15,
+      208,
+      13,
+      4
+    ],
+    "credit": "US Federal Register · Vesting Order 2779",
+    "url": "https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=41",
+    "license": "US government publication"
   }
 ]

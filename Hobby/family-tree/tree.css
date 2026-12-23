@@ -121,6 +121,7 @@ html:not(.large-text) .via-wire:not(.one-parent),html:not(.large-text) .via-wire
  .tree{--axis:3.5rem;--gap:1.75rem}
  .time{font-size:1rem;padding:1rem .5rem .5rem 0}
  .time:has(strong){font-size:.94rem}
+ .time.approximate{font-size:.9rem;word-spacing:-.08em}
  .time::after{top:1.35rem}
  .house{padding:.75rem 0;margin-left:.65rem;gap:6px}
  .person .name,.event .relative{font-size:1.14rem}
@@ -134,7 +135,7 @@ html:not(.large-text) .via-wire:not(.one-parent),html:not(.large-text) .via-wire
  .period{padding-inline:.8rem 0}
 }
 @media(max-width:23rem){
- .tree{--axis:3.1rem;--gap:1.4rem}
+ .tree{--axis:3.45rem;--gap:1.4rem}
  .time{font-size:.94rem}
  .person .name,.event .relative{font-size:1.04rem}
  .chronology-tools{font-size:.85rem;gap:0 8px}

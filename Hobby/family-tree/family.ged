@@ -118,6 +118,16 @@
 1 NAME /Fejér/ Elemérné
 2 NOTE Married name in Hungarian order
 2 SOUR @S49@
+1 NAME Ilona /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME özv. /Feyér/ Elemérné
+2 NOTE Widowed married name as read in the 1930 text preview. The y needs checking against the scan.
+2 SOUR @S117@
+1 NOTE Possible US record under Ilona Fejer in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.
+1 SOUR @S136@
+1 SOUR @S137@
+1 SOUR @S141@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -269,6 +279,10 @@
 1 SOUR @S92@
 1 NOTE The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75.
 1 FAMS @F40@
+1 NAME Tivadar /Szőllősi/
+2 NOTE Spelling in the cited record.
+2 SOUR @S114@
+1 SOUR @S138@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -342,16 +356,44 @@
 1 NAME /Szőllősy/ Arturné
 2 NOTE Married name in Hungarian order · likely widow named in the property notice
 2 SOUR @S51@
+1 NAME /Szőllőssy/ Arthurné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S117@
+1 NOTE Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.
+1 SOUR @S136@
+1 SOUR @S137@
+1 SOUR @S141@
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
 1 FAMC @F8@
 1 SOUR @S16@
+1 NOTE Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname.
+1 SOUR @S136@
+1 SOUR @S137@
+1 SOUR @S138@
+1 SOUR @S139@
+1 SOUR @S140@
+1 SOUR @S141@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
 1 FAMC @F8@
 1 SOUR @S16@
+1 NAME Paula /Szőllősy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S114@
+1 NAME Paula /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME /Háner/ Jánosné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S117@
+1 FAMS @F87@
+1 NOTE Possible US record under Paula Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.
+1 SOUR @S136@
+1 SOUR @S137@
+1 SOUR @S141@
 0 @I16@ INDI
 1 NAME Otília /Szőllősi/
 1 SEX F
@@ -391,6 +433,9 @@
 2 NOTE Ministry decree 20021/1868.
 2 SOUR @S32@
 1 SOUR @S33@
+1 NAME Gyula /Szöllősi/
+2 NOTE Spelling in the cited record.
+2 SOUR @S112@
 0 @I20@ INDI
 1 NAME Sándor /Szőllősi/
 1 SEX M
@@ -409,6 +454,16 @@
 2 NOTE Ministry decree 20021/1868.
 2 SOUR @S32@
 1 SOUR @S33@
+1 NAME Sándor /Szöllősi/
+2 NOTE Spelling in the cited record.
+2 SOUR @S111@
+1 NAME Sándor /Szőllősy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S115@
+1 NAME Sándor /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S119@
+1 FAMS @F88@
 0 @I21@ INDI
 1 NAME Mór /Szőllősi/
 1 SEX M
@@ -426,21 +481,78 @@
 2 NOTE Ministry decree 20021/1868.
 2 SOUR @S32@
 1 SOUR @S33@
+1 NAME Dr. Móric /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME Dr. Móric /Szöllössy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S118@
+1 DEAT
+2 DATE 2 NOV 1930
+2 PLAC Miskolc
+2 SOUR @S117@
+1 OCCU Retired chief physician of Erzsébet Hospital
+2 SOUR @S118@
+1 NOTE His obituary says he was in his 69th year. The family notice names nieces and nephews from the households of Gyula, Arthur and Sándor. The Gerenday papers identify him as Alice’s uncle.
+1 SOUR @S127@
+1 NAME Móric /Szöllősy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S127@
 0 @I25@ INDI
 1 NAME Alice /Szőllősi/
 1 SEX F
 1 FAMC @F10@
 1 SOUR @S16@
+1 NAME Alice /Szöllősi/
+2 NOTE Spelling in the cited record.
+2 SOUR @S112@
+1 NAME Alice /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME /Gerenday/ Béláné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S117@
+1 NAME Alice /Szöllősy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S127@
+1 BIRT
+2 DATE 1873
+2 SOUR @S127@
+1 DEAT
+2 DATE 1944
+2 SOUR @S127@
+1 SOUR @S130@
+1 NOTE Her papers give the year of death only. No cause of death has been established. The Budapest City Archives exhibition includes diaries and family photographs.
+1 SOUR @S128@
+1 FAMS @F91@
 0 @I26@ INDI
 1 NAME Oszkár /Szőllősi/
 1 SEX M
 1 FAMC @F10@
 1 SOUR @S16@
+1 NAME Dr. Oszkár /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME Oszkár /Szöllősy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S127@
+1 BIRT
+2 DATE 1874
+2 SOUR @S127@
+1 DEAT
+2 DATE 1936
+2 SOUR @S127@
+1 SOUR @S130@
+1 NOTE Lawyer, Ministry of Justice counsellor and royal prosecutor.
+1 SOUR @S127@
 0 @I27@ INDI
 1 NAME Aurél /Szőllősi/
 1 SEX M
 1 FAMC @F10@
 1 SOUR @S16@
+1 NAME Aurél /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
 0 @I17@ INDI
 1 NAME Frigyes /Kun/
 1 SEX M
@@ -1297,6 +1409,9 @@
 2 SOUR @S73@
 1 FAMS @F40@
 1 FAMC @F41@
+1 NAME /Szőllősi/ Tivadarné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S114@
 0 @I96@ INDI
 1 NAME Dr. Mór /Beer/
 2 SOUR @S74@
@@ -2553,6 +2668,912 @@
 2 RELA Sister
 2 SOUR @S98@
 1 FAMS @F86@
+0 @I208@ INDI
+1 NAME János /Háner/
+2 SOUR @S113@
+2 SOUR @S114@
+2 SOUR @S117@
+2 SOUR @S137@
+2 SOUR @S141@
+1 SEX M
+1 NOTE Municipal engineer in Fogaras. The paper describes a civil ceremony followed by a Lutheran wedding.
+1 NAME János /Haner/
+2 NOTE Spelling in the cited record.
+2 SOUR @S114@
+1 NOTE Possible US record under John Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.
+1 SOUR @S136@
+1 SOUR @S137@
+1 SOUR @S141@
+1 FAMS @F87@
+0 @I209@ INDI
+1 NAME Margit /Sipos/
+2 SOUR @S119@
+2 SOUR @S111@
+2 SOUR @S117@
+1 SEX F
+1 DEAT
+2 DATE 1932
+2 PLAC Miskolc
+2 SOUR @S119@
+1 NOTE Died aged 62. The paper identifies Sándor as a former chief accountant in Sátoraljaújhely and names their daughter Olga.
+1 NAME /Szőllőssy/ Sándorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S119@
+1 FAMS @F88@
+0 @I210@ INDI
+1 NAME Olga /Szőllősy/
+2 SOUR @S115@
+2 SOUR @S117@
+2 SOUR @S119@
+1 SEX F
+1 NOTE The 1910 engagement names her father. Her mother’s death notice identifies her husband under his later surname. Her wartime fate is unknown.
+1 NAME Olga /Szőllőssy/
+2 NOTE Spelling in the cited record.
+2 SOUR @S117@
+1 NAME Dr. /Balla/ Ignácné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S117@
+1 FAMC @F88@
+1 FAMS @F89@
+0 @I211@ INDI
+1 NAME Dr. Ignác /Balla/
+2 SOUR @S122@
+2 SOUR @S123@
+2 SOUR @S124@
+2 SOUR @S125@
+2 SOUR @S116@
+1 SEX M
+1 BIRT
+2 DATE 2 SEP 1884
+2 SOUR @S122@
+1 NOTE Lawyer in Miskolc. MACSE gives Sátoraljaújhely as his birthplace. Memorial record 59138 gives Mezőlaborc. The exact date of birth and parents distinguish him from other men named Ignác Balla.
+1 NAME Ignác /Bettelheim/
+2 NOTE Earlier surname. Ministry file 70574/1920.
+2 SOUR @S120@
+1 NAME Dr. Ignácz /Bettelheim/
+2 NOTE Spelling in the cited record.
+2 SOUR @S115@
+1 NAME Dr. Ignác /Bálla/
+2 NOTE New surname as indexed in the Gazette text preview. Check the original accent.
+2 SOUR @S121@
+1 EVEN
+2 TYPE Surname change from Bettelheim to Balla
+2 DATE 1920
+2 SOUR @S120@
+2 SOUR @S121@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 1944
+2 NOTE Forced labour. Two records give 16 October at Pusztavám. Another gives 2 June, also indexed as missing.
+2 SOUR @S123@
+2 SOUR @S124@
+2 SOUR @S122@
+2 SOUR @S125@
+1 FAMS @F89@
+1 FAMC @F90@
+0 @I212@ INDI
+1 NAME Miksa /Bettelheim/
+2 SOUR @S116@
+2 SOUR @S122@
+2 SOUR @S124@
+2 SOUR @S126@
+1 SEX M
+1 FAMS @F90@
+0 @I213@ INDI
+1 NAME Nina /Groszman/
+2 SOUR @S122@
+2 SOUR @S126@
+1 SEX F
+1 NOTE Died aged 86. Her notice identifies the two lawyers as her sons. Memorial records give her own name with several spellings.
+1 NAME Mina /Groszmann/
+2 NOTE Spelling in the cited record.
+2 SOUR @S124@
+1 NAME Nina /Goszmann/
+2 NOTE Spelling in the cited record.
+2 SOUR @S123@
+1 NAME /Bettelheim/ Miksáné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S116@
+1 DEAT
+2 DATE 24 AUG 1938
+2 PLAC Sátoraljaújhely
+2 SOUR @S116@
+1 BURI
+2 DATE 25 AUG 1938
+2 SOUR @S116@
+1 FAMS @F90@
+0 @I214@ INDI
+1 NAME Dr. Jakab /Bettelheim/ Sr.
+2 SOUR @S126@
+2 SOUR @S116@
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Pusztaliget
+2 SOUR @S126@
+1 NOTE Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz.
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 1944
+2 PLAC Auschwitz
+2 SOUR @S126@
+1 FAMC @F90@
+0 @I215@ INDI
+1 NAME Béla /Gerenday/
+2 SOUR @S134@
+2 SOUR @S127@
+2 SOUR @S129@
+2 SOUR @S112@
+2 SOUR @S128@
+1 SEX M
+1 BIRT
+2 DATE 1863
+2 SOUR @S134@
+1 DEAT
+2 DATE 10 SEP 1936
+2 PLAC Budapest
+2 SOUR @S134@
+1 NOTE Sculptor and marble merchant. The ELTE genealogy gives 13 October and the portrait catalogue 13 December. His birth month is unresolved.
+1 FAMS @F91@
+1 FAMC @F93@
+0 @I216@ INDI
+1 NAME Antal /Gerenday/ II
+2 SOUR @S127@
+2 SOUR @S128@
+1 SEX M
+1 BIRT
+2 DATE 1900
+2 SOUR @S127@
+1 DEAT
+2 DATE 1983
+2 SOUR @S127@
+1 NAME Totó /Gerenday/
+2 NOTE Family nickname.
+2 SOUR @S127@
+1 FAMC @F91@
+0 @I217@ INDI
+1 NAME Alice /Gerenday/
+2 SOUR @S127@
+2 SOUR @S128@
+2 SOUR @S130@
+1 SEX F
+1 BIRT
+2 DATE 1902
+2 SOUR @S127@
+1 DEAT
+2 DATE 1973
+2 SOUR @S127@
+1 NAME Dr. /Lukácsy/ Istvánné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S130@
+1 FAMC @F91@
+1 FAMS @F92@
+0 @I218@ INDI
+1 NAME Dr. István /Lukácsy/
+2 SOUR @S130@
+1 SEX M
+1 FAMS @F92@
+0 @I219@ INDI
+1 NAME Antal /Gerenday/
+2 SOUR @S134@
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 DATE 5 MAR 1818
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 DEAT
+2 DATE 7 AUG 1887
+2 PLAC Piszke
+2 SOUR @S134@
+1 NOTE Sculptor, stone carver and founder of a memorial workshop.
+1 FAMS @F93@
+1 FAMC @F95@
+0 @I220@ INDI
+1 NAME Rozália /Borhy/
+2 SOUR @S134@
+2 SOUR @S127@
+1 SEX F
+1 BIRT
+2 PLAC Gyöngyös
+2 SOUR @S134@
+1 DEAT
+2 DATE 18 DEC 1891
+2 PLAC Budapest
+2 SOUR @S134@
+1 NOTE ELTE gives 8 July 1829. The archive inventory gives 1834.
+1 FAMS @F93@
+1 FAMC @F94@
+0 @I221@ INDI
+1 NAME György /Gerenday/
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 DATE 1855
+2 SOUR @S127@
+1 DEAT
+2 DATE 1922
+2 SOUR @S127@
+1 NOTE Older brother of Béla.
+1 FAMC @F93@
+0 @I222@ INDI
+1 NAME György /Borhy/
+2 SOUR @S134@
+1 SEX M
+1 NOTE Town councillor in Gyöngyös.
+1 FAMS @F94@
+0 @I223@ INDI
+1 NAME Rozália /Kozma/
+2 SOUR @S134@
+1 SEX F
+1 FAMS @F94@
+0 @I224@ INDI
+1 NAME József /Gerenday/
+2 SOUR @S132@
+2 SOUR @S131@
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1780
+2 PLAC Csákvár
+2 SOUR @S132@
+1 DEAT
+2 DATE 16 JAN 1850
+2 PLAC Pest
+2 SOUR @S132@
+1 NOTE Estate official and National Theatre cashier. He began writing the surname with a final y. A connection to a noble line remains unproven.
+1 NAME József /Gerendai/
+2 NOTE Earlier surname spelling. The source describes a spelling choice.
+2 SOUR @S131@
+1 FAMS @F95@
+1 FAMC @F103@
+0 @I225@ INDI
+1 NAME Johanna /Várady/
+2 SOUR @S133@
+2 SOUR @S127@
+1 SEX F
+1 BIRT
+2 PLAC Dömsöd
+2 SOUR @S133@
+1 DEAT
+2 DATE 5 DEC 1860
+2 PLAC Pest
+2 SOUR @S133@
+1 NOTE ELTE gives 19 April 1786. The archive inventory gives 1789.
+1 FAMS @F95@
+1 FAMC @F114@
+0 @I226@ INDI
+1 NAME Johanna /Gerenday/
+2 SOUR @S134@
+1 SEX F
+1 BIRT
+2 DATE 12 JUN 1809
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 DEAT
+2 DATE 3 MAR 1824
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 FAMC @F95@
+0 @I227@ INDI
+1 NAME Lajos /Gerenday/
+2 SOUR @S134@
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1810
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 DEAT
+2 DATE 27 APR 1890
+2 PLAC Budapest
+2 SOUR @S134@
+1 FAMC @F95@
+1 FAMS @F96@
+0 @I228@ INDI
+1 NAME Erzsébet /Bogner/
+2 SOUR @S134@
+1 SEX F
+1 BIRT
+2 DATE 1820
+2 SOUR @S134@
+1 DEAT
+2 DATE 29 OCT 1892
+2 PLAC Budapest
+2 SOUR @S134@
+1 FAMS @F96@
+0 @I229@ INDI
+1 NAME József /Gerenday/
+2 SOUR @S131@
+2 SOUR @S135@
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 PLAC Dömsöd
+2 SOUR @S131@
+1 NOTE Professor of botany. ELTE gives 3 April 1813. Semmelweis University gives 1814. Both give 1862 for his death, while the archive inventory gives 1859.
+1 DEAT
+2 DATE 8 APR 1862
+2 PLAC Pest
+2 SOUR @S135@
+1 FAMC @F95@
+1 FAMS @F97@
+0 @I230@ INDI
+1 NAME Aloisia /Sebastiani/
+2 SOUR @S134@
+2 SOUR @S127@
+1 SEX F
+1 BIRT
+2 DATE 1 SEP 1815
+2 PLAC Pest
+2 SOUR @S134@
+1 DEAT
+2 DATE 15 JAN 1874
+2 SOUR @S134@
+1 FAMS @F97@
+1 FAMC @F98@
+0 @I231@ INDI
+1 NAME József /Sebastiani/
+2 SOUR @S134@
+1 SEX M
+1 BIRT
+2 DATE 1777
+2 PLAC Buda
+2 SOUR @S134@
+1 DEAT
+2 DATE 13 AUG 1858
+2 PLAC Pest
+2 SOUR @S134@
+1 FAMS @F98@
+0 @I232@ INDI
+1 NAME Regina /Felber/
+2 SOUR @S134@
+1 SEX F
+1 BIRT
+2 DATE 1779
+2 SOUR @S134@
+1 DEAT
+2 DATE 9 JAN 1846
+2 PLAC Pest
+2 SOUR @S134@
+1 FAMS @F98@
+0 @I233@ INDI
+1 NAME Ambrus /Gerenday/
+2 SOUR @S134@
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 DATE 24 NOV 1815
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 DEAT
+2 DATE 2 MAR 1867
+2 PLAC Pest
+2 SOUR @S134@
+1 FAMC @F95@
+1 FAMS @F99@
+1 FAMS @F100@
+0 @I234@ INDI
+1 NAME Johanna /Petrásovich/
+2 SOUR @S134@
+1 SEX F
+1 BIRT
+2 DATE 1830
+2 SOUR @S134@
+1 DEAT
+2 DATE 31 DEC 1883
+2 PLAC Budapest
+2 SOUR @S134@
+1 NAME Janka /Petrásovich/
+2 NOTE Spelling in the cited record.
+2 SOUR @S134@
+1 FAMS @F99@
+0 @I235@ INDI
+1 NAME László /Gerenday/
+2 SOUR @S127@
+1 SEX M
+1 BIRT
+2 DATE 1846
+2 SOUR @S127@
+1 DEAT
+2 DATE 1918
+2 SOUR @S127@
+1 NOTE The inventory identifies him as Ambrus’s son. His mother is unverified.
+1 FAMC @F100@
+0 @I236@ INDI
+1 NAME Eszter /Gerenday/
+2 SOUR @S134@
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1815
+2 PLAC Dömsöd
+2 SOUR @S134@
+1 DEAT
+2 DATE 1864
+2 SOUR @S134@
+1 FAMC @F95@
+1 FAMS @F101@
+0 @I237@ INDI
+1 NAME Antal /Herczeg/
+2 SOUR @S134@
+1 SEX M
+1 BIRT
+2 DATE ABT 1804
+2 PLAC Uszod
+2 SOUR @S134@
+1 DEAT
+2 DATE 1861
+2 PLAC Érsekcsanád
+2 SOUR @S134@
+1 FAMS @F101@
+1 FAMC @F102@
+0 @I238@ INDI
+1 NAME Sámuel /Herczeg/
+2 SOUR @S134@
+1 SEX M
+1 NOTE Minister in Uszod.
+1 FAMS @F102@
+0 @I239@ INDI
+1 NAME János /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 1740
+2 PLAC Császár
+2 SOUR @S132@
+1 DEAT
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMS @F103@
+1 FAMC @F108@
+0 @I240@ INDI
+1 NAME Anna /Moóry/
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 1743
+2 PLAC Császár
+2 SOUR @S133@
+1 NAME Anna /Móré/
+2 NOTE Spelling in the cited record.
+2 SOUR @S133@
+1 FAMS @F103@
+1 FAMC @F112@
+0 @I241@ INDI
+1 NAME Erzsébet /Gerenday/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1764
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F103@
+1 FAMS @F104@
+0 @I242@ INDI
+1 NAME János /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 9 DEC 1765
+2 PLAC Császár
+2 SOUR @S132@
+1 DEAT
+2 DATE 14 FEB 1766
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I243@ INDI
+1 NAME János /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1767
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I244@ INDI
+1 NAME Mária /Gerenday/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1769
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F103@
+1 FAMS @F105@
+0 @I245@ INDI
+1 NAME Pál /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1772
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F103@
+1 FAMS @F106@
+0 @I246@ INDI
+1 NAME István /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1774
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I247@ INDI
+1 NAME András /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1777
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I248@ INDI
+1 NAME Zsuzsanna /Gerenday/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 25 MAY 1782
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I249@ INDI
+1 NAME Mihály /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 1782
+2 PLAC Csákvár
+2 SOUR @S132@
+1 DEAT
+2 DATE 1850
+2 PLAC Hidja, Medina
+2 SOUR @S132@
+1 FAMC @F103@
+1 FAMS @F107@
+0 @I250@ INDI
+1 NAME Zsuzsanna /Gerenday/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 21 FEB 1787
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F103@
+0 @I251@ INDI
+1 NAME Péter /Nyerges/
+2 SOUR @S132@
+1 SEX M
+1 FAMS @F104@
+0 @I252@ INDI
+1 NAME János /Angyal/
+2 SOUR @S132@
+1 SEX M
+1 FAMS @F105@
+0 @I253@ INDI
+1 NAME Mária /Nagy/
+2 SOUR @S132@
+1 SEX F
+1 FAMS @F106@
+0 @I254@ INDI
+1 NAME Zsuzsanna /Moóry/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 1780
+2 SOUR @S132@
+1 DEAT
+2 DATE 1854
+2 SOUR @S132@
+1 FAMS @F107@
+0 @I255@ INDI
+1 NAME József /Gerenday/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 1814
+2 SOUR @S132@
+1 DEAT
+2 DATE 1871
+2 SOUR @S132@
+1 NOTE Minister in Bölcske. His cousin of the same name was a botanist.
+1 FAMC @F107@
+0 @I256@ INDI
+1 NAME István /Gerendai/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 1710
+2 PLAC Császár
+2 SOUR @S133@
+1 DEAT
+2 DATE 31 OCT 1788
+2 PLAC Csákvár
+2 SOUR @S133@
+1 FAMS @F108@
+0 @I257@ INDI
+1 NAME /Gerendai/ Istvánné
+2 SOUR @S133@
+1 SEX F
+1 DEAT
+2 DATE 18 MAY 1788
+2 PLAC Csákvár
+2 SOUR @S133@
+1 NOTE Only her married name is recorded. Her given name and birth surname are unknown.
+1 FAMS @F108@
+0 @I258@ INDI
+1 NAME István /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 PLAC Császár
+2 SOUR @S132@
+1 NOTE Born before 1740. Studied in Mezőtúr and Debrecen.
+1 FAMC @F108@
+0 @I259@ INDI
+1 NAME András /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1742
+2 PLAC Császár
+2 SOUR @S132@
+1 DEAT
+2 DATE 1743
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I260@ INDI
+1 NAME András /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 30 MAR 1744
+2 PLAC Császár
+2 SOUR @S132@
+1 DEAT
+2 DATE 3 SEP 1826
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMC @F108@
+1 FAMS @F109@
+0 @I261@ INDI
+1 NAME Zsuzsanna /Gerendai/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1746
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I262@ INDI
+1 NAME Pál /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 29 DEC 1749
+2 PLAC Császár
+2 SOUR @S132@
+1 DEAT
+2 DATE 1823
+2 SOUR @S132@
+1 FAMC @F108@
+1 FAMS @F110@
+0 @I263@ INDI
+1 NAME Mihály /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1751
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I264@ INDI
+1 NAME Zsuzsanna /Gerendai/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 8 JUN 1754
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I265@ INDI
+1 NAME József /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1756
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I266@ INDI
+1 NAME Ádám /Gerendai/
+2 SOUR @S132@
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 25 JAN 1758
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I267@ INDI
+1 NAME Éva /Gerendai/
+2 SOUR @S132@
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1758
+2 PLAC Császár
+2 SOUR @S132@
+1 FAMC @F108@
+0 @I268@ INDI
+1 NAME Erzsébet /Tóth/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 1758
+2 SOUR @S132@
+1 DEAT
+2 DATE 27 JAN 1824
+2 PLAC Csákvár
+2 SOUR @S132@
+1 FAMS @F109@
+0 @I269@ INDI
+1 NAME Sára /Simon/
+2 SOUR @S132@
+1 SEX F
+1 BIRT
+2 DATE 1767
+2 SOUR @S132@
+1 DEAT
+2 DATE 1857
+2 SOUR @S132@
+1 FAMS @F110@
+1 FAMC @F111@
+0 @I270@ INDI
+1 NAME Pál /Gerendai/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1796
+2 PLAC Kunhegyes
+2 SOUR @S132@
+1 DEAT
+2 DATE 21 MAY 1834
+2 PLAC Tiszakürt
+2 SOUR @S132@
+1 FAMC @F110@
+0 @I271@ INDI
+1 NAME Péter /Simon/
+2 SOUR @S132@
+1 SEX M
+1 BIRT
+2 DATE 1729
+2 PLAC Hajdúhadház
+2 SOUR @S132@
+1 DEAT
+2 DATE 1785
+2 PLAC Kunhegyes
+2 SOUR @S132@
+1 FAMS @F111@
+0 @I272@ INDI
+1 NAME János /Móré/
+2 SOUR @S133@
+1 SEX M
+1 FAMS @F112@
+0 @I273@ INDI
+1 NAME Erzsébet /Móré/
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 14 NOV 1746
+2 PLAC Császár
+2 SOUR @S133@
+1 FAMC @F112@
+1 FAMS @F113@
+0 @I274@ INDI
+1 NAME István /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 NOTE School rector and notary in Császár.
+1 FAMS @F113@
+0 @I275@ INDI
+1 NAME István /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Kesznyéten
+2 SOUR @S133@
+1 DEAT
+2 DATE 12 OCT 1818
+2 PLAC Dömsöd
+2 SOUR @S133@
+1 NOTE Reformed minister in Dömsöd.
+1 NAME István /G. Váradi/
+2 NOTE Spelling in the cited record.
+2 SOUR @S133@
+1 FAMS @F114@
+1 FAMC @F115@
+0 @I276@ INDI
+1 NAME Anna /Monaki Kiss/
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 1755
+2 SOUR @S133@
+1 DEAT
+2 DATE 24 APR 1793
+2 PLAC Dömsöd
+2 SOUR @S133@
+1 FAMS @F114@
+0 @I277@ INDI
+1 NAME Mária /Váradi/
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1782
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 FAMC @F114@
+0 @I278@ INDI
+1 NAME Anna /Váradi/
+2 SOUR @S133@
+1 SEX F
+1 BIRT
+2 DATE 27 NOV 1788
+2 PLAC Dömsöd
+2 SOUR @S133@
+1 FAMC @F114@
+0 @I279@ INDI
+1 NAME István /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 5 DEC 1792
+2 PLAC Dömsöd
+2 SOUR @S133@
+1 FAMC @F114@
+0 @I280@ INDI
+1 NAME István /G. Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 DEAT
+2 DATE 14 AUG 1775
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 FAMS @F115@
+0 @I281@ INDI
+1 NAME Mihály /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 20 AUG 1747
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 FAMC @F115@
+0 @I282@ INDI
+1 NAME András /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 30 JAN 1749
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 NOTE Died in childhood.
+1 FAMC @F115@
+0 @I283@ INDI
+1 NAME Sándor /Váradi/
+2 SOUR @S133@
+1 SEX M
+1 BIRT
+2 DATE 11 OCT 1755
+2 PLAC Gödöllő
+2 SOUR @S133@
+1 FAMC @F115@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -2810,6 +3831,7 @@
 1 SOUR @S70@
 1 SOUR @S71@
 1 SOUR @S73@
+1 SOUR @S114@
 0 @F41@ FAM
 1 HUSB @I96@
 1 WIFE @I97@
@@ -3119,6 +4141,222 @@
 1 HUSB @I205@
 1 WIFE @I207@
 1 SOUR @S98@
+0 @F87@ FAM
+1 HUSB @I208@
+1 WIFE @I15@
+1 MARR
+2 DATE 22 DEC 1907
+2 PLAC Sátoraljaújhely
+2 SOUR @S114@
+1 SOUR @S114@
+1 SOUR @S113@
+1 SOUR @S117@
+0 @F88@ FAM
+1 HUSB @I20@
+1 WIFE @I209@
+1 CHIL @I210@
+1 SOUR @S111@
+1 SOUR @S115@
+1 SOUR @S117@
+1 SOUR @S119@
+1 MARR Y
+2 PLAC Szolnok
+2 NOTE Wedding announced for 10 November 1889. The 1932 notice confirms the marriage.
+2 SOUR @S111@
+2 SOUR @S119@
+0 @F89@ FAM
+1 HUSB @I211@
+1 WIFE @I210@
+1 SOUR @S115@
+1 SOUR @S117@
+1 SOUR @S119@
+1 SOUR @S120@
+1 NOTE Engagement reported on 2 November 1910. The couple appear as married in the 1930 and 1932 notices.
+0 @F90@ FAM
+1 HUSB @I212@
+1 WIFE @I213@
+1 CHIL @I214@
+1 CHIL @I211@
+1 SOUR @S116@
+1 SOUR @S122@
+1 SOUR @S124@
+1 SOUR @S126@
+0 @F91@ FAM
+1 HUSB @I215@
+1 WIFE @I25@
+1 CHIL @I216@
+1 CHIL @I217@
+1 MARR
+2 DATE 12 MAR 1898
+2 PLAC Budapest, Kálvin tér Reformed Church
+2 SOUR @S112@
+1 SOUR @S112@
+1 SOUR @S127@
+1 SOUR @S128@
+1 SOUR @S130@
+0 @F92@ FAM
+1 HUSB @I218@
+1 WIFE @I217@
+1 SOUR @S130@
+0 @F93@ FAM
+1 HUSB @I219@
+1 WIFE @I220@
+1 CHIL @I221@
+1 CHIL @I215@
+1 SOUR @S134@
+1 SOUR @S127@
+0 @F94@ FAM
+1 HUSB @I222@
+1 WIFE @I223@
+1 CHIL @I220@
+1 SOUR @S134@
+0 @F95@ FAM
+1 HUSB @I224@
+1 WIFE @I225@
+1 CHIL @I226@
+1 CHIL @I227@
+1 CHIL @I229@
+1 CHIL @I233@
+1 CHIL @I236@
+1 CHIL @I219@
+1 MARR
+2 DATE 1807
+2 SOUR @S133@
+1 SOUR @S133@
+1 SOUR @S132@
+1 SOUR @S134@
+1 SOUR @S127@
+0 @F96@ FAM
+1 HUSB @I227@
+1 WIFE @I228@
+1 SOUR @S134@
+0 @F97@ FAM
+1 HUSB @I229@
+1 WIFE @I230@
+1 MARR
+2 DATE 1855
+2 SOUR @S134@
+1 SOUR @S134@
+0 @F98@ FAM
+1 HUSB @I231@
+1 WIFE @I232@
+1 CHIL @I230@
+1 SOUR @S134@
+0 @F99@ FAM
+1 HUSB @I233@
+1 WIFE @I234@
+1 SOUR @S134@
+0 @F100@ FAM
+1 HUSB @I233@
+1 CHIL @I235@
+1 SOUR @S127@
+0 @F101@ FAM
+1 HUSB @I237@
+1 WIFE @I236@
+1 SOUR @S134@
+0 @F102@ FAM
+1 HUSB @I238@
+1 CHIL @I237@
+1 SOUR @S134@
+0 @F103@ FAM
+1 HUSB @I239@
+1 WIFE @I240@
+1 CHIL @I241@
+1 CHIL @I242@
+1 CHIL @I243@
+1 CHIL @I244@
+1 CHIL @I245@
+1 CHIL @I246@
+1 CHIL @I247@
+1 CHIL @I224@
+1 CHIL @I248@
+1 CHIL @I249@
+1 CHIL @I250@
+1 MARR
+2 DATE 9 FEB 1763
+2 PLAC Császár
+2 SOUR @S133@
+1 SOUR @S133@
+1 SOUR @S132@
+0 @F104@ FAM
+1 HUSB @I251@
+1 WIFE @I241@
+1 SOUR @S132@
+0 @F105@ FAM
+1 HUSB @I252@
+1 WIFE @I244@
+1 SOUR @S132@
+0 @F106@ FAM
+1 HUSB @I245@
+1 WIFE @I253@
+1 MARR
+2 DATE 27 OCT 1802
+2 SOUR @S132@
+1 SOUR @S132@
+0 @F107@ FAM
+1 HUSB @I249@
+1 WIFE @I254@
+1 CHIL @I255@
+1 SOUR @S132@
+0 @F108@ FAM
+1 HUSB @I256@
+1 WIFE @I257@
+1 CHIL @I258@
+1 CHIL @I239@
+1 CHIL @I259@
+1 CHIL @I260@
+1 CHIL @I261@
+1 CHIL @I262@
+1 CHIL @I263@
+1 CHIL @I264@
+1 CHIL @I265@
+1 CHIL @I266@
+1 CHIL @I267@
+1 SOUR @S133@
+1 SOUR @S132@
+0 @F109@ FAM
+1 HUSB @I260@
+1 WIFE @I268@
+1 SOUR @S132@
+0 @F110@ FAM
+1 HUSB @I262@
+1 WIFE @I269@
+1 CHIL @I270@
+1 SOUR @S132@
+0 @F111@ FAM
+1 HUSB @I271@
+1 CHIL @I269@
+1 SOUR @S132@
+0 @F112@ FAM
+1 HUSB @I272@
+1 CHIL @I240@
+1 CHIL @I273@
+1 SOUR @S133@
+0 @F113@ FAM
+1 HUSB @I274@
+1 WIFE @I273@
+1 MARR
+2 DATE 24 FEB 1767
+2 SOUR @S133@
+1 SOUR @S133@
+0 @F114@ FAM
+1 HUSB @I275@
+1 WIFE @I276@
+1 CHIL @I277@
+1 CHIL @I225@
+1 CHIL @I278@
+1 CHIL @I279@
+1 MARR
+2 DATE 1772
+2 SOUR @S133@
+1 SOUR @S133@
+0 @F115@ FAM
+1 HUSB @I280@
+1 CHIL @I275@
+1 CHIL @I281@
+1 CHIL @I282@
+1 CHIL @I283@
+1 SOUR @S133@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -3459,4 +4697,108 @@
 1 TITL Orvosi Hetilap 106, 21 March 1965, pp. 535–538. Fejér Arthur dr. and Kun Miklós dr. PMID 14271479
 1 NOTE https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103
 1 NOTE https://pubmed.ncbi.nlm.nih.gov/14271479/
+0 @S111@ SOUR
+1 TITL Zemplén, 10 November 1889, p. 4. Szöllősi Sándor and Sipos Margit in Szolnok
+1 NOTE archive/sources/EPA04772_zemplen_1889_45.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/00514/pdf/EPA04772_zemplen_1889_45.pdf
+0 @S112@ SOUR
+1 TITL Zemplén, 20 March 1898, p. 6. Gerenday Béla and Szöllősi Alice, daughter of Gyula
+1 NOTE archive/sources/EPA04772_zemplen_1898_12.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/00948/pdf/EPA04772_zemplen_1898_12.pdf
+0 @S113@ SOUR
+1 TITL Zemplén, 18 December 1907, p. 2. Wedding announcement for Háner János and Szőllősy Paula
+1 NOTE archive/sources/EPA04772_zemplen_1907_101.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/01913/pdf/EPA04772_zemplen_1907_101.pdf
+0 @S114@ SOUR
+1 TITL Zemplén, 25 December 1907, pp. 3 and 5. Haner and Szőllősy wedding and Margit Beer’s business
+1 NOTE archive/sources/EPA04772_zemplen_1907_103.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/01915/pdf/EPA04772_zemplen_1907_103.pdf
+0 @S115@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 2 November 1910, p. 3. Dr. Bettelheim Ignácz and Szőllősy Olga
+1 NOTE archive/sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf
+1 NOTE https://epa.oszk.hu/03500/03581/01153/pdf/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf
+0 @S116@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 27 August 1938, p. 2. Death of the widow of Miksa Bettelheim, mother of Jakab and Ignác
+1 NOTE archive/sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf
+1 NOTE https://epa.oszk.hu/03500/03581/02373/pdf/EPA03581_felsomagyarorszagi_hirlap_1938_35.pdf
+0 @S117@ SOUR
+1 TITL Magyar Jövő, Miskolc, 4 November 1930. Dr. Móric Szőllőssy, family notice and obituary. Public text preview
+1 NOTE https://adt.arcanum.com/hu/view/MiskolciMagyarJovo_1930_11-12/?pg=16
+0 @S118@ SOUR
+1 TITL Reggeli Hirlap, Miskolc, 4 November 1930. Family and institutional notices for Dr. Móric Szöllössy. Public text previews
+1 NOTE https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=19
+1 NOTE https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=21
+0 @S119@ SOUR
+1 TITL Reggeli Hirlap, Miskolc, 14 June 1932. Death of Margit Sipos, widow of Sándor and mother of Olga. Public text preview
+1 NOTE https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1932_06/?pg=79
+0 @S120@ SOUR
+1 TITL MACSE, Bettelheim Ignác to Balla Ignác, 70574/1920. MNL-OL film 30789, image 1355, card 2
+1 NOTE https://macse.hu/db/names/names.php
+0 @S121@ SOUR
+1 TITL Budapesti Közlöny, 9 November 1920. Dr. Ignác Bettelheim, lawyer in Sátoraljaújhely. Public text preview
+1 NOTE https://adt.arcanum.com/hu/view/BudapestiKozlony_1920_11/?pg=44
+0 @S122@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, 61971. Dr. Balla Ignác, Miskolc, parents Bettelheim Miksa and Groszman Nina
+1 NOTE https://nevek.hdke.hu/en/person/61971
+0 @S123@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, 59138. Dr. Balla Ignác, forced labour at Jolsva, Bakonysárkány and Pusztavám
+1 NOTE https://nevek.hdke.hu/en/person/59138
+0 @S124@ SOUR
+1 TITL Yad Vashem 6485329. Card catalogue for Hungarian labour battalion victims, Dr. Ignac Balla, born 2 September 1884
+1 NOTE https://collections.yadvashem.org/en/names/6485329
+0 @S125@ SOUR
+1 TITL Yad Vashem 5815837 and 5808813. Two entries from the Budapest Holocaust Documentation Center with different dates
+1 NOTE https://collections.yadvashem.org/en/names/5815837
+1 NOTE https://collections.yadvashem.org/en/names/5808813
+0 @S126@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, 64293. Senior Dr. Jakab Bettelheim. Yad Vashem index 5847990 from the same collection
+1 NOTE https://nevek.hdke.hu/en/person/64293
+1 NOTE https://collections.yadvashem.org/en/names/5847990
+0 @S127@ SOUR
+1 TITL Budapest City Archives, acquisitions report for the 2011 grant, XIII.54, pp. 1–2. Gerenday and Szöllősy papers
+1 NOTE https://bparchiv.hu/wp-content/uploads/2023/10/248051795.pdf#page=1
+0 @S128@ SOUR
+1 TITL Budapest City Archives, A Gerenday család nyaralásai. Gerenday family albums and diaries
+1 NOTE https://budapestnyaral.bparchiv.hu/gerenday/gerenday.html
+0 @S129@ SOUR
+1 TITL Necropolium, Gerenday Béla. Portrait from Ország-Világ, 10 March 1918, no. 11
+1 NOTE https://necropolium.grgtth.com/szemelyek/gerenday-bela
+0 @S130@ SOUR
+1 TITL András Lukácsy, Lex Gerenday, Holmi, April 2009. The younger Alice’s married name and the elder Alice’s brother Oszkár
+1 NOTE https://www.holmi.org/2009/04/lukacsy-andras-lex-gerenday-2
+0 @S131@ SOUR
+1 TITL Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 207. József, botanist, and Gerendai to Gerenday
+1 NOTE https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=208
+0 @S132@ SOUR
+1 TITL Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 208. Csákvár and Császár families
+1 NOTE https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=209
+0 @S133@ SOUR
+1 TITL Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 209. Móré and Váradi ancestors
+1 NOTE https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=210
+0 @S134@ SOUR
+1 TITL Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 210. Siblings of József and the Borhy and Sebastiani families
+1 NOTE https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=211
+0 @S135@ SOUR
+1 TITL Semmelweis University, Gerenday József. Confirms 8 April 1862. Birth year differs from the ELTE genealogy
+1 NOTE https://semmelweis.hu/baratikor/galeria/teljes-nevlista/gerenday-jozsef/
+0 @S136@ SOUR
+1 TITL US Federal Register, 29 December 1943, pp. 17434–35. Vesting Order 2779, file D-34-90, E.T. sec. 1874. Cornell Emery trusts
+1 NOTE https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=40
+0 @S137@ SOUR
+1 TITL HU BFL VII.179.a 1920/1518, image 1. János Haner appoints Cornell Emery in New York
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/140580/view/?image=0
+0 @S138@ SOUR
+1 TITL HU BFL VII.203 1920/687 and VII.176.a 1923/95. Kornél Emery represents the company and Tivadar represents Emery
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83669/
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/570088/
+0 @S139@ SOUR
+1 TITL HU BFL VII.176.a 1924/1438 and 1925/1565. Cornell and Kornél Emery at the same New York address
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/574346/
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/576661/
+0 @S140@ SOUR
+1 TITL HU BFL VII.179.a 1924/1063, image 1. Cornell Emery and the identification in the 1924 notarial deed
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0
+0 @S141@ SOUR
+1 TITL Budapest directory, 1928, part 1, p. 370. Cornell Emery, Háner János and Fejér Elemér on the same board
+1 NOTE https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396
 0 TRLR

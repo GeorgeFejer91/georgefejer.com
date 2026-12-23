@@ -226,7 +226,9 @@ window.familyArchive = {
     21,
     22,
     23,
-    24
+    24,
+    44,
+    45
    ],
    "section": "weinberger"
   },
@@ -265,18 +267,37 @@ window.familyArchive = {
      [
       "S49"
      ]
+    ],
+    [
+     "Ilona Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "özv. Feyér Elemérné",
+     "Widowed married name as read in the 1930 text preview. The y needs checking against the scan.",
+     [
+      "S117"
+     ]
     ]
    ],
    "events": [],
    "notes": [
     "Also printed as Szőllősi in the marriage announcement. A biographical register of her son gives Szolling.",
-    "Róza Mandel was her father’s wife. Ilona’s own maternity remains unverified."
+    "Róza Mandel was her father’s wife. Ilona’s own maternity remains unverified.",
+    "Possible US record under Ilona Fejer in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
    ],
    "refs": [
     "S14",
     "S8",
     "S9",
     "S49",
+    "S117",
+    "S136",
+    "S137",
+    "S141",
     "S10",
     "S46"
    ],
@@ -300,7 +321,9 @@ window.familyArchive = {
     "Szőllősy Ilonka",
     "Szolling Ilona",
     "Szőllősi Ilona",
-    "Fejér Elemérné"
+    "Fejér Elemérné",
+    "Szőllőssy Ilona",
+    "Feyér özv. Elemérné"
    ],
    "media": [
     1,
@@ -308,7 +331,8 @@ window.familyArchive = {
     6,
     20,
     22,
-    24
+    24,
+    49
    ],
    "section": "wedding"
   },
@@ -625,6 +649,13 @@ window.familyArchive = {
      "Tivadar Szőllősy",
      "",
      []
+    ],
+    [
+     "Tivadar Szőllősi",
+     "Spelling in the cited record.",
+     [
+      "S114"
+     ]
     ]
    ],
    "events": [
@@ -642,6 +673,8 @@ window.familyArchive = {
     "S71",
     "S72",
     "S92",
+    "S114",
+    "S138",
     "S18",
     "S70",
     "S69",
@@ -662,7 +695,8 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Szőllősy Tivadar"
+    "Szőllősy Tivadar",
+    "Szőllősi Tivadar"
    ],
    "media": [
     1,
@@ -670,7 +704,8 @@ window.familyArchive = {
     6,
     12,
     15,
-    24
+    24,
+    46
    ],
    "section": "beer"
   },
@@ -908,11 +943,19 @@ window.familyArchive = {
      [
       "S51"
      ]
+    ],
+    [
+     "Szőllőssy Arthurné",
+     "Married name in Hungarian order.",
+     [
+      "S117"
+     ]
     ]
    ],
    "events": [],
    "notes": [
-    "Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula."
+    "Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula.",
+    "Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
    ],
    "refs": [
     "S16",
@@ -920,6 +963,10 @@ window.familyArchive = {
     "S19",
     "S50",
     "S51",
+    "S117",
+    "S136",
+    "S137",
+    "S141",
     "S13",
     "S23"
    ],
@@ -951,7 +998,8 @@ window.familyArchive = {
    "queries": [
     "Mandel Róza",
     "Szőllősy Arthurné",
-    "Szőllősy Arturné"
+    "Szőllősy Arturné",
+    "Szőllőssy Arthurné"
    ],
    "media": [
     1,
@@ -961,7 +1009,8 @@ window.familyArchive = {
     13,
     15,
     17,
-    24
+    24,
+    49
    ],
    "section": "mandel"
   },
@@ -975,9 +1024,17 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Research lead only. Could Kornél be Cornell Emery of New York? The trust order names four people whose names fit the family. No document yet establishes that Kornél Szőllősi used the Emery surname."
+   ],
    "refs": [
     "S16",
+    "S136",
+    "S137",
+    "S138",
+    "S139",
+    "S140",
+    "S141",
     "S18",
     "S13"
    ],
@@ -1002,7 +1059,8 @@ window.familyArchive = {
     6,
     15,
     24
-   ]
+   ],
+   "section": "haner"
   },
   "15": {
    "sex": "F",
@@ -1011,20 +1069,51 @@ window.familyArchive = {
      "Paula Szőllősi",
      "",
      []
+    ],
+    [
+     "Paula Szőllősy",
+     "Spelling in the cited record.",
+     [
+      "S114"
+     ]
+    ],
+    [
+     "Paula Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Háner Jánosné",
+     "Married name in Hungarian order.",
+     [
+      "S117"
+     ]
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Possible US record under Paula Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
+   ],
    "refs": [
     "S16",
+    "S114",
+    "S117",
+    "S136",
+    "S137",
+    "S141",
     "S18",
-    "S13"
+    "S13",
+    "S113"
    ],
    "parents": [
     3,
     13
    ],
-   "partners": [],
+   "partners": [
+    208
+   ],
    "children": [],
    "siblings": [
     4,
@@ -1033,15 +1122,22 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Szőllősi Paula"
+    "Szőllősi Paula",
+    "Szőllősy Paula",
+    "Szőllőssy Paula",
+    "Háner Jánosné"
    ],
    "media": [
     1,
     5,
     6,
     15,
-    24
-   ]
+    24,
+    44,
+    45,
+    49
+   ],
+   "section": "haner"
   },
   "16": {
    "sex": "F",
@@ -1133,6 +1229,13 @@ window.familyArchive = {
      [
       "S32"
      ]
+    ],
+    [
+     "Gyula Szöllősi",
+     "Spelling in the cited record.",
+     [
+      "S112"
+     ]
     ]
    ],
    "events": [
@@ -1143,6 +1246,7 @@ window.familyArchive = {
     "S16",
     "S32",
     "S33",
+    "S112",
     "S17"
    ],
    "parents": [
@@ -1167,10 +1271,12 @@ window.familyArchive = {
    "queries": [
     "Szőllősi Gyula",
     "Weinberger Gyula",
-    "Szöllösi Gyula"
+    "Szöllösi Gyula",
+    "Szöllősi Gyula"
    ],
    "media": [
-    15
+    15,
+    43
    ]
   },
   "20": {
@@ -1194,6 +1300,27 @@ window.familyArchive = {
      [
       "S32"
      ]
+    ],
+    [
+     "Sándor Szöllősi",
+     "Spelling in the cited record.",
+     [
+      "S111"
+     ]
+    ],
+    [
+     "Sándor Szőllősy",
+     "Spelling in the cited record.",
+     [
+      "S115"
+     ]
+    ],
+    [
+     "Sándor Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S119"
+     ]
     ]
    ],
    "events": [
@@ -1204,14 +1331,22 @@ window.familyArchive = {
     "S16",
     "S17",
     "S32",
-    "S33"
+    "S33",
+    "S111",
+    "S115",
+    "S119",
+    "S117"
    ],
    "parents": [
     11,
     12
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    209
+   ],
+   "children": [
+    210
+   ],
    "siblings": [
     16,
     18,
@@ -1222,13 +1357,19 @@ window.familyArchive = {
    "queries": [
     "Szőllősi Sándor",
     "Weinberger Sándor",
-    "Szöllösi Sándor"
+    "Szöllösi Sándor",
+    "Szöllősi Sándor",
+    "Szőllősy Sándor",
+    "Szőllőssy Sándor"
    ],
    "media": [
     1,
     15,
-    16
-   ]
+    16,
+    42,
+    47
+   ],
+   "section": "bettelheim"
   },
   "21": {
    "sex": "M",
@@ -1251,16 +1392,44 @@ window.familyArchive = {
      [
       "S32"
      ]
+    ],
+    [
+     "Dr. Móric Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Dr. Móric Szöllössy",
+     "Spelling in the cited record.",
+     [
+      "S118"
+     ]
+    ],
+    [
+     "Móric Szöllősy",
+     "Spelling in the cited record.",
+     [
+      "S127"
+     ]
     ]
    ],
    "events": [
-    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
+    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868.",
+    "Death · 2 NOV 1930 · Miskolc",
+    "Retired chief physician of Erzsébet Hospital"
    ],
-   "notes": [],
+   "notes": [
+    "His obituary says he was in his 69th year. The family notice names nieces and nephews from the households of Gyula, Arthur and Sándor. The Gerenday papers identify him as Alice’s uncle."
+   ],
    "refs": [
     "S16",
     "S32",
     "S33",
+    "S117",
+    "S118",
+    "S127",
     "S17"
    ],
    "parents": [
@@ -1279,11 +1448,15 @@ window.familyArchive = {
    "queries": [
     "Szőllősi Mór",
     "Weinberger Mór",
-    "Szöllösi Mór"
+    "Szöllösi Mór",
+    "Szőllőssy Dr. Móric",
+    "Szöllössy Dr. Móric",
+    "Szöllősy Móric"
    ],
    "media": [
     15
-   ]
+   ],
+   "section": "bettelheim"
   },
   "25": {
    "sex": "F",
@@ -1292,30 +1465,80 @@ window.familyArchive = {
      "Alice Szőllősi",
      "",
      []
+    ],
+    [
+     "Alice Szöllősi",
+     "Spelling in the cited record.",
+     [
+      "S112"
+     ]
+    ],
+    [
+     "Alice Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Gerenday Béláné",
+     "Married name in Hungarian order.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Alice Szöllősy",
+     "Spelling in the cited record.",
+     [
+      "S127"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Birth · 1873",
+    "Death · 1944"
+   ],
+   "notes": [
+    "Her papers give the year of death only. No cause of death has been established. The Budapest City Archives exhibition includes diaries and family photographs."
+   ],
    "refs": [
-    "S16"
+    "S16",
+    "S112",
+    "S117",
+    "S127",
+    "S130",
+    "S128"
    ],
    "parents": [
     18,
     19
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    215
+   ],
+   "children": [
+    216,
+    217
+   ],
    "siblings": [
     26,
     27
    ],
    "other": [],
    "queries": [
-    "Szőllősi Alice"
+    "Szőllősi Alice",
+    "Szöllősi Alice",
+    "Szőllőssy Alice",
+    "Gerenday Béláné",
+    "Szöllősy Alice",
+    "Gerenday Bélané"
    ],
    "media": [
-    15
-   ]
+    15,
+    43
+   ],
+   "section": "gerenday"
   },
   "26": {
    "sex": "M",
@@ -1324,12 +1547,34 @@ window.familyArchive = {
      "Oszkár Szőllősi",
      "",
      []
+    ],
+    [
+     "Dr. Oszkár Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Oszkár Szöllősy",
+     "Spelling in the cited record.",
+     [
+      "S127"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Birth · 1874",
+    "Death · 1936"
+   ],
+   "notes": [
+    "Lawyer, Ministry of Justice counsellor and royal prosecutor."
+   ],
    "refs": [
-    "S16"
+    "S16",
+    "S117",
+    "S127",
+    "S130"
    ],
    "parents": [
     18,
@@ -1343,11 +1588,14 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Szőllősi Oszkár"
+    "Szőllősi Oszkár",
+    "Szőllőssy Dr. Oszkár",
+    "Szöllősy Oszkár"
    ],
    "media": [
     15
-   ]
+   ],
+   "section": "gerenday"
   },
   "27": {
    "sex": "M",
@@ -1356,12 +1604,20 @@ window.familyArchive = {
      "Aurél Szőllősi",
      "",
      []
+    ],
+    [
+     "Aurél Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
     ]
    ],
    "events": [],
    "notes": [],
    "refs": [
-    "S16"
+    "S16",
+    "S117"
    ],
    "parents": [
     18,
@@ -1375,11 +1631,13 @@ window.familyArchive = {
    ],
    "other": [],
    "queries": [
-    "Szőllősi Aurél"
+    "Szőllősi Aurél",
+    "Szőllőssy Aurél"
    ],
    "media": [
     15
-   ]
+   ],
+   "section": "gerenday"
   },
   "17": {
    "sex": "M",
@@ -4526,6 +4784,13 @@ window.familyArchive = {
      [
       "S73"
      ]
+    ],
+    [
+     "Szőllősi Tivadarné",
+     "Married name in Hungarian order.",
+     [
+      "S114"
+     ]
     ]
    ],
    "events": [
@@ -4542,6 +4807,7 @@ window.familyArchive = {
     "S91",
     "S92",
     "S73",
+    "S114",
     "S70",
     "S69",
     "S74"
@@ -4563,9 +4829,12 @@ window.familyArchive = {
    "queries": [
     "Beer Margit",
     "Szőllősy Tivadarné",
-    "Szöllösy Tivadarné"
+    "Szöllösy Tivadarné",
+    "Szőllősi Tivadarné"
    ],
-   "media": [],
+   "media": [
+    46
+   ],
    "section": "beer"
   },
   "96": {
@@ -9521,6 +9790,3254 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "bukkosd"
+  },
+  "208": {
+   "sex": "M",
+   "names": [
+    [
+     "János Háner",
+     "",
+     [
+      "S113",
+      "S114",
+      "S117",
+      "S137",
+      "S141"
+     ]
+    ],
+    [
+     "János Haner",
+     "Spelling in the cited record.",
+     [
+      "S114"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Municipal engineer in Fogaras. The paper describes a civil ceremony followed by a Lutheran wedding.",
+    "Possible US record under John Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
+   ],
+   "refs": [
+    "S113",
+    "S114",
+    "S117",
+    "S137",
+    "S141",
+    "S136"
+   ],
+   "parents": [],
+   "partners": [
+    15
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Háner János",
+    "Haner János"
+   ],
+   "media": [
+    44,
+    45,
+    49
+   ],
+   "section": "haner"
+  },
+  "209": {
+   "sex": "F",
+   "names": [
+    [
+     "Margit Sipos",
+     "",
+     [
+      "S119",
+      "S111",
+      "S117"
+     ]
+    ],
+    [
+     "Szőllőssy Sándorné",
+     "Married name in Hungarian order.",
+     [
+      "S119"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1932 · Miskolc"
+   ],
+   "notes": [
+    "Died aged 62. The paper identifies Sándor as a former chief accountant in Sátoraljaújhely and names their daughter Olga."
+   ],
+   "refs": [
+    "S119",
+    "S111",
+    "S117",
+    "S115"
+   ],
+   "parents": [],
+   "partners": [
+    20
+   ],
+   "children": [
+    210
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sipos Margit",
+    "Szőllőssy Sándorné",
+    "Szőllősi Sándorné"
+   ],
+   "media": [
+    42
+   ],
+   "section": "bettelheim"
+  },
+  "210": {
+   "sex": "F",
+   "names": [
+    [
+     "Olga Szőllősy",
+     "",
+     [
+      "S115",
+      "S117",
+      "S119"
+     ]
+    ],
+    [
+     "Olga Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S117"
+     ]
+    ],
+    [
+     "Dr. Balla Ignácné",
+     "Married name in Hungarian order.",
+     [
+      "S117"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1910 engagement names her father. Her mother’s death notice identifies her husband under his later surname. Her wartime fate is unknown."
+   ],
+   "refs": [
+    "S115",
+    "S117",
+    "S119",
+    "S111",
+    "S120"
+   ],
+   "parents": [
+    20,
+    209
+   ],
+   "partners": [
+    211
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Szőllősy Olga",
+    "Szőllőssy Olga",
+    "Balla Dr. Ignácné"
+   ],
+   "media": [
+    47
+   ],
+   "section": "bettelheim"
+  },
+  "211": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Ignác Balla",
+     "",
+     [
+      "S122",
+      "S123",
+      "S124",
+      "S125",
+      "S116"
+     ]
+    ],
+    [
+     "Ignác Bettelheim",
+     "Earlier surname. Ministry file 70574/1920.",
+     [
+      "S120"
+     ]
+    ],
+    [
+     "Dr. Ignácz Bettelheim",
+     "Spelling in the cited record.",
+     [
+      "S115"
+     ]
+    ],
+    [
+     "Dr. Ignác Bálla",
+     "New surname as indexed in the Gazette text preview. Check the original accent.",
+     [
+      "S121"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 2 SEP 1884",
+    "Surname change from Bettelheim to Balla · 1920",
+    "Murdered in the Shoah · 1944 · Forced labour. Two records give 16 October at Pusztavám. Another gives 2 June, also indexed as missing."
+   ],
+   "notes": [
+    "Lawyer in Miskolc. MACSE gives Sátoraljaújhely as his birthplace. Memorial record 59138 gives Mezőlaborc. The exact date of birth and parents distinguish him from other men named Ignác Balla."
+   ],
+   "refs": [
+    "S122",
+    "S123",
+    "S124",
+    "S125",
+    "S116",
+    "S120",
+    "S115",
+    "S121",
+    "S117",
+    "S119",
+    "S126"
+   ],
+   "parents": [
+    212,
+    213
+   ],
+   "partners": [
+    210
+   ],
+   "children": [],
+   "siblings": [
+    214
+   ],
+   "other": [],
+   "queries": [
+    "Balla Dr. Ignác",
+    "Bettelheim Ignác",
+    "Bettelheim Dr. Ignácz",
+    "Bálla Dr. Ignác"
+   ],
+   "media": [
+    47,
+    48
+   ],
+   "section": "bettelheim",
+   "war": "Murdered in the Shoah · forced labour · 1944 · conflicting dates"
+  },
+  "212": {
+   "sex": "M",
+   "names": [
+    [
+     "Miksa Bettelheim",
+     "",
+     [
+      "S116",
+      "S122",
+      "S124",
+      "S126"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S116",
+    "S122",
+    "S124",
+    "S126"
+   ],
+   "parents": [],
+   "partners": [
+    213
+   ],
+   "children": [
+    214,
+    211
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bettelheim Miksa"
+   ],
+   "media": [
+    48
+   ],
+   "section": "bettelheim"
+  },
+  "213": {
+   "sex": "F",
+   "names": [
+    [
+     "Nina Groszman",
+     "",
+     [
+      "S122",
+      "S126"
+     ]
+    ],
+    [
+     "Mina Groszmann",
+     "Spelling in the cited record.",
+     [
+      "S124"
+     ]
+    ],
+    [
+     "Nina Goszmann",
+     "Spelling in the cited record.",
+     [
+      "S123"
+     ]
+    ],
+    [
+     "Bettelheim Miksáné",
+     "Married name in Hungarian order.",
+     [
+      "S116"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 24 AUG 1938 · Sátoraljaújhely",
+    "Burial · 25 AUG 1938"
+   ],
+   "notes": [
+    "Died aged 86. Her notice identifies the two lawyers as her sons. Memorial records give her own name with several spellings."
+   ],
+   "refs": [
+    "S122",
+    "S126",
+    "S124",
+    "S123",
+    "S116"
+   ],
+   "parents": [],
+   "partners": [
+    212
+   ],
+   "children": [
+    214,
+    211
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Groszman Nina",
+    "Groszmann Mina",
+    "Goszmann Nina",
+    "Bettelheim Miksáné",
+    "Bettelheim Miksané"
+   ],
+   "media": [
+    48
+   ],
+   "section": "bettelheim"
+  },
+  "214": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Jakab Bettelheim Sr.",
+     "",
+     [
+      "S126",
+      "S116"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1880 · Pusztaliget",
+    "Murdered in the Shoah · 1944 · Auschwitz"
+   ],
+   "notes": [
+    "Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz."
+   ],
+   "refs": [
+    "S126",
+    "S116",
+    "S122",
+    "S124"
+   ],
+   "parents": [
+    212,
+    213
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    211
+   ],
+   "other": [],
+   "queries": [
+    "Bettelheim Dr. Jakab Sr."
+   ],
+   "media": [
+    48
+   ],
+   "section": "bettelheim",
+   "war": "Murdered in the Shoah · Auschwitz · 1944 · Holocaust Memorial Center 64293"
+  },
+  "215": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Gerenday",
+     "",
+     [
+      "S134",
+      "S127",
+      "S129",
+      "S112",
+      "S128"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1863",
+    "Death · 10 SEP 1936 · Budapest"
+   ],
+   "notes": [
+    "Sculptor and marble merchant. The ELTE genealogy gives 13 October and the portrait catalogue 13 December. His birth month is unresolved."
+   ],
+   "refs": [
+    "S134",
+    "S127",
+    "S129",
+    "S112",
+    "S128",
+    "S130"
+   ],
+   "parents": [
+    219,
+    220
+   ],
+   "partners": [
+    25
+   ],
+   "children": [
+    216,
+    217
+   ],
+   "siblings": [
+    221
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Béla"
+   ],
+   "media": [
+    41,
+    43
+   ],
+   "section": "gerenday"
+  },
+  "216": {
+   "sex": "M",
+   "names": [
+    [
+     "Antal Gerenday II",
+     "",
+     [
+      "S127",
+      "S128"
+     ]
+    ],
+    [
+     "Totó Gerenday",
+     "Family nickname.",
+     [
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1900",
+    "Death · 1983"
+   ],
+   "notes": [],
+   "refs": [
+    "S127",
+    "S128",
+    "S112",
+    "S130"
+   ],
+   "parents": [
+    215,
+    25
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    217
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Antal II",
+    "Gerenday Totó"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "217": {
+   "sex": "F",
+   "names": [
+    [
+     "Alice Gerenday",
+     "",
+     [
+      "S127",
+      "S128",
+      "S130"
+     ]
+    ],
+    [
+     "Dr. Lukácsy Istvánné",
+     "Married name in Hungarian order.",
+     [
+      "S130"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1902",
+    "Death · 1973"
+   ],
+   "notes": [],
+   "refs": [
+    "S127",
+    "S128",
+    "S130",
+    "S112"
+   ],
+   "parents": [
+    215,
+    25
+   ],
+   "partners": [
+    218
+   ],
+   "children": [],
+   "siblings": [
+    216
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Alice",
+    "Lukácsy Dr. Istvánné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "218": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. István Lukácsy",
+     "",
+     [
+      "S130"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S130"
+   ],
+   "parents": [],
+   "partners": [
+    217
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Lukácsy Dr. István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "219": {
+   "sex": "M",
+   "names": [
+    [
+     "Antal Gerenday",
+     "",
+     [
+      "S134",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 5 MAR 1818 · Dömsöd",
+    "Death · 7 AUG 1887 · Piszke"
+   ],
+   "notes": [
+    "Sculptor, stone carver and founder of a memorial workshop."
+   ],
+   "refs": [
+    "S134",
+    "S127",
+    "S133",
+    "S132"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [
+    220
+   ],
+   "children": [
+    221,
+    215
+   ],
+   "siblings": [
+    226,
+    227,
+    229,
+    233,
+    236
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Antal"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "220": {
+   "sex": "F",
+   "names": [
+    [
+     "Rozália Borhy",
+     "",
+     [
+      "S134",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · Gyöngyös",
+    "Death · 18 DEC 1891 · Budapest"
+   ],
+   "notes": [
+    "ELTE gives 8 July 1829. The archive inventory gives 1834."
+   ],
+   "refs": [
+    "S134",
+    "S127"
+   ],
+   "parents": [
+    222,
+    223
+   ],
+   "partners": [
+    219
+   ],
+   "children": [
+    221,
+    215
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Borhy Rozália",
+    "Gerenday Antalné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "221": {
+   "sex": "M",
+   "names": [
+    [
+     "György Gerenday",
+     "",
+     [
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1855",
+    "Death · 1922"
+   ],
+   "notes": [
+    "Older brother of Béla."
+   ],
+   "refs": [
+    "S127",
+    "S134"
+   ],
+   "parents": [
+    219,
+    220
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    215
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday György"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "222": {
+   "sex": "M",
+   "names": [
+    [
+     "György Borhy",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Town councillor in Gyöngyös."
+   ],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    223
+   ],
+   "children": [
+    220
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Borhy György"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "223": {
+   "sex": "F",
+   "names": [
+    [
+     "Rozália Kozma",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    222
+   ],
+   "children": [
+    220
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kozma Rozália",
+    "Borhy Györgyné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "224": {
+   "sex": "M",
+   "names": [
+    [
+     "József Gerenday",
+     "",
+     [
+      "S132",
+      "S131",
+      "S127"
+     ]
+    ],
+    [
+     "József Gerendai",
+     "Earlier surname spelling. The source describes a spelling choice.",
+     [
+      "S131"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 MAR 1780 · Csákvár",
+    "Death · 16 JAN 1850 · Pest"
+   ],
+   "notes": [
+    "Estate official and National Theatre cashier. He began writing the surname with a final y. A connection to a noble line remains unproven."
+   ],
+   "refs": [
+    "S132",
+    "S131",
+    "S127",
+    "S133",
+    "S134"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [
+    225
+   ],
+   "children": [
+    226,
+    227,
+    229,
+    233,
+    236,
+    219
+   ],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday József",
+    "Gerendai József"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "225": {
+   "sex": "F",
+   "names": [
+    [
+     "Johanna Várady",
+     "",
+     [
+      "S133",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · Dömsöd",
+    "Death · 5 DEC 1860 · Pest"
+   ],
+   "notes": [
+    "ELTE gives 19 April 1786. The archive inventory gives 1789."
+   ],
+   "refs": [
+    "S133",
+    "S127",
+    "S132",
+    "S134"
+   ],
+   "parents": [
+    275,
+    276
+   ],
+   "partners": [
+    224
+   ],
+   "children": [
+    226,
+    227,
+    229,
+    233,
+    236,
+    219
+   ],
+   "siblings": [
+    277,
+    278,
+    279
+   ],
+   "other": [],
+   "queries": [
+    "Várady Johanna",
+    "Gerenday Józsefné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "226": {
+   "sex": "F",
+   "names": [
+    [
+     "Johanna Gerenday",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 12 JUN 1809 · Dömsöd",
+    "Death · 3 MAR 1824 · Dömsöd"
+   ],
+   "notes": [],
+   "refs": [
+    "S134",
+    "S133",
+    "S132",
+    "S127"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    227,
+    229,
+    233,
+    236,
+    219
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Johanna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "227": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Gerenday",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 23 OCT 1810 · Dömsöd",
+    "Death · 27 APR 1890 · Budapest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134",
+    "S133",
+    "S132",
+    "S127"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [
+    228
+   ],
+   "children": [],
+   "siblings": [
+    226,
+    229,
+    233,
+    236,
+    219
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Lajos"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "228": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Bogner",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1820",
+    "Death · 29 OCT 1892 · Budapest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    227
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bogner Erzsébet",
+    "Gerenday Lajosné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "229": {
+   "sex": "M",
+   "names": [
+    [
+     "József Gerenday",
+     "",
+     [
+      "S131",
+      "S135",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · Dömsöd",
+    "Death · 8 APR 1862 · Pest"
+   ],
+   "notes": [
+    "Professor of botany. ELTE gives 3 April 1813. Semmelweis University gives 1814. Both give 1862 for his death, while the archive inventory gives 1859."
+   ],
+   "refs": [
+    "S131",
+    "S135",
+    "S127",
+    "S133",
+    "S132",
+    "S134"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [
+    230
+   ],
+   "children": [],
+   "siblings": [
+    226,
+    227,
+    233,
+    236,
+    219
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday József"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "230": {
+   "sex": "F",
+   "names": [
+    [
+     "Aloisia Sebastiani",
+     "",
+     [
+      "S134",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 SEP 1815 · Pest",
+    "Death · 15 JAN 1874"
+   ],
+   "notes": [],
+   "refs": [
+    "S134",
+    "S127"
+   ],
+   "parents": [
+    231,
+    232
+   ],
+   "partners": [
+    229
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sebastiani Aloisia",
+    "Gerenday Józsefné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "231": {
+   "sex": "M",
+   "names": [
+    [
+     "József Sebastiani",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1777 · Buda",
+    "Death · 13 AUG 1858 · Pest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    232
+   ],
+   "children": [
+    230
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sebastiani József"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "232": {
+   "sex": "F",
+   "names": [
+    [
+     "Regina Felber",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1779",
+    "Death · 9 JAN 1846 · Pest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    231
+   ],
+   "children": [
+    230
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Felber Regina",
+    "Sebastiani Józsefné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "233": {
+   "sex": "M",
+   "names": [
+    [
+     "Ambrus Gerenday",
+     "",
+     [
+      "S134",
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 24 NOV 1815 · Dömsöd",
+    "Death · 2 MAR 1867 · Pest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134",
+    "S127",
+    "S133",
+    "S132"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [
+    234
+   ],
+   "children": [
+    235
+   ],
+   "siblings": [
+    226,
+    227,
+    229,
+    236,
+    219
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Ambrus"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "234": {
+   "sex": "F",
+   "names": [
+    [
+     "Johanna Petrásovich",
+     "",
+     [
+      "S134"
+     ]
+    ],
+    [
+     "Janka Petrásovich",
+     "Spelling in the cited record.",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1830",
+    "Death · 31 DEC 1883 · Budapest"
+   ],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [
+    233
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Petrásovich Johanna",
+    "Petrásovich Janka",
+    "Gerenday Ambrusné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "235": {
+   "sex": "M",
+   "names": [
+    [
+     "László Gerenday",
+     "",
+     [
+      "S127"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1846",
+    "Death · 1918"
+   ],
+   "notes": [
+    "The inventory identifies him as Ambrus’s son. His mother is unverified."
+   ],
+   "refs": [
+    "S127"
+   ],
+   "parents": [
+    233
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerenday László"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "236": {
+   "sex": "F",
+   "names": [
+    [
+     "Eszter Gerenday",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 24 NOV 1815 · Dömsöd",
+    "Death · 1864"
+   ],
+   "notes": [],
+   "refs": [
+    "S134",
+    "S133",
+    "S132",
+    "S127"
+   ],
+   "parents": [
+    224,
+    225
+   ],
+   "partners": [
+    237
+   ],
+   "children": [],
+   "siblings": [
+    226,
+    227,
+    229,
+    233,
+    219
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Eszter",
+    "Herczeg Antalné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "237": {
+   "sex": "M",
+   "names": [
+    [
+     "Antal Herczeg",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1804 · Uszod",
+    "Death · 1861 · Érsekcsanád"
+   ],
+   "notes": [],
+   "refs": [
+    "S134"
+   ],
+   "parents": [
+    238
+   ],
+   "partners": [
+    236
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Herczeg Antal"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "238": {
+   "sex": "M",
+   "names": [
+    [
+     "Sámuel Herczeg",
+     "",
+     [
+      "S134"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Minister in Uszod."
+   ],
+   "refs": [
+    "S134"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    237
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Herczeg Sámuel"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "239": {
+   "sex": "M",
+   "names": [
+    [
+     "János Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1740 · Császár",
+    "Death · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [
+    240
+   ],
+   "children": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "siblings": [
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai János"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "240": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Moóry",
+     "",
+     [
+      "S133"
+     ]
+    ],
+    [
+     "Anna Móré",
+     "Spelling in the cited record.",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 31 DEC 1743 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S133",
+    "S132"
+   ],
+   "parents": [
+    272
+   ],
+   "partners": [
+    239
+   ],
+   "children": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "siblings": [
+    273
+   ],
+   "other": [],
+   "queries": [
+    "Moóry Anna",
+    "Móré Anna",
+    "Gerendai Jánosné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "241": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 5 JAN 1764 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [
+    251
+   ],
+   "children": [],
+   "siblings": [
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Erzsébet",
+    "Nyerges Péterné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "242": {
+   "sex": "M",
+   "names": [
+    [
+     "János Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 9 DEC 1765 · Császár",
+    "Death · 14 FEB 1766 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday János"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "243": {
+   "sex": "M",
+   "names": [
+    [
+     "János Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 7 JAN 1767 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday János"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "244": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 14 AUG 1769 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [
+    252
+   ],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Mária",
+    "Angyal Jánosné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "245": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 6 APR 1772 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [
+    253
+   ],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    246,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Pál"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "246": {
+   "sex": "M",
+   "names": [
+    [
+     "István Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 11 MAY 1774 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    247,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "247": {
+   "sex": "M",
+   "names": [
+    [
+     "András Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 13 JUL 1777 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    224,
+    248,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday András"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "248": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 MAY 1782 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    249,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Zsuzsanna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "249": {
+   "sex": "M",
+   "names": [
+    [
+     "Mihály Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1782 · Csákvár",
+    "Death · 1850 · Hidja, Medina"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [
+    254
+   ],
+   "children": [
+    255
+   ],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    250
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Mihály"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "250": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 FEB 1787 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    239,
+    240
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    224,
+    248,
+    249
+   ],
+   "other": [],
+   "queries": [
+    "Gerenday Zsuzsanna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "251": {
+   "sex": "M",
+   "names": [
+    [
+     "Péter Nyerges",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    241
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nyerges Péter"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "252": {
+   "sex": "M",
+   "names": [
+    [
+     "János Angyal",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    244
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Angyal János"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "253": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Nagy",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    245
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nagy Mária",
+    "Gerenday Pálné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "254": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Moóry",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1780",
+    "Death · 1854"
+   ],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    249
+   ],
+   "children": [
+    255
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Moóry Zsuzsanna",
+    "Gerenday Mihályné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "255": {
+   "sex": "M",
+   "names": [
+    [
+     "József Gerenday",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1814",
+    "Death · 1871"
+   ],
+   "notes": [
+    "Minister in Bölcske. His cousin of the same name was a botanist."
+   ],
+   "refs": [
+    "S132"
+   ],
+   "parents": [
+    249,
+    254
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerenday József"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "256": {
+   "sex": "M",
+   "names": [
+    [
+     "István Gerendai",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1710 · Császár",
+    "Death · 31 OCT 1788 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S133",
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    257
+   ],
+   "children": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerendai István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "257": {
+   "sex": "F",
+   "names": [
+    [
+     "Gerendai Istvánné",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 18 MAY 1788 · Csákvár"
+   ],
+   "notes": [
+    "Only her married name is recorded. Her given name and birth surname are unknown."
+   ],
+   "refs": [
+    "S133",
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    256
+   ],
+   "children": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerendai Istvánné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "258": {
+   "sex": "M",
+   "names": [
+    [
+     "István Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · Császár"
+   ],
+   "notes": [
+    "Born before 1740. Studied in Mezőtúr and Debrecen."
+   ],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "259": {
+   "sex": "M",
+   "names": [
+    [
+     "András Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 27 JAN 1742 · Császár",
+    "Death · 1743"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai András"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "260": {
+   "sex": "M",
+   "names": [
+    [
+     "András Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 30 MAR 1744 · Császár",
+    "Death · 3 SEP 1826 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [
+    268
+   ],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai András"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "261": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 13 JUL 1746 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Zsuzsanna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "262": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 29 DEC 1749 · Császár",
+    "Death · 1823"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [
+    269
+   ],
+   "children": [
+    270
+   ],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Pál"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "263": {
+   "sex": "M",
+   "names": [
+    [
+     "Mihály Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 4 JUN 1751 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    264,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Mihály"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "264": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 8 JUN 1754 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    265,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Zsuzsanna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "265": {
+   "sex": "M",
+   "names": [
+    [
+     "József Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 16 OCT 1756 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    266,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai József"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "266": {
+   "sex": "M",
+   "names": [
+    [
+     "Ádám Gerendai",
+     "",
+     [
+      "S132",
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 JAN 1758 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    267
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Ádám"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "267": {
+   "sex": "F",
+   "names": [
+    [
+     "Éva Gerendai",
+     "",
+     [
+      "S132",
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 JAN 1758 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132",
+    "S133"
+   ],
+   "parents": [
+    256,
+    257
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    258,
+    239,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266
+   ],
+   "other": [],
+   "queries": [
+    "Gerendai Éva"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "268": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Tóth",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1758",
+    "Death · 27 JAN 1824 · Csákvár"
+   ],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [
+    260
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Tóth Erzsébet",
+    "Gerendai Andrásné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "269": {
+   "sex": "F",
+   "names": [
+    [
+     "Sára Simon",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1767",
+    "Death · 1857"
+   ],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [
+    271
+   ],
+   "partners": [
+    262
+   ],
+   "children": [
+    270
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Simon Sára",
+    "Gerendai Pálné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "270": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Gerendai",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 14 SEP 1796 · Kunhegyes",
+    "Death · 21 MAY 1834 · Tiszakürt"
+   ],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [
+    262,
+    269
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerendai Pál"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "271": {
+   "sex": "M",
+   "names": [
+    [
+     "Péter Simon",
+     "",
+     [
+      "S132"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1729 · Hajdúhadház",
+    "Death · 1785 · Kunhegyes"
+   ],
+   "notes": [],
+   "refs": [
+    "S132"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    269
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Simon Péter"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "272": {
+   "sex": "M",
+   "names": [
+    [
+     "János Móré",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    240,
+    273
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Móré János"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "273": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Móré",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 14 NOV 1746 · Császár"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    272
+   ],
+   "partners": [
+    274
+   ],
+   "children": [],
+   "siblings": [
+    240
+   ],
+   "other": [],
+   "queries": [
+    "Móré Erzsébet",
+    "Váradi Istvánné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "274": {
+   "sex": "M",
+   "names": [
+    [
+     "István Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "School rector and notary in Császár."
+   ],
+   "refs": [
+    "S133"
+   ],
+   "parents": [],
+   "partners": [
+    273
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Váradi István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "275": {
+   "sex": "M",
+   "names": [
+    [
+     "István Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ],
+    [
+     "István G. Váradi",
+     "Spelling in the cited record.",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1740 · Kesznyéten",
+    "Death · 12 OCT 1818 · Dömsöd"
+   ],
+   "notes": [
+    "Reformed minister in Dömsöd."
+   ],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    280
+   ],
+   "partners": [
+    276
+   ],
+   "children": [
+    277,
+    225,
+    278,
+    279
+   ],
+   "siblings": [
+    281,
+    282,
+    283
+   ],
+   "other": [],
+   "queries": [
+    "Váradi István",
+    "G. Váradi István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "276": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Monaki Kiss",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1755",
+    "Death · 24 APR 1793 · Dömsöd"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [],
+   "partners": [
+    275
+   ],
+   "children": [
+    277,
+    225,
+    278,
+    279
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Monaki Kiss Anna",
+    "Váradi Istvánné"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "277": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 18 NOV 1782 · Gödöllő"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    275,
+    276
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    225,
+    278,
+    279
+   ],
+   "other": [],
+   "queries": [
+    "Váradi Mária"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "278": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 27 NOV 1788 · Dömsöd"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    275,
+    276
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    277,
+    225,
+    279
+   ],
+   "other": [],
+   "queries": [
+    "Váradi Anna"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "279": {
+   "sex": "M",
+   "names": [
+    [
+     "István Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 5 DEC 1792 · Dömsöd"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    275,
+    276
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    277,
+    225,
+    278
+   ],
+   "other": [],
+   "queries": [
+    "Váradi István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "280": {
+   "sex": "M",
+   "names": [
+    [
+     "István G. Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1710 · Gödöllő",
+    "Death · 14 AUG 1775 · Gödöllő"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    275,
+    281,
+    282,
+    283
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "G. Váradi István"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "281": {
+   "sex": "M",
+   "names": [
+    [
+     "Mihály Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 20 AUG 1747 · Gödöllő"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    280
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    275,
+    282,
+    283
+   ],
+   "other": [],
+   "queries": [
+    "Váradi Mihály"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "282": {
+   "sex": "M",
+   "names": [
+    [
+     "András Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 30 JAN 1749 · Gödöllő"
+   ],
+   "notes": [
+    "Died in childhood."
+   ],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    280
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    275,
+    281,
+    283
+   ],
+   "other": [],
+   "queries": [
+    "Váradi András"
+   ],
+   "media": [],
+   "section": "gerenday"
+  },
+  "283": {
+   "sex": "M",
+   "names": [
+    [
+     "Sándor Váradi",
+     "",
+     [
+      "S133"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 11 OCT 1755 · Gödöllő"
+   ],
+   "notes": [],
+   "refs": [
+    "S133"
+   ],
+   "parents": [
+    280
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    275,
+    281,
+    282
+   ],
+   "other": [],
+   "queries": [
+    "Váradi Sándor"
+   ],
+   "media": [],
+   "section": "gerenday"
   }
  },
  "sources": {
@@ -10185,6 +13702,203 @@ window.familyArchive = {
    [
     "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
     "https://pubmed.ncbi.nlm.nih.gov/14271479/"
+   ]
+  ],
+  "S111": [
+   "Zemplén, 10 November 1889, p. 4. Szöllősi Sándor and Sipos Margit in Szolnok",
+   [
+    "archive/sources/EPA04772_zemplen_1889_45.pdf",
+    "https://epa.oszk.hu/04700/04772/00514/pdf/EPA04772_zemplen_1889_45.pdf"
+   ]
+  ],
+  "S112": [
+   "Zemplén, 20 March 1898, p. 6. Gerenday Béla and Szöllősi Alice, daughter of Gyula",
+   [
+    "archive/sources/EPA04772_zemplen_1898_12.pdf",
+    "https://epa.oszk.hu/04700/04772/00948/pdf/EPA04772_zemplen_1898_12.pdf"
+   ]
+  ],
+  "S113": [
+   "Zemplén, 18 December 1907, p. 2. Wedding announcement for Háner János and Szőllősy Paula",
+   [
+    "archive/sources/EPA04772_zemplen_1907_101.pdf",
+    "https://epa.oszk.hu/04700/04772/01913/pdf/EPA04772_zemplen_1907_101.pdf"
+   ]
+  ],
+  "S114": [
+   "Zemplén, 25 December 1907, pp. 3 and 5. Haner and Szőllősy wedding and Margit Beer’s business",
+   [
+    "archive/sources/EPA04772_zemplen_1907_103.pdf",
+    "https://epa.oszk.hu/04700/04772/01915/pdf/EPA04772_zemplen_1907_103.pdf"
+   ]
+  ],
+  "S115": [
+   "Felsőmagyarországi Hírlap, 2 November 1910, p. 3. Dr. Bettelheim Ignácz and Szőllősy Olga",
+   [
+    "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf",
+    "https://epa.oszk.hu/03500/03581/01153/pdf/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf"
+   ]
+  ],
+  "S116": [
+   "Felsőmagyarországi Hírlap, 27 August 1938, p. 2. Death of the widow of Miksa Bettelheim, mother of Jakab and Ignác",
+   [
+    "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf",
+    "https://epa.oszk.hu/03500/03581/02373/pdf/EPA03581_felsomagyarorszagi_hirlap_1938_35.pdf"
+   ]
+  ],
+  "S117": [
+   "Magyar Jövő, Miskolc, 4 November 1930. Dr. Móric Szőllőssy, family notice and obituary. Public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/MiskolciMagyarJovo_1930_11-12/?pg=16"
+   ]
+  ],
+  "S118": [
+   "Reggeli Hirlap, Miskolc, 4 November 1930. Family and institutional notices for Dr. Móric Szöllössy. Public text previews",
+   [
+    "https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=19",
+    "https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1930_11/?pg=21"
+   ]
+  ],
+  "S119": [
+   "Reggeli Hirlap, Miskolc, 14 June 1932. Death of Margit Sipos, widow of Sándor and mother of Olga. Public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/MiskolciReggeliHirlap_1932_06/?pg=79"
+   ]
+  ],
+  "S120": [
+   "MACSE, Bettelheim Ignác to Balla Ignác, 70574/1920. MNL-OL film 30789, image 1355, card 2",
+   [
+    "https://macse.hu/db/names/names.php"
+   ]
+  ],
+  "S121": [
+   "Budapesti Közlöny, 9 November 1920. Dr. Ignác Bettelheim, lawyer in Sátoraljaújhely. Public text preview",
+   [
+    "https://adt.arcanum.com/hu/view/BudapestiKozlony_1920_11/?pg=44"
+   ]
+  ],
+  "S122": [
+   "Holocaust Memorial Center, Budapest, 61971. Dr. Balla Ignác, Miskolc, parents Bettelheim Miksa and Groszman Nina",
+   [
+    "https://nevek.hdke.hu/en/person/61971"
+   ]
+  ],
+  "S123": [
+   "Holocaust Memorial Center, Budapest, 59138. Dr. Balla Ignác, forced labour at Jolsva, Bakonysárkány and Pusztavám",
+   [
+    "https://nevek.hdke.hu/en/person/59138"
+   ]
+  ],
+  "S124": [
+   "Yad Vashem 6485329. Card catalogue for Hungarian labour battalion victims, Dr. Ignac Balla, born 2 September 1884",
+   [
+    "https://collections.yadvashem.org/en/names/6485329"
+   ]
+  ],
+  "S125": [
+   "Yad Vashem 5815837 and 5808813. Two entries from the Budapest Holocaust Documentation Center with different dates",
+   [
+    "https://collections.yadvashem.org/en/names/5815837",
+    "https://collections.yadvashem.org/en/names/5808813"
+   ]
+  ],
+  "S126": [
+   "Holocaust Memorial Center, Budapest, 64293. Senior Dr. Jakab Bettelheim. Yad Vashem index 5847990 from the same collection",
+   [
+    "https://nevek.hdke.hu/en/person/64293",
+    "https://collections.yadvashem.org/en/names/5847990"
+   ]
+  ],
+  "S127": [
+   "Budapest City Archives, acquisitions report for the 2011 grant, XIII.54, pp. 1–2. Gerenday and Szöllősy papers",
+   [
+    "https://bparchiv.hu/wp-content/uploads/2023/10/248051795.pdf#page=1"
+   ]
+  ],
+  "S128": [
+   "Budapest City Archives, A Gerenday család nyaralásai. Gerenday family albums and diaries",
+   [
+    "https://budapestnyaral.bparchiv.hu/gerenday/gerenday.html"
+   ]
+  ],
+  "S129": [
+   "Necropolium, Gerenday Béla. Portrait from Ország-Világ, 10 March 1918, no. 11",
+   [
+    "https://necropolium.grgtth.com/szemelyek/gerenday-bela"
+   ]
+  ],
+  "S130": [
+   "András Lukácsy, Lex Gerenday, Holmi, April 2009. The younger Alice’s married name and the elder Alice’s brother Oszkár",
+   [
+    "https://www.holmi.org/2009/04/lukacsy-andras-lex-gerenday-2"
+   ]
+  ],
+  "S131": [
+   "Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 207. József, botanist, and Gerendai to Gerenday",
+   [
+    "https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=208"
+   ]
+  ],
+  "S132": [
+   "Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 208. Csákvár and Császár families",
+   [
+    "https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=209"
+   ]
+  ],
+  "S133": [
+   "Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 209. Móré and Váradi ancestors",
+   [
+    "https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=210"
+   ]
+  ],
+  "S134": [
+   "Gábor Kovács I. and Árpád Takács, Társadalmi alakzatok és identitásrégiók, ELTE, 2024, p. 210. Siblings of József and the Borhy and Sebastiani families",
+   [
+    "https://real.mtak.hu/227444/1/Kovacs-I-Gabor_Tarsadalmi-alakzatok-es-identitasregiok.pdf#page=211"
+   ]
+  ],
+  "S135": [
+   "Semmelweis University, Gerenday József. Confirms 8 April 1862. Birth year differs from the ELTE genealogy",
+   [
+    "https://semmelweis.hu/baratikor/galeria/teljes-nevlista/gerenday-jozsef/"
+   ]
+  ],
+  "S136": [
+   "US Federal Register, 29 December 1943, pp. 17434–35. Vesting Order 2779, file D-34-90, E.T. sec. 1874. Cornell Emery trusts",
+   [
+    "https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=40"
+   ]
+  ],
+  "S137": [
+   "HU BFL VII.179.a 1920/1518, image 1. János Haner appoints Cornell Emery in New York",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/140580/view/?image=0"
+   ]
+  ],
+  "S138": [
+   "HU BFL VII.203 1920/687 and VII.176.a 1923/95. Kornél Emery represents the company and Tivadar represents Emery",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83669/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/570088/"
+   ]
+  ],
+  "S139": [
+   "HU BFL VII.176.a 1924/1438 and 1925/1565. Cornell and Kornél Emery at the same New York address",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/574346/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/576661/"
+   ]
+  ],
+  "S140": [
+   "HU BFL VII.179.a 1924/1063, image 1. Cornell Emery and the identification in the 1924 notarial deed",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/148118/view/?image=0"
+   ]
+  ],
+  "S141": [
+   "Budapest directory, 1928, part 1, p. 370. Cornell Emery, Háner János and Fejér Elemér on the same board",
+   [
+    "https://library.hungaricana.hu/hu/view/BPLAKCIMJEGYZEK_29_1928/?pg=396"
    ]
   ]
  },
@@ -10887,9 +14601,157 @@ window.familyArchive = {
    "credit": "Orvosi Hetilap · p. 535 · REAL-J",
    "url": "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
    "license": "Historical journal heading"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/gerenday-1918.jpg",
+   "title": "Béla Gerenday",
+   "date": "10 Mar 1918",
+   "caption": "The sculptor married Alice Szöllősi in Budapest in March 1898. Their children were Antal and Alice.",
+   "ids": [
+    215
+   ],
+   "credit": "Ország-Világ · no. 11 · via Necropolium",
+   "url": "https://necropolium.grgtth.com/szemelyek/gerenday-bela",
+   "license": "Historical press portrait, photographer unidentified"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/sipos-note.png",
+   "title": "Sándor and Margit in Szolnok",
+   "date": "10 Nov 1889",
+   "caption": "The local paper announces that Sándor Szöllősi, a glass and porcelain merchant, is to marry Margit Sipos that day.",
+   "ids": [
+    20,
+    209
+   ],
+   "credit": "Zemplén · p. 4",
+   "url": "archive/sources/EPA04772_zemplen_1889_45.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/alice-note.png",
+   "title": "Alice Szöllősi and Béla Gerenday",
+   "date": "20 Mar 1898",
+   "caption": "The wedding report names Alice’s father Gyula. The couple married on 12 March at the Kálvin tér church in Budapest.",
+   "ids": [
+    18,
+    25,
+    215
+   ],
+   "credit": "Zemplén · p. 6",
+   "url": "archive/sources/EPA04772_zemplen_1898_12.pdf#page=6",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/pannounce.png",
+   "title": "Paula and the engineer from Fogaras",
+   "date": "18 Dec 1907",
+   "caption": "The paper announces the wedding of bank director Arthur’s daughter. The groom appears here as Háner János.",
+   "ids": [
+    3,
+    15,
+    208
+   ],
+   "credit": "Zemplén · p. 2",
+   "url": "archive/sources/EPA04772_zemplen_1907_101.pdf#page=2",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paul-note.png",
+   "title": "Paula Szőllősy and János Haner",
+   "date": "25 Dec 1907",
+   "caption": "They married on 22 December. A civil ceremony at the town hall preceded the church wedding.",
+   "ids": [
+    3,
+    15,
+    208
+   ],
+   "credit": "Zemplén · p. 3",
+   "url": "archive/sources/EPA04772_zemplen_1907_103.pdf#page=3",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/beer-note.png",
+   "title": "Margit Beer and the firm",
+   "date": "25 Dec 1907",
+   "caption": "The notice identifies Margit Beer under her married name, Szőllősi Tivadarné. Tivadar had authority to sign for the firm.",
+   "ids": [
+    8,
+    95
+   ],
+   "credit": "Zemplén · p. 5",
+   "url": "archive/sources/EPA04772_zemplen_1907_103.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/olga-note.png",
+   "title": "Olga and Ignác announce their engagement",
+   "date": "2 Nov 1910",
+   "caption": "Dr. Ignác Bettelheim, later Balla, and Olga Szőllősy. Her father Sándor is named in the notice.",
+   "ids": [
+    20,
+    210,
+    211
+   ],
+   "credit": "Felsőmagyarországi Hírlap · p. 3",
+   "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1910_087.pdf#page=3",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/nina-note.png",
+   "title": "Two brothers with different surnames",
+   "date": "27 Aug 1938",
+   "caption": "The death notice for Bettelheim Miksáné names both her sons, Dr. Jakab Bettelheim in Sátoraljaújhely and Dr. Ignác Balla in Miskolc.",
+   "ids": [
+    211,
+    212,
+    213,
+    214
+   ],
+   "credit": "Felsőmagyarországi Hírlap · p. 2",
+   "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1938_035.pdf#page=2",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/trust-note.png",
+   "title": "Four names in a New York trust",
+   "date": "29 Dec 1943",
+   "caption": "Possible matches for Paula, János, Róza and Ilona. This list gives no kinship to Cornell Emery and does not establish anyone’s fate.",
+   "ids": [
+    15,
+    208,
+    13,
+    4
+   ],
+   "credit": "US Federal Register · Vesting Order 2779",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1943-12-29/pdf/FR-1943-12-29.pdf#page=41",
+   "license": "US government publication"
   }
  ],
  "timeline": [
+  {
+   "ids": [
+    256,
+    257
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 108
+  },
+  {
+   "ids": [
+    280
+   ]
+  },
   {
    "ids": [
     148
@@ -10917,6 +14779,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    272
+   ]
+  },
+  {
+   "ids": [
     146,
     145
    ],
@@ -10924,6 +14791,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 80
+  },
+  {
+   "ids": [
+    271
+   ]
   },
   {
    "ids": [
@@ -10937,6 +14809,61 @@ window.familyArchive = {
   },
   {
    "ids": [
+    239,
+    240
+   ],
+   "union": "Married 9 February 1763 · Császár",
+   "place": "Császár",
+   "date": "9 February 1763",
+   "family": 103
+  },
+  {
+   "ids": [
+    275,
+    276
+   ],
+   "union": "Married 1772",
+   "place": "",
+   "date": "1772",
+   "family": 114
+  },
+  {
+   "ids": [
+    259
+   ]
+  },
+  {
+   "ids": [
+    260,
+    268
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 109
+  },
+  {
+   "ids": [
+    261
+   ]
+  },
+  {
+   "ids": [
+    273,
+    274
+   ],
+   "union": "Married 24 February 1767",
+   "place": "",
+   "date": "24 February 1767",
+   "family": 113
+  },
+  {
+   "ids": [
+    281
+   ]
+  },
+  {
+   "ids": [
     143,
     144
    ],
@@ -10947,6 +14874,31 @@ window.familyArchive = {
   },
   {
    "ids": [
+    282
+   ]
+  },
+  {
+   "ids": [
+    262,
+    269
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 110
+  },
+  {
+   "ids": [
+    263
+   ]
+  },
+  {
+   "ids": [
+    258
+   ]
+  },
+  {
+   "ids": [
     194,
     195
    ],
@@ -10954,6 +14906,31 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 77
+  },
+  {
+   "ids": [
+    264
+   ]
+  },
+  {
+   "ids": [
+    283
+   ]
+  },
+  {
+   "ids": [
+    265
+   ]
+  },
+  {
+   "ids": [
+    266
+   ]
+  },
+  {
+   "ids": [
+    267
+   ]
   },
   {
    "ids": [
@@ -10982,6 +14959,101 @@ window.familyArchive = {
   },
   {
    "ids": [
+    241,
+    251
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 104
+  },
+  {
+   "ids": [
+    242
+   ]
+  },
+  {
+   "ids": [
+    243
+   ]
+  },
+  {
+   "ids": [
+    244,
+    252
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 105
+  },
+  {
+   "ids": [
+    245,
+    253
+   ],
+   "union": "Married 27 October 1802",
+   "place": "",
+   "date": "27 October 1802",
+   "family": 106
+  },
+  {
+   "ids": [
+    246
+   ]
+  },
+  {
+   "ids": [
+    231,
+    232
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 98
+  },
+  {
+   "ids": [
+    247
+   ]
+  },
+  {
+   "ids": [
+    238
+   ]
+  },
+  {
+   "ids": [
+    254,
+    249
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 107
+  },
+  {
+   "ids": [
+    224,
+    225
+   ],
+   "union": "Married 1807",
+   "place": "",
+   "date": "1807",
+   "family": 95
+  },
+  {
+   "ids": [
+    248
+   ]
+  },
+  {
+   "ids": [
+    277
+   ]
+  },
+  {
+   "ids": [
     109
    ]
   },
@@ -10997,7 +15069,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    193
+    191
    ]
   },
   {
@@ -11007,7 +15079,22 @@ window.familyArchive = {
   },
   {
    "ids": [
-    191
+    193
+   ]
+  },
+  {
+   "ids": [
+    250
+   ]
+  },
+  {
+   "ids": [
+    278
+   ]
+  },
+  {
+   "ids": [
+    279
    ]
   },
   {
@@ -11022,6 +15109,31 @@ window.familyArchive = {
   },
   {
    "ids": [
+    222,
+    223
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 94
+  },
+  {
+   "ids": [
+    270
+   ]
+  },
+  {
+   "ids": [
+    237,
+    236
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 101
+  },
+  {
+   "ids": [
     30,
     31
    ],
@@ -11029,6 +15141,21 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 12
+  },
+  {
+   "ids": [
+    226
+   ]
+  },
+  {
+   "ids": [
+    227,
+    228
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 96
   },
   {
    "ids": [
@@ -11044,6 +15171,41 @@ window.familyArchive = {
    "ids": [
     110
    ]
+  },
+  {
+   "ids": [
+    255
+   ]
+  },
+  {
+   "ids": [
+    230,
+    229
+   ],
+   "union": "Married 1855",
+   "place": "",
+   "date": "1855",
+   "family": 97
+  },
+  {
+   "ids": [
+    233,
+    234
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 99
+  },
+  {
+   "ids": [
+    219,
+    220
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 93
   },
   {
    "ids": [
@@ -11147,11 +15309,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    36
-   ]
-  },
-  {
-   "ids": [
     34,
     37
    ],
@@ -11159,6 +15316,21 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 14
+  },
+  {
+   "ids": [
+    36
+   ]
+  },
+  {
+   "ids": [
+    18,
+    19
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 10
   },
   {
    "ids": [
@@ -11179,6 +15351,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 27
+  },
+  {
+   "ids": [
+    235
+   ]
   },
   {
    "ids": [
@@ -11262,36 +15439,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    21
-   ]
-  },
-  {
-   "ids": [
-    20
-   ]
-  },
-  {
-   "ids": [
-    17,
-    16
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 9
-  },
-  {
-   "ids": [
-    18,
-    19
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 10
-  },
-  {
-   "ids": [
     1,
     56
    ],
@@ -11329,16 +15476,6 @@ window.familyArchive = {
    "place": "Derecske, Hungary",
    "date": "1877",
    "family": 19
-  },
-  {
-   "ids": [
-    53
-   ]
-  },
-  {
-   "ids": [
-    52
-   ]
   },
   {
    "ids": [
@@ -11402,6 +15539,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    52
+   ]
+  },
+  {
+   "ids": [
+    53
+   ]
+  },
+  {
+   "ids": [
     164,
     165
    ],
@@ -11414,6 +15561,21 @@ window.familyArchive = {
    "ids": [
     88
    ]
+  },
+  {
+   "ids": [
+    221
+   ]
+  },
+  {
+   "ids": [
+    212,
+    213
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 90
   },
   {
    "ids": [
@@ -11432,8 +15594,13 @@ window.familyArchive = {
   },
   {
    "ids": [
-    93
-   ]
+    9,
+    75
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 32
   },
   {
    "ids": [
@@ -11447,13 +15614,43 @@ window.familyArchive = {
   },
   {
    "ids": [
-    9,
-    75
+    93
+   ]
+  },
+  {
+   "ids": [
+    215,
+    25
+   ],
+   "union": "Married 12 March 1898 · Budapest",
+   "place": "Budapest, Kálvin tér Reformed Church",
+   "date": "12 March 1898",
+   "family": 91
+  },
+  {
+   "ids": [
+    17,
+    16
    ],
    "union": "Married · date unknown",
    "place": "",
    "date": "",
-   "family": 32
+   "family": 9
+  },
+  {
+   "ids": [
+    20,
+    209
+   ],
+   "union": "Wedding announced for 10 November 1889 · Szolnok",
+   "place": "Szolnok",
+   "date": "10 November 1889",
+   "family": 88
+  },
+  {
+   "ids": [
+    21
+   ]
   },
   {
    "ids": [
@@ -11482,12 +15679,12 @@ window.familyArchive = {
   },
   {
    "ids": [
-    190
+    189
    ]
   },
   {
    "ids": [
-    189
+    190
    ]
   },
   {
@@ -11517,8 +15714,13 @@ window.familyArchive = {
   },
   {
    "ids": [
-    68
-   ]
+    61,
+    69
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 28
   },
   {
    "ids": [
@@ -11527,43 +15729,8 @@ window.familyArchive = {
   },
   {
    "ids": [
-    27
+    68
    ]
-  },
-  {
-   "ids": [
-    26
-   ]
-  },
-  {
-   "ids": [
-    25
-   ]
-  },
-  {
-   "ids": [
-    24
-   ]
-  },
-  {
-   "ids": [
-    23
-   ]
-  },
-  {
-   "ids": [
-    22
-   ]
-  },
-  {
-   "ids": [
-    61,
-    69
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 28
   },
   {
    "ids": [
@@ -11577,6 +15744,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    26
+   ]
+  },
+  {
+   "ids": [
     153,
     160
    ],
@@ -11587,12 +15759,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    129
-   ]
-  },
-  {
-   "ids": [
-    115
+    27
    ]
   },
   {
@@ -11604,6 +15771,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 37
+  },
+  {
+   "ids": [
+    115
+   ]
+  },
+  {
+   "ids": [
+    129
+   ]
   },
   {
    "ids": [
@@ -11662,7 +15839,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    102
+    214
    ]
   },
   {
@@ -11687,8 +15864,28 @@ window.familyArchive = {
   },
   {
    "ids": [
+    102
+   ]
+  },
+  {
+   "ids": [
     151
    ]
+  },
+  {
+   "ids": [
+    14
+   ]
+  },
+  {
+   "ids": [
+    208,
+    15
+   ],
+   "union": "Married 22 December 1907 · Sátoraljaújhely",
+   "place": "Sátoraljaújhely",
+   "date": "22 December 1907",
+   "family": 87
   },
   {
    "ids": [
@@ -11702,13 +15899,13 @@ window.familyArchive = {
   },
   {
    "ids": [
-    15
-   ]
-  },
-  {
-   "ids": [
-    14
-   ]
+    211,
+    210
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 89
   },
   {
    "ids": [
@@ -11742,6 +15939,21 @@ window.familyArchive = {
   },
   {
    "ids": [
+    22
+   ]
+  },
+  {
+   "ids": [
+    23
+   ]
+  },
+  {
+   "ids": [
+    24
+   ]
+  },
+  {
+   "ids": [
     127
    ]
   },
@@ -11767,7 +15979,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    84
+    216
    ]
   },
   {
@@ -11802,22 +16014,12 @@ window.familyArchive = {
   },
   {
    "ids": [
-    108
+    84
    ]
   },
   {
    "ids": [
-    107
-   ]
-  },
-  {
-   "ids": [
-    106
-   ]
-  },
-  {
-   "ids": [
-    105
+    103
    ]
   },
   {
@@ -11827,8 +16029,33 @@ window.familyArchive = {
   },
   {
    "ids": [
-    103
+    105
    ]
+  },
+  {
+   "ids": [
+    106
+   ]
+  },
+  {
+   "ids": [
+    107
+   ]
+  },
+  {
+   "ids": [
+    108
+   ]
+  },
+  {
+   "ids": [
+    217,
+    218
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 92
   },
   {
    "ids": [
@@ -11852,7 +16079,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    136
+    134
    ]
   },
   {
@@ -11862,7 +16089,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    134
+    136
    ]
   },
   {
@@ -11877,7 +16104,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    87
+    85
    ]
   },
   {
@@ -11887,7 +16114,7 @@ window.familyArchive = {
   },
   {
    "ids": [
-    85
+    87
    ]
   },
   {
@@ -11929,6 +16156,34 @@ window.familyArchive = {
  "events": [
   {
    "key": [
+    1710,
+    0,
+    0
+   ],
+   "date": "1710",
+   "kind": "Birth",
+   "ids": [
+    256
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1710,
+    0,
+    0
+   ],
+   "date": "c. 1710",
+   "kind": "Birth",
+   "ids": [
+    280
+   ],
+   "place": "Gödöllő",
+   "group": null
+  },
+  {
+   "key": [
     1728,
     0,
     0
@@ -11939,6 +16194,146 @@ window.familyArchive = {
     146
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1729,
+    0,
+    0
+   ],
+   "date": "1729",
+   "kind": "Birth",
+   "ids": [
+    271
+   ],
+   "place": "Hajdúhadház",
+   "group": null
+  },
+  {
+   "key": [
+    1740,
+    0,
+    0
+   ],
+   "date": "1740",
+   "kind": "Birth",
+   "ids": [
+    239
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1740,
+    0,
+    0
+   ],
+   "date": "c. 1740",
+   "kind": "Birth",
+   "ids": [
+    275
+   ],
+   "place": "Kesznyéten",
+   "group": null
+  },
+  {
+   "key": [
+    1742,
+    1,
+    27
+   ],
+   "date": "27 January 1742",
+   "kind": "Birth",
+   "ids": [
+    259
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1743,
+    0,
+    0
+   ],
+   "date": "1743",
+   "kind": "Death",
+   "ids": [
+    259
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1743,
+    12,
+    31
+   ],
+   "date": "31 December 1743",
+   "kind": "Birth",
+   "ids": [
+    240
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1744,
+    3,
+    30
+   ],
+   "date": "30 March 1744",
+   "kind": "Birth",
+   "ids": [
+    260
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1746,
+    7,
+    13
+   ],
+   "date": "13 July 1746",
+   "kind": "Birth",
+   "ids": [
+    261
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1746,
+    11,
+    14
+   ],
+   "date": "14 November 1746",
+   "kind": "Birth",
+   "ids": [
+    273
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1747,
+    8,
+    20
+   ],
+   "date": "20 August 1747",
+   "kind": "Birth",
+   "ids": [
+    281
+   ],
+   "place": "Gödöllő",
    "group": null
   },
   {
@@ -11957,6 +16352,48 @@ window.familyArchive = {
   },
   {
    "key": [
+    1749,
+    1,
+    30
+   ],
+   "date": "30 January 1749",
+   "kind": "Birth",
+   "ids": [
+    282
+   ],
+   "place": "Gödöllő",
+   "group": null
+  },
+  {
+   "key": [
+    1749,
+    12,
+    29
+   ],
+   "date": "29 December 1749",
+   "kind": "Birth",
+   "ids": [
+    262
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1751,
+    6,
+    4
+   ],
+   "date": "4 June 1751",
+   "kind": "Birth",
+   "ids": [
+    263
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
     1752,
     0,
     0
@@ -11967,6 +16404,104 @@ window.familyArchive = {
     194
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1754,
+    6,
+    8
+   ],
+   "date": "8 June 1754",
+   "kind": "Birth",
+   "ids": [
+    264
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1755,
+    0,
+    0
+   ],
+   "date": "1755",
+   "kind": "Birth",
+   "ids": [
+    276
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1755,
+    10,
+    11
+   ],
+   "date": "11 October 1755",
+   "kind": "Birth",
+   "ids": [
+    283
+   ],
+   "place": "Gödöllő",
+   "group": null
+  },
+  {
+   "key": [
+    1756,
+    10,
+    16
+   ],
+   "date": "16 October 1756",
+   "kind": "Birth",
+   "ids": [
+    265
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1758,
+    0,
+    0
+   ],
+   "date": "1758",
+   "kind": "Birth",
+   "ids": [
+    268
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1758,
+    1,
+    25
+   ],
+   "date": "25 January 1758",
+   "kind": "Birth",
+   "ids": [
+    266
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1758,
+    1,
+    25
+   ],
+   "date": "25 January 1758",
+   "kind": "Birth",
+   "ids": [
+    267
+   ],
+   "place": "Császár",
    "group": null
   },
   {
@@ -12013,6 +16548,289 @@ window.familyArchive = {
   },
   {
    "key": [
+    1763,
+    2,
+    9
+   ],
+   "date": "9 February 1763",
+   "kind": "Marriage",
+   "ids": [
+    239,
+    240
+   ],
+   "place": "Császár",
+   "group": 103
+  },
+  {
+   "key": [
+    1764,
+    1,
+    5
+   ],
+   "date": "5 January 1764",
+   "kind": "Birth",
+   "ids": [
+    241
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1765,
+    12,
+    9
+   ],
+   "date": "9 December 1765",
+   "kind": "Birth",
+   "ids": [
+    242
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1766,
+    2,
+    14
+   ],
+   "date": "14 February 1766",
+   "kind": "Death",
+   "ids": [
+    242
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1767,
+    0,
+    0
+   ],
+   "date": "1767",
+   "kind": "Birth",
+   "ids": [
+    269
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1767,
+    1,
+    7
+   ],
+   "date": "7 January 1767",
+   "kind": "Birth",
+   "ids": [
+    243
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1767,
+    2,
+    24
+   ],
+   "date": "24 February 1767",
+   "kind": "Marriage",
+   "ids": [
+    273,
+    274
+   ],
+   "place": "",
+   "group": 113
+  },
+  {
+   "key": [
+    1769,
+    8,
+    14
+   ],
+   "date": "14 August 1769",
+   "kind": "Birth",
+   "ids": [
+    244
+   ],
+   "place": "Császár",
+   "group": null
+  },
+  {
+   "key": [
+    1772,
+    0,
+    0
+   ],
+   "date": "1772",
+   "kind": "Marriage",
+   "ids": [
+    275,
+    276
+   ],
+   "place": "",
+   "group": 114
+  },
+  {
+   "key": [
+    1772,
+    4,
+    6
+   ],
+   "date": "6 April 1772",
+   "kind": "Birth",
+   "ids": [
+    245
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1774,
+    5,
+    11
+   ],
+   "date": "11 May 1774",
+   "kind": "Birth",
+   "ids": [
+    246
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1775,
+    8,
+    14
+   ],
+   "date": "14 August 1775",
+   "kind": "Death",
+   "ids": [
+    280
+   ],
+   "place": "Gödöllő",
+   "group": null
+  },
+  {
+   "key": [
+    1777,
+    0,
+    0
+   ],
+   "date": "1777",
+   "kind": "Birth",
+   "ids": [
+    231
+   ],
+   "place": "Buda",
+   "group": null
+  },
+  {
+   "key": [
+    1777,
+    7,
+    13
+   ],
+   "date": "13 July 1777",
+   "kind": "Birth",
+   "ids": [
+    247
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1779,
+    0,
+    0
+   ],
+   "date": "1779",
+   "kind": "Birth",
+   "ids": [
+    232
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1780,
+    0,
+    0
+   ],
+   "date": "1780",
+   "kind": "Birth",
+   "ids": [
+    254
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1780,
+    3,
+    1
+   ],
+   "date": "1 March 1780",
+   "kind": "Birth",
+   "ids": [
+    224
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1782,
+    0,
+    0
+   ],
+   "date": "1782",
+   "kind": "Birth",
+   "ids": [
+    249
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1782,
+    5,
+    25
+   ],
+   "date": "25 May 1782",
+   "kind": "Birth",
+   "ids": [
+    248
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1782,
+    11,
+    18
+   ],
+   "date": "18 November 1782",
+   "kind": "Birth",
+   "ids": [
+    277
+   ],
+   "place": "Gödöllő",
+   "group": null
+  },
+  {
+   "key": [
     1783,
     0,
     0
@@ -12023,6 +16841,90 @@ window.familyArchive = {
     141
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1785,
+    0,
+    0
+   ],
+   "date": "1785",
+   "kind": "Death",
+   "ids": [
+    271
+   ],
+   "place": "Kunhegyes",
+   "group": null
+  },
+  {
+   "key": [
+    1787,
+    2,
+    21
+   ],
+   "date": "21 February 1787",
+   "kind": "Birth",
+   "ids": [
+    250
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1788,
+    5,
+    18
+   ],
+   "date": "18 May 1788",
+   "kind": "Death",
+   "ids": [
+    257
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1788,
+    10,
+    31
+   ],
+   "date": "31 October 1788",
+   "kind": "Death",
+   "ids": [
+    256
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1788,
+    11,
+    27
+   ],
+   "date": "27 November 1788",
+   "kind": "Birth",
+   "ids": [
+    278
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1792,
+    12,
+    5
+   ],
+   "date": "5 December 1792",
+   "kind": "Birth",
+   "ids": [
+    279
+   ],
+   "place": "Dömsöd",
    "group": null
   },
   {
@@ -12055,6 +16957,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1793,
+    4,
+    24
+   ],
+   "date": "24 April 1793",
+   "kind": "Death",
+   "ids": [
+    276
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1796,
+    9,
+    14
+   ],
+   "date": "14 September 1796",
+   "kind": "Birth",
+   "ids": [
+    270
+   ],
+   "place": "Kunhegyes",
+   "group": null
+  },
+  {
+   "key": [
     1798,
     0,
     0
@@ -12083,6 +17013,21 @@ window.familyArchive = {
   },
   {
    "key": [
+    1802,
+    10,
+    27
+   ],
+   "date": "27 October 1802",
+   "kind": "Marriage",
+   "ids": [
+    245,
+    253
+   ],
+   "place": "",
+   "group": 106
+  },
+  {
+   "key": [
     1803,
     0,
     0
@@ -12093,6 +17038,20 @@ window.familyArchive = {
     205
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1804,
+    0,
+    0
+   ],
+   "date": "c. 1804",
+   "kind": "Birth",
+   "ids": [
+    237
+   ],
+   "place": "Uszod",
    "group": null
   },
   {
@@ -12125,6 +17084,35 @@ window.familyArchive = {
   },
   {
    "key": [
+    1807,
+    0,
+    0
+   ],
+   "date": "1807",
+   "kind": "Marriage",
+   "ids": [
+    224,
+    225
+   ],
+   "place": "",
+   "group": 95
+  },
+  {
+   "key": [
+    1809,
+    6,
+    12
+   ],
+   "date": "12 June 1809",
+   "kind": "Birth",
+   "ids": [
+    226
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
     1810,
     0,
     0
@@ -12139,6 +17127,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1810,
+    10,
+    23
+   ],
+   "date": "23 October 1810",
+   "kind": "Birth",
+   "ids": [
+    227
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
     1814,
     0,
     0
@@ -12147,6 +17149,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     110
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1814,
+    0,
+    0
+   ],
+   "date": "1814",
+   "kind": "Birth",
+   "ids": [
+    255
    ],
    "place": "",
    "group": null
@@ -12167,6 +17183,90 @@ window.familyArchive = {
   },
   {
    "key": [
+    1815,
+    9,
+    1
+   ],
+   "date": "1 September 1815",
+   "kind": "Birth",
+   "ids": [
+    230
+   ],
+   "place": "Pest",
+   "group": null
+  },
+  {
+   "key": [
+    1815,
+    11,
+    24
+   ],
+   "date": "24 November 1815",
+   "kind": "Birth",
+   "ids": [
+    233
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1815,
+    11,
+    24
+   ],
+   "date": "24 November 1815",
+   "kind": "Birth",
+   "ids": [
+    236
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1818,
+    3,
+    5
+   ],
+   "date": "5 March 1818",
+   "kind": "Birth",
+   "ids": [
+    219
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1818,
+    10,
+    12
+   ],
+   "date": "12 October 1818",
+   "kind": "Death",
+   "ids": [
+    275
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1820,
+    0,
+    0
+   ],
+   "date": "1820",
+   "kind": "Birth",
+   "ids": [
+    228
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1822,
     4,
     25
@@ -12177,6 +17277,76 @@ window.familyArchive = {
     139
    ],
    "place": "Ibafa, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1823,
+    0,
+    0
+   ],
+   "date": "1823",
+   "kind": "Death",
+   "ids": [
+    262
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1824,
+    1,
+    27
+   ],
+   "date": "27 January 1824",
+   "kind": "Death",
+   "ids": [
+    268
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1824,
+    3,
+    3
+   ],
+   "date": "3 March 1824",
+   "kind": "Death",
+   "ids": [
+    226
+   ],
+   "place": "Dömsöd",
+   "group": null
+  },
+  {
+   "key": [
+    1826,
+    9,
+    3
+   ],
+   "date": "3 September 1826",
+   "kind": "Death",
+   "ids": [
+    260
+   ],
+   "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1830,
+    0,
+    0
+   ],
+   "date": "1830",
+   "kind": "Birth",
+   "ids": [
+    234
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -12205,6 +17375,20 @@ window.familyArchive = {
     207
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1834,
+    5,
+    21
+   ],
+   "date": "21 May 1834",
+   "kind": "Death",
+   "ids": [
+    270
+   ],
+   "place": "Tiszakürt",
    "group": null
   },
   {
@@ -12280,6 +17464,34 @@ window.familyArchive = {
   {
    "key": [
     1846,
+    0,
+    0
+   ],
+   "date": "1846",
+   "kind": "Birth",
+   "ids": [
+    235
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1846,
+    1,
+    9
+   ],
+   "date": "9 January 1846",
+   "kind": "Death",
+   "ids": [
+    232
+   ],
+   "place": "Pest",
+   "group": null
+  },
+  {
+   "key": [
+    1846,
     5,
     21
    ],
@@ -12335,6 +17547,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1850,
+    0,
+    0
+   ],
+   "date": "1850",
+   "kind": "Death",
+   "ids": [
+    249
+   ],
+   "place": "Hidja, Medina",
+   "group": null
+  },
+  {
+   "key": [
+    1850,
+    1,
+    16
+   ],
+   "date": "16 January 1850",
+   "kind": "Death",
+   "ids": [
+    224
+   ],
+   "place": "Pest",
+   "group": null
+  },
+  {
+   "key": [
     1852,
     0,
     0
@@ -12377,6 +17617,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1854,
+    0,
+    0
+   ],
+   "date": "1854",
+   "kind": "Death",
+   "ids": [
+    254
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1855,
     0,
     0
@@ -12387,6 +17641,63 @@ window.familyArchive = {
     196
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1855,
+    0,
+    0
+   ],
+   "date": "1855",
+   "kind": "Birth",
+   "ids": [
+    221
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1855,
+    0,
+    0
+   ],
+   "date": "1855",
+   "kind": "Marriage",
+   "ids": [
+    230,
+    229
+   ],
+   "place": "",
+   "group": 97
+  },
+  {
+   "key": [
+    1857,
+    0,
+    0
+   ],
+   "date": "1857",
+   "kind": "Death",
+   "ids": [
+    269
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1858,
+    8,
+    13
+   ],
+   "date": "13 August 1858",
+   "kind": "Death",
+   "ids": [
+    231
+   ],
+   "place": "Pest",
    "group": null
   },
   {
@@ -12430,6 +17741,34 @@ window.familyArchive = {
     117
    ],
    "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1860,
+    12,
+    5
+   ],
+   "date": "5 December 1860",
+   "kind": "Death",
+   "ids": [
+    225
+   ],
+   "place": "Pest",
+   "group": null
+  },
+  {
+   "key": [
+    1861,
+    0,
+    0
+   ],
+   "date": "1861",
+   "kind": "Death",
+   "ids": [
+    237
+   ],
+   "place": "Érsekcsanád",
    "group": null
   },
   {
@@ -12490,6 +17829,48 @@ window.familyArchive = {
   },
   {
    "key": [
+    1862,
+    4,
+    8
+   ],
+   "date": "8 April 1862",
+   "kind": "Death",
+   "ids": [
+    229
+   ],
+   "place": "Pest",
+   "group": null
+  },
+  {
+   "key": [
+    1863,
+    0,
+    0
+   ],
+   "date": "1863",
+   "kind": "Birth",
+   "ids": [
+    215
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1864,
+    0,
+    0
+   ],
+   "date": "1864",
+   "kind": "Death",
+   "ids": [
+    236
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1867,
     0,
     0
@@ -12514,6 +17895,20 @@ window.familyArchive = {
     119
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1867,
+    3,
+    2
+   ],
+   "date": "2 March 1867",
+   "kind": "Death",
+   "ids": [
+    233
+   ],
+   "place": "Pest",
    "group": null
   },
   {
@@ -12631,6 +18026,20 @@ window.familyArchive = {
   {
    "key": [
     1871,
+    0,
+    0
+   ],
+   "date": "1871",
+   "kind": "Death",
+   "ids": [
+    255
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1871,
     10,
     22
    ],
@@ -12680,6 +18089,20 @@ window.familyArchive = {
    "date": "1873",
    "kind": "Birth",
    "ids": [
+    25
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1873,
+    0,
+    0
+   ],
+   "date": "1873",
+   "kind": "Birth",
+   "ids": [
     65
    ],
    "place": "Debrecen, Hungary",
@@ -12697,6 +18120,34 @@ window.familyArchive = {
     152
    ],
    "place": "Limanova, Galicia",
+   "group": null
+  },
+  {
+   "key": [
+    1874,
+    0,
+    0
+   ],
+   "date": "1874",
+   "kind": "Birth",
+   "ids": [
+    26
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1874,
+    1,
+    15
+   ],
+   "date": "15 January 1874",
+   "kind": "Death",
+   "ids": [
+    230
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -12814,6 +18265,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1880,
+    0,
+    0
+   ],
+   "date": "1880",
+   "kind": "Birth",
+   "ids": [
+    214
+   ],
+   "place": "Pusztaliget",
+   "group": null
+  },
+  {
+   "key": [
     1882,
     5,
     25
@@ -12856,6 +18321,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1883,
+    12,
+    31
+   ],
+   "date": "31 December 1883",
+   "kind": "Death",
+   "ids": [
+    234
+   ],
+   "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
     1884,
     0,
     0
@@ -12866,6 +18345,20 @@ window.familyArchive = {
     116
    ],
    "place": "Vienna, Austria",
+   "group": null
+  },
+  {
+   "key": [
+    1884,
+    9,
+    2
+   ],
+   "date": "2 September 1884",
+   "kind": "Birth",
+   "ids": [
+    211
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -13010,6 +18503,35 @@ window.familyArchive = {
   },
   {
    "key": [
+    1887,
+    8,
+    7
+   ],
+   "date": "7 August 1887",
+   "kind": "Death",
+   "ids": [
+    219
+   ],
+   "place": "Piszke",
+   "group": null
+  },
+  {
+   "key": [
+    1889,
+    11,
+    10
+   ],
+   "date": "10 November 1889",
+   "kind": "Marriage",
+   "ids": [
+    20,
+    209
+   ],
+   "place": "Szolnok",
+   "group": 88
+  },
+  {
+   "key": [
     1890,
     0,
     0
@@ -13109,6 +18631,20 @@ window.familyArchive = {
   {
    "key": [
     1890,
+    4,
+    27
+   ],
+   "date": "27 April 1890",
+   "kind": "Death",
+   "ids": [
+    227
+   ],
+   "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
     12,
     22
    ],
@@ -13150,6 +18686,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1891,
+    12,
+    18
+   ],
+   "date": "18 December 1891",
+   "kind": "Death",
+   "ids": [
+    220
+   ],
+   "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1892,
+    10,
+    29
+   ],
+   "date": "29 October 1892",
+   "kind": "Death",
+   "ids": [
+    228
+   ],
+   "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
     1893,
     0,
     0
@@ -13175,6 +18739,21 @@ window.familyArchive = {
    ],
    "place": "Debrecen, Hungary",
    "group": null
+  },
+  {
+   "key": [
+    1898,
+    3,
+    12
+   ],
+   "date": "12 March 1898",
+   "kind": "Marriage",
+   "ids": [
+    215,
+    25
+   ],
+   "place": "Budapest, Kálvin tér Reformed Church",
+   "group": 91
   },
   {
    "key": [
@@ -13221,6 +18800,20 @@ window.familyArchive = {
   {
    "key": [
     1900,
+    0,
+    0
+   ],
+   "date": "1900",
+   "kind": "Birth",
+   "ids": [
+    216
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
     6,
     1
    ],
@@ -13242,6 +18835,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     163
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1902,
+    0,
+    0
+   ],
+   "date": "1902",
+   "kind": "Birth",
+   "ids": [
+    217
    ],
    "place": "",
    "group": null
@@ -13317,6 +18924,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 40
+  },
+  {
+   "key": [
+    1907,
+    12,
+    22
+   ],
+   "date": "22 December 1907",
+   "kind": "Marriage",
+   "ids": [
+    208,
+    15
+   ],
+   "place": "Sátoraljaújhely",
+   "group": 87
   },
   {
    "key": [
@@ -13620,6 +19242,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1918,
+    0,
+    0
+   ],
+   "date": "1918",
+   "kind": "Death",
+   "ids": [
+    235
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1919,
     1,
     11
@@ -13630,6 +19266,20 @@ window.familyArchive = {
     124
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1920,
+    0,
+    0
+   ],
+   "date": "1920",
+   "kind": "Surname change from Bettelheim to Balla",
+   "ids": [
+    211
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -13719,6 +19369,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1922,
+    0,
+    0
+   ],
+   "date": "1922",
+   "kind": "Death",
+   "ids": [
+    221
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1924,
     2,
     20
@@ -13747,6 +19411,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1930,
+    11,
+    2
+   ],
+   "date": "2 November 1930",
+   "kind": "Death",
+   "ids": [
+    21
+   ],
+   "place": "Miskolc",
+   "group": null
+  },
+  {
+   "key": [
+    1932,
+    0,
+    0
+   ],
+   "date": "1932",
+   "kind": "Death",
+   "ids": [
+    209
+   ],
+   "place": "Miskolc",
+   "group": null
+  },
+  {
+   "key": [
     1933,
     0,
     0
@@ -13759,6 +19451,48 @@ window.familyArchive = {
    ],
    "place": "Bükkösd, Hungary",
    "group": 55
+  },
+  {
+   "key": [
+    1936,
+    0,
+    0
+   ],
+   "date": "1936",
+   "kind": "Death",
+   "ids": [
+    26
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1936,
+    9,
+    10
+   ],
+   "date": "10 September 1936",
+   "kind": "Death",
+   "ids": [
+    215
+   ],
+   "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1938,
+    8,
+    24
+   ],
+   "date": "24 August 1938",
+   "kind": "Death",
+   "ids": [
+    213
+   ],
+   "place": "Sátoraljaújhely",
+   "group": null
   },
   {
    "key": [
@@ -13811,6 +19545,20 @@ window.familyArchive = {
    "date": "1944",
    "kind": "Death",
    "ids": [
+    25
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "1944",
+   "kind": "Death",
+   "ids": [
     98
    ],
    "place": "",
@@ -13828,6 +19576,34 @@ window.familyArchive = {
     130
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "1944",
+   "kind": "Death",
+   "ids": [
+    211
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "1944",
+   "kind": "Death",
+   "ids": [
+    214
+   ],
+   "place": "Auschwitz",
    "group": null
   },
   {
@@ -13860,6 +19636,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1973,
+    0,
+    0
+   ],
+   "date": "1973",
+   "kind": "Death",
+   "ids": [
+    217
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1979,
     0,
     0
@@ -13868,6 +19658,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     163
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1983,
+    0,
+    0
+   ],
+   "date": "1983",
+   "kind": "Death",
+   "ids": [
+    216
    ],
    "place": "",
    "group": null
