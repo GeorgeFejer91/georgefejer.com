@@ -195,7 +195,11 @@ dialog h3{margin:1.65rem 0 .65rem;font:1.55rem/1.3 Georgia,serif}
 dialog .pictures{grid-template-columns:repeat(2,minmax(0,1fr))}
 dialog .picture span{font-size:1.05rem}
 .variants{margin:1rem 0}
-.variants p{margin:.45rem 0;color:var(--ink)}
+.name-entry{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 .6rem;border-bottom:1px solid var(--rule);padding:.45rem 0}
+.name-entry>div{flex:1 1 11rem;min-width:0}
+.name-entry summary{cursor:pointer;color:var(--accent);padding:.75rem 0;font-size:.95rem}
+.name-entry details[open]{flex-basis:100%}
+.name-entry details small{margin-bottom:.5rem}
 .variants small{display:block}
 .relations{margin-top:1rem;border-top:1px solid var(--rule);padding-top:.6rem;gap:.15rem .9rem}
 .relative{color:var(--accent);text-decoration:underline;text-underline-offset:.2em;text-align:center}
@@ -265,7 +269,6 @@ html{scroll-padding-top:var(--header-size,0px)}
  #contents .profile-actions{gap:0 6px;justify-content:space-evenly;margin:10px 0 12px;border-block:1px solid var(--rule)}
  .toolbar{padding:calc(3px + env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) 3px max(8px,env(safe-area-inset-left))}
  .toolbar button{padding-inline:10px;color:var(--accent)}
- #contents .variants p{padding:6px 0}
  #contents .variants small,#contents .reference,#contents .relations,#contents .credits{font-size:1rem}
  #contents .reference a,.variants small a,.credits a{display:inline-block;padding-block:10px;max-width:100%}
  #contents .imagebar{gap:0 4px}

@@ -163,16 +163,23 @@
     if(id===56)content.append(el('p','Her given name remains uncertain.'));
     const variants=el('div','','variants');
     for (const [name,note,refs] of p.names) {
-      const row=el('p');row.append(el('strong',name));
-      if (note) row.append(el('small',note));
+      const row=el('div','','name-entry');
+      const label=el('div');
+      label.append(el('strong',name));
+      if(note)label.append(el('small',note));
+      row.append(label);
       if(refs.length) {
-        const cites=el('small');
-        for(const [pos,key] of refs.entries()) {
-          const [name,paths]=sources[key];
-          if(pos)cites.append(' · ');
-          cites.append(paths.length?link(name,paths[0].startsWith('archive/')?paths.at(-1):paths[0]):name);
+        const details=el('details');
+        const summary=el('summary',refs.length===1?'Source':refs.length+' sources');
+        summary.setAttribute('aria-label',summary.textContent+' for '+name);
+        details.append(summary);
+        for(const key of refs) {
+          const [title,paths]=sources[key];
+          const cite=el('small');
+          cite.append(paths.length?link(title,paths[0].startsWith('archive/')?paths.at(-1):paths[0]):title);
+          details.append(cite);
         }
-        row.append(cites);
+        row.append(details);
       }
       variants.append(row);
     }
