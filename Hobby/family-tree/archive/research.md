@@ -1,6 +1,6 @@
 # Elemér Fejér | 1883–1927
 
-Born **Fried Elemér** in Tasnádszarvad, he studied commerce in Debrecen and worked as a bank accountant in Sátoraljaújhely. In 1914 he married **Ilona Szőllősy**. Their son, **Dr. György Artur Fejér (1917–1986)**, became a neurologist and psychiatrist. He later ran the Budapest food company Budapesti Élelmezési Rt. alongside her brother Tivadar.
+Born **Fried Elemér** in Tasnádszarvad, he studied commerce in Debrecen and worked as a bank accountant in Sátoraljaújhely. In 1914 he married **Ilona Szőllősy**. Their son, **Dr. György Artur Fejér (1917–1986)**, became a neurologist and psychiatrist. Elemér later ran the Budapest food company Budapesti Élelmezési Rt. alongside Ilona’s brother Tivadar.
 
 The family confirmed the earlier surname **Fried** and identified **Fehér** as a misspelling in the cemetery index. The official name-change index and contemporary newspapers independently document the change from Fried to **Fejér**. Hungarian names appear surname first in the originals.
 
@@ -41,9 +41,57 @@ Tasnádszarvad is now **Sărăuad, Romania**, as recorded in the [University of 
 
 Arthur died on **15 July 1915**. His [local obituary, 17 July, page 3](https://epa.oszk.hu/04700/04772/02685/pdf/EPA04772_zemplen_1915_059.pdf#page=3) describes his 29 years as a bank director. He was Ilona’s father. Her brother Tivadar was the executive at the later Budapest company.
 
+## The Weinberger and Szőllősy families
+
+On 14 October 1868, the [official gazette, issue 236](https://adt.arcanum.com/hu/view/BudapestiKozlony_1868_10/?pg=146) reported a surname change for **Bernát Weinberger** of Sátoraljaújhely and five children. The [MACSE name-change index](https://macse.hu/db/names/names.php) gives **Szöllösi** as the new name. In the detailed search, enter **20021/1868** in the ministry decree field. The six entries occupy page 8, lines 46–51 of the 1868 returns.
+
+The [5 December 1886 notice in Zemplén](sources/EPA04772_zemplen_1886_49.pdf#page=6) names the same five children. The match rests on the whole household. Bernát died on **27 November 1886** in his 76th year and his 51st year of marriage. His widow **Vilma Schön**, printed *Schon* in 1886 and *Szőllősi Bernátné* in her married form, died on **1 June 1900**, aged 84. [Her obituary](sources/EPA04772_zemplen_1900_22.pdf#page=4) expressly identifies bank director Artur and Sándor as her sons.
+
+| Original name | Later names and household in 1886 |
+|---|---|
+| Gyula Weinberger | Gyula Szöllösi or Szőllősi, husband of Amália Barna. Their children were Alice, Oszkár and Aurél. |
+| Ottilia Weinberger | Otília Szőllősi, also Kun Frigyesné. Her sons were Viktor, Béla and Géza Kun. |
+| Arthur Weinberger | Arthur Szöllösi, also Artur Szőllősi and Arthur Szőllősy. His wife was Róza Mandel. Their named children were Tivadar, Kornél and Paula. |
+| Sándor Weinberger | Sándor Szöllösi or Szőllősi. His mother’s notice names him again in 1900. |
+| Mór Weinberger | Mór Szöllösi or Szőllősi. The notice gives no spouse. |
+
+The MACSE index also records **Frigyes Kohn → Kún**, with **Viktor** and **Béla**, at Sátoraljaújhely in **19399/1862** (*Századunk névváltoztatásai*, p. 142, line 28). The three names and town match the Kun household. Géza does not appear in that decree.
+
+The [town’s register of graves, entry 101](https://njt.jog.gov.hu/jogszabaly/2023-3-SP-5Y1162) dates Arthur to 1848–1915 and describes him as a lawyer and bank director. His death notice puts him in his 68th year. Ilona’s 1914 notices establish Arthur as her father. They do not name her mother.
+
+## Róza Mandel and the family in Derecske
+
+The [5 January 1879 engagement announcement](sources/Debreczen_Nagyvaradi_Ertesito_1879_engagement.pdf#page=2) calls the bride **Róza Mandel**, daughter of **Jakab Mandel**, a Derecske landowner. Her fiancé was Dr. Arthur Szőllősy, lawyer of Sátoraljaújhely. The reference to the 24th within that issue is ambiguous. A [second report appeared on 18 January](https://adt.arcanum.com/hu/view/FovarosiLapok_1879_01/?pg=70).
+
+**Was Róza Ilona’s mother?** The couple were already married by 1886. Ilona’s age in her son’s 1917 birth extract appears to be 26, placing her birth several years after the three children were listed. A [1928 business notice](https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1928_2/?pg=69) identifies Szőllősy Arthurné as Mandel Róza. A [1936 property notice](https://adt.arcanum.com/hu/view/BudapestiKozlony_1936_11_ertesito/?pg=2) mentions the widows Szőllősy Arturné and Fejér Elemérné together. Both business references are indexed previews. These clues support the hypothesis. The tree leaves the maternal link open pending a record naming both women as mother and daughter.
+
+**Róza’s parents.** Jakab’s wife **Amália Nagy**, also known as **Mandel Jakabné**, died on 9 May 1904. The [family notice in Debreczen, 10 May 1904](sources/EPA05565_debreczen_1904_092.pdf#page=4) lists Róza with Arthur and names her siblings and their spouses. The line after Béla is compressed or incomplete. Böhm Gizella and Mandel Gyula appear there, but the wording is unsafe for assigning a marriage. An [alternative printing](https://adt.arcanum.com/hu/view/DebreczeniUjsag_1904_05/?pg=71) suggests a further daughter, Gizella. These names remain leads.
+
+**One generation earlier.** [The 1886 obituary for Johanna Képes](sources/Debreczen_Nagyvaradi_Ertesito_1886_kepes.pdf#page=2) explicitly names her sons Jakab of Derecske and parliamentary representative Pál. [Nyírvidék](https://library.hungaricana.hu/hu/view/Nyirvidek_1886/?pg=20) calls her Kepes Johanna and dates her death to **17 January 1886** in Nyírbátor. It also names her husband **Ábrahám Mandel**. [His family notice](https://library.hungaricana.hu/hu/view/Nyirvidek_1890/?pg=15) gives **17 January 1890** and lists the newly widowed Amália Nagy. A [contemporary report](https://adt.arcanum.com/hu/view/Egyenloseg_1890/?pg=52) identifies Jakab as Ábrahám’s son.
+
+[Derecske’s local history](https://anno.derecske.hu/cikkek/anno/a-morgo-multja-derecsken/) places Jakab’s birth in Nyírbátor in 1832 and his death in Derecske on 14 January 1890. [Tibor Várkonyi](https://mek.oszk.hu/17500/17599/17599.pdf#page=81) also gives 1832. [Egyenlőség](https://adt.arcanum.com/hu/view/Egyenloseg_1890/?pg=38) places him in his 58th year, while a [Pesti Hírlap preview](https://adt.arcanum.com/hu/view/PestiHirlap_1890_01/?pg=302) reads 48th. The discrepancy may be in the print or its transcription.
+
+**The two portraits** in the [family album](../index.html#album) show Jakab’s brother Dr. Pál Mandel. [Menyhért Szabó’s account](https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-3.pdf#page=9) names all five brothers and reproduces the yearbook likeness. The [second photograph](https://commons.wikimedia.org/wiki/File:Mandel_P%C3%A1l_k%C3%A9pvisel%C5%91.jpg) shows a different pose. The precise year of that sitting is uncertain. The Pál named among Amália’s children in 1904 belongs to a later generation.
+
+### Goldhammer, Gerő, Fried and Békés
+
+[Hölgyek Lapja in 1877](https://adt.arcanum.com/hu/view/HolgyekLapja_1877/?pg=99) reports **Anna Mandel** marrying **Albert Goldhammer** at Derecske. The 1904 notice calls her husband **Albert Gerő**. Decree **94526/1890** covers the Debrecen lawyer and his son **Pál Goldhammer → Gerő**, born in 1879 at Hajdúböszörmény. The index establishes the father. It does not independently name Pál’s mother.
+
+**Margit Mandel** married **Lajos Békés**. The [15 February 1899 family notice](sources/EPA05565_debreczen_1899_033.pdf#page=5) for **Fried Ignáczné** names her husband Ignácz Fried, the couple’s sons and daughters, four daughters-in-law, a son-in-law and two grandsons. The family includes Lajos and Margit, Emil and Regina Frankovits, and Adolf and Ilona Ehrlich with their son Kálmán.
+
+Decree **1177/1890** covers **Lajos, Sándor and Gyula Fried → Békés** together. The 1887 cards for Márton (**57006**), Adolf (**57839**) and Emil (**15076**, indexed *Békes*) are plausible individual matches. The index places Márton in Budapest and the others in Debrecen. There is no established blood connection between this Fried family and Elemér’s father. A shared surname alone would be insufficient.
+
+The [MACSE index](https://macse.hu/db/names/names.php) gives the 1890 entries on page 3, lines 17–19 and page 4, lines 9–10. The three 1887 entries are on page 3, lines 2, 3 and 10. A surname change applies to the people named on the record. It does not automatically apply to later generations. The directory preserves known birth and married names, labels uncertain readings, and offers unverified Hungarian marriage forms separately as search terms.
+
 ## József Fried and his children
 
-**The strongest evidence for Elemér’s father** is the family announcement for József Fried in [Az Ujság, 17 June 1920, issue 144](https://adt.arcanum.com/hu/view/AzUjsag_1920_06/?query=TEXT%3D%28%22Fried%20J%C3%B3zsef%22%20AND%20%22Fej%C3%A9r%20Elem%C3%A9r%22%20AND%20%22Fej%C3%A9r%20Andor%22%20AND%20unok%C3%A1i%29%20DATE%3D%281920-06-17%29&pg=67). Arcanum’s public text previews identify him as a former resident of Nyírbalkány. The names of the children and their spouses appear together before the word *gyermekei*, meaning “his children.” The full page requires a subscription, so the spellings and grouping below are based on the searchable previews, checked against other records.
+### Elemér’s birth record
+
+**Elemér Fried was born on 10 August 1883 at T. Szarvad.** Entry 58 of the family’s birth-register extract names his father **József Fried** and his mother **Gutman**. The typed copy appears to say *Hänese* for her given name. That reading needs comparison with the register. The extract bears the date 15 August 1893 at Tasnád. It places **Izrael Gutman** in the role of *koma*, a ceremonial sponsor. His surname alone does not establish kinship.
+
+This makes Elemér **43** when he died, six weeks short of his 44th birthday. The cemetery gives 44. The marriage record remains valuable for checking his mother’s name. The extract identifies her as Elemér’s mother, leaving Andor’s maternity open.
+
+**A second record naming Elemér’s father** is the family announcement for József Fried in [Az Ujság, 17 June 1920, issue 144](https://adt.arcanum.com/hu/view/AzUjsag_1920_06/?query=TEXT%3D%28%22Fried%20J%C3%B3zsef%22%20AND%20%22Fej%C3%A9r%20Elem%C3%A9r%22%20AND%20%22Fej%C3%A9r%20Andor%22%20AND%20unok%C3%A1i%29%20DATE%3D%281920-06-17%29&pg=67). Arcanum’s public text previews identify him as a former resident of Nyírbalkány. The names of the children and their spouses appear together before the word *gyermekei*, meaning “his children.” The full page requires a subscription, so the spellings and grouping below are based on the searchable previews, checked against other records.
 
 | Person in the notice | Evidence and interpretation |
 |---|---|
@@ -55,7 +103,19 @@ The same [MACSE register](https://macse.hu/db/names/names.php) has an entry for 
 
 József died **15 June 1920**, aged 70 according to the cemetery. His [Budapest probate record](https://archives.hungaricana.hu/hu/lear/Hagyateki/1019/) matches that date exactly and lists Budapest as his residence. The file is **HU BFL – VII.12.b – 1920 – 187360**. Its catalogue entry lists no will, death report or estate inventory and does not name heirs. The family link comes from the newspaper and burial records.
 
-### Their son, Dr. György Artur Fejér
+### Rózsika Reichmann and the Rákosi brothers
+
+[The 1910 engagement notice](https://library.hungaricana.hu/hu/view/Nyirvidek_1910_07-12/?pg=225) connects **Andor Fried of Balkány** to **Rózsika**, daughter of József Reichman of Nyíregyháza. The marriage notice spells her surname *Reichmann*. [Fried Andorné in Nyírmihálydi in 1914](https://library.hungaricana.hu/hu/view/Nyirvidek_1914_07-12/?pg=157) is a likely match. [Her father’s 1921 notice](https://library.hungaricana.hu/hu/view/Nyirvidek_1921_02/?pg=47) explicitly names Rózsi as **Fejér Andorné**. This supports the change from Fried to Fejér. The 1917 decree remains a strong candidate.
+
+**József Reichman** died on 10 February 1921. His widow appears as *Reichmann Józsefné*. A [1920 notice for their son](https://library.hungaricana.hu/hu/view/Nyirvidek_1920_07-09/?pg=138) gives her birth name as **Jenny Friedmann**. Medical student **Béla Rákosi** died on 7 August 1920. His brother **Ernő Rákosi** appears among their father’s children. The [surname index](https://macse.hu/db/names/names.php) identifies both as **Reichmann → Rákosi**, decree **167033/1916**, MNL-OL 30803, image 599, card 1. Both were born at Nyíregyháza, Béla in 1900 and Ernő in 1903.
+
+The 1921 notice also gives **Erzsi, Friss Manóné**, **Anna, Kertész Béláné** and **Ilona, Miklós Ödönné**. The married forms are printed. Their birth surnames are inferred from their father. **Friss Lilike, Fejér Klárika, Kertész Évike and Miklós Sárika** are grouped as grandchildren. Klárika’s appearance in both the 1920 Fried and 1921 Reichman family notices makes her very likely to be the daughter of Andor and Rózsi. Neither notice explicitly assigns individual parents. A widow named Weinberger Mihályné also appears in the transcription. Her position in the family remains unclear.
+
+### Elemér and Ilona’s son, Dr. György Artur Fejér
+
+The family’s copy of **civil birth entry 337**, issued in 1944, records **Arthur Tivadar György Fejér** born on **19 October 1917** at Sátoraljaújhely and registered on 27 October. The father is **Elemér Fejér**, 34, and the mother is **Ilona Szőllősy**, apparently 26. The original name column has three given names. A family transcription gives *Artur Elemér Tivadar György*. A marginal entry appears to add *György* to the father’s name in connection with a baptism in July 1919. A further note may concern *Kornél* for the child. These readings need checking against the original register.
+
+[Zoltán Rihmer’s memoir](https://real-j.mtak.hu/15690/6/LAM_2021_0304.pdf#page=55) recalls working under **György Artúr Fejér** at Lipótmező in February 1973. [The 1987 journal index](https://real-j.mtak.hu/22507/1/Ideggyogyaszati_szemle_1987_tartalomjegyzek.pdf#page=4) lists István Pataky’s memorial for **György Arthur Fejér** in issue 1, page 47. The index establishes the reference. The memorial itself may contain a photograph or further details.
 
 The family confirmed that **Dr. György Artur Fejér** was the son of Elemér Fejér and Ilona Szőllősy. His paternal grandfather was József Fried and his maternal grandfather was Arthur Szőllősy.
 
@@ -66,6 +126,35 @@ The [biographical register in *Bortól Szombathelyig*, p. 50](https://mek.oszk.h
 ### Elemér’s grandson, György Fejér Jr.
 
 The family identifies György Fejér Jr. (ifj. Fejér György) as the son of Dr. György Artur Fejér and the grandson of Elemér Fejér and Ilona Szőllősy. This relationship comes from family testimony.
+
+### Gabrielle
+
+The family identifies **Gabrielle** as Dr. György Artur Fejér’s wife. The family papers examined so far establish the doctor’s parents and his service at Bor. They give no birth surname for Gabrielle. Her parents and her relationship to György Jr. remain open. A marriage entry or a family notice naming the couple together would distinguish her from unrelated women indexed as *Fejér Györgyné*. The Hungarian spelling *Gabriella* is a search lead.
+
+## The Shoah and the family
+
+### Dr. Fejér at Bor
+
+[Yad Vashem’s survivor registration 9136268](https://collections.yadvashem.org/en/names/9136268) records **Artur Tivadar Gorgy Fejer**. The index also supplies *Feier* and *Tivodor*. These are spelling variants in the index. His birthplace, mother Ilona, medical profession, forced labour at Bor and death in Budapest in 1986 identify him. The registration gives **17 September 1917**. The civil extract and the published Bor register agree on **19 October 1917**, the date used in the tree.
+
+A signed address of thanks, dated **November 1944** and preserved by the family, names **Dr. Fejér Arthur**. Jewish forced labourers at Bor thanked him for treating the sick and wounded. [Tamás Csapody’s history of the Bor labourers](https://mek.oszk.hu/16700/16705/16705.pdf#page=80), pp. 80–84 and 110, describes the doctor’s arrival on 16 June 1944, his continued medical work after liberation and his reported return to Budapest on 22 October. The letter’s date alone cannot place him at Bor in November.
+
+### In memory of Regina and Kálmán
+
+The link runs through **Róza Mandel’s sister Margit** and her husband **Lajos Békés**. The [Debrecen family notice in 1899](sources/EPA05565_debreczen_1899_033.pdf#page=5) connects the households of Lajos, Emil and Adolf. The two identifications below concern relatives by marriage. The two Yad Vashem entries draw on the Debrecen memorial book.
+
+- **Regina Frankovits, married name Regina Békés**. [Yad Vashem 10971271](https://collections.yadvashem.org/en/names/10971271) records her murder in the Shoah. She was born in Nagysomkut in 1879, the daughter of Záli Friedmann. Her maiden name, married name, residence and identification as Emil’s widow match the family notice.
+- **Dr. Kálmán Békés**, a lawyer. [Yad Vashem 10971305](https://collections.yadvashem.org/en/names/10971305) records his murder in the Shoah. His mother’s name, Ilona Erlich, corresponds to Ilona Ehrlich, wife of Adolf and mother of Kálmán in the 1899 notice. The town and both names make this a strong identification. The memorial entry lacks a birth year.
+
+The tree leaves the date and place of each murder open. A person without a wartime label has no assigned fate.
+
+### Scope and uncertain matches
+
+The search compared names across the directory, including birth surnames, married forms and spelling variants, with the [Elődeink Holocaust compilation](https://www.elodeink.pepi.co.hu/holokauszt/). Its 10,025 dated rows include parents and spouses. A hit in one of those fields does not identify a victim. Targeted searches also covered the [Hungarian Holocaust Memorial Center](https://nevek.hdke.hu/en) and [Yad Vashem](https://collections.yadvashem.org/en/names). These indexes differ in coverage. Some relatives lack a verified full name or year of birth. The targeted searches do not cover every individual record in every collection.
+
+- [Andor Fejer, 5850282](https://collections.yadvashem.org/en/names/5850282) was born in 1905 to Jenő and Sarolta Steinitz. Elemér’s brother, son of József, married in 1911. The Fried Andor in the Polgár entry in Elődeink has different parents and a different spouse.
+- [Róza Goldstein, born Reichmann, 14344127](https://collections.yadvashem.org/en/names/14344127) has a different husband. [Klára Kiss, born Fejér, 11115238](https://collections.yadvashem.org/en/names/11115238) lacks the parent names needed to connect her to Klárika.
+- [Adolf Békés, 10971263](https://collections.yadvashem.org/en/names/10971263) has too little identifying detail. [László Békés, 10971324](https://collections.yadvashem.org/en/names/10971324) has a different mother. [Sándor Békés, 10971337](https://collections.yadvashem.org/en/names/10971337) has a conflicting birthplace and year. [István Békés, 14962431](https://collections.yadvashem.org/en/names/14962431) has a mother named Margit. A single given name cannot identify her as Margit Mandel.
 
 ## Budapest and the family business
 
@@ -90,15 +179,15 @@ The [district’s street history, p. 2](https://jozsefvaros.hu/downloads/2022/03
 - **26 June 1927** — He attempted suicide at home. His wife returned and raised the alarm. Neighbours helped and he was taken to Rókus Hospital in critical condition. [Magyarország][M] gives his age as 43. [Pesti Hírlap, 29 June, p. 17][P] agrees on the broad sequence but differs on medical details.
 - **30 June** — [Az Est, 3 July, p. 10][A] announced that company director Fejér Elemér had died suddenly. The timing suggests a connection to the attempt. The notice gives neither cause nor place of death.
 - **3 July, Sunday, 2.30 pm** — Scheduled funeral at Rákoskeresztúr. The printed Hungarian ½3 means half an hour before three. [Az Est][A]
-- **Burial indexed under Fehér** — Search [Friends of Budapest Jewish Cemetery](https://database.budapestjewishcemetery.com/) for Fehér Elemér, death year 1927. Expand the row. [Saved database response](kozma-16062.json) shows record 16062, 30 June 1927, age 44, estimated birth 1883, [Kozma Street Jewish Cemetery](https://www.budapestjewishcemetery.com/), section 11, row 7, grave 12. The database labels birth years approximate. The two age reports overlap for a birth in 1883. The same search without a date returned another Fehér Elemér who died in 1969. Fejér Elemér returned no match.
+- **Burial indexed under Fehér** — Search [Friends of Budapest Jewish Cemetery](https://database.budapestjewishcemetery.com/) for Fehér Elemér, death year 1927. Expand the row. [Saved database response](kozma-16062.json) shows record 16062, 30 June 1927, age 44, estimated birth 1883, [Kozma Street Jewish Cemetery](https://www.budapestjewishcemetery.com/), section 11, row 7, grave 12. The database labels birth years approximate. The birth extract makes him 43 at death. The same search without a date returned another Fehér Elemér who died in 1969. Fejér Elemér returned no match.
 - **Shared grave** — Record 16061 gives Fried József, died 15 June 1920 aged 70. The shared grave corroborates the 1920 family announcement. The original database response retains the spelling Fehér.
 - **Excluded namesake** — [Petőfi Literary Museum, PIM53901](https://opac-nevter.pim.hu/record/-/record/PIM53901) identifies the politician szajoli Fejér Elemér as born in 1870 and deceased on 27 December 1931.
 
 ## Where to look next
 
-1. **Marriage.** Ask the [Sátoraljaújhely branch of the Hungarian National Archives](https://mnl.gov.hu/mnl/bazml/satoraljaujhelyi_fiokleveltar) about the civil marriage on 18 February 1914. It is the most promising record for the exact birth dates and both mothers’ names.
+1. **Marriage.** Ask the [Sátoraljaújhely branch of the Hungarian National Archives](https://mnl.gov.hu/mnl/bazml/satoraljaujhelyi_fiokleveltar) about the civil marriage on 18 February 1914. Check Ilona’s birth and her mother’s identity, and compare the given name of Elemér’s mother with the typed extract.
 2. **Deaths and probate.** The [Budapest City Archives](https://bparchiv.hu/en/faq/) holds the civil register duplicates in XXXIII.1.a. Request the entries for József on 15 June 1920 and Elemér on 30 June 1927. Start the latter search in District VIII, where he lived and where [Rókus Hospital](https://semmelweis.hu/rokus/a-szent-rokus-klinikai-tombigazgatosag-bemutatasa/a-szent-rokus-korhaz-tortenete/) stands. Verify the registration district. I found József’s probate file in the index but no corresponding file for Elemér under Fejér. Neither civil death entry has been verified.
-3. **Birth.** The [Tășnad Jewish registers catalogue](https://zeydele.com/towns/ro/tashnad) points to Satu Mare County Archives, **SM-F-00022-1-1550**, births 1850–1885. The register is a lead. It is unclear whether births in nearby Sărăuad were recorded there.
+3. **Birth.** The [Tășnad Jewish registers catalogue](https://zeydele.com/towns/ro/tashnad) points to Satu Mare County Archives, **SM-F-00022-1-1550**, births 1850–1885. Look for birth entry 58 under 10 August 1883 and compare it with the family extract issued at Tasnád in 1893.
 
 ## Two draft inquiries in Hungarian
 

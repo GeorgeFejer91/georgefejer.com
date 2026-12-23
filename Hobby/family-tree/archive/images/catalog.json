@@ -171,7 +171,9 @@
     "date": "2014",
     "caption": "A later view of the town called Nyírbalkány in József’s death notice. The family’s house has not been identified.",
     "ids": [
-      1
+      1,
+      6,
+      7
     ],
     "credit": "MrSilesian",
     "url": "https://commons.wikimedia.org/wiki/File:Balk%C3%A1ny_F%C5%91_utca.JPG",
@@ -435,6 +437,36 @@
     ],
     "credit": "Az Est · PDF p. 1",
     "url": "archive/sources/AzEst_1927_07-1591300874__pages42-42.pdf#page=1",
+    "license": "Historical newspaper"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-bekes.png",
+    "title": "The Fried and Békés household",
+    "date": "15 Feb 1899",
+    "caption": "This family announcement links Lajos to Margit Mandel. The shared Fried surname does not establish a connection to Elemér’s father.",
+    "ids": [
+      54,
+      55,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "credit": "Debreczen · PDF p. 5",
+    "url": "archive/sources/EPA05565_debreczen_1899_033.pdf#page=5",
     "license": "Historical newspaper"
   }
 ]

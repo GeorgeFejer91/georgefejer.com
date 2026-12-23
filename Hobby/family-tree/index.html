@@ -12,34 +12,66 @@
   <a href="#tree" class="mark" data-fit><svg width="35" height="32" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8v7h26V8M18 15v9M18 4v11"/><circle cx="5" cy="5" r="3"/><circle cx="31" cy="5" r="3"/><circle cx="18" cy="27" r="3"/><path d="M14 6l4-4 4 4-4 4Z" fill="currentColor"/></svg><span>Family tree</span></a>
   <nav aria-label="Family archive">
     <a data-fit href="archive/research.html"><span>History</span></a>
+    <a data-fit href="#album"><span>Album</span></a>
     <a data-fit href="#sources"><span>Sources</span></a>
     <a data-fit href="family.ged" download><span>GEDCOM ↓</span></a>
   </nav>
 </header>
 <main id="tree">
   <h1>Fried <i>&amp;</i> Fejér</h1>
-  <p class="intro">Four generations of the Fried, Fejér and Szőllősy families in Hungary</p>
+  <p class="intro">Five generations from Sátoraljaújhely to Budapest</p>
+  <noscript><style>a[href="#people"],a[href="#album"]{display:none}</style><p>The searchable directory and album need JavaScript. The chart, <a href="archive/research.html">illustrated history</a>, original records and GEDCOM are available here.</p></noscript>
+  <div class="jump"><a href="#people">Explore 90 people</a><a href="#album">View 27 images</a><a href="#remembrance">Shoah records</a></div>
   <div class="tree">
-    <section class="branch" aria-label="József Fried and his sons">
-      <a class="elder" href="archive/research.html#fried">József Fried<small>c. 1850 – 1920</small></a>
+    <section class="branch" aria-label="The Fried household">
+      <div class="elder"><a data-person="1" href="archive/research.html#fried">József Fried</a><small>c. 1850 – 1920</small>
+        <small>Elemér’s mother · <a data-person="56" href="archive/research.html#fried">Gutman</a><br>Given name uncertain</small></div>
       <div class="children">
-        <div><a href="archive/research.html#andor">Andor Fejér</a><small>Married <a href="archive/research.html#andor">Rózsika Reichmann</a><br>11 July 1911</small></div>
-        <div class="couple"><a href="archive/research.html#name">Elemér Fejér</a><small>1883 – 1927<br>Born Elemér Fried</small></div>
+        <div><a data-person="6" href="archive/research.html#andor">Andor Fejér<small>Born Andor Fried</small></a><small>Married <a data-person="7" href="archive/research.html#reichmann">Rózsika Reichmann</a><br>Fejér Andorné</small></div>
+        <div class="couple"><a data-person="2" href="archive/research.html#name">Elemér Fejér<small>Born Elemér Fried<br>1883 – 1927</small></a></div>
       </div>
     </section>
-    <section class="branch" aria-label="Arthur Szőllősy and his children">
-      <a class="elder" href="archive/research.html#wedding">Arthur Szőllősy<small>Died 15 July 1915</small></a>
+    <section class="branch" aria-label="The Weinberger household">
+      <div class="elder"><div class="forebears"><a data-person="11" href="archive/research.html#weinberger">Bernát Weinberger</a> &amp; <a data-person="12" href="archive/research.html#weinberger">Vilma Schön</a><small>Weinberger → Szöllösi · 1868</small></div>
+        <a data-person="3" href="archive/research.html#weinberger">Arthur Szőllősy<small>Born Arthur Weinberger · 1848 – 1915</small></a>
+        <small>Married <a data-person="13" href="archive/research.html#mandel">Róza Mandel</a> · <a href="archive/research.html#mandel">Evidence</a></small>
+      </div>
       <div class="children">
-        <div class="couple"><a href="archive/research.html#wedding">Ilona Szőllősy</a><small>Known as Ilonka</small></div>
-        <div><a href="archive/research.html#business">Tivadar Szőllősy</a><small>Company director</small></div>
+        <div class="couple"><a data-person="4" href="archive/research.html#wedding">Ilona Szőllősy<small>Ilonka · Fejér Elemérné</small></a></div>
+        <div><a data-person="8" href="archive/research.html#business">Tivadar Szőllősy</a><small>Also <a data-person="14" href="archive/research.html#weinberger">Kornél</a> and <a data-person="15" href="archive/research.html#weinberger">Paula</a></small></div>
       </div>
     </section>
     <a class="marriage" href="archive/sources/EPA04772_zemplen_1914_014.pdf#page=2">
       <span class="mobile">Elemér Fejér and Ilona Szőllősy<br></span>Married 18 February 1914<span>Sátoraljaújhely</span>
     </a>
-    <a class="child" href="archive/research.html#gyorgy"><small>Their son</small>Dr. György Artur Fejér<small>1917 – 1986</small></a>
-    <a class="child junior" href="archive/research.html#junior"><small>His son</small>György Fejér Jr.</a>
+    <div class="child"><a data-person="5" href="archive/research.html#gyorgy"><small>Their son</small>Dr. György Artur Fejér<small>Registered as Arthur Tivadar György Fejér · 1917 – 1986</small></a>
+      <small>Married <a data-person="57" href="archive/research.html#gabrielle">Gabrielle</a> · <a href="#remembrance">Survived the Shoah</a></small>
+    </div>
+    <a class="child junior" data-person="10" href="archive/research.html#junior"><small>His son</small>György Fejér Jr.</a>
   </div>
+  <section id="album" class="chapter" hidden aria-labelledby="gallery-title">
+    <h2 id="gallery-title">Family album</h2>
+    <p>Two portraits of Pál Mandel, eleven views of places and fourteen newspaper clippings. Select an image for a closer look and its source.</p>
+    <div class="filters" id="types" role="group" aria-label="Filter images"></div>
+    <div id="pictures" class="pictures"></div>
+    <button type="button" class="wide" id="expand">Show all images</button>
+  </section>
+  <section id="people" class="chapter" hidden aria-labelledby="people-title">
+    <h2 id="people-title">Family directory</h2>
+    <p>Search in either name order, with or without accents. Select a person to see their names, relatives, records and pictures.</p>
+    <label for="lookup">Name or surname</label>
+    <input id="lookup" type="search" placeholder="Fried, Weinberger, Fejér Elemérné…" autocomplete="off">
+    <div class="filters" id="branches" role="group" aria-label="Filter people"></div>
+    <p role="status" id="total"></p>
+    <div class="people" id="matches"></div>
+    <button type="button" class="wide" id="allnames">Show all people</button>
+  </section>
+  <noscript><p>The interactive directory and album require JavaScript. <a href="archive/research.html">Read the illustrated history</a> or <a href="family.ged">download the complete tree</a>.</p></noscript>
+  <section class="chapter" id="remembrance" aria-labelledby="memory-title">
+    <h2 id="memory-title">The family during the Shoah</h2>
+    <p><a data-person="5" href="archive/research.html#gyorgy">Dr. György Artur Fejér</a> survived forced labour at Bor. In November 1944, Jewish prisoners thanked him for the care he had given them.</p>
+    <p>The Debrecen memorial book records the murder of <a data-person="71" href="archive/research.html#shoah">Regina Békés, born Frankovits</a>, and <a data-person="74" href="archive/research.html#shoah">Dr. Kálmán Békés</a>. An 1899 notice connects these families by marriage. The identification of Kálmán is strong, though his memorial entry gives no birth year. An unmarked name leaves a person’s wartime fate open. <a href="archive/research.html#shoah">Read the evidence and excluded matches →</a></p>
+  </section>
   <section class="story" aria-labelledby="story-title">
     <div><h2 id="story-title">The wedding notice</h2>
       <p>On 18 February 1914, the local paper <em>Zemplén</em> reported that Ilonka, daughter of bank director Arthur Szőllősy, had married Elemér Fejér that day. A month earlier, the paper had announced their engagement.</p>
@@ -51,6 +83,12 @@
     <h2 id="source-title">Original documents</h2>
     <p>Open a newspaper at the relevant page. The <a href="archive/research.html">research notes</a> include translations, archive references and conflicting spellings.</p>
     <ul>
+      <li><a href="archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_engagement.pdf#page=2"><span>5 Jan 1879</span>Arthur and Róza · Debreczen-Nagyváradi Értesítő</a></li>
+      <li><a href="archive/sources/Debreczen_Nagyvaradi_Ertesito_1886_kepes.pdf#page=2"><span>24 Jan 1886</span>Johanna Képes · Debreczen-Nagyváradi Értesítő</a></li>
+      <li><a href="archive/sources/EPA04772_zemplen_1886_49.pdf#page=6"><span>5 Dec 1886</span>Bernát’s family notice · Zemplén</a></li>
+      <li><a href="archive/sources/EPA05565_debreczen_1899_033.pdf#page=5"><span>15 Feb 1899</span>Fried and Békés · Debreczen</a></li>
+      <li><a href="archive/sources/EPA04772_zemplen_1900_22.pdf#page=4"><span>3 Jun 1900</span>Vilma Schön · Zemplén</a></li>
+      <li><a href="archive/sources/EPA05565_debreczen_1904_092.pdf#page=4"><span>10 May 1904</span>Amália Nagy · Debreczen</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1912_003.pdf#page=4"><span>10 Jan 1912</span>Hitelbank accounts · Zemplén</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1913_006.pdf#page=8"><span>18 Jan 1913</span>Fried Elemér as chief accountant · Zemplén</a></li>
       <li><a href="archive/sources/EPA04772_zemplen_1914_003.pdf#page=3"><span>10 Jan 1914</span>Engagement · Zemplén</a></li>
@@ -67,6 +105,12 @@
   </section>
 </main>
 <footer><a href="#tree">Back to the tree ↑</a><a href="archive/research.md" download>Download the notes ↓</a></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="toolbar"><button id="back" type="button">← Back</button><button type="button" id="close" aria-label="Close details">Close ×</button></div>
+  <div id="contents"></div>
+</dialog>
+<script src="data.js" defer></script>
+<script src="tree.js" defer></script>
 <script type="module">
 if (location.pathname.startsWith('/Hobby/family-tree/')) import('../../Academic/assets/index-fit.js');
 </script>

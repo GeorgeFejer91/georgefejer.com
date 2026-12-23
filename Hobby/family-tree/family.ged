@@ -23,13 +23,18 @@
 2 NOTE Section 11, row 7, grave 12.
 2 SOUR @S1@
 1 FAMS @F1@
+1 FAMS @F24@
 0 @I2@ INDI
 1 NAME Elemér /Fejér/
 1 NAME Elemér /Fried/
+2 NOTE Original surname. The cemetery spells his later name Fehér in error.
+2 SOUR @S45@
+2 SOUR @S1@
 1 SEX M
 1 BIRT
-2 DATE 1883
+2 DATE 10 AUG 1883
 2 PLAC Tasnádszarvad, Szilágy, Hungary
+2 SOUR @S45@
 2 SOUR @S3@
 3 PAGE Microfilm 30792, image 874, card 2
 1 EVEN
@@ -50,25 +55,69 @@
 2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
 2 NOTE Section 11, row 7, grave 12. Indexed as Fehér in error according to the family.
 2 SOUR @S1@
-1 FAMC @F1@
 1 FAMS @F3@
+1 FAMC @F24@
+1 SOUR @S8@
+1 SOUR @S46@
+1 NAME Elemér György /Fejér/
+2 NOTE Later given names attributed to the father in the marginal note. Reading provisional.
+2 SOUR @S46@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
+1 NAME Artur /Szőllősi/
 1 SEX M
+1 BIRT
+2 DATE 1848
+2 SOUR @S25@
+1 OCCU Lawyer
+2 SOUR @S18@
 1 OCCU Bank director
 2 SOUR @S4@
 1 DEAT
 2 DATE 15 JUL 1915
 2 SOUR @S7@
+1 FAMC @F7@
 1 FAMS @F2@
+1 FAMS @F8@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NAME Arthur /Szőllősi/
+2 NOTE Spelling in the 1886 notice.
+2 SOUR @S16@
+1 NAME Arthur /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Arthur /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
 1 SEX F
 1 NOTE Also printed as Szőllősi in the marriage announcement. A biographical register of her son gives Szolling.
+1 NOTE Róza Mandel was her father’s wife. Ilona’s own maternity remains unverified.
 1 FAMC @F2@
+1 SOUR @S14@
 1 FAMS @F3@
 1 SOUR @S8@
+1 NAME Ilona /Szolling/
+2 NOTE Conflicting spelling in her son’s biographical entry. No evidence of a separate legal surname.
+2 SOUR @S9@
+1 NAME Ilona /Szőllősi/
+2 NOTE Bride called Ilonka, father’s surname spelled Szőllősi.
+2 SOUR @S14@
+1 NAME Ilonka /Szőllősy/
+2 NOTE Familiar form, also used in the engagement notice.
+2 SOUR @S14@
+1 NAME /Fejér/ Elemérné
+2 NOTE Married name in Hungarian order
+2 SOUR @S49@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -85,9 +134,48 @@
 2 SOUR @S9@
 1 OCCU Neurologist and psychiatrist
 2 SOUR @S9@
+1 NAME Gyurika /Fejér/
+2 NOTE Likely reference in the list of grandchildren in 1920, pending direct confirmation.
+2 SOUR @S8@
+1 NAME György Arthur /Fejér/
+2 SOUR @S28@
+1 EVEN
+2 TYPE Forced labour service as a physician
+2 DATE 1944
+2 PLAC Bor, Serbia
+2 SOUR @S27@
+1 OCCU Chief physician at Lipótmező
+2 DATE 1973
+2 SOUR @S26@
 1 FAMC @F3@
 1 FAMS @F6@
 1 SOUR @S10@
+1 NAME Arthur Tivadar György /Fejér/
+2 NOTE Registered given names, in the order written in entry 337.
+2 SOUR @S46@
+1 NAME Artur György /Fejér/
+2 NOTE Order in the Bor register.
+2 SOUR @S9@
+1 NAME György Artúr /Fejér/
+2 NOTE As recalled by a colleague.
+2 SOUR @S26@
+1 NAME Artur Elemér Tivadar György /Fejér/
+2 NOTE Family transcription. The entry’s main column instead gives Arthur Tivadar György.
+2 SOUR @S52@
+1 NAME Arthur /Fejér/
+2 NOTE Form used by the signatories at Bor.
+2 SOUR @S47@
+1 NOTE The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.
+1 SOUR @S52@
+1 SOUR @S46@
+1 SOUR @S47@
+1 FAMS @F25@
+1 NAME Artur Tivadar Gorgy /Fejer/
+2 NOTE Yad Vashem index. Alternate surname Feier and given name Tivodor are also indexed.
+2 SOUR @S53@
+1 NOTE No legal change of surname is implied by the index variants.
+1 NOTE The survivor index gives 17 September 1917. The civil record and the Bor register agree on 19 October 1917.
+1 SOUR @S53@
 0 @I6@ INDI
 1 NAME Andor /Fejér/
 1 NAME Andor /Fried/
@@ -97,42 +185,883 @@
 1 FAMS @F4@
 1 SOUR @S8@
 1 SOUR @S11@
+1 EVEN
+2 TYPE Surname change from Fried to Fejér
+2 DATE BET 1911 AND 1920
+2 NOTE The 1917 card is a likely match.
+2 SOUR @S11@
+2 SOUR @S8@
+1 SOUR @S40@
 0 @I7@ INDI
 1 NAME Rózsika /Reichmann/
 1 SEX F
 1 FAMC @F5@
 1 FAMS @F4@
 1 SOUR @S11@
+1 NAME Rózsi /Reichman/
+2 NOTE Short name in the 1921 announcement. The family uses both Reichman and Reichmann.
+2 SOUR @S42@
+1 NAME /Fried/ Andorné
+2 NOTE Married name in Hungarian order · likely 1914 reference in Nyírmihálydi
+2 SOUR @S41@
+1 NAME /Fejér/ Andorné
+2 NOTE Married name in Hungarian order
+2 SOUR @S42@
 0 @I8@ INDI
 1 NAME Tivadar /Szőllősy/
 1 SEX M
 1 OCCU Company director at Budapesti Élelmezési Rt.
 2 SOUR @S12@
-1 FAMC @F2@
+1 FAMC @F8@
+1 SOUR @S16@
 1 SOUR @S13@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
 1 FAMS @F5@
 1 SOUR @S11@
+1 NAME József /Reichman/
+2 NOTE Spelling in 1910, 1920 and 1921.
+2 SOUR @S40@
+1 DEAT
+2 DATE 10 FEB 1921
+2 SOUR @S42@
+1 FAMS @F32@
 0 @I10@ INDI
 1 NAME György /Fejér/ Jr.
 2 GIVN György
 2 SURN Fejér
 2 NSFX Jr.
+1 NAME ifj. /Fejér/ György
+2 NOTE Hungarian form of the generational designation used by the family.
+2 SOUR @S15@
 1 SEX M
 1 FAMC @F6@
 1 SOUR @S15@
+0 @I11@ INDI
+1 NAME Bernát /Szőllősi/
+1 SEX M
+1 DEAT
+2 DATE 27 NOV 1886
+2 SOUR @S16@
+1 NOTE Died in his 76th year and the 51st year of marriage.
+1 FAMS @F7@
+1 SOUR @S16@
+1 NAME Bernát /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Bernát /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
+0 @I12@ INDI
+1 NAME Vilma /Schön/
+1 SEX F
+1 NAME Vilma /Schon/
+1 DEAT
+2 DATE 1 JUN 1900
+2 SOUR @S17@
+1 NOTE The 1900 notice reports age 84 and identifies Artur and Sándor as sons.
+1 FAMS @F7@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NAME /Szőllősi/ Bernátné
+2 NOTE Married name in Hungarian order
+2 SOUR @S16@
+0 @I13@ INDI
+1 NAME Róza /Mandel/
+1 SEX F
+1 NOTE Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula.
+1 FAMS @F8@
+1 FAMC @F11@
+1 SOUR @S16@
+1 SOUR @S18@
+1 SOUR @S19@
+1 NAME /Szőllősy/ Arthurné
+2 NOTE Married name in Hungarian order
+2 SOUR @S50@
+1 NAME /Szőllősy/ Arturné
+2 NOTE Married name in Hungarian order · likely widow named in the property notice
+2 SOUR @S51@
+0 @I14@ INDI
+1 NAME Kornél /Szőllősi/
+1 SEX M
+1 FAMC @F8@
+1 SOUR @S16@
+0 @I15@ INDI
+1 NAME Paula /Szőllősi/
+1 SEX F
+1 FAMC @F8@
+1 SOUR @S16@
+0 @I16@ INDI
+1 NAME Otília /Szőllősi/
+1 SEX F
+1 FAMC @F7@
+1 FAMS @F9@
+1 SOUR @S16@
+1 NAME /Kun/ Frigyesné
+2 NOTE Married name in Hungarian order
+2 SOUR @S16@
+1 NAME Ottilia /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Ottilia /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
+0 @I18@ INDI
+1 NAME Gyula /Szőllősi/
+1 SEX M
+1 FAMC @F7@
+1 FAMS @F10@
+1 SOUR @S16@
+1 NAME Gyula /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Gyula /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
+0 @I20@ INDI
+1 NAME Sándor /Szőllősi/
+1 SEX M
+1 FAMC @F7@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NAME Sándor /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Sándor /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
+0 @I21@ INDI
+1 NAME Mór /Szőllősi/
+1 SEX M
+1 FAMC @F7@
+1 SOUR @S16@
+1 NAME Mór /Weinberger/
+2 NOTE Earlier surname
+2 SOUR @S32@
+1 NAME Mór /Szöllösi/
+2 NOTE Spelling in name-change index
+2 SOUR @S32@
+1 EVEN
+2 TYPE Surname change from Weinberger to Szöllösi
+2 DATE 1868
+2 NOTE Ministry decree 20021/1868.
+2 SOUR @S32@
+1 SOUR @S33@
+0 @I25@ INDI
+1 NAME Alice /Szőllősi/
+1 SEX F
+1 FAMC @F10@
+1 SOUR @S16@
+0 @I26@ INDI
+1 NAME Oszkár /Szőllősi/
+1 SEX M
+1 FAMC @F10@
+1 SOUR @S16@
+0 @I27@ INDI
+1 NAME Aurél /Szőllősi/
+1 SEX M
+1 FAMC @F10@
+1 SOUR @S16@
+0 @I17@ INDI
+1 NAME Frigyes /Kun/
+1 SEX M
+1 FAMS @F9@
+1 SOUR @S16@
+1 NAME Frigyes /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Frigyes /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
+0 @I19@ INDI
+1 NAME Amália /Barna/
+1 SEX F
+1 FAMS @F10@
+1 SOUR @S16@
+0 @I22@ INDI
+1 NAME Viktor /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
+1 NAME Viktor /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Viktor /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
+0 @I23@ INDI
+1 NAME Béla /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
+1 NAME Béla /Kohn/
+2 NOTE Earlier surname
+2 SOUR @S34@
+1 NAME Béla /Kún/
+2 NOTE Spelling in name-change index
+2 SOUR @S34@
+1 EVEN
+2 TYPE Surname change from Kohn to Kún
+2 DATE 1862
+2 NOTE Ministry decree 19399/1862.
+2 SOUR @S34@
+0 @I24@ INDI
+1 NAME Géza /Kun/
+1 SEX M
+1 FAMC @F9@
+1 SOUR @S16@
+0 @I28@ INDI
+1 NAME Jakab /Mandel/
+1 SEX M
+1 BIRT
+2 DATE 1832
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S23@
+1 DEAT
+2 DATE 14 JAN 1890
+2 PLAC Derecske, Hungary
+2 SOUR @S23@
+1 OCCU Landowner in Derecske
+2 SOUR @S18@
+1 NOTE Birth year from two histories. Newspaper ages differ.
+1 FAMS @F11@
+1 FAMC @F12@
+1 SOUR @S18@
+1 SOUR @S20@
+1 SOUR @S21@
+1 SOUR @S23@
+1 SOUR @S24@
+0 @I29@ INDI
+1 NAME Amália /Nagy/
+1 SEX F
+1 DEAT
+2 DATE 9 MAY 1904
+2 SOUR @S19@
+1 NOTE Widow of Jakab Mandel. The death notice says she was in her 68th year.
+1 FAMS @F11@
+1 FAMS @F15@
+1 SOUR @S19@
+1 SOUR @S21@
+1 SOUR @S23@
+1 NAME /Mandel/ Jakabné
+2 NOTE Married name in Hungarian order
+2 SOUR @S19@
+0 @I30@ INDI
+1 NAME Ábrahám /Mandel/
+1 SEX M
+1 DEAT
+2 DATE 17 JAN 1890
+2 SOUR @S21@
+1 OCCU Deputy director of the Nyírbátor savings bank
+2 SOUR @S21@
+1 NOTE In his 83rd year at death. Burial announced for 19 January in Nyírbátor.
+1 FAMS @F12@
+1 SOUR @S21@
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S29@
+0 @I31@ INDI
+1 NAME Johanna /Képes/
+1 SEX F
+1 NAME Johanna /Kepes/
+1 NAME Johanna /Kepets/
+1 DEAT
+2 DATE 17 JAN 1886
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S20@
+1 FAMS @F12@
+1 SOUR @S20@
+1 SOUR @S23@
+1 SOUR @S30@
+1 NAME /Mandel/ Ábrahámné
+2 NOTE Married name in Hungarian order
+2 SOUR @S20@
+0 @I32@ INDI
+1 NAME Pál /Mandel/
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1839
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S22@
+1 DEAT
+2 DATE 1908
+2 SOUR @S24@
+1 OCCU Member of the Hungarian Parliament
+2 SOUR @S22@
+1 NOTE Younger brother of Jakab. Distinct from the Pál named among Amália Nagy’s children.
+1 FAMC @F12@
+1 FAMS @F13@
+1 SOUR @S20@
+1 SOUR @S21@
+1 SOUR @S22@
+1 SOUR @S24@
+1 SOUR @S31@
+1 OBJE
+2 FILE archive/images/pal-mandel.jpg
+3 FORM jpeg
+2 TITL Pál Mandel, parliamentarian
+1 OBJE
+2 FILE archive/images/pal-mandel-1896.jpeg
+3 FORM jpeg
+2 TITL Pál Mandel, parliamentarian
+0 @I33@ INDI
+1 NAME /Fuchs/
+1 SEX F
+1 NOTE OCR of the 1890 notice suggests Barta or Berta. Given name uncertain.
+1 FAMS @F13@
+1 SOUR @S21@
+0 @I34@ INDI
+1 NAME Mór /Mandel/
+1 SEX M
+1 NAME Móritz /Mandel/
+1 FAMC @F12@
+1 FAMS @F14@
+1 SOUR @S21@
+1 SOUR @S22@
+0 @I35@ INDI
+1 NAME Ignácz /Mandel/
+1 SEX M
+1 FAMC @F12@
+1 SOUR @S21@
+1 SOUR @S22@
+0 @I36@ INDI
+1 NAME József /Mandel/
+1 SEX M
+1 FAMC @F12@
+1 SOUR @S21@
+1 SOUR @S22@
+0 @I37@ INDI
+1 NAME Amália /Sternberg/
+1 SEX F
+1 FAMS @F14@
+1 SOUR @S21@
+0 @I38@ INDI
+1 NAME Márton /Mandel/
+1 SEX M
+1 FAMC @F15@
+1 FAMS @F16@
+1 SOUR @S19@
+0 @I39@ INDI
+1 NAME Vilma /Mandel/
+1 SEX F
+1 NOTE Wife of Márton, born Mandel.
+1 FAMS @F16@
+1 SOUR @S19@
+0 @I40@ INDI
+1 NAME Sarolta /Mandel/
+1 SEX F
+1 FAMC @F15@
+1 FAMS @F17@
+1 SOUR @S19@
+0 @I41@ INDI
+1 NAME Herman /Fuchs/
+1 SEX M
+1 FAMS @F17@
+1 SOUR @S19@
+0 @I42@ INDI
+1 NAME Mihály /Mandel/
+1 SEX M
+1 FAMC @F15@
+1 FAMS @F18@
+1 SOUR @S19@
+0 @I43@ INDI
+1 NAME Berta /Montag/
+1 SEX F
+1 FAMS @F18@
+1 SOUR @S19@
+0 @I44@ INDI
+1 NAME Anna /Mandel/
+1 SEX F
+1 FAMC @F15@
+1 FAMS @F19@
+1 SOUR @S19@
+0 @I45@ INDI
+1 NAME Albert /Gerő/
+1 SEX M
+1 FAMS @F19@
+1 SOUR @S19@
+1 FAMS @F26@
+1 NAME Albert /Goldhammer/
+2 NOTE Earlier surname
+2 SOUR @S36@
+1 EVEN
+2 TYPE Surname change from Goldhammer to Gerő
+2 DATE 1890
+2 NOTE Ministry decree 94526/1890.
+2 SOUR @S36@
+1 BIRT
+2 DATE 1852
+2 PLAC Hajdúböszörmény, Hungary
+2 SOUR @S36@
+0 @I46@ INDI
+1 NAME Dezső /Mandel/
+1 SEX M
+1 FAMC @F15@
+1 FAMS @F20@
+1 SOUR @S19@
+0 @I47@ INDI
+1 NAME Laura /Deutsch/
+1 SEX F
+1 FAMS @F20@
+1 SOUR @S19@
+0 @I48@ INDI
+1 NAME Hermina /Mandel/
+1 SEX F
+1 NOTE Listed as widow of Ernő Popper.
+1 FAMC @F15@
+1 FAMS @F21@
+1 SOUR @S19@
+1 NAME /Popper/ Ernőné
+2 NOTE Married name in Hungarian order
+2 SOUR @S19@
+0 @I49@ INDI
+1 NAME Ernő /Popper/
+1 SEX M
+1 FAMS @F21@
+1 SOUR @S19@
+0 @I50@ INDI
+1 NAME Vilma /Mandel/
+1 SEX F
+1 NOTE Wife of Dr. Miklós Berkovits.
+1 FAMC @F15@
+1 FAMS @F22@
+1 SOUR @S19@
+0 @I51@ INDI
+1 NAME Miklós /Berkovits/
+1 SEX M
+1 FAMS @F22@
+1 SOUR @S19@
+0 @I52@ INDI
+1 NAME Béla /Mandel/
+1 SEX M
+1 NOTE The wording following his name is ambiguous. No spouse assigned.
+1 FAMC @F15@
+1 SOUR @S19@
+0 @I53@ INDI
+1 NAME Pál /Mandel/
+1 SEX M
+1 NOTE Listed in the younger generation in 1904. Distinct from the parliamentarian.
+1 FAMC @F15@
+1 SOUR @S19@
+0 @I54@ INDI
+1 NAME Margit /Mandel/
+1 SEX F
+1 FAMC @F15@
+1 FAMS @F23@
+1 SOUR @S19@
+0 @I55@ INDI
+1 NAME Lajos /Békés/
+1 SEX M
+1 FAMS @F23@
+1 SOUR @S19@
+1 FAMC @F27@
+1 NAME Lajos /Fried/
+2 NOTE Earlier surname
+2 SOUR @S38@
+1 EVEN
+2 TYPE Surname change from Fried to Békés
+2 DATE 1890
+2 NOTE Ministry decree 1177/1890.
+2 SOUR @S38@
+1 BIRT
+2 DATE 1869
+2 PLAC Debrecen, Hungary
+2 SOUR @S38@
+0 @I56@ INDI
+1 NAME /Gutman/
+1 NAME Hänese /Gutman/
+2 NOTE Tentative reading of the typed copy. The given name is uncertain.
+2 SOUR @S45@
+1 SEX F
+1 SOUR @S45@
+1 NOTE The family extract names her as the mother of Elemér. The mother of Andor remains unidentified.
+1 FAMS @F24@
+0 @I57@ INDI
+1 NAME Gabrielle
+1 SEX F
+1 SOUR @S48@
+1 NOTE Birth surname unknown. Her relationship to György Jr. has not been established.
+1 FAMS @F25@
+0 @I58@ INDI
+1 NAME Pál /Gerő/
+1 SEX M
+1 SOUR @S36@
+1 FAMC @F26@
+1 NAME Pál /Goldhammer/
+2 NOTE Earlier surname
+2 SOUR @S36@
+1 EVEN
+2 TYPE Surname change from Goldhammer to Gerő
+2 DATE 1890
+2 NOTE Ministry decree 94526/1890.
+2 SOUR @S36@
+1 BIRT
+2 DATE 1879
+2 PLAC Hajdúböszörmény, Hungary
+2 SOUR @S36@
+0 @I59@ INDI
+1 NAME Ignácz /Fried/
+1 SEX M
+1 SOUR @S37@
+1 FAMS @F27@
+0 @I60@ INDI
+1 NAME /Fried/ Ignáczné
+1 SEX F
+1 SOUR @S37@
+1 DEAT
+2 DATE 13 FEB 1899
+2 SOUR @S37@
+1 NOTE Only her married name is known. Her birth surname is unknown.
+1 FAMS @F27@
+0 @I61@ INDI
+1 NAME Márton /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F27@
+1 FAMS @F28@
+1 NAME Márton /Fried/
+2 NOTE Earlier surname (probable match)
+2 SOUR @S39@
+1 EVEN
+2 TYPE Surname change from Fried to Békés (probable match)
+2 DATE 1887
+2 NOTE Ministry decree 57006/1887.
+2 SOUR @S39@
+0 @I62@ INDI
+1 NAME Adolf /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F27@
+1 FAMS @F29@
+1 NAME Adolf /Fried/
+2 NOTE Earlier surname (probable match)
+2 SOUR @S39@
+1 EVEN
+2 TYPE Surname change from Fried to Békés (probable match)
+2 DATE 1887
+2 NOTE Ministry decree 57839/1887.
+2 SOUR @S39@
+0 @I63@ INDI
+1 NAME Emil /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F27@
+1 FAMS @F30@
+1 NAME Emil /Fried/
+2 NOTE Earlier surname (probable match)
+2 SOUR @S39@
+1 NAME Emil /Békes/
+2 NOTE Spelling in name-change index (probable match)
+2 SOUR @S39@
+1 EVEN
+2 TYPE Surname change from Fried to Békes (probable match)
+2 DATE 1887
+2 NOTE Ministry decree 15076/1887.
+2 SOUR @S39@
+1 NOTE Regina is identified as his widow. The circumstances of his death are unknown.
+1 SOUR @S54@
+0 @I64@ INDI
+1 NAME Sándor /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F27@
+1 NAME Sándor /Fried/
+2 NOTE Earlier surname
+2 SOUR @S38@
+1 EVEN
+2 TYPE Surname change from Fried to Békés
+2 DATE 1890
+2 NOTE Ministry decree 1177/1890.
+2 SOUR @S38@
+1 BIRT
+2 DATE 1871
+2 PLAC Debrecen, Hungary
+2 SOUR @S38@
+0 @I65@ INDI
+1 NAME Gyula /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F27@
+1 NAME Gyula /Fried/
+2 NOTE Earlier surname
+2 SOUR @S38@
+1 EVEN
+2 TYPE Surname change from Fried to Békés
+2 DATE 1890
+2 NOTE Ministry decree 1177/1890.
+2 SOUR @S38@
+1 BIRT
+2 DATE 1873
+2 PLAC Debrecen, Hungary
+2 SOUR @S38@
+1 OCCU Actor
+2 SOUR @S37@
+0 @I66@ INDI
+1 NAME Gizella /Fried/
+1 SEX F
+1 SOUR @S37@
+1 FAMC @F27@
+1 FAMS @F31@
+0 @I67@ INDI
+1 NAME Ida /Fried/
+1 SEX F
+1 SOUR @S37@
+1 FAMC @F27@
+0 @I68@ INDI
+1 NAME Lilla /Fried/
+1 SEX F
+1 SOUR @S37@
+1 FAMC @F27@
+0 @I69@ INDI
+1 NAME Fanny /Kohn/
+1 SEX F
+1 SOUR @S37@
+1 FAMS @F28@
+0 @I70@ INDI
+1 NAME Ilona /Ehrlich/
+1 SEX F
+1 SOUR @S37@
+1 FAMS @F29@
+1 NAME Ilona /Erlich/
+2 NOTE Spelling in the Yad Vashem index for her son Kálmán.
+2 SOUR @S55@
+0 @I71@ INDI
+1 NAME Regina /Frankovits/
+1 SEX F
+1 SOUR @S37@
+1 FAMS @F30@
+1 NAME Regina /Békés/
+2 NOTE Married surname in the Debrecen memorial book index.
+2 SOUR @S54@
+1 BIRT
+2 DATE 1879
+2 PLAC Nagysomkut
+2 SOUR @S54@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 SOUR @S54@
+1 NOTE The surname, birth name, widowhood and husband Emil agree with the 1899 Debrecen family unit. Neither a death date nor a camp is assigned.
+1 SOUR @S54@
+1 FAMC @F36@
+0 @I72@ INDI
+1 NAME Lipót /Mandel/
+1 SEX M
+1 SOUR @S37@
+1 FAMS @F31@
+0 @I73@ INDI
+1 NAME László /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F28@
+0 @I74@ INDI
+1 NAME Kálmán /Békés/
+1 SEX M
+1 SOUR @S37@
+1 FAMC @F29@
+1 NAME Dr. Kálmán /Békés/
+2 SOUR @S55@
+1 OCCU Lawyer
+2 SOUR @S55@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 SOUR @S55@
+1 NOTE Strong identification through name, town and mother Ilona Erlich, printed Ehrlich in the 1899 notice. Yad Vashem does not give a birth year.
+1 SOUR @S55@
+0 @I75@ INDI
+1 NAME Jenny /Friedmann/
+1 SEX F
+1 SOUR @S42@
+1 NAME /Reichmann/ Józsefné
+2 NOTE Married name in Hungarian order
+2 SOUR @S42@
+1 FAMS @F32@
+0 @I76@ INDI
+1 NAME Béla /Rákosi/
+1 SEX M
+1 SOUR @S43@
+1 NAME Béla /Reichmann/
+2 NOTE Earlier surname
+2 SOUR @S44@
+1 EVEN
+2 TYPE Surname change from Reichmann to Rákosi
+2 DATE 1916
+2 NOTE Ministry decree 167033/1916.
+2 SOUR @S44@
+1 BIRT
+2 DATE 1900
+2 PLAC Nyíregyháza, Hungary
+2 SOUR @S44@
+1 DEAT
+2 DATE 7 AUG 1920
+2 SOUR @S43@
+1 OCCU Medical student
+2 SOUR @S43@
+1 FAMC @F32@
+0 @I77@ INDI
+1 NAME Ernő /Rákosi/
+1 SEX M
+1 SOUR @S42@
+1 NAME Ernő /Reichmann/
+2 NOTE Earlier surname
+2 SOUR @S44@
+1 EVEN
+2 TYPE Surname change from Reichmann to Rákosi
+2 DATE 1916
+2 NOTE Ministry decree 167033/1916.
+2 SOUR @S44@
+1 BIRT
+2 DATE 1903
+2 PLAC Nyíregyháza, Hungary
+2 SOUR @S44@
+1 FAMC @F5@
+0 @I78@ INDI
+1 NAME Erzsi /Reichman/
+1 SEX F
+1 SOUR @S42@
+1 NAME /Friss/ Manóné
+2 NOTE Married name in Hungarian order
+2 SOUR @S42@
+1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
+1 FAMC @F5@
+1 FAMS @F33@
+0 @I79@ INDI
+1 NAME Anna /Reichman/
+1 SEX F
+1 SOUR @S42@
+1 NAME /Kertész/ Béláné
+2 NOTE Married name in Hungarian order
+2 SOUR @S42@
+1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
+1 FAMC @F5@
+1 FAMS @F34@
+0 @I80@ INDI
+1 NAME Ilona /Reichman/
+1 SEX F
+1 SOUR @S42@
+1 NAME /Miklós/ Ödönné
+2 NOTE Married name in Hungarian order
+2 SOUR @S42@
+1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
+1 FAMC @F5@
+1 FAMS @F35@
+0 @I81@ INDI
+1 NAME Manó /Friss/
+1 SEX M
+1 SOUR @S42@
+1 FAMS @F33@
+0 @I82@ INDI
+1 NAME Béla /Kertész/
+1 SEX M
+1 SOUR @S42@
+1 FAMS @F34@
+0 @I83@ INDI
+1 NAME Ödön /Miklós/
+1 SEX M
+1 SOUR @S42@
+1 FAMS @F35@
+0 @I84@ INDI
+1 NAME Klárika /Fejér/
+1 SEX F
+1 SOUR @S42@
+1 ASSO @I9@
+2 RELA Grandfather
+2 SOUR @S42@
+1 NOTE Listed as a grandchild. The notice does not specify the parents.
+1 ASSO @I1@
+2 RELA Probable grandfather
+2 SOUR @S8@
+1 NOTE The two lists strongly suggest Andor and Rózsi as parents. Await a direct record.
+0 @I85@ INDI
+1 NAME Lilike /Friss/
+1 SEX F
+1 SOUR @S42@
+1 ASSO @I9@
+2 RELA Grandfather
+2 SOUR @S42@
+1 NOTE Listed as a grandchild. The notice does not specify the parents.
+0 @I86@ INDI
+1 NAME Évike /Kertész/
+1 SEX F
+1 SOUR @S42@
+1 ASSO @I9@
+2 RELA Grandfather
+2 SOUR @S42@
+1 NOTE Listed as a grandchild. The notice does not specify the parents.
+0 @I87@ INDI
+1 NAME Sárika /Miklós/
+1 SEX F
+1 SOUR @S42@
+1 ASSO @I9@
+2 RELA Grandfather
+2 SOUR @S42@
+1 NOTE Listed as a grandchild. The notice does not specify the parents.
+0 @I88@ INDI
+1 NAME Záli /Friedmann/
+1 SEX F
+1 FAMS @F36@
+1 SOUR @S54@
+0 @I89@ INDI
+1 NAME /Weiss/ Károlyné
+2 NOTE Married name in Hungarian order. Birth surname and given name unverified.
+2 SOUR @S8@
+1 SEX F
+1 NOTE Listed with her husband in the indexed text of the 1920 family announcement. The apparent relationship needs verification against the full notice.
+1 ASSO @I1@
+2 RELA Possible father
+2 SOUR @S8@
+1 FAMS @F37@
+1 SOUR @S8@
+0 @I90@ INDI
+1 NAME Károly /Weiss/
+2 NOTE Name inferred from his wife’s married form.
+2 SOUR @S8@
+1 SEX M
+1 FAMS @F37@
+1 SOUR @S8@
 0 @F1@ FAM
 1 HUSB @I1@
-1 CHIL @I2@
 1 CHIL @I6@
 1 SOUR @S8@
+1 NOTE Only József is known to be Andor’s parent. See F24 for Elemér.
 0 @F2@ FAM
 1 HUSB @I3@
 1 CHIL @I4@
-1 CHIL @I8@
-1 SOUR @S13@
+1 NOTE See also Arthur and Róza, family F8. Only the father is attested for Ilona.
 1 SOUR @S14@
 0 @F3@ FAM
 1 HUSB @I2@
@@ -143,6 +1072,7 @@
 2 SOUR @S14@
 1 CHIL @I5@
 1 SOUR @S10@
+1 SOUR @S46@
 0 @F4@ FAM
 1 HUSB @I6@
 1 WIFE @I7@
@@ -154,10 +1084,207 @@
 1 HUSB @I9@
 1 CHIL @I7@
 1 SOUR @S11@
+1 SOUR @S42@
+1 CHIL @I77@
+1 CHIL @I78@
+1 CHIL @I79@
+1 CHIL @I80@
 0 @F6@ FAM
 1 HUSB @I5@
 1 CHIL @I10@
 1 SOUR @S15@
+0 @F7@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I16@
+1 CHIL @I18@
+1 CHIL @I3@
+1 CHIL @I20@
+1 CHIL @I21@
+1 NOTE Family groups follow the order and kinship terms of the 1886 death notice.
+1 SOUR @S16@
+1 SOUR @S17@
+0 @F8@ FAM
+1 HUSB @I3@
+1 WIFE @I13@
+1 CHIL @I8@
+1 CHIL @I14@
+1 CHIL @I15@
+1 ENGA
+2 DATE BEF 6 JAN 1879
+2 SOUR @S18@
+1 NOTE The engagement was in print on 5 January. The date within the notice is inconsistent with publication.
+1 SOUR @S16@
+1 SOUR @S18@
+1 SOUR @S13@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I16@
+1 CHIL @I22@
+1 CHIL @I23@
+1 CHIL @I24@
+1 NOTE The notice calls Otília Mrs Frigyes Kun and names her three children. Frigyes as their father is inferred.
+1 SOUR @S16@
+0 @F10@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I25@
+1 CHIL @I26@
+1 CHIL @I27@
+1 SOUR @S16@
+0 @F11@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I13@
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S23@
+0 @F12@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I34@
+1 CHIL @I28@
+1 CHIL @I35@
+1 CHIL @I36@
+1 CHIL @I32@
+1 NOTE The 1886 obituary names Jakab and Pál and counts five sons. The 1890 announcement and Sófár give the sibling group.
+1 SOUR @S20@
+1 SOUR @S21@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S29@
+1 SOUR @S30@
+0 @F13@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 SOUR @S21@
+0 @F14@ FAM
+1 HUSB @I34@
+1 WIFE @I37@
+1 SOUR @S21@
+0 @F15@ FAM
+1 WIFE @I29@
+1 CHIL @I38@
+1 CHIL @I40@
+1 CHIL @I42@
+1 CHIL @I44@
+1 CHIL @I46@
+1 CHIL @I48@
+1 CHIL @I50@
+1 CHIL @I52@
+1 CHIL @I53@
+1 CHIL @I54@
+1 NOTE Children identified through their mother’s 1904 death notice. Jakab was her husband. Paternity has not been separately established for these children.
+1 SOUR @S19@
+0 @F16@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 SOUR @S19@
+0 @F17@ FAM
+1 HUSB @I41@
+1 WIFE @I40@
+1 SOUR @S19@
+0 @F18@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 SOUR @S19@
+0 @F19@ FAM
+1 HUSB @I45@
+1 WIFE @I44@
+1 SOUR @S19@
+1 MARR
+2 DATE 1877
+2 PLAC Derecske, Hungary
+2 SOUR @S35@
+0 @F20@ FAM
+1 HUSB @I46@
+1 WIFE @I47@
+1 SOUR @S19@
+0 @F21@ FAM
+1 HUSB @I49@
+1 WIFE @I48@
+1 SOUR @S19@
+0 @F22@ FAM
+1 HUSB @I51@
+1 WIFE @I50@
+1 SOUR @S19@
+0 @F23@ FAM
+1 HUSB @I55@
+1 WIFE @I54@
+1 SOUR @S19@
+0 @F24@ FAM
+1 HUSB @I1@
+1 WIFE @I56@
+1 CHIL @I2@
+1 SOUR @S45@
+0 @F25@ FAM
+1 HUSB @I5@
+1 WIFE @I57@
+1 SOUR @S48@
+1 MARR Y
+2 SOUR @S48@
+0 @F26@ FAM
+1 HUSB @I45@
+1 CHIL @I58@
+1 SOUR @S36@
+0 @F27@ FAM
+1 HUSB @I59@
+1 WIFE @I60@
+1 CHIL @I61@
+1 CHIL @I62@
+1 CHIL @I63@
+1 CHIL @I55@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I68@
+1 SOUR @S37@
+1 NOTE This is the Debrecen household. No kinship with József Fried has been established.
+0 @F28@ FAM
+1 HUSB @I61@
+1 WIFE @I69@
+1 CHIL @I73@
+1 SOUR @S37@
+0 @F29@ FAM
+1 HUSB @I62@
+1 WIFE @I70@
+1 CHIL @I74@
+1 SOUR @S37@
+0 @F30@ FAM
+1 HUSB @I63@
+1 WIFE @I71@
+1 SOUR @S37@
+0 @F31@ FAM
+1 HUSB @I72@
+1 WIFE @I66@
+1 SOUR @S37@
+0 @F32@ FAM
+1 HUSB @I9@
+1 WIFE @I75@
+1 CHIL @I76@
+1 SOUR @S43@
+0 @F33@ FAM
+1 HUSB @I81@
+1 WIFE @I78@
+1 SOUR @S42@
+0 @F34@ FAM
+1 HUSB @I82@
+1 WIFE @I79@
+1 SOUR @S42@
+0 @F35@ FAM
+1 HUSB @I83@
+1 WIFE @I80@
+1 SOUR @S42@
+0 @F36@ FAM
+1 WIFE @I88@
+1 CHIL @I71@
+1 SOUR @S54@
+0 @F37@ FAM
+1 HUSB @I90@
+1 WIFE @I89@
+1 SOUR @S8@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -201,4 +1328,124 @@
 1 NOTE archive/sources/EPA04772_zemplen_1914_014.pdf
 0 @S15@ SOUR
 1 TITL Family confirmation that György Fejér Jr. is the son of Dr. György Artur Fejér, December 2026
+0 @S16@ SOUR
+1 TITL Zemplén, 5 December 1886, no. 49, supplement. Death announcement of Bernát Szőllősi
+1 NOTE archive/sources/EPA04772_zemplen_1886_49.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/00363/pdf/EPA04772_zemplen_1886_49.pdf#page=6
+0 @S17@ SOUR
+1 TITL Zemplén, 3 June 1900, no. 22. Death of Vilma Schön
+1 NOTE archive/sources/EPA04772_zemplen_1900_22.pdf
+1 NOTE https://epa.oszk.hu/04700/04772/01063/pdf/EPA04772_zemplen_1900_22.pdf#page=4
+0 @S18@ SOUR
+1 TITL Debreczen-Nagyváradi Értesítő, 5 January 1879, no. 1. Engagement
+1 NOTE archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_engagement.pdf
+1 NOTE https://dea.lib.unideb.hu/server/api/core/bitstreams/c2282d79-6f7e-467c-aa04-2439d24ba0cf/content#page=2
+0 @S19@ SOUR
+1 TITL Debreczen, 10 May 1904, no. 92, p. 4. Death announcement of Amália Nagy
+1 NOTE archive/sources/EPA05565_debreczen_1904_092.pdf
+1 NOTE https://epa.oszk.hu/05500/05565/09049/pdf/EPA05565_debreczen_1904_092.pdf#page=4
+0 @S20@ SOUR
+1 TITL Debreczen-Nagyváradi Értesítő, 24 January 1886, no. 4, p. 2. Johanna Képes
+1 NOTE archive/sources/Debreczen_Nagyvaradi_Ertesito_1886_kepes.pdf
+1 NOTE https://dea.lib.unideb.hu/server/api/core/bitstreams/5bdbf299-a376-4f2a-ae86-a0e1ec79f272/content#page=2
+0 @S21@ SOUR
+1 TITL Nyírvidék, 19 January 1890, no. 3, Gyászrovat. Ábrahám Mandel
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1890/?pg=15
+0 @S22@ SOUR
+1 TITL Menyhért Szabó, Vasúti helytörténeti adatok. Sófár XV/3 (2012), p. 9
+1 NOTE https://sofar-ujsag.hu/wp-content/uploads/2013/02/XV-3.pdf#page=9
+0 @S23@ SOUR
+1 TITL A Morgó múltja Derecskén. Derecske Anno, local history lecture, 20 June 2024
+1 NOTE https://anno.derecske.hu/cikkek/anno/a-morgo-multja-derecsken/
+0 @S24@ SOUR
+1 TITL Tibor Várkonyi, A megtalált anya (2017), chapter 3.1.2.4.2.c, PDF pp. 81–82
+1 NOTE https://mek.oszk.hu/17500/17599/17599.pdf#page=81
+0 @S25@ SOUR
+1 TITL Sátoraljaújhely, decree 3/2023, list of graves, entry 101
+1 NOTE https://njt.jog.gov.hu/jogszabaly/2023-3-SP-5Y1162
+0 @S26@ SOUR
+1 TITL Zoltán Rihmer, Lipótmezei emlék, part 1, LAM 31 (2021), p. 139
+1 NOTE https://real-j.mtak.hu/15690/6/LAM_2021_0304.pdf#page=55
+0 @S27@ SOUR
+1 TITL Tamás Csapody, Bori munkaszolgálatosok, pp. 80–84, 110 and 626
+1 NOTE https://mek.oszk.hu/16700/16705/16705.pdf#page=80
+0 @S28@ SOUR
+1 TITL Ideggyógyászati Szemle, 1987 contents, István Pataky memorial, issue 1 p. 47
+1 NOTE https://real-j.mtak.hu/22507/1/Ideggyogyaszati_szemle_1987_tartalomjegyzek.pdf#page=4
+0 @S29@ SOUR
+1 TITL Egyenlőség, 26 January 1890, no. 4, Ábrahám and his son Jakab, indexed preview
+1 NOTE https://adt.arcanum.com/hu/view/Egyenloseg_1890/?pg=52
+0 @S30@ SOUR
+1 TITL Nyírvidék, 24 January 1886, no. 4, Gyászhir. Johanna Kepes
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1886/?pg=20
+0 @S31@ SOUR
+1 TITL Mandel Pál képviselő, unidentified photographer, Wikimedia Commons
+1 NOTE https://commons.wikimedia.org/wiki/File:Mandel_P%C3%A1l_k%C3%A9pvisel%C5%91.jpg
+0 @S32@ SOUR
+1 TITL MACSE, 1868 returns, p. 8 lines 46–51. Decree 20021/1868
+1 NOTE https://macse.hu/db/names/names.php
+0 @S33@ SOUR
+1 TITL Budapesti Közlöny, 14 October 1868, no. 236. Weinberger household, indexed preview
+1 NOTE https://adt.arcanum.com/hu/view/BudapestiKozlony_1868_10/?pg=146
+0 @S34@ SOUR
+1 TITL MACSE, Századunk névváltoztatásai p. 142 line 28. Decree 19399/1862
+1 NOTE https://macse.hu/db/names/names.php
+0 @S35@ SOUR
+1 TITL Hölgyek Lapja, 16 November 1877, no. 9. Marriage of Goldhammer and Mandel, indexed preview
+1 NOTE https://adt.arcanum.com/hu/view/HolgyekLapja_1877/?pg=99
+0 @S36@ SOUR
+1 TITL MACSE, 1890 returns p. 4 lines 9–10. Decree 94526/1890
+1 NOTE https://macse.hu/db/names/names.php
+0 @S37@ SOUR
+1 TITL Debreczen, 15 February 1899, no. 33 p. 5. Death notice for Mrs Ignácz Fried
+1 NOTE archive/sources/EPA05565_debreczen_1899_033.pdf
+0 @S38@ SOUR
+1 TITL MACSE, 1890 returns p. 3 lines 17–19. Decree 1177/1890
+1 NOTE https://macse.hu/db/names/names.php
+0 @S39@ SOUR
+1 TITL MACSE, 1887 returns p. 3 lines 2, 3 and 10. Decrees 57006, 57839 and 15076
+1 NOTE https://macse.hu/db/names/names.php
+0 @S40@ SOUR
+1 TITL Nyírvidék, 11 December 1910, issue 48, p. 6. Andor and Rózsika
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1910_07-12/?pg=225
+0 @S41@ SOUR
+1 TITL Nyírvidék, 3 September 1914, issue 71, p. 2. Fried Andorné at Nyírmihálydi
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1914_07-12/?pg=157
+0 @S42@ SOUR
+1 TITL Nyírvidék, 12 February 1921, issue 34, p. 4. Death announcement of József Reichman
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1921_02/?pg=47
+0 @S43@ SOUR
+1 TITL Nyírvidék, 10 August 1920, issue 181. Death announcement of Béla Rákosi
+1 NOTE https://library.hungaricana.hu/hu/view/Nyirvidek_1920_07-09/?pg=138
+0 @S44@ SOUR
+1 TITL MACSE, decree 167033/1916, MNL-OL 30803, image 599, card 1
+1 NOTE https://macse.hu/db/names/names.php
+0 @S45@ SOUR
+1 TITL Tasnádszarvad birth entry 58, dated extract of 15 August 1893, Tasnád. Family copy, privately held
+0 @S46@ SOUR
+1 TITL Sátoraljaújhely birth entry 337 of 1917. Family copy of 1944 civil extract with marginal additions, privately held
+0 @S47@ SOUR
+1 TITL Signed thank-you to Dr. Fejér Arthur from Jewish forced labourers, Bor, November 1944. Family copy, privately held
+0 @S48@ SOUR
+1 TITL Family confirmation that Gabrielle was the wife of Dr. György Artur Fejér, December 2026
+0 @S49@ SOUR
+1 TITL Magyarország, 28 June 1927, p. 12. Fejér Elemérné
+1 NOTE archive/sources/Magyarorszag_1927_06__pages376-376.pdf
+0 @S50@ SOUR
+1 TITL Központi Értesítő, 12 July 1928, no. 28. Mrs Arthur Szőllősy, born Mandel Róza, indexed preview
+1 NOTE https://adt.arcanum.com/hu/view/Kozponti_Ertesito_1928_2/?pg=69
+0 @S51@ SOUR
+1 TITL Budapest Közlöny Hivatalos Értesítője, 3 November 1936, no. 252, indexed preview of widows’ names
+1 NOTE https://adt.arcanum.com/hu/view/BudapestiKozlony_1936_11_ertesito/?pg=2
+0 @S52@ SOUR
+1 TITL Family description accompanying the two birth extracts, 2017. Private secondary transcription
+0 @S53@ SOUR
+1 TITL Yad Vashem, survivor registration 9136268, Artur Tivadar Gorgy Fejer
+1 NOTE https://collections.yadvashem.org/en/names/9136268
+0 @S54@ SOUR
+1 TITL Yad Vashem, Debrecen memorial book, record 10971271, Regina Békés née Frankovits
+1 NOTE https://collections.yadvashem.org/en/names/10971271
+0 @S55@ SOUR
+1 TITL Yad Vashem, Debrecen memorial book, record 10971305, Dr. Kálmán Békés
+1 NOTE https://collections.yadvashem.org/en/names/10971305
 0 TRLR
