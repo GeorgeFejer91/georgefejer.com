@@ -360,11 +360,24 @@ html{scroll-padding-top:var(--header-size,0px)}
 #tree-overview rect{fill:#c8b99a;stroke:#c8b99a;stroke-width:.6;vector-effect:non-scaling-stroke}
 #tree-overview .origin{fill:#ffe9bb;stroke:#ffe9bb;stroke-width:2}
 #tree-overview .locator{fill:#ffbc4544;stroke:#fff4d9;stroke-width:1.6}
-#tree-world.distant path{stroke-width:var(--wire);stroke:#998968}
-#tree-world.distant .branch-box{background:#a28b64}
-#tree-world.distant .trunk{background:#ffe5ad;outline:calc(var(--wire) * 2px) solid #ffe5ad}
-#tree-world.distant .branch-box>*{opacity:0}
-#tree-world.distant text{display:none}
+.graves a{display:inline-flex;align-items:center;min-height:44px;padding-inline:5px}
+#tree-world.compact .leaf-alias{display:none}
+#tree-world.compact .leaf-date{font-size:1.15rem}
+#tree-world.compact .leaf{gap:7px;padding-block:6px}
+#tree-world.compact .sprout:before{inset:-16px}
+#tree-world.outline :is(.leaf-date,.leaf-war,.marriage-label,.leaf img,.sprout){visibility:hidden;position:absolute}
+#tree-world.outline .leaf-union{min-height:2rem}
+#tree-world.many-branches path:not(.direct){stroke:#928267;stroke-width:1.75}
+#tree-world.many-branches path.direct{stroke:#ffda96;stroke-width:3}
+#tree-world.distant{opacity:0;pointer-events:none}
+.tree-silhouette{position:absolute;inset:0;pointer-events:none;display:none}
+#tree-world.distant+.tree-silhouette{display:block}
+.tree-silhouette svg{overflow:visible}
+.tree-silhouette path{stroke:#87785a;stroke-width:.7;fill:none;vector-effect:non-scaling-stroke}
+.tree-silhouette rect{fill:#c8b99a;stroke:var(--paper);stroke-width:.6;vector-effect:non-scaling-stroke;rx:2px}
+.tree-silhouette .direct{stroke:#ffe09f;stroke-width:1.6}
+.tree-silhouette .origin{fill:#fff0c9;stroke:#ffcc74;stroke-width:2}
+.tree-silhouette:after{content:"Tap a branch to zoom in";position:absolute;top:8px;left:50%;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-size:.9rem;background:var(--paper);padding:3px 8px}
 #tree-map{position:relative;height:clamp(400px,calc(100svh - 21rem),70rem);touch-action:none;overflow:clip;cursor:grab;user-select:none;-webkit-user-select:none;isolation:isolate}
 #tree-map:active{cursor:grabbing}
 #tree-world{width:0;height:0;transform-origin:0 0;will-change:transform}
@@ -373,7 +386,7 @@ html{scroll-padding-top:var(--header-size,0px)}
 #tree-world circle{fill:var(--accent)}
 #tree-world text{fill:#e2c99e;font-size:16px;stroke:var(--paper);stroke-width:6;paint-order:stroke}
 .branch-box{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:absolute;width:31rem;line-height:1.26;background:var(--panel);border:1.5px solid #8a7960;border-radius:7px;--paper-color:var(--panel)}
-.branch-box:has(.leaf:only-of-type){width:15.5rem}
+.branch-box:not(:has(.leaf+.leaf)){width:15.5rem}
 .branch-box.trunk{background:#2b251c;--paper-color:#2b251c;border-color:#efc380;box-shadow:0 0 0 1px #efc380}
 .branch-box.trunk .leaf-name{color:#ffdfa8}
 .leaf{position:relative;display:flex;flex-direction:column;gap:4px;width:100%;padding:12px 9px;min-height:74px;border-radius:6px;font-size:.94rem;overflow-wrap:anywhere;line-height:1.25}
@@ -418,7 +431,7 @@ body:has(#grove.immersive){overflow:hidden}
  .map-bar{padding:0 4px;gap:0}
  #tree-count{padding:0 4px;font-size:.83rem}
  .branch-box{width:19rem}
- .branch-box:has(.leaf:only-of-type){width:9.5rem}
+ .branch-box:not(:has(.leaf+.leaf)){width:9.5rem}
  .leaf{padding:12px 5px;font-size:1.04rem}
  .leaf-union{font-size:1.04rem;padding:6px 16px}
  .leaf-union .rings{margin-right:3px}

@@ -166,6 +166,20 @@ window.familyArchive = {
      [
       "S32"
      ]
+    ],
+    [
+     "Arthur Szőllőssy",
+     "Spelling in his mother-in-law’s death notice.",
+     [
+      "S159"
+     ]
+    ],
+    [
+     "Arthur Szöllősy",
+     "Variant in the second printing of the notice.",
+     [
+      "S160"
+     ]
     ]
    ],
    "events": [
@@ -173,9 +187,12 @@ window.familyArchive = {
     "Lawyer",
     "Bank director",
     "Death · 15 JUL 1915",
-    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
+    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868.",
+    "City representative in Sátoraljaújhely"
    ],
-   "notes": [],
+   "notes": [
+    "The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year."
+   ],
    "refs": [
     "S25",
     "S18",
@@ -185,6 +202,9 @@ window.familyArchive = {
     "S17",
     "S32",
     "S33",
+    "S159",
+    "S160",
+    "S167",
     "S14",
     "S13"
    ],
@@ -213,7 +233,9 @@ window.familyArchive = {
     "Szőllősi Artur",
     "Szőllősi Arthur",
     "Weinberger Arthur",
-    "Szöllösi Arthur"
+    "Szöllösi Arthur",
+    "Szőllőssy Arthur",
+    "Szöllősy Arthur"
    ],
    "media": [
     1,
@@ -230,7 +252,10 @@ window.familyArchive = {
     23,
     24,
     44,
-    45
+    45,
+    55,
+    56,
+    61
    ],
    "section": "weinberger"
   },
@@ -958,12 +983,20 @@ window.familyArchive = {
      [
       "S117"
      ]
+    ],
+    [
+     "Özv. Szőllősy Arthurné",
+     "Widowed form used in a vineyard advertisement.",
+     [
+      "S168"
+     ]
     ]
    ],
    "events": [],
    "notes": [
     "Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula.",
-    "Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
+    "Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
+    "A week after Arthur’s death his widow offered the Szemszúró vineyard for sale, in whole or in part. The outcome is unknown."
    ],
    "refs": [
     "S16",
@@ -975,6 +1008,9 @@ window.familyArchive = {
     "S136",
     "S137",
     "S141",
+    "S159",
+    "S160",
+    "S168",
     "S13",
     "S23"
    ],
@@ -999,6 +1035,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -1007,7 +1044,8 @@ window.familyArchive = {
     "Mandel Róza",
     "Szőllősy Arthurné",
     "Szőllősy Arturné",
-    "Szőllőssy Arthurné"
+    "Szőllőssy Arthurné",
+    "Szőllősy Özv. Arthurné"
    ],
    "media": [
     1,
@@ -1018,7 +1056,10 @@ window.familyArchive = {
     15,
     17,
     24,
-    49
+    49,
+    55,
+    56,
+    62
    ],
    "section": "mandel"
   },
@@ -1088,7 +1129,7 @@ window.familyArchive = {
     15,
     24
    ],
-   "section": "haner"
+   "section": "kornel"
   },
   "15": {
    "sex": "F",
@@ -1953,7 +1994,8 @@ window.familyArchive = {
     11,
     13,
     14,
-    17
+    17,
+    57
    ],
    "section": "mandy"
   },
@@ -1971,10 +2013,32 @@ window.familyArchive = {
      [
       "S19"
      ]
+    ],
+    [
+     "özv. Mandel Jakabné",
+     "Widowed form on the announcement.",
+     [
+      "S159"
+     ]
+    ],
+    [
+     "מלכה בת רחל",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S169"
+     ]
+    ],
+    [
+     "Malka bat Rachel",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S169"
+     ]
     ]
    ],
    "events": [
-    "Death · 9 MAY 1904"
+    "Death · 9 MAY 1904",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XIII / 120 / 13."
    ],
    "notes": [
     "Widow of Jakab Mandel. The death notice says she was in her 68th year."
@@ -1983,9 +2047,14 @@ window.familyArchive = {
     "S19",
     "S21",
     "S23",
+    "S159",
+    "S160",
+    "S169",
     "S18"
    ],
-   "parents": [],
+   "parents": [
+    287
+   ],
    "partners": [
     28
    ],
@@ -1999,6 +2068,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2006,12 +2076,21 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Nagy Amália",
-    "Mandel Jakabné"
+    "Mandel Jakabné",
+    "Mandel özv. Jakabné"
    ],
    "media": [
     3,
     7,
-    17
+    17,
+    55,
+    56,
+    57
+   ],
+   "section": "mandel",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5261.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5262.jpg"
    ]
   },
   "30": {
@@ -2456,6 +2535,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2465,7 +2545,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "39": {
@@ -2496,7 +2578,9 @@ window.familyArchive = {
     "Mandel Mártonné"
    ],
    "media": [
-    17
+    17,
+    55,
+    56
    ]
   },
   "40": {
@@ -2529,6 +2613,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2539,7 +2624,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "41": {
@@ -2549,12 +2636,20 @@ window.familyArchive = {
      "Herman Fuchs",
      "",
      []
+    ],
+    [
+     "Hermann Fuchs",
+     "Variant given name in the newspaper.",
+     [
+      "S160"
+     ]
     ]
    ],
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S160"
    ],
    "parents": [],
    "partners": [
@@ -2564,11 +2659,15 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Fuchs Herman"
+    "Fuchs Herman",
+    "Fuchs Hermann"
    ],
    "media": [
-    17
-   ]
+    17,
+    55,
+    56
+   ],
+   "section": "mandel"
   },
   "42": {
    "sex": "M",
@@ -2600,6 +2699,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2609,7 +2709,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "43": {
@@ -2638,7 +2740,9 @@ window.familyArchive = {
     "Mandel Mihályné"
    ],
    "media": [
-    17
+    17,
+    55,
+    56
    ]
   },
   "44": {
@@ -2672,6 +2776,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2682,7 +2787,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "45": {
@@ -2725,7 +2832,9 @@ window.familyArchive = {
     "Goldhammer Albert"
    ],
    "media": [
-    17
+    17,
+    55,
+    56
    ]
   },
   "46": {
@@ -2758,6 +2867,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2767,7 +2877,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "47": {
@@ -2796,7 +2908,9 @@ window.familyArchive = {
     "Mandel Dezsőné"
    ],
    "media": [
-    17
+    17,
+    55,
+    56
    ]
   },
   "48": {
@@ -2838,6 +2952,7 @@ window.familyArchive = {
     46,
     50,
     52,
+    285,
     53,
     54
    ],
@@ -2848,7 +2963,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "49": {
@@ -2911,6 +3028,7 @@ window.familyArchive = {
     46,
     48,
     52,
+    285,
     53,
     54
    ],
@@ -2921,7 +3039,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    56
    ]
   },
   "51": {
@@ -2931,12 +3051,30 @@ window.familyArchive = {
      "Miklós Berkovits",
      "",
      []
+    ],
+    [
+     "Dr. Miklós Berkovits",
+     "Title in the notice for Amália Nagy.",
+     [
+      "S159"
+     ]
+    ],
+    [
+     "Dr. Miklós Berkovics",
+     "Spelling in the account preceding the family announcement.",
+     [
+      "S160"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Physician in Nagyvárad"
+   ],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S159",
+    "S160"
    ],
    "parents": [],
    "partners": [
@@ -2946,11 +3084,16 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Berkovits Miklós"
+    "Berkovits Miklós",
+    "Berkovits Dr. Miklós",
+    "Berkovics Dr. Miklós"
    ],
    "media": [
-    17
-   ]
+    17,
+    55,
+    56
+   ],
+   "section": "mandel"
   },
   "52": {
    "sex": "M",
@@ -2962,16 +3105,18 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [
-    "The wording following his name is ambiguous. No spouse assigned."
-   ],
+   "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S159",
+    "S160"
    ],
    "parents": [
     29
    ],
-   "partners": [],
+   "partners": [
+    284
+   ],
    "children": [],
    "siblings": [
     13,
@@ -2982,6 +3127,7 @@ window.familyArchive = {
     46,
     48,
     50,
+    285,
     53,
     54
    ],
@@ -2991,8 +3137,11 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
-   ]
+    17,
+    55,
+    56
+   ],
+   "section": "mandel"
   },
   "53": {
    "sex": "M",
@@ -3025,6 +3174,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     54
    ],
    "other": [],
@@ -3033,7 +3183,9 @@ window.familyArchive = {
    ],
    "media": [
     7,
-    17
+    17,
+    55,
+    57
    ]
   },
   "54": {
@@ -3067,6 +3219,7 @@ window.familyArchive = {
     48,
     50,
     52,
+    285,
     53
    ],
    "other": [],
@@ -3077,7 +3230,10 @@ window.familyArchive = {
    "media": [
     7,
     17,
-    26
+    26,
+    53,
+    55,
+    57
    ]
   },
   "55": {
@@ -3098,12 +3254,15 @@ window.familyArchive = {
    ],
    "events": [
     "Surname change from Fried to Békés · 1890 · Ministry decree 1177/1890.",
-    "Birth · 1869 · Debrecen, Hungary"
+    "Birth · 1869 · Debrecen, Hungary",
+    "Clothing merchant in Debrecen"
    ],
    "notes": [],
    "refs": [
     "S19",
     "S38",
+    "S160",
+    "S161",
     "S37"
    ],
    "parents": [
@@ -3132,8 +3291,13 @@ window.familyArchive = {
    "media": [
     17,
     26,
-    27
-   ]
+    27,
+    52,
+    53,
+    55,
+    57
+   ],
+   "section": "debrecen"
   },
   "56": {
    "sex": "F",
@@ -3246,14 +3410,45 @@ window.familyArchive = {
      "Ignácz Fried",
      "",
      []
+    ],
+    [
+     "Ignác Fried",
+     "Spelling in the cemetery index.",
+     [
+      "S170"
+     ]
+    ],
+    [
+     "יצחק בן אלימלך",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S170"
+     ]
+    ],
+    [
+     "Yitzchak ben Elimelech",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S170"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
-   "refs": [
-    "S37"
+   "events": [
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XII / 39 / 62.",
+    "Death · 16 SEP 1914"
    ],
-   "parents": [],
+   "notes": [
+    "The Chevra Kadisha reported his death in his 80th year and announced a funeral from Piac utca 40 for 17 September. He lies between Sándor and Emil."
+   ],
+   "refs": [
+    "S37",
+    "S170",
+    "S162",
+    "S161"
+   ],
+   "parents": [
+    288
+   ],
    "partners": [
     60
    ],
@@ -3271,31 +3466,75 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Fried Ignácz"
+    "Fried Ignácz",
+    "Fried Ignác"
    ],
    "media": [
-    26
+    26,
+    52,
+    60
+   ],
+   "section": "debrecen",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6626.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6627.jpg"
    ]
   },
   "60": {
    "sex": "F",
    "names": [
     [
+     "Regina Kohn",
+     "",
+     [
+      "S171"
+     ]
+    ],
+    [
      "Fried Ignáczné",
      "",
-     []
+     [
+      "S37",
+      "S161"
+     ]
+    ],
+    [
+     "Fried Ignácné",
+     "Married form in the cemetery index.",
+     [
+      "S171"
+     ]
+    ],
+    [
+     "רבקה בת גיטל חנה",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S171"
+     ]
+    ],
+    [
+     "Rivka bat Gittel Hanna",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S171"
+     ]
     ]
    ],
    "events": [
-    "Death · 13 FEB 1899"
+    "Death · 13 FEB 1899",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XII / 32 / 12."
    ],
    "notes": [
-    "Only her married name is known. Her birth surname is unknown."
+    "The stone gives her birth name and says she lived 58 years. Her death notice gives her 58th year and her 40th year of marriage."
    ],
    "refs": [
-    "S37"
+    "S171",
+    "S37",
+    "S161"
    ],
-   "parents": [],
+   "parents": [
+    289
+   ],
    "partners": [
     59
    ],
@@ -3313,10 +3552,19 @@ window.familyArchive = {
    "siblings": [],
    "other": [],
    "queries": [
-    "Fried Ignáczné"
+    "Kohn Regina",
+    "Fried Ignáczné",
+    "Fried Ignácné"
    ],
    "media": [
-    26
+    26,
+    52,
+    53
+   ],
+   "section": "debrecen",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6030.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6029.jpg"
    ]
   },
   "61": {
@@ -3341,7 +3589,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S37",
-    "S39"
+    "S39",
+    "S161"
    ],
    "parents": [
     59,
@@ -3370,7 +3619,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
+    27,
+    52
    ]
   },
   "62": {
@@ -3395,7 +3645,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S37",
-    "S39"
+    "S39",
+    "S161"
    ],
    "parents": [
     59,
@@ -3424,7 +3675,9 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
+    27,
+    52,
+    53
    ]
   },
   "63": {
@@ -3448,21 +3701,41 @@ window.familyArchive = {
      [
       "S39"
      ]
+    ],
+    [
+     "משה בן יצחק רבקה",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S173"
+     ]
+    ],
+    [
+     "Moshe ben Yitzchak Rivka",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S173"
+     ]
     ]
    ],
    "events": [
     "Surname change from Fried to Békes (probable match) · 1887 · Ministry decree 15076/1887.",
     "Wholesale merchant and chairman of Gebauer",
-    "Death · 20 FEB 1924 · His family reported his age as 53."
+    "Death · 20 FEB 1924 · His family reported his age as 53.",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XII / 39 / 63."
    ],
    "notes": [
-    "Regina is identified as his widow. The circumstances of his death are unknown."
+    "Regina is identified as his widow. The circumstances of his death are unknown.",
+    "His Hebrew entry names Yitzchak and Rivka, matching both parents. The cemetery gives his age as 55 and the family notice gives 53."
    ],
    "refs": [
     "S37",
     "S39",
     "S54",
-    "S56"
+    "S56",
+    "S173",
+    "S161",
+    "S165",
+    "S166"
    ],
    "parents": [
     59,
@@ -3472,7 +3745,8 @@ window.familyArchive = {
     71
    ],
    "children": [
-    91
+    91,
+    290
    ],
    "siblings": [
     61,
@@ -3492,7 +3766,15 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
+    27,
+    52,
+    53,
+    58
+   ],
+   "section": "debrecen",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6624.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6625.jpg"
    ]
   },
   "64": {
@@ -3509,16 +3791,46 @@ window.familyArchive = {
      [
       "S38"
      ]
+    ],
+    [
+     "Dr. Sándor Békés",
+     "Professional title in his mother’s death notice.",
+     [
+      "S161"
+     ]
+    ],
+    [
+     "חיים בן יצחק",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S172"
+     ]
+    ],
+    [
+     "Chaim ben Yitzchak",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S172"
+     ]
     ]
    ],
    "events": [
     "Surname change from Fried to Békés · 1890 · Ministry decree 1177/1890.",
-    "Birth · 1871 · Debrecen, Hungary"
+    "Birth · 1871 · Debrecen, Hungary",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XII / 39 / 61.",
+    "Lawyer in Debrecen",
+    "Death · 15 SEP 1900"
    ],
-   "notes": [],
+   "notes": [
+    "He died soon after his engagement. The cemetery gives age 27, which conflicts with the year 1871 in the name-change index."
+   ],
    "refs": [
     "S37",
-    "S38"
+    "S38",
+    "S172",
+    "S161",
+    "S163",
+    "S164"
    ],
    "parents": [
     59,
@@ -3539,10 +3851,20 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Békés Sándor",
-    "Fried Sándor"
+    "Fried Sándor",
+    "Békés Dr. Sándor"
    ],
    "media": [
-    26
+    26,
+    52,
+    53,
+    54
+   ],
+   "section": "debrecen",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6628.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9106.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9647.JPG"
    ]
   },
   "65": {
@@ -3569,7 +3891,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S37",
-    "S38"
+    "S38",
+    "S161"
    ],
    "parents": [
     59,
@@ -3594,8 +3917,11 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
-   ]
+    27,
+    52,
+    53
+   ],
+   "section": "debrecen"
   },
   "66": {
    "sex": "F",
@@ -3609,7 +3935,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S37"
+    "S37",
+    "S161"
    ],
    "parents": [
     59,
@@ -3636,7 +3963,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
+    27,
+    53
    ]
   },
   "67": {
@@ -3651,7 +3979,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S37"
+    "S37",
+    "S161"
    ],
    "parents": [
     59,
@@ -3675,7 +4004,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
+    27,
+    53
    ]
   },
   "68": {
@@ -3698,7 +4028,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S56",
-    "S37"
+    "S37",
+    "S161"
    ],
    "parents": [
     59,
@@ -3723,8 +4054,10 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    27
-   ]
+    27,
+    53
+   ],
+   "section": "debrecen"
   },
   "69": {
    "sex": "F",
@@ -3754,7 +4087,8 @@ window.familyArchive = {
     "Békés Mártonné"
    ],
    "media": [
-    26
+    26,
+    52
    ]
   },
   "70": {
@@ -3811,7 +4145,8 @@ window.familyArchive = {
     "Békés Adolfné"
    ],
    "media": [
-    26
+    26,
+    53
    ]
   },
   "71": {
@@ -3843,21 +4178,39 @@ window.familyArchive = {
       "S59",
       "S60"
      ]
+    ],
+    [
+     "özv. Békés Emilné",
+     "Widowed form in the cemetery index.",
+     [
+      "S174"
+     ]
+    ],
+    [
+     "Bekes Emilne",
+     "Unaccented inscription on her gravestone.",
+     [
+      "S174"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1879 · Nagysomkut"
+    "Birth · 24 DEC 1879 · Nagysomkut · Day and month from the gravestone. Birthplace from the disputed memorial entry.",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XII / 40/a / 45.",
+    "Death · 5 DEC 1959 · Strong cemetery match. The dates imply age 79, while the register gives 80. A civil death record would help resolve the conflict."
    ],
    "notes": [
-    "Fate unresolved. The memorial book records her murder. A survivor card for Mrs Emil Bekes matches her year and city but has Nagyszombat as birthplace, not Nagysomkut, and lacks her birth name."
+    "Her married name, birth surname, birth year and city support identification with the widow buried in Debrecen in 1959. The memorial book reports her murder. The survivor card lacks a birth surname and gives a different birthplace."
    ],
    "refs": [
     "S37",
     "S54",
+    "S174",
     "S56",
     "S59",
     "S60",
-    "S61"
+    "S61",
+    "S161"
    ],
    "parents": [
     88
@@ -3874,14 +4227,21 @@ window.familyArchive = {
     "Frankovits Regina",
     "Békés Regina",
     "Békés Emilné",
-    "Frankovics Regina"
+    "Frankovics Regina",
+    "Békés özv. Emilné",
+    "Bekes Emilne"
    ],
    "media": [
     26,
-    27
+    27,
+    53
    ],
    "section": "shoah",
-   "war": "Fate unresolved · conflicting memorial and survivor records"
+   "war": "Likely survived the Shoah · the Debrecen gravestone dated 1959 conflicts with the memorial book",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6588.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6589.jpg"
+   ]
   },
   "72": {
    "sex": "M",
@@ -3908,7 +4268,8 @@ window.familyArchive = {
     "Mandel Lipót"
    ],
    "media": [
-    26
+    26,
+    53
    ]
   },
   "73": {
@@ -3937,7 +4298,8 @@ window.familyArchive = {
     "Békés László"
    ],
    "media": [
-    26
+    26,
+    52
    ]
   },
   "74": {
@@ -4013,7 +4375,8 @@ window.familyArchive = {
     "Baks Kalman"
    ],
    "media": [
-    26
+    26,
+    53
    ],
    "section": "shoah",
    "war": "Shoah victim · died in May 1945 after liberation · Yad Vashem 13742039"
@@ -4675,7 +5038,9 @@ window.familyArchive = {
    ],
    "partners": [],
    "children": [],
-   "siblings": [],
+   "siblings": [
+    290
+   ],
    "other": [],
    "queries": [
     "Békés Imre",
@@ -10348,10 +10713,13 @@ window.familyArchive = {
     "Birth · 1900",
     "Death · 1983"
    ],
-   "notes": [],
+   "notes": [
+    "He took over the marble works in 1936. A history of the firm describes his protection of Jewish workers and his later move to Peru with his Peruvian wife. It does not give her name."
+   ],
    "refs": [
     "S127",
     "S128",
+    "S176",
     "S112",
     "S130"
    ],
@@ -10396,11 +10764,14 @@ window.familyArchive = {
     "Birth · 1902",
     "Death · 1973"
    ],
-   "notes": [],
+   "notes": [
+    "After her brother left Hungary, Alice ran the family works until nationalisation in 1949."
+   ],
    "refs": [
     "S127",
     "S128",
     "S130",
+    "S176",
     "S112"
    ],
    "parents": [
@@ -10948,6 +11319,27 @@ window.familyArchive = {
       "S134",
       "S127"
      ]
+    ],
+    [
+     "Aloysia Sebastiani",
+     "Spelling in her signature as quoted by the family.",
+     [
+      "S130"
+     ]
+    ],
+    [
+     "Lujza Sebastiani",
+     "Given name used in the family account.",
+     [
+      "S130"
+     ]
+    ],
+    [
+     "Gerenday Józsefné",
+     "Married name in Hungarian order.",
+     [
+      "S130"
+     ]
     ]
    ],
    "events": [
@@ -10957,7 +11349,8 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S134",
-    "S127"
+    "S127",
+    "S130"
    ],
    "parents": [
     231,
@@ -10971,6 +11364,8 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Sebastiani Aloisia",
+    "Sebastiani Aloysia",
+    "Sebastiani Lujza",
     "Gerenday Józsefné"
    ],
    "media": [],
@@ -13121,6 +13516,311 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "gerenday"
+  },
+  "284": {
+   "sex": "F",
+   "names": [
+    [
+     "Gizella Böhm",
+     "",
+     [
+      "S159",
+      "S160"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Béla Mandel’s wife. The family notice gives her birth name."
+   ],
+   "refs": [
+    "S159",
+    "S160"
+   ],
+   "parents": [],
+   "partners": [
+    52
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Böhm Gizella",
+    "Mandel Bélané"
+   ],
+   "media": [
+    55,
+    56
+   ],
+   "section": "mandel"
+  },
+  "285": {
+   "sex": "F",
+   "names": [
+    [
+     "Gizella Mandel",
+     "",
+     [
+      "S159",
+      "S160"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Amália’s daughter. She and her husband both appear under the name Mandel."
+   ],
+   "refs": [
+    "S159",
+    "S160",
+    "S19"
+   ],
+   "parents": [
+    29
+   ],
+   "partners": [
+    286
+   ],
+   "children": [],
+   "siblings": [
+    13,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    53,
+    54
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Gizella",
+    "Mandel Gyulané"
+   ],
+   "media": [
+    55,
+    56,
+    57
+   ],
+   "section": "mandel"
+  },
+  "286": {
+   "sex": "M",
+   "names": [
+    [
+     "Gyula Mandel",
+     "",
+     [
+      "S159",
+      "S160"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as the husband of Gizella Mandel in her mother’s death notice."
+   ],
+   "refs": [
+    "S159",
+    "S160"
+   ],
+   "parents": [],
+   "partners": [
+    285
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Gyula"
+   ],
+   "media": [
+    55,
+    57
+   ],
+   "section": "mandel"
+  },
+  "287": {
+   "sex": "F",
+   "names": [
+    [
+     "Rachel",
+     "",
+     [
+      "S169"
+     ]
+    ],
+    [
+     "רחל",
+     "Mother’s name from the cemetery transcription.",
+     [
+      "S169"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named only in Amália’s Hebrew cemetery entry, Malka bat Rachel. Surname and civil name unknown."
+   ],
+   "refs": [
+    "S169"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    29
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [],
+   "media": [],
+   "section": "mandel"
+  },
+  "288": {
+   "sex": "M",
+   "names": [
+    [
+     "Elimelech",
+     "",
+     [
+      "S170"
+     ]
+    ],
+    [
+     "אלימלך",
+     "Father’s name from the cemetery transcription.",
+     [
+      "S170"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Identified by the Hebrew name of his son Ignácz. No civil surname established."
+   ],
+   "refs": [
+    "S170"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    59
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [],
+   "media": [],
+   "section": "debrecen"
+  },
+  "289": {
+   "sex": "F",
+   "names": [
+    [
+     "Gittel Hanna",
+     "",
+     [
+      "S171"
+     ]
+    ],
+    [
+     "גיטל חנה",
+     "Mother’s name from the cemetery transcription.",
+     [
+      "S171"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Regina Kohn’s Hebrew cemetery entry names her as Rivka bat Gittel Hanna. No civil surname established."
+   ],
+   "refs": [
+    "S171"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    60
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [],
+   "media": [],
+   "section": "debrecen"
+  },
+  "290": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Békés",
+     "",
+     [
+      "S165",
+      "S166",
+      "S175"
+     ]
+    ],
+    [
+     "Böske Békés",
+     "The newspaper calls her Böske.",
+     [
+      "S165"
+     ]
+    ],
+    [
+     "בילא רחל בת רבקה",
+     "Hebrew name in the Debrecen cemetery index.",
+     [
+      "S175"
+     ]
+    ],
+    [
+     "Bila Rachel bat Rivka",
+     "Transliteration of the Hebrew cemetery entry.",
+     [
+      "S175"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 18 JAN 1913",
+    "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XIII / 117 / 24."
+   ],
+   "notes": [
+    "The newspaper identifies Böske as Emil’s daughter at the same address as his later death notice. The article gives age 14. The registry column and cemetery give 13.",
+    "Her Hebrew name suggests a mother called Rivka. The evidence does not establish that she was Regina Frankovits."
+   ],
+   "refs": [
+    "S165",
+    "S166",
+    "S175",
+    "S56"
+   ],
+   "parents": [
+    63
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    91
+   ],
+   "other": [],
+   "queries": [
+    "Békés Erzsébet",
+    "Békés Böske"
+   ],
+   "media": [
+    58,
+    59
+   ],
+   "section": "debrecen",
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5152.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5153.jpg"
+   ]
   }
  },
  "sources": {
@@ -14091,6 +14791,137 @@ window.familyArchive = {
     "https://adt.arcanum.com/hu/view/PesterLloyd_1908_10_a/?pg=81",
     "https://adt.arcanum.com/hu/view/PesterLloyd_1908_10-2/?pg=105"
    ]
+  ],
+  "S159": [
+   "Debreczeni Független Újság, 10 May 1904, p. 5. The children of Amália Nagy and their spouses",
+   [
+    "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1904_129.pdf#page=5",
+    "https://epa.oszk.hu/05500/05563/00153/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1904_129.pdf#page=5"
+   ]
+  ],
+  "S160": [
+   "Debreczeni Újság, 10 May 1904, p. 4. Béla and Gizella Böhm, Gizella and Gyula Mandel",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4",
+    "https://epa.oszk.hu/05500/05567/02198/pdf/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4"
+   ]
+  ],
+  "S161": [
+   "Debreczeni Újság, 15 February 1899, p. 5. Fried Ignáczné, her children, their spouses and two grandsons",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5",
+    "https://epa.oszk.hu/05500/05567/00310/pdf/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5"
+   ]
+  ],
+  "S162": [
+   "Debreczeni Független Újság, 17 September 1914, p. 4. The Debrecen burial society commemorates Ignácz Fried",
+   [
+    "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1914_220.pdf#page=4",
+    "https://epa.oszk.hu/05500/05563/03398/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1914_220.pdf#page=4"
+   ]
+  ],
+  "S163": [
+   "Debreczeni Újság, 16 September 1900, p. 5. Death of Dr. Sándor Békés",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1900_254.pdf#page=5",
+    "https://epa.oszk.hu/05500/05567/00875/pdf/EPA05567_debreczeni_ujsag_1900_254.pdf#page=5"
+   ]
+  ],
+  "S164": [
+   "Debreczen, 17 September 1900, p. 5. Death of the lawyer Dr. Sándor Békés on Saturday",
+   [
+    "https://epa.oszk.hu/05500/05565/08119/pdf/EPA05565_debreczen_1900_180.pdf#page=5"
+   ]
+  ],
+  "S165": [
+   "Debreczeni Újság, 19 January 1913, pp. 6–7. Böske, daughter of Emil Békés, and the notice of a death registered as Erzsébet Békés",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1913_015.pdf#page=6",
+    "https://epa.oszk.hu/05500/05567/04822/pdf/EPA05567_debreczeni_ujsag_1913_015.pdf#page=6"
+   ]
+  ],
+  "S166": [
+   "Debreczeni Független Újság, 19 January 1913, pp. 5–6. Böske and the registry column",
+   [
+    "https://epa.oszk.hu/05500/05563/02892/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1913_015.pdf#page=5"
+   ]
+  ],
+  "S167": [
+   "Felsőmagyarországi Hírlap, 16 July 1915, p. 3. Szőllősi Arthur hirtelen halála",
+   [
+    "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_056.pdf#page=3",
+    "https://epa.oszk.hu/03500/03581/01657/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_056.pdf#page=3"
+   ]
+  ],
+  "S168": [
+   "Felsőmagyarországi Hírlap, 23 July 1915, p. 4. Vineyard offered for sale by Özv. Szőllősy Arthurné",
+   [
+    "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4",
+    "https://epa.oszk.hu/03500/03581/01659/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4"
+   ]
+  ],
+  "S169": [
+   "Debrecen Jewish Cemetery, XIII / 120 / 13. Widow of Jakab Mandel, born Nagy Amália",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5261.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5262.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S170": [
+   "Debrecen Jewish Cemetery, XII / 39 / 62. Fried Ignác, died 16 September 1914",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6626.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6627.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S171": [
+   "Debrecen Jewish Cemetery, XII / 32 / 12. Fried Ignáczné, born Kohn Regina, died 13 February 1899",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6030.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6029.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S172": [
+   "Debrecen Jewish Cemetery, XII / 39 / 61. Dr. Békés Sándor, died 15 September 1900",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6628.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9106.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9647.JPG",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S173": [
+   "Debrecen Jewish Cemetery, XII / 39 / 63. Békés Emil, died 20 February 1924",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6624.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6625.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S174": [
+   "Debrecen Jewish Cemetery, XII / 40/a / 45. özv Békés Emilné Frankovics Regina, 24 December 1879 – 5 December 1959",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6588.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6589.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S175": [
+   "Debrecen Jewish Cemetery, XIII / 117 / 24. Békés Erzsébet, died 18 January 1913",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5152.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5153.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S176": [
+   "PestBuda, 20 November 2018. The Gerenday marble works, wartime protection of employees and the family in Peru",
+   [
+    "https://pestbuda.hu/cikk/20181120_anyag_ero_szorgalom_200_evvel_ezelott_szuletett_gerenday_antal_az_elso_magyar_marvanymugyar_alapitoja"
+   ]
   ]
  },
  "album": [
@@ -14953,6 +15784,218 @@ window.familyArchive = {
    "credit": "Debreczen · page 6 · National Széchényi Library, EPA",
    "url": "archive/sources/EPA05565_debreczen_1907_293.pdf#page=6",
    "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-1.png",
+   "title": "Regina Kohn’s six sons",
+   "date": "15 Feb 1899",
+   "caption": "The report calls their mother Fried Ignáczné. It describes Sándor as a lawyer, Lajos as a merchant and Gyula as an actor. The family announcement begins below.",
+   "ids": [
+    60,
+    59,
+    61,
+    62,
+    63,
+    64,
+    65,
+    55,
+    69,
+    73
+   ],
+   "credit": "Debreczeni Újság · page 5 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-2.png",
+   "title": "The Fried and Békés households",
+   "date": "15 Feb 1899",
+   "caption": "The notice continues with Adolf, Emil, Lajos and their families, then Sándor, Gyula, Gizella, Ida and Lilla. The funeral was to leave from Varga utca 11.",
+   "ids": [
+    60,
+    62,
+    70,
+    74,
+    63,
+    71,
+    55,
+    54,
+    64,
+    65,
+    66,
+    72,
+    67,
+    68
+   ],
+   "credit": "Debreczeni Újság · page 5 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/sandor.png",
+   "title": "Dr. Sándor Békés",
+   "date": "16 Sep 1900",
+   "caption": "The newspaper reports that the young Debrecen lawyer fell ill just after his engagement and died the previous afternoon.",
+   "ids": [
+    64
+   ],
+   "credit": "Debreczeni Újság · page 5 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1900_254.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-two-couples.png",
+   "title": "Amália Nagy’s family notice",
+   "date": "10 May 1904",
+   "caption": "The two consecutive couples are Béla Mandel with Gizella Böhm and Gizella Mandel with Gyula Mandel. Róza and Arthur are named earlier in the list.",
+   "ids": [
+    29,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    13,
+    3,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    284,
+    285,
+    286,
+    53,
+    54,
+    55
+   ],
+   "credit": "Debreczeni Független Újság · page 5 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1904_129.pdf#page=5",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-2.png",
+   "title": "The second list of children and spouses",
+   "date": "10 May 1904",
+   "caption": "The newspaper names the husbands of Margit and Vilma by occupation. The announcement lists the couples and breaks at the name of Gizella Mandel’s husband.",
+   "ids": [
+    29,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    13,
+    3,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    284,
+    285
+   ],
+   "credit": "Debreczeni Újság · page 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-3.png",
+   "title": "The end of the Mandel announcement",
+   "date": "10 May 1904",
+   "caption": "The continuation begins with Gyula Mandel and ends with Pál, Margit and her husband Lajos Békés. It identifies the deceased as Jakab Mandel’s widow, born Amália Nagy.",
+   "ids": [
+    29,
+    28,
+    285,
+    286,
+    53,
+    54,
+    55
+   ],
+   "credit": "Debreczeni Újság · page 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/erzsi-1913.png",
+   "title": "Emil’s daughter Böske",
+   "date": "19 Jan 1913",
+   "caption": "Her father is named as Emil Békés. The report gives age 14 and announces the funeral from Vörösmarthy utca 1. The registry column gives age 13.",
+   "ids": [
+    63,
+    290
+   ],
+   "credit": "Debreczeni Újság · page 6 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1913_015.pdf#page=6",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/reg-13.png",
+   "title": "Erzsébet Békés in the register column",
+   "date": "19 Jan 1913",
+   "caption": "On the page after the account of Böske, the newspaper lists Erzsébet Békés, Jewish, aged 13. The cemetery gives the same name and age.",
+   "ids": [
+    290
+   ],
+   "credit": "Debreczeni Újság · page 7 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1913_015.pdf#page=7",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/ignacz-1914.png",
+   "title": "Ignácz Fried and the Chevra Kadisha",
+   "date": "17 Sep 1914",
+   "caption": "Debrecen’s Jewish burial society commemorates a member who died on 16 September in his 80th year.",
+   "ids": [
+    59
+   ],
+   "credit": "Debreczeni Független Újság · page 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1914_220.pdf#page=4",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/arthur-1915.png",
+   "title": "Arthur’s last visit to his vineyard",
+   "date": "16 Jul 1915",
+   "caption": "A local account describes Arthur’s journey home by carriage and his work as a bank director and city representative.",
+   "ids": [
+    3
+   ],
+   "credit": "Felsőmagyarországi Hírlap · page 3 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_056.pdf#page=3",
+   "license": "Historical newspaper excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/vineyard-1915.png",
+   "title": "Róza’s vineyard advertisement",
+   "date": "23 Jul 1915",
+   "caption": "Özv. Szőllősy Arthurné offered the Szemszúró vineyard for sale, in whole or in part. Whether it sold is unknown.",
+   "ids": [
+    13
+   ],
+   "credit": "Felsőmagyarországi Hírlap · page 4 · National Széchényi Library, EPA",
+   "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4",
+   "license": "Historical newspaper excerpt"
   }
  ],
  "timeline": [
@@ -15363,6 +16406,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    287
+   ]
+  },
+  {
+   "ids": [
     226
    ]
   },
@@ -15425,6 +16473,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 93
+  },
+  {
+   "ids": [
+    288
+   ]
+  },
+  {
+   "ids": [
+    289
+   ]
   },
   {
    "ids": [
@@ -15758,13 +16816,28 @@ window.familyArchive = {
   },
   {
    "ids": [
-    52
-   ]
+    52,
+    284
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 116
   },
   {
    "ids": [
     53
    ]
+  },
+  {
+   "ids": [
+    286,
+    285
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 117
   },
   {
    "ids": [
@@ -16028,16 +17101,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    71,
-    63
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 30
-  },
-  {
-   "ids": [
     156,
     163
    ],
@@ -16045,6 +17108,16 @@ window.familyArchive = {
    "place": "",
    "date": "1920",
    "family": 61
+  },
+  {
+   "ids": [
+    71,
+    63
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 30
   },
   {
    "ids": [
@@ -16189,6 +17262,11 @@ window.familyArchive = {
   {
    "ids": [
     73
+   ]
+  },
+  {
+   "ids": [
+    290
    ]
   },
   {
@@ -18457,20 +19535,6 @@ window.familyArchive = {
   {
    "key": [
     1879,
-    0,
-    0
-   ],
-   "date": "1879",
-   "kind": "Birth",
-   "ids": [
-    71
-   ],
-   "place": "Nagysomkut",
-   "group": null
-  },
-  {
-   "key": [
-    1879,
     9,
     15
    ],
@@ -18480,6 +19544,20 @@ window.familyArchive = {
     156
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1879,
+    12,
+    24
+   ],
+   "date": "24 December 1879",
+   "kind": "Birth",
+   "ids": [
+    71
+   ],
+   "place": "Nagysomkut",
    "group": null
   },
   {
@@ -19046,6 +20124,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1900,
+    9,
+    15
+   ],
+   "date": "15 September 1900",
+   "kind": "Death",
+   "ids": [
+    64
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1901,
     0,
     0
@@ -19306,6 +20398,20 @@ window.familyArchive = {
   {
    "key": [
     1913,
+    1,
+    18
+   ],
+   "date": "18 January 1913",
+   "kind": "Death",
+   "ids": [
+    290
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1913,
     2,
     6
    ],
@@ -19346,6 +20452,20 @@ window.familyArchive = {
    ],
    "place": "Sátoraljaújhely, Hungary",
    "group": 3
+  },
+  {
+   "key": [
+    1914,
+    9,
+    16
+   ],
+   "date": "16 September 1914",
+   "kind": "Death",
+   "ids": [
+    59
+   ],
+   "place": "",
+   "group": null
   },
   {
    "key": [
@@ -19864,6 +20984,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     156
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1959,
+    12,
+    5
+   ],
+   "date": "5 December 1959",
+   "kind": "Death",
+   "ids": [
+    71
    ],
    "place": "",
    "group": null

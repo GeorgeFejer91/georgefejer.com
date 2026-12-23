@@ -99,6 +99,16 @@
 2 NOTE Ministry decree 20021/1868.
 2 SOUR @S32@
 1 SOUR @S33@
+1 NAME Arthur /Szőllőssy/
+2 NOTE Spelling in his mother-in-law’s death notice.
+2 SOUR @S159@
+1 NAME Arthur /Szöllősy/
+2 NOTE Variant in the second printing of the notice.
+2 SOUR @S160@
+1 OCCU City representative in Sátoraljaújhely
+2 SOUR @S167@
+1 NOTE The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year.
+1 SOUR @S167@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -371,6 +381,13 @@
 1 SOUR @S136@
 1 SOUR @S137@
 1 SOUR @S141@
+1 SOUR @S159@
+1 SOUR @S160@
+1 NAME Özv. /Szőllősy/ Arthurné
+2 NOTE Widowed form used in a vineyard advertisement.
+2 SOUR @S168@
+1 NOTE A week after Arthur’s death his widow offered the Szemszúró vineyard for sale, in whole or in part. The outcome is unknown.
+1 SOUR @S168@
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
@@ -675,6 +692,22 @@
 1 NAME /Mandel/ Jakabné
 2 NOTE Married name in Hungarian order
 2 SOUR @S19@
+1 SOUR @S159@
+1 SOUR @S160@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XIII / 120 / 13.
+2 SOUR @S169@
+1 NAME özv. /Mandel/ Jakabné
+2 NOTE Widowed form on the announcement.
+2 SOUR @S159@
+1 NAME מלכה בת רחל
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S169@
+1 NAME Malka bat Rachel
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S169@
+1 FAMC @F118@
 0 @I30@ INDI
 1 NAME Ábrahám /Mandel/
 1 SEX M
@@ -814,6 +847,9 @@
 1 SEX M
 1 FAMS @F17@
 1 SOUR @S19@
+1 NAME Hermann /Fuchs/
+2 NOTE Variant given name in the newspaper.
+2 SOUR @S160@
 0 @I42@ INDI
 1 NAME Mihály /Mandel/
 1 SEX M
@@ -887,12 +923,20 @@
 1 SEX M
 1 FAMS @F22@
 1 SOUR @S19@
+1 NAME Dr. Miklós /Berkovits/
+2 NOTE Title in the notice for Amália Nagy.
+2 SOUR @S159@
+1 NAME Dr. Miklós /Berkovics/
+2 NOTE Spelling in the account preceding the family announcement.
+2 SOUR @S160@
+1 OCCU Physician in Nagyvárad
+2 SOUR @S160@
 0 @I52@ INDI
 1 NAME Béla /Mandel/
 1 SEX M
-1 NOTE The wording following his name is ambiguous. No spouse assigned.
 1 FAMC @F15@
 1 SOUR @S19@
+1 FAMS @F116@
 0 @I53@ INDI
 1 NAME Pál /Mandel/
 1 SEX M
@@ -923,6 +967,9 @@
 2 DATE 1869
 2 PLAC Debrecen, Hungary
 2 SOUR @S38@
+1 OCCU Clothing merchant in Debrecen
+2 SOUR @S160@
+1 SOUR @S161@
 0 @I56@ INDI
 1 NAME /Gutman/
 1 NAME Hänese /Gutman/
@@ -960,15 +1007,54 @@
 1 SEX M
 1 SOUR @S37@
 1 FAMS @F27@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XII / 39 / 62.
+2 SOUR @S170@
+1 NAME Ignác /Fried/
+2 NOTE Spelling in the cemetery index.
+2 SOUR @S170@
+1 NAME יצחק בן אלימלך
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S170@
+1 NAME Yitzchak ben Elimelech
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S170@
+1 FAMC @F119@
+1 DEAT
+2 DATE 16 SEP 1914
+2 SOUR @S162@
+2 SOUR @S170@
+1 SOUR @S161@
+1 NOTE The Chevra Kadisha reported his death in his 80th year and announced a funeral from Piac utca 40 for 17 September. He lies between Sándor and Emil.
+1 SOUR @S162@
 0 @I60@ INDI
+1 NAME Regina /Kohn/
+2 SOUR @S171@
 1 NAME /Fried/ Ignáczné
+2 SOUR @S37@
+2 SOUR @S161@
 1 SEX F
 1 SOUR @S37@
 1 DEAT
 2 DATE 13 FEB 1899
 2 SOUR @S37@
-1 NOTE Only her married name is known. Her birth surname is unknown.
+1 NOTE The stone gives her birth name and says she lived 58 years. Her death notice gives her 58th year and her 40th year of marriage.
 1 FAMS @F27@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XII / 32 / 12.
+2 SOUR @S171@
+1 NAME /Fried/ Ignácné
+2 NOTE Married form in the cemetery index.
+2 SOUR @S171@
+1 NAME רבקה בת גיטל חנה
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S171@
+1 NAME Rivka bat Gittel Hanna
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S171@
+1 FAMC @F120@
 0 @I61@ INDI
 1 NAME Márton /Békés/
 1 SEX M
@@ -1023,6 +1109,19 @@
 2 NOTE His family reported his age as 53.
 2 SOUR @S56@
 1 SOUR @S56@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XII / 39 / 63.
+2 SOUR @S173@
+1 NAME משה בן יצחק רבקה
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S173@
+1 NAME Moshe ben Yitzchak Rivka
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S173@
+1 NOTE His Hebrew entry names Yitzchak and Rivka, matching both parents. The cemetery gives his age as 55 and the family notice gives 53.
+1 SOUR @S161@
+1 FAMS @F121@
 0 @I64@ INDI
 1 NAME Sándor /Békés/
 1 SEX M
@@ -1040,6 +1139,27 @@
 2 DATE 1871
 2 PLAC Debrecen, Hungary
 2 SOUR @S38@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XII / 39 / 61.
+2 SOUR @S172@
+1 NAME Dr. Sándor /Békés/
+2 NOTE Professional title in his mother’s death notice.
+2 SOUR @S161@
+1 NAME חיים בן יצחק
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S172@
+1 NAME Chaim ben Yitzchak
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S172@
+1 OCCU Lawyer in Debrecen
+2 SOUR @S161@
+1 DEAT
+2 DATE 15 SEP 1900
+2 SOUR @S172@
+2 SOUR @S163@
+2 SOUR @S164@
+1 NOTE He died soon after his engagement. The cemetery gives age 27, which conflicts with the year 1871 in the name-change index.
 0 @I65@ INDI
 1 NAME Gyula /Békés/
 1 SEX M
@@ -1059,6 +1179,7 @@
 2 SOUR @S38@
 1 OCCU Actor
 2 SOUR @S37@
+1 SOUR @S161@
 0 @I66@ INDI
 1 NAME Gizella /Fried/
 1 SEX F
@@ -1078,6 +1199,7 @@
 1 SEX F
 1 SOUR @S37@
 1 FAMC @F27@
+1 SOUR @S161@
 0 @I69@ INDI
 1 NAME Fanny /Kohn/
 1 SEX F
@@ -1106,8 +1228,10 @@
 2 NOTE Married surname in the Debrecen memorial book index.
 2 SOUR @S54@
 1 BIRT
-2 DATE 1879
+2 DATE 24 DEC 1879
 2 PLAC Nagysomkut
+2 NOTE Day and month from the gravestone. Birthplace from the disputed memorial entry.
+2 SOUR @S174@
 2 SOUR @S54@
 1 NAME /Békés/ Emilné
 2 NOTE Married name in the 1924 notice, prefixed özv. for widow.
@@ -1116,11 +1240,26 @@
 2 NOTE Her son’s memorial and labour battalion entries.
 2 SOUR @S59@
 2 SOUR @S60@
-1 NOTE Fate unresolved. The memorial book records her murder. A survivor card for Mrs Emil Bekes matches her year and city but has Nagyszombat as birthplace, not Nagysomkut, and lacks her birth name.
+1 NOTE Her married name, birth surname, birth year and city support identification with the widow buried in Debrecen in 1959. The memorial book reports her murder. The survivor card lacks a birth surname and gives a different birthplace.
 1 SOUR @S56@
 1 SOUR @S61@
 1 SOUR @S54@
 1 FAMC @F36@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XII / 40/a / 45.
+2 SOUR @S174@
+1 NAME özv. /Békés/ Emilné
+2 NOTE Widowed form in the cemetery index.
+2 SOUR @S174@
+1 NAME /Bekes/ Emilne
+2 NOTE Unaccented inscription on her gravestone.
+2 SOUR @S174@
+1 DEAT
+2 DATE 5 DEC 1959
+2 SOUR @S174@
+2 NOTE Strong cemetery match. The dates imply age 79, while the register gives 80. A civil death record would help resolve the conflict.
+1 SOUR @S161@
 0 @I72@ INDI
 1 NAME Lipót /Mandel/
 1 SEX M
@@ -2875,6 +3014,8 @@
 2 NOTE Family nickname.
 2 SOUR @S127@
 1 FAMC @F91@
+1 NOTE He took over the marble works in 1936. A history of the firm describes his protection of Jewish workers and his later move to Peru with his Peruvian wife. It does not give her name.
+1 SOUR @S176@
 0 @I217@ INDI
 1 NAME Alice /Gerenday/
 2 SOUR @S127@
@@ -2892,6 +3033,8 @@
 2 SOUR @S130@
 1 FAMC @F91@
 1 FAMS @F92@
+1 NOTE After her brother left Hungary, Alice ran the family works until nationalisation in 1949.
+1 SOUR @S176@
 0 @I218@ INDI
 1 NAME Dr. István /Lukácsy/
 2 SOUR @S130@
@@ -3055,6 +3198,15 @@
 2 SOUR @S134@
 1 FAMS @F97@
 1 FAMC @F98@
+1 NAME Aloysia /Sebastiani/
+2 NOTE Spelling in her signature as quoted by the family.
+2 SOUR @S130@
+1 NAME Lujza /Sebastiani/
+2 NOTE Given name used in the family account.
+2 SOUR @S130@
+1 NAME /Gerenday/ Józsefné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S130@
 0 @I231@ INDI
 1 NAME József /Sebastiani/
 2 SOUR @S134@
@@ -3618,6 +3770,82 @@
 2 PLAC Gödöllő
 2 SOUR @S133@
 1 FAMC @F115@
+0 @I284@ INDI
+1 NAME Gizella /Böhm/
+2 SOUR @S159@
+2 SOUR @S160@
+1 SEX F
+1 NOTE Béla Mandel’s wife. The family notice gives her birth name.
+1 FAMS @F116@
+0 @I285@ INDI
+1 NAME Gizella /Mandel/
+2 SOUR @S159@
+2 SOUR @S160@
+1 SEX F
+1 NOTE Amália’s daughter. She and her husband both appear under the name Mandel.
+1 FAMC @F15@
+1 FAMS @F117@
+0 @I286@ INDI
+1 NAME Gyula /Mandel/
+2 SOUR @S159@
+2 SOUR @S160@
+1 SEX M
+1 NOTE Named as the husband of Gizella Mandel in her mother’s death notice.
+1 FAMS @F117@
+0 @I287@ INDI
+1 NAME Rachel
+2 SOUR @S169@
+1 SEX F
+1 NOTE Named only in Amália’s Hebrew cemetery entry, Malka bat Rachel. Surname and civil name unknown.
+1 NAME רחל
+2 NOTE Mother’s name from the cemetery transcription.
+2 SOUR @S169@
+1 FAMS @F118@
+0 @I288@ INDI
+1 NAME Elimelech
+2 SOUR @S170@
+1 SEX M
+1 NOTE Identified by the Hebrew name of his son Ignácz. No civil surname established.
+1 NAME אלימלך
+2 NOTE Father’s name from the cemetery transcription.
+2 SOUR @S170@
+1 FAMS @F119@
+0 @I289@ INDI
+1 NAME Gittel Hanna
+2 SOUR @S171@
+1 SEX F
+1 NOTE Regina Kohn’s Hebrew cemetery entry names her as Rivka bat Gittel Hanna. No civil surname established.
+1 NAME גיטל חנה
+2 NOTE Mother’s name from the cemetery transcription.
+2 SOUR @S171@
+1 FAMS @F120@
+0 @I290@ INDI
+1 NAME Erzsébet /Békés/
+2 SOUR @S165@
+2 SOUR @S166@
+2 SOUR @S175@
+1 SEX F
+1 NOTE The newspaper identifies Böske as Emil’s daughter at the same address as his later death notice. The article gives age 14. The registry column and cemetery give 13.
+1 NAME Böske /Békés/
+2 NOTE The newspaper calls her Böske.
+2 SOUR @S165@
+1 NAME בילא רחל בת רבקה
+2 NOTE Hebrew name in the Debrecen cemetery index.
+2 SOUR @S175@
+1 NAME Bila Rachel bat Rivka
+2 NOTE Transliteration of the Hebrew cemetery entry.
+2 SOUR @S175@
+1 DEAT
+2 DATE 18 JAN 1913
+2 SOUR @S175@
+2 SOUR @S165@
+1 NOTE Her Hebrew name suggests a mother called Rivka. The evidence does not establish that she was Regina Frankovits.
+1 SOUR @S56@
+1 BURI
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Plot XIII / 117 / 24.
+2 SOUR @S175@
+1 FAMC @F121@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -3739,6 +3967,7 @@
 1 CHIL @I48@
 1 CHIL @I50@
 1 CHIL @I52@
+1 CHIL @I285@
 1 CHIL @I53@
 1 CHIL @I54@
 1 NOTE Children identified through their mother’s 1904 death notice. Jakab was her husband. Paternity has not been separately established for these children.
@@ -3808,6 +4037,7 @@
 1 CHIL @I68@
 1 SOUR @S37@
 1 NOTE This is the Debrecen household. No kinship with József Fried has been established.
+1 SOUR @S161@
 0 @F28@ FAM
 1 HUSB @I61@
 1 WIFE @I69@
@@ -4413,6 +4643,34 @@
 1 CHIL @I282@
 1 CHIL @I283@
 1 SOUR @S133@
+0 @F116@ FAM
+1 HUSB @I52@
+1 WIFE @I284@
+1 SOUR @S159@
+1 SOUR @S160@
+0 @F117@ FAM
+1 HUSB @I286@
+1 WIFE @I285@
+1 SOUR @S159@
+1 SOUR @S160@
+0 @F118@ FAM
+1 WIFE @I287@
+1 CHIL @I29@
+1 SOUR @S169@
+0 @F119@ FAM
+1 HUSB @I288@
+1 CHIL @I59@
+1 SOUR @S170@
+0 @F120@ FAM
+1 WIFE @I289@
+1 CHIL @I60@
+1 SOUR @S171@
+0 @F121@ FAM
+1 HUSB @I63@
+1 CHIL @I290@
+1 SOUR @S165@
+1 SOUR @S166@
+1 SOUR @S56@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -4914,4 +5172,81 @@
 1 TITL Pester Lloyd, October 1908, Schnitzer family death notice, public previews, possible Weisz relatives
 1 NOTE https://adt.arcanum.com/hu/view/PesterLloyd_1908_10_a/?pg=81
 1 NOTE https://adt.arcanum.com/hu/view/PesterLloyd_1908_10-2/?pg=105
+0 @S159@ SOUR
+1 TITL Debreczeni Független Újság, 10 May 1904, p. 5. The children of Amália Nagy and their spouses
+1 NOTE archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1904_129.pdf#page=5
+1 NOTE https://epa.oszk.hu/05500/05563/00153/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1904_129.pdf#page=5
+0 @S160@ SOUR
+1 TITL Debreczeni Újság, 10 May 1904, p. 4. Béla and Gizella Böhm, Gizella and Gyula Mandel
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4
+1 NOTE https://epa.oszk.hu/05500/05567/02198/pdf/EPA05567_debreczeni_ujsag_1904_136.pdf#page=4
+0 @S161@ SOUR
+1 TITL Debreczeni Újság, 15 February 1899, p. 5. Fried Ignáczné, her children, their spouses and two grandsons
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5
+1 NOTE https://epa.oszk.hu/05500/05567/00310/pdf/EPA05567_debreczeni_ujsag_1899_046.pdf#page=5
+0 @S162@ SOUR
+1 TITL Debreczeni Független Újság, 17 September 1914, p. 4. The Debrecen burial society commemorates Ignácz Fried
+1 NOTE archive/sources/EPA05563_debreczeni_fuggetlen_ujsag_1914_220.pdf#page=4
+1 NOTE https://epa.oszk.hu/05500/05563/03398/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1914_220.pdf#page=4
+0 @S163@ SOUR
+1 TITL Debreczeni Újság, 16 September 1900, p. 5. Death of Dr. Sándor Békés
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1900_254.pdf#page=5
+1 NOTE https://epa.oszk.hu/05500/05567/00875/pdf/EPA05567_debreczeni_ujsag_1900_254.pdf#page=5
+0 @S164@ SOUR
+1 TITL Debreczen, 17 September 1900, p. 5. Death of the lawyer Dr. Sándor Békés on Saturday
+1 NOTE https://epa.oszk.hu/05500/05565/08119/pdf/EPA05565_debreczen_1900_180.pdf#page=5
+0 @S165@ SOUR
+1 TITL Debreczeni Újság, 19 January 1913, pp. 6–7. Böske, daughter of Emil Békés, and the notice of a death registered as Erzsébet Békés
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1913_015.pdf#page=6
+1 NOTE https://epa.oszk.hu/05500/05567/04822/pdf/EPA05567_debreczeni_ujsag_1913_015.pdf#page=6
+0 @S166@ SOUR
+1 TITL Debreczeni Független Újság, 19 January 1913, pp. 5–6. Böske and the registry column
+1 NOTE https://epa.oszk.hu/05500/05563/02892/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1913_015.pdf#page=5
+0 @S167@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 16 July 1915, p. 3. Szőllősi Arthur hirtelen halála
+1 NOTE archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_056.pdf#page=3
+1 NOTE https://epa.oszk.hu/03500/03581/01657/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_056.pdf#page=3
+0 @S168@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 23 July 1915, p. 4. Vineyard offered for sale by Özv. Szőllősy Arthurné
+1 NOTE archive/sources/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4
+1 NOTE https://epa.oszk.hu/03500/03581/01659/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_058.pdf#page=4
+0 @S169@ SOUR
+1 TITL Debrecen Jewish Cemetery, XIII / 120 / 13. Widow of Jakab Mandel, born Nagy Amália
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5261.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5262.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S170@ SOUR
+1 TITL Debrecen Jewish Cemetery, XII / 39 / 62. Fried Ignác, died 16 September 1914
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6626.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6627.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S171@ SOUR
+1 TITL Debrecen Jewish Cemetery, XII / 32 / 12. Fried Ignáczné, born Kohn Regina, died 13 February 1899
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6030.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6029.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S172@ SOUR
+1 TITL Debrecen Jewish Cemetery, XII / 39 / 61. Dr. Békés Sándor, died 15 September 1900
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6628.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9106.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/9647.JPG
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S173@ SOUR
+1 TITL Debrecen Jewish Cemetery, XII / 39 / 63. Békés Emil, died 20 February 1924
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6624.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6625.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S174@ SOUR
+1 TITL Debrecen Jewish Cemetery, XII / 40/a / 45. özv Békés Emilné Frankovics Regina, 24 December 1879 – 5 December 1959
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6588.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/6589.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S175@ SOUR
+1 TITL Debrecen Jewish Cemetery, XIII / 117 / 24. Békés Erzsébet, died 18 January 1913
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5152.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/5153.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S176@ SOUR
+1 TITL PestBuda, 20 November 2018. The Gerenday marble works, wartime protection of employees and the family in Peru
+1 NOTE https://pestbuda.hu/cikk/20181120_anyag_ero_szorgalom_200_evvel_ezelott_szuletett_gerenday_antal_az_elso_magyar_marvanymugyar_alapitoja
 0 TRLR

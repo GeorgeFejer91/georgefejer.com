@@ -19,7 +19,7 @@
     a.href = url;
     return a;
   }
-  const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9\u05d0-\u05ea]+/g,' ').trim();
   const names = p => [...new Set(p.names.map(n => n[0]))];
   const branchLabels = {
     125:'born 1910',126:'wife of Béla Somogyi',137:'born 1846',139:'born 1822',141:'died 1835',
@@ -167,7 +167,9 @@
     for (const [name,note,refs] of p.names) {
       const row=el('div','','name-entry');
       const label=el('div');
-      label.append(el('strong',name));
+      const variant=el('strong',name);
+      variant.dir='auto';
+      label.append(variant);
       if(note)label.append(el('small',note));
       row.append(label);
       if(refs.length) {
@@ -209,6 +211,17 @@
       block.append(...p.media.map(i=>photo(i,p.media)));
       content.append(el('h3','Images and records'),block);
     }
+    if(p.grave) {
+      const row=el('div','','relations graves');
+      row.append(el('strong','Debrecen Jewish Cemetery'));
+      p.grave.forEach((url,j)=>{
+        const a=link('Photograph '+(j+1)+' ↗',url);
+        a.target='_blank';
+        a.rel='noopener noreferrer';
+        row.append(a);
+      });
+      content.append(el('h3','Gravestone photographs'),row);
+    }
     const forms=p.queries.filter(q=>q.endsWith('né')&&!names(p).includes(q));
     if(forms.length) content.append(el('p','Possible married forms for searching only · '+forms.join(' · '),'credits'));
     content.append(el('h3','Sources'));
@@ -217,7 +230,8 @@
       const row=el('p','','reference');
       const path=refs[0];
       row.append(path?link(name,path):name);
-      if(refs[1])row.append(' · ',link(refs[1].endsWith('.xls')?'Download index (XLS)':'Online source',refs[1]));
+      if(path?.startsWith('https://gis.erda.hu/'))row.append(' · ',link('Search cemetery',refs.at(-1)));
+      else if(refs[1])row.append(' · ',link(refs[1].endsWith('.xls')?'Download index (XLS)':'Online source',refs[1]));
       content.append(row);
     }
   }
@@ -532,10 +546,10 @@
       branch==='Core'&&(b<=10||[56,57,89,90].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108)||
-      branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94)||
+      branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||
       branch==='Reichman'&&([6,7,9].includes(b)||b>=75&&b<=87);
   }
   const all=[...document.querySelectorAll('.person')].map(b=>Number(b.dataset.person));
