@@ -174,10 +174,17 @@
     }
     content.append(variants);
     for(const s of [...p.events,...p.notes])content.append(el('p',s));
+    const household=home.get(id);
+    if(household?.union){
+      const other=household.ids.find(i=>i!==id);
+      const marriage=el('div','','relations');
+      marriage.append(el('strong',household.union),related(other));
+      content.append(marriage);
+    }
     if(p.section)content.append(link('Read the family history →','archive/research.html#'+p.section));
     if(id===4 || id===13)content.append(el('p','Arthur was Ilona’s father. Róza’s maternity for Ilona is unverified.'));
     for(const [key,label] of [['parents','Parents recorded'],['partners','Spouse'],['children','Children'],['siblings','Shared parent']]) {
-      if(!p[key].length)continue;
+      if(!p[key].length||key==='partners'&&household?.union)continue;
       const row=el('div','','relations');
       row.append(el('strong',label),...p[key].map(related));content.append(row);
     }
@@ -221,30 +228,7 @@
     $('expand').hidden=set.length<=8;
     $('expand').textContent=moreImages?'Show fewer images':'Show all '+set.length+' images';
   }
-  // Lay out the central family once. Use confirmed links before possible ones
-  // so a shorter, speculative path never replaces a documented relationship.
-  const core = [1,56,3,2,4,5,57,10];
-  const order = [...core], path = new Map(), folds = new Map(), nodes = new Map();
-  const children = new Map(Object.keys(people).map(i => [Number(i),[]]));
-  const given = i => names(people[i])[0].replace(/^Dr\. /,'').split(' ')[0];
-  const relation = (kind,i) => {
-    const f=people[i].sex==='F';
-    return {parents:f?'Mother':'Father',partners:f?'Wife':'Husband',children:f?'Daughter':'Son'}[kind];
-  };
-  function links(i) {
-    const p=people[i];
-    return ['parents','partners','children'].flatMap(k=>p[k].map(j=>[j,relation(k,j)])).concat(p.other);
-  }
-  for(const allowTentative of [false,true]) {
-    for(const i of order) {
-      for(const [j,label] of links(i)) {
-        if(core.includes(j)||path.has(j)||(!allowTentative && /probable|possible/i.test(label)))continue;
-        path.set(j,i);
-        children.get(i).push([j,label]);
-        order.push(j);
-      }
-    }
-  }
+  // Timeline layout and profile buttons
   const years = p => {
     const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.match(/\b(\d{4})\b/)?.[1];
     const b=year('Birth'),d=year('Death');
@@ -277,70 +261,237 @@
     box.append(card);
     return box;
   }
-  function populate(parent,host) {
-    const list=el('ul','','limbs');
-    for(const [i,label] of children.get(parent)) {
-      const item=el('li','','twig');
-      if(/possible|probable/i.test(label))item.classList.add('tentative');
-      const both=people[i].parents.length===2 && people[i].parents.includes(parent);
-      const grand=label==='Grandchild'&&people[i].other.filter(([,r])=>r==='Grandmother'||r==='Grandfather').length===2;
-      const pair=both?people[i].parents:grand?people[i].other.filter(([,r])=>r==='Grandmother'||r==='Grandfather').map(([j])=>j):[parent];
-      const box=person(i,label+' of '+pair.map(given).join(' and '));
-      item.append(box);
-      // Spouses, siblings with a second recorded parent and repeated ancestors
-      // share one profile. Cross-links return to its existing place in the tree.
-      for(const [j,rel] of links(i)) {
-        if(pair.includes(j)||path.get(j)===i||path.get(j)===parent)continue;
-        if((people[i].children.includes(j)||rel==='Grandchild') && path.has(j))continue;
-        const text=rel+' · '+names(people[j])[0]+' ↗';
-        box.append(button(text,()=>locate(j),'cross'));
+  // A row is a documented couple, a pair of parents, or one person.
+  // Never join a child to the second spouse just because the pair is shown.
+  const {timeline,events}=window.familyArchive;
+  const nodes=new Map(),home=new Map(),rowFor=new Map();
+  const births=new Map(events.filter(e=>e.kind==='Birth').map(e=>[e.ids[0],e]));
+  const principal=new Set([1,56,11,12,3,13,2,4,5,57,10]);
+  for(const g of timeline)for(const id of g.ids)home.set(id,g);
+  const familyName=i=>names(people[i])[0];
+  function jumpLink(label,id,cls){
+    const target=button(label,()=>locate(id),cls);
+    target.dataset.target=id;
+    return target;
+  }
+  const arrows=(ids,side='up')=>{
+    const nav=el('div','','generation '+side);
+    nav.setAttribute('role','group');
+    nav.setAttribute('aria-label',side==='up'?'Parents':'Children');
+    for(const id of ids)nav.append(jumpLink((side==='up'?'↑ ':'↓ ')+familyName(id),id,'connection'));
+    return nav;
+  };
+  function addPartners(host,g,forEvent=false){
+    const paired=g.ids.length===2;
+    const pair=el('div','',paired?'partners':'individual');
+    if(g.family===3&&!forEvent)pair.id='couple';
+    for(const id of g.ids){
+      if(forEvent){
+        pair.append(related(id));
+      }else{
+        const node=person(id);node.dataset.id=id;
+        const p=people[id];
+        if(p.parents.length)node.prepend(arrows(p.parents));
+        const other=p.other.filter(([,role])=>/father|mother|sister/i.test(role));
+        for(const [j,label] of other){
+          const a=jumpLink(label+' · '+familyName(j),j,'connection');
+          if(/probable|possible/i.test(label))a.classList.add('tentative');
+          node.append(a);
+        }
+        pair.append(node);
       }
-      if(children.get(i).length) {
-        const branch=populate(i,item);
-        branch.id='kin-'+i;
-        const count=branch.querySelectorAll('.person').length;
-        const toggle=button('',()=>{
-          const top=toggle.getBoundingClientRect().top;
-          setOpen(i,branch.hidden);
-          // Keep the control under the reader when a flex row splits.
-          window.scrollBy(0,toggle.getBoundingClientRect().top-top);
-        },'toggle');
-        toggle.setAttribute('aria-controls',branch.id);
-        folds.set(i,{toggle,branch,count});
-        box.append(toggle);
-        setOpen(i,false);
-      }
-      list.append(item);
     }
-    host.append(list);
-    return list;
+    if(paired){
+      const marker=el('span','',g.family===24?'common-child':'rings');
+      marker.setAttribute('aria-hidden','true');
+      pair.insertBefore(marker,pair.lastChild);
+    }
+    host.append(pair);
+    if(!paired||forEvent)return;
+    const label=g.family===3?link(g.union,'archive/sources/EPA04772_zemplen_1914_014.pdf#page=2'):el('span',g.union);
+    label.className='union';
+    host.append(label);
   }
-  function setOpen(i,expanded) {
-    const {branch,toggle,count}=folds.get(i);
-    if(branch.hidden===!expanded&&toggle.hasAttribute('aria-expanded'))return;
-    branch.hidden=!expanded;
-    toggle.setAttribute('aria-expanded',expanded);
-    const action=expanded?'− Hide':'+ Show';
-    toggle.textContent=action+' '+count+(count===1?' relative':' relatives');
-    toggle.setAttribute('aria-label',toggle.textContent+' · '+title(i));
-    updateExpand();
+  function household(g){
+    const row=el('div','','household');
+    if(g.family)row.dataset.family=g.family;
+    if(g.ids.some(i=>principal.has(i)))row.classList.add('main-line');
+    const first=births.get(g.ids[0]);
+    const when=el('div',first?first.date.replace(/.*?(\d{4})$/,'$1'):'','time');
+    if(first?.date.startsWith('c.'))when.textContent='c. '+when.textContent;
+    if(!first){when.classList.add('undated');when.setAttribute('aria-label','Birth year unknown');}
+    row.append(when);
+    const box=el('div','','house');
+    addPartners(box,g);
+    // Keep solo and joint children in separate groups, including the two
+    // different lines from Arthur and from Dr. György Artur Fejér.
+    const childIds=[...new Set(g.ids.flatMap(i=>people[i].children))];
+    for(const subset of [g.ids,...(g.ids.length===2?g.ids.map(id=>[id]):[])]){
+      const ids=childIds.filter(i=>people[i].parents.length===subset.length&&subset.every(k=>people[i].parents.includes(k)));
+      if(!ids.length)continue;
+      const nav=arrows(ids,'down');
+      const partial=subset.length!==g.ids.length;
+      const kin=ids.length===1?'Child':'Children';
+      const text=partial?kin+' of '+familyName(subset[0]):kin;
+      nav.prepend(el('span',text,'kin'));
+      if(partial)nav.classList.add('one-parent');
+      box.append(nav);
+    }
+    for(const id of g.ids)rowFor.set(id,row);
+    const wire=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    wire.setAttribute('class','branch-wire');
+    wire.setAttribute('aria-hidden','true');
+    wire.setAttribute('viewBox','0 0 100 34');
+    wire.setAttribute('preserveAspectRatio','none');
+    wire.append(document.createElementNS(wire.namespaceURI,'path'));
+    wire.setAttribute('hidden','');
+    box.append(wire);
+    row.append(box);return row;
   }
-  function updateExpand() {
-    $('unfold').textContent=[...folds.values()].every(o=>!o.branch.hidden)?'Collapse all':'Expand all';
+  const groups=[];
+  let run;
+  for(const g of timeline){
+    const dated=g.ids.some(id=>births.has(id));
+    // Keep the main family visible even when the undated branches are folded.
+    const fold=!dated&&!g.ids.some(id=>principal.has(id));
+    if(!run||!fold||!run.fold){
+      run={fold,rows:[],container:el('div','','interval')};
+      groups.push(run);$('households').append(run.container);
+    }
+    const row=household(g);
+    run.rows.push({row,ids:g.ids});
+    run.container.append(row);
   }
-  $('fried').append(person(1),person(56));
-  $('szollosy').append(person(3));
-  $('couple').append(person(2),person(4));
-  $('doctor').append(person(5,'Their son'));
-  $('younger').append(person(57,'His wife'),person(10,'His son'));
-  populate(1,$('west'));populate(3,$('east'));
-  if(nodes.size!==Object.keys(people).length)throw new Error('Unattached family record');
-  function reveal(i) {
-    for(let j=path.get(i);j;j=path.get(j))if(folds.has(j))setOpen(j,true);
+  function expand(run,state){
+    run.open=state;
+    for(const {row} of run.rows)row.hidden=!state;
+    if(!run.toggle)return;
+    run.toggle.setAttribute('aria-expanded',String(state));
+    run.toggle.textContent=(state?'− ':'+ ')+run.label;
+  }
+  const folds=groups.filter(r=>r.fold);
+  for(const [n,r] of folds.entries()){
+    const ids=r.rows.flatMap(x=>x.ids);
+    const label=ids.length===1?familyName(ids[0]):ids.length+' relatives';
+    r.label=n===0?label+' · earlier generations':label+' · births undated';
+    r.toggle=button('',()=>{
+      const y=r.toggle.getBoundingClientRect().top;
+      expand(r,!r.open);syncControls();
+      window.scrollBy(0,r.toggle.getBoundingClientRect().top-y);
+    },'period');
+    r.toggle.setAttribute('aria-controls',r.rows.map(({row},j)=>row.id='period-'+n+'-'+j).join(' '));
+    r.container.prepend(r.toggle);
+    expand(r,false);
+  }
+  // Guests may also be named in the caption. Only associate a photograph
+  // with the wedding of the identified couple.
+  const weddingMedia=new Map([
+    [3,['archive/sources/wedding.png']],
+    [55,['archive/images/jeszenszky-somogyi-1933.jpg','archive/images/bukkosd-procession-1933.jpg','archive/images/bukkosd-church-1933.jpg']]
+  ]);
+  const datedRows=events.map(e=>{
+    const row=el('div','','household event');
+    const [year]=e.key;
+    row.dataset.year=year;
+    const stamp=el('div','','time');
+    stamp.append(el('strong',e.date.startsWith('c.')?'c. '+year:String(year)));
+    const day=e.date.replace(/(?:c\. )?\d{4}$/,'').trim();
+    if(day)stamp.title=e.date;
+    row.append(stamp);
+    const box=el('div','','house');
+    const what=e.group===40?'Marriage reported':e.kind;
+    box.append(el('span',[what,day].filter(Boolean).join(' · '),'event-kind'));
+    if(e.kind==='Marriage'){
+      addPartners(box,home.get(e.ids[0]),true);
+      const media=(weddingMedia.get(e.group)||[]).map(file=>album.findIndex(a=>a.file===file)).filter(n=>n>=0);
+      if(media.length){
+        const view=button('',()=>open('image',media[0],media),'event-image');
+        const img=el('img');
+        img.loading='lazy';img.src=album[media[0]].file;img.alt='';
+        [img.width,img.height]=e.group===3?[657,255]:[2138,956];
+        view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+' wedding photos'));
+        box.append(view);
+      }
+    }else{
+      const i=e.ids[0];
+      box.append(related(i));
+      if(e.kind==='Birth'&&people[i].parents.length)box.append(arrows(people[i].parents));
+    }
+    if(e.place)box.append(el('span',e.place,'kin'));
+    row.append(box);$('dated').append(row);
+    return {row,e};
+  });
+  let eventMode=false,direct=false;
+  // Only draw across consecutive households with a single, recorded child
+  // link. For longer jumps keep the named parent and child buttons.
+  const drawn=[];
+  function connectGenerations(){
+    for(const n of drawn.splice(0)){
+      n.row.classList.remove('linked');
+      n.next.classList.remove('continued');
+      n.up.classList.remove('via-wire');
+      n.nav.classList.remove('via-wire');
+      n.wire.setAttribute('hidden','');
+    }
+    let prev;
+    for(const r of groups){
+      if(r.container.hidden)continue;
+      if(r.toggle&&!r.toggle.hidden)prev=null;
+      for(const item of r.rows){
+        if(item.row.hidden)continue;
+        const {row:next,ids}=item;
+        const current=prev;
+        prev=item;
+        if(!current)continue;
+        const {row}=current;
+        const navs=row.querySelectorAll('.down:not([hidden])');
+        if(navs.length!==1)continue;
+        const nav=navs[0], links=nav.querySelectorAll('.connection:not([hidden])');
+        if(links.length!==1)continue;
+        const id=Number(links[0].dataset.target);
+        if(!ids.includes(id))continue;
+        const up=next.querySelector('.node[data-id="'+id+'"] .up');
+        if(!up)continue;
+        const wire=row.querySelector('.branch-wire');
+        const to=ids.length===1?50:ids[0]===id?23:77;
+        wire.firstElementChild.setAttribute('d','M50 0 V17 H'+to+' V34');
+        wire.removeAttribute('hidden');
+        row.classList.add('linked');
+        next.classList.add('continued');
+        up.classList.add('via-wire');
+        nav.classList.add('via-wire');
+        drawn.push({row,next,up,nav,wire});
+      }
+    }
+  }
+  function syncControls(){
+    const filtering=$('branches').value!=='All'||!!$('lookup').value.trim();
+    $('unfold').disabled=eventMode||direct||filtering;
+    $('finder').classList.toggle('searching',filtering);
+    $('unfold').textContent=folds.every(r=>r.open)?'Collapse all':'Expand all';
+    $('byFamily').setAttribute('aria-pressed',String(!eventMode));
+    $('byDate').setAttribute('aria-pressed',String(eventMode));
+    $('directLine').setAttribute('aria-pressed',String(direct));
+    $('households').hidden=eventMode;
+    $('dated').hidden=!eventMode;
+    if(!eventMode)connectGenerations();
+    $('chronology-note').textContent=eventMode?
+      'Births, marriages, name changes and deaths in date order. Select a name to open the record.':
+      'Oldest first by the earlier birth in each couple. Open circles mark unknown years. Follow the arrows to relatives.';
   }
   function locate(i) {
     if(!$('charts').hidden)window.treeUI.showTree();
-    reveal(i);
+    if(eventMode)changeOrder(false);
+    const row=rowFor.get(i);
+
+    if(row.parentElement.hidden||row.dataset.filtered==='true'){
+      $('lookup').value='';$('branches').value='All';direct=false;
+      search();
+    }
+    if(['#timeline','#line','#line-timeline'].includes(location.hash))history.replaceState(null,'',direct?'#line':'#people');
+    const r=folds.find(f=>f.container===row.parentElement);
+    if(r&&!r.toggle.hidden)expand(r,true);
+    syncControls();
     const node=nodes.get(i);
     node.focus({preventScroll:true});
     node.scrollIntoView({block:'center',behavior:'instant'});
@@ -361,6 +512,10 @@
     for(const id of ['previous','next'])$(id).hidden=hits.length<2;
     $('jump').hidden=!hits.length;
     $('total').textContent=hits.length?(cursor+1)+' of '+hits.length:'No match';
+    if(eventMode){
+      const count=datedRows.filter(item=>!item.row.hidden).length;
+      $('total').textContent=count+' recorded event'+(count===1?'':'s')+(hits.length?' · '+(cursor+1)+' of '+hits.length+' people':'');
+    }
     if(hits.length)$('jump').textContent='Go to '+title(hits[cursor])+' ↓';
   }
   function search() {
@@ -374,21 +529,67 @@
       nodes.get(i).classList.toggle('match',match);
       if(match)hits.push(i);
     }
-    for(const i of folds.keys())setOpen(i,false);
-    for(const i of hits)reveal(i);
+    const set=new Set(hits);
+    const matches=id=>(!direct||principal.has(id))&&(!active||set.has(id));
+    for(const run of groups){
+      if(run.toggle)run.toggle.hidden=active||direct;
+      let any=false;
+      for(const {row,ids} of run.rows){
+        const show=ids.some(matches);
+        row.dataset.filtered=String(!show);
+        row.hidden=!show||(run.fold&&!run.open&&!active&&!direct);
+        any ||= show;
+      }
+      run.container.hidden=!any;
+    }
+    for(const nav of document.querySelectorAll('#households .down')){
+      const links=nav.querySelectorAll('.connection');
+      for(const link of links)link.hidden=direct&&!principal.has(Number(link.dataset.target));
+      nav.hidden=![...links].some(link=>!link.hidden);
+    }
+    for(const {row,e} of datedRows)row.hidden=!e.ids.some(matches);
+    syncControls();
     showHit();
-    if(!active)$('total').textContent=all.length+' people · Select a name for details';
+    if(!eventMode&&!active)$('total').textContent=(direct?principal.size:all.length)+' people';
   }
-  $('lookup').addEventListener('input',search);
-  $('branches').addEventListener('change',search);
+  function changeOrder(dates){
+    eventMode=dates;
+    const hash=direct?(eventMode?'#line-timeline':'#line'):(eventMode?'#timeline':'#people');
+    if(location.hash!==hash)history.replaceState(null,'',hash);
+    search();
+  }
+  $('byDate').onclick=()=>changeOrder(true);
+  $('byFamily').onclick=()=>changeOrder(false);
+  $('directLine').onclick=()=>{
+    direct=!direct;$('lookup').value='';$('branches').value='All';
+    changeOrder(eventMode);
+  };
+  function editSearch(){direct=false;changeOrder(eventMode);}
+  $('lookup').addEventListener('input',editSearch);
+  $('branches').addEventListener('change',editSearch);
   $('finder').onsubmit=e=>{e.preventDefault();if(hits.length)locate(hits[cursor]);};
-  $('finder').onreset=()=>requestAnimationFrame(search);
+  $('finder').onreset=()=>requestAnimationFrame(()=>{
+    direct=false;
+    for(const r of folds)expand(r,false);
+    changeOrder(false);
+  });
   for(const [id,n] of [['previous',-1],['next',1]])$(id).onclick=()=>{cursor=(cursor+n+hits.length)%hits.length;showHit();};
   $('unfold').onclick=()=>{
-    const expand=$('unfold').textContent==='Expand all';
-    for(const i of folds.keys())setOpen(i,expand);
+    const state=!folds.every(f=>f.open);
+    for(const r of folds)expand(r,state);
+    syncControls();
   };
-  search();
+  function routeTime(){
+    if(!['#timeline','#line','#line-timeline','#people','#tree',''].includes(location.hash))return;
+    if(['#timeline','#line','#line-timeline'].includes(location.hash))window.treeUI?.showTree?.();
+    eventMode=location.hash.endsWith('timeline');
+    direct=location.hash.startsWith('#line');
+    search();
+  }
+  window.addEventListener('hashchange',routeTime);
+  if(['#timeline','#line','#line-timeline'].includes(location.hash))routeTime();
+  else search();
+
   $('expand').onclick=()=>{moreImages=!moreImages;gallery();if(!moreImages)$('album').scrollIntoView();};
   document.querySelectorAll('a[data-person]').forEach(a=>a.addEventListener('click',e=>{
     if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;

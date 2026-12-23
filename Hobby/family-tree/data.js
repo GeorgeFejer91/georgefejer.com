@@ -366,9 +366,10 @@ window.familyArchive = {
     ],
     [
      "Arthur Fejér",
-     "Form used by the signatories at Bor.",
+     "Form used by the signatories at Bor and in the March 1965 article with Miklós Kun.",
      [
-      "S47"
+      "S47",
+      "S110"
      ]
     ],
     [
@@ -394,9 +395,25 @@ window.familyArchive = {
     ],
     [
      "Artúr Fejér",
-     "Short form in a 1986 death index. The day and city agree with the Bor register.",
+     "Form in the 1964 meeting report and a 1986 death index. The day and city agree with the Bor register.",
      [
-      "S97"
+      "S97",
+      "S109"
+     ]
+    ],
+    [
+     "A.Gy. Fejér",
+     "Initials in the Lancet publication metadata. Rihmer identifies the doctor's Lancet work and the Hungarian reports match his coauthor and topic.",
+     [
+      "S108",
+      "S26"
+     ]
+    ],
+    [
+     "A Fejer",
+     "Unaccented index form in PubMed. The printed byline reads Fejér Arthur dr.",
+     [
+      "S110"
      ]
     ],
     [
@@ -413,7 +430,10 @@ window.familyArchive = {
     "Neurologist and psychiatrist",
     "Forced labour service as a physician · 1944 · Bor, Serbia",
     "Chief physician at Lipótmező · 1973",
-    "University final certificate index, no. 124 · FROM 1939 TO 1940 · Budapest, Hungary"
+    "University final certificate index, no. 124 · FROM 1939 TO 1940 · Budapest, Hungary",
+    "Published The Achilles Reflex with M. Kun in The Lancet · SEP 1964",
+    "Presented research with Miklós Kun, National Institute of Neurology and Psychiatry · 28 SEP 1964",
+    "Published a Hungarian paper with Miklós Kun in Orvosi Hetilap · 21 MAR 1965"
    ],
    "notes": [
     "The medical examination index gives volume 117 page 163 and volume 76 page 369. The abbreviated Arthur Tivadar at 111/440 may be the same student.",
@@ -435,9 +455,12 @@ window.familyArchive = {
     "S58",
     "S52",
     "S47",
+    "S110",
     "S53",
     "S67",
     "S97",
+    "S109",
+    "S108",
     "S107",
     "S14",
     "S15",
@@ -468,6 +491,8 @@ window.familyArchive = {
     "Fejér Arthur György",
     "Fejér György",
     "Fejér Artúr",
+    "Fejér A.Gy.",
+    "Fejer A",
     "Fejér Gy. Artur",
     "Feier Artur",
     "Fejer Tivodor"
@@ -477,7 +502,9 @@ window.familyArchive = {
     5,
     6,
     8,
-    28
+    28,
+    39,
+    40
    ],
    "section": "gyorgy",
    "war": "Survived the Shoah · physician in forced labour at Bor, 1944"
@@ -10139,6 +10166,26 @@ window.familyArchive = {
    [
     "https://szombat.org/kultura-muveszetek/3259-meghivo-benedek-istvan-gabor-uj-konyvenek-bemutatojara/"
    ]
+  ],
+  "S108": [
+   "A.Gy. Fejér and M. Kun, The Achilles Reflex. The Lancet 284 (7361), September 1964, p. 695. Crossref and OpenAlex metadata",
+   [
+    "https://doi.org/10.1016/S0140-6736(64)92514-0",
+    "https://openalex.org/works/W2989065496"
+   ]
+  ],
+  "S109": [
+   "Ideggyógyászati Szemle, December 1964, p. 384. Dr. Fejér Artúr and Dr. Kun Miklós, 28 September meeting",
+   [
+    "https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34"
+   ]
+  ],
+  "S110": [
+   "Orvosi Hetilap 106, 21 March 1965, pp. 535–538. Fejér Arthur dr. and Kun Miklós dr. PMID 14271479",
+   [
+    "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
+    "https://pubmed.ncbi.nlm.nih.gov/14271479/"
+   ]
   ]
  },
  "album": [
@@ -10814,6 +10861,3030 @@ window.familyArchive = {
    "credit": "Csehi Foto, Pécs · A Társaság · OSZK, EPA",
    "url": "https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7",
    "license": "Historical press photograph"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-kun-1964.png",
+   "title": "Artúr Fejér at the September meeting",
+   "date": "28 Sep 1964",
+   "caption": "The report names Artúr Fejér and Miklós Kun of the National Institute of Neurology and Psychiatry. Compare the spelling of Arthur in their 1965 paper.",
+   "ids": [
+    5
+   ],
+   "credit": "Ideggyógyászati Szemle · p. 384 · REAL-J",
+   "url": "https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34",
+   "license": "Historical journal heading"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-kun-1965.png",
+   "title": "Arthur Fejér and Miklós Kun in print",
+   "date": "21 Mar 1965",
+   "caption": "The journal printed Arthur with an h. The same institute, colleague and subject also appear in the report of the 1964 meeting.",
+   "ids": [
+    5
+   ],
+   "credit": "Orvosi Hetilap · p. 535 · REAL-J",
+   "url": "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
+   "license": "Historical journal heading"
+  }
+ ],
+ "timeline": [
+  {
+   "ids": [
+    148
+   ]
+  },
+  {
+   "ids": [
+    147
+   ]
+  },
+  {
+   "ids": [
+    149,
+    150
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 83
+  },
+  {
+   "ids": [
+    202
+   ]
+  },
+  {
+   "ids": [
+    146,
+    145
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 80
+  },
+  {
+   "ids": [
+    201,
+    200
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 85
+  },
+  {
+   "ids": [
+    143,
+    144
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 76
+  },
+  {
+   "ids": [
+    194,
+    195
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 77
+  },
+  {
+   "ids": [
+    204
+   ]
+  },
+  {
+   "ids": [
+    205,
+    207
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 86
+  },
+  {
+   "ids": [
+    203
+   ]
+  },
+  {
+   "ids": [
+    206
+   ]
+  },
+  {
+   "ids": [
+    109
+   ]
+  },
+  {
+   "ids": [
+    141,
+    142
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 75
+  },
+  {
+   "ids": [
+    193
+   ]
+  },
+  {
+   "ids": [
+    192
+   ]
+  },
+  {
+   "ids": [
+    191
+   ]
+  },
+  {
+   "ids": [
+    196,
+    197
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 78
+  },
+  {
+   "ids": [
+    30,
+    31
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 12
+  },
+  {
+   "ids": [
+    11,
+    12
+   ],
+   "union": "Married · 51st year in 1886",
+   "place": "",
+   "date": "",
+   "family": 7
+  },
+  {
+   "ids": [
+    110
+   ]
+  },
+  {
+   "ids": [
+    139,
+    140
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 74
+  },
+  {
+   "ids": [
+    178,
+    177
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 68
+  },
+  {
+   "ids": [
+    180,
+    179
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 69
+  },
+  {
+   "ids": [
+    182,
+    181
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 70
+  },
+  {
+   "ids": [
+    184,
+    183
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 71
+  },
+  {
+   "ids": [
+    186,
+    185
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 72
+  },
+  {
+   "ids": [
+    113,
+    112
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 46
+  },
+  {
+   "ids": [
+    198,
+    199
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 79
+  },
+  {
+   "ids": [
+    28,
+    29
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 11
+  },
+  {
+   "ids": [
+    35,
+    116
+   ],
+   "union": "Married 1859 · Sátoraljaújhely",
+   "place": "Sátoraljaújhely, Hungary",
+   "date": "1859",
+   "family": 48
+  },
+  {
+   "ids": [
+    36
+   ]
+  },
+  {
+   "ids": [
+    34,
+    37
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 14
+  },
+  {
+   "ids": [
+    32,
+    33
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 13
+  },
+  {
+   "ids": [
+    59,
+    60
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 27
+  },
+  {
+   "ids": [
+    137,
+    138
+   ],
+   "union": "Married 22 October 1871 · Kürtös",
+   "place": "Kürtös, Hungary",
+   "date": "22 October 1871",
+   "family": 56
+  },
+  {
+   "ids": [
+    168,
+    167
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 63
+  },
+  {
+   "ids": [
+    170,
+    169
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 64
+  },
+  {
+   "ids": [
+    172,
+    171
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 65
+  },
+  {
+   "ids": [
+    174,
+    173
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 66
+  },
+  {
+   "ids": [
+    176,
+    175
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 67
+  },
+  {
+   "ids": [
+    187,
+    188
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 73
+  },
+  {
+   "ids": [
+    3,
+    13
+   ],
+   "union": "Married by 1886",
+   "place": "",
+   "date": "",
+   "family": 8
+  },
+  {
+   "ids": [
+    21
+   ]
+  },
+  {
+   "ids": [
+    20
+   ]
+  },
+  {
+   "ids": [
+    17,
+    16
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 9
+  },
+  {
+   "ids": [
+    18,
+    19
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 10
+  },
+  {
+   "ids": [
+    1,
+    56
+   ],
+   "union": "Parents of Elemér · marriage unverified",
+   "place": "",
+   "date": "",
+   "family": 24
+  },
+  {
+   "ids": [
+    111,
+    114
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 47
+  },
+  {
+   "ids": [
+    96,
+    97
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 41
+  },
+  {
+   "ids": [
+    45,
+    44
+   ],
+   "union": "Married 1877 · Derecske",
+   "place": "Derecske, Hungary",
+   "date": "1877",
+   "family": 19
+  },
+  {
+   "ids": [
+    53
+   ]
+  },
+  {
+   "ids": [
+    52
+   ]
+  },
+  {
+   "ids": [
+    38,
+    39
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 16
+  },
+  {
+   "ids": [
+    41,
+    40
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 17
+  },
+  {
+   "ids": [
+    42,
+    43
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 18
+  },
+  {
+   "ids": [
+    46,
+    47
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 20
+  },
+  {
+   "ids": [
+    49,
+    48
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 21
+  },
+  {
+   "ids": [
+    51,
+    50
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 22
+  },
+  {
+   "ids": [
+    164,
+    165
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 62
+  },
+  {
+   "ids": [
+    88
+   ]
+  },
+  {
+   "ids": [
+    130
+   ]
+  },
+  {
+   "ids": [
+    117,
+    119
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 50
+  },
+  {
+   "ids": [
+    93
+   ]
+  },
+  {
+   "ids": [
+    62,
+    70
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 29
+  },
+  {
+   "ids": [
+    9,
+    75
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 32
+  },
+  {
+   "ids": [
+    118,
+    120
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 51
+  },
+  {
+   "ids": [
+    55,
+    54
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 23
+  },
+  {
+   "ids": [
+    64
+   ]
+  },
+  {
+   "ids": [
+    190
+   ]
+  },
+  {
+   "ids": [
+    189
+   ]
+  },
+  {
+   "ids": [
+    124,
+    123
+   ],
+   "union": "Married 3 June 1909 · Budapest",
+   "place": "Budapest, Hungary",
+   "date": "3 June 1909",
+   "family": 53
+  },
+  {
+   "ids": [
+    65
+   ]
+  },
+  {
+   "ids": [
+    152,
+    157
+   ],
+   "union": "Married 7 January 1902",
+   "place": "",
+   "date": "7 January 1902",
+   "family": 57
+  },
+  {
+   "ids": [
+    68
+   ]
+  },
+  {
+   "ids": [
+    67
+   ]
+  },
+  {
+   "ids": [
+    27
+   ]
+  },
+  {
+   "ids": [
+    26
+   ]
+  },
+  {
+   "ids": [
+    25
+   ]
+  },
+  {
+   "ids": [
+    24
+   ]
+  },
+  {
+   "ids": [
+    23
+   ]
+  },
+  {
+   "ids": [
+    22
+   ]
+  },
+  {
+   "ids": [
+    61,
+    69
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 28
+  },
+  {
+   "ids": [
+    72,
+    66
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 31
+  },
+  {
+   "ids": [
+    153,
+    160
+   ],
+   "union": "Married 6 February 1913 · Budapest",
+   "place": "Budapest, Hungary",
+   "date": "6 February 1913",
+   "family": 58
+  },
+  {
+   "ids": [
+    129
+   ]
+  },
+  {
+   "ids": [
+    115
+   ]
+  },
+  {
+   "ids": [
+    90,
+    89
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 37
+  },
+  {
+   "ids": [
+    98,
+    99
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 42
+  },
+  {
+   "ids": [
+    154,
+    161
+   ],
+   "union": "Married 1915",
+   "place": "",
+   "date": "1915",
+   "family": 59
+  },
+  {
+   "ids": [
+    155,
+    162
+   ],
+   "union": "Married 1913",
+   "place": "",
+   "date": "1913",
+   "family": 60
+  },
+  {
+   "ids": [
+    58
+   ]
+  },
+  {
+   "ids": [
+    71,
+    63
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 30
+  },
+  {
+   "ids": [
+    156,
+    163
+   ],
+   "union": "Married 1920",
+   "place": "",
+   "date": "1920",
+   "family": 61
+  },
+  {
+   "ids": [
+    102
+   ]
+  },
+  {
+   "ids": [
+    8,
+    95
+   ],
+   "union": "Marriage reported December 1906",
+   "place": "",
+   "date": "December 1906",
+   "family": 40
+  },
+  {
+   "ids": [
+    101,
+    100
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 43
+  },
+  {
+   "ids": [
+    151
+   ]
+  },
+  {
+   "ids": [
+    2,
+    4
+   ],
+   "union": "Married 18 February 1914 · Sátoraljaújhely",
+   "place": "Sátoraljaújhely, Hungary",
+   "date": "18 February 1914",
+   "family": 3
+  },
+  {
+   "ids": [
+    15
+   ]
+  },
+  {
+   "ids": [
+    14
+   ]
+  },
+  {
+   "ids": [
+    121,
+    122
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 52
+  },
+  {
+   "ids": [
+    74,
+    92
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 38
+  },
+  {
+   "ids": [
+    6,
+    7
+   ],
+   "union": "Married 11 July 1911",
+   "place": "",
+   "date": "11 July 1911",
+   "family": 4
+  },
+  {
+   "ids": [
+    127
+   ]
+  },
+  {
+   "ids": [
+    128
+   ]
+  },
+  {
+   "ids": [
+    91
+   ]
+  },
+  {
+   "ids": [
+    73
+   ]
+  },
+  {
+   "ids": [
+    76
+   ]
+  },
+  {
+   "ids": [
+    84
+   ]
+  },
+  {
+   "ids": [
+    81,
+    78
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 33
+  },
+  {
+   "ids": [
+    82,
+    79
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 34
+  },
+  {
+   "ids": [
+    83,
+    80
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 35
+  },
+  {
+   "ids": [
+    108
+   ]
+  },
+  {
+   "ids": [
+    107
+   ]
+  },
+  {
+   "ids": [
+    106
+   ]
+  },
+  {
+   "ids": [
+    105
+   ]
+  },
+  {
+   "ids": [
+    104
+   ]
+  },
+  {
+   "ids": [
+    103
+   ]
+  },
+  {
+   "ids": [
+    158
+   ]
+  },
+  {
+   "ids": [
+    159
+   ]
+  },
+  {
+   "ids": [
+    77
+   ]
+  },
+  {
+   "ids": [
+    125
+   ]
+  },
+  {
+   "ids": [
+    136
+   ]
+  },
+  {
+   "ids": [
+    135
+   ]
+  },
+  {
+   "ids": [
+    134
+   ]
+  },
+  {
+   "ids": [
+    126,
+    133
+   ],
+   "union": "Married 1933 · Bükkösd",
+   "place": "Bükkösd, Hungary",
+   "date": "1933",
+   "family": 55
+  },
+  {
+   "ids": [
+    87
+   ]
+  },
+  {
+   "ids": [
+    86
+   ]
+  },
+  {
+   "ids": [
+    85
+   ]
+  },
+  {
+   "ids": [
+    132,
+    131
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 54
+  },
+  {
+   "ids": [
+    5,
+    57
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 25
+  },
+  {
+   "ids": [
+    94
+   ]
+  },
+  {
+   "ids": [
+    166
+   ]
+  },
+  {
+   "ids": [
+    10
+   ]
+  }
+ ],
+ "events": [
+  {
+   "key": [
+    1728,
+    0,
+    0
+   ],
+   "date": "1728",
+   "kind": "Birth",
+   "ids": [
+    146
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1749,
+    0,
+    0
+   ],
+   "date": "1749",
+   "kind": "Birth",
+   "ids": [
+    143
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1752,
+    0,
+    0
+   ],
+   "date": "1752",
+   "kind": "Birth",
+   "ids": [
+    194
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1759,
+    0,
+    0
+   ],
+   "date": "1759",
+   "kind": "Birth",
+   "ids": [
+    204
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1759,
+    0,
+    0
+   ],
+   "date": "1759",
+   "kind": "Birth",
+   "ids": [
+    205
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1760,
+    0,
+    0
+   ],
+   "date": "1760",
+   "kind": "Birth",
+   "ids": [
+    206
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1783,
+    0,
+    0
+   ],
+   "date": "1783",
+   "kind": "Birth",
+   "ids": [
+    141
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1793,
+    0,
+    0
+   ],
+   "date": "1793",
+   "kind": "Birth",
+   "ids": [
+    196
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1793,
+    0,
+    0
+   ],
+   "date": "1793",
+   "kind": "Death",
+   "ids": [
+    204
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1798,
+    0,
+    0
+   ],
+   "date": "1798",
+   "kind": "Death",
+   "ids": [
+    206
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1799,
+    0,
+    0
+   ],
+   "date": "1799",
+   "kind": "Death",
+   "ids": [
+    203
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1803,
+    0,
+    0
+   ],
+   "date": "1803",
+   "kind": "Death",
+   "ids": [
+    205
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1805,
+    0,
+    0
+   ],
+   "date": "1805",
+   "kind": "Death",
+   "ids": [
+    143
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1805,
+    0,
+    0
+   ],
+   "date": "1805",
+   "kind": "Death",
+   "ids": [
+    146
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1810,
+    0,
+    0
+   ],
+   "date": "1810",
+   "kind": "Death",
+   "ids": [
+    194
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1814,
+    0,
+    0
+   ],
+   "date": "1814",
+   "kind": "Birth",
+   "ids": [
+    110
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1815,
+    0,
+    0
+   ],
+   "date": "1815",
+   "kind": "Death",
+   "ids": [
+    192
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1822,
+    4,
+    25
+   ],
+   "date": "25 April 1822",
+   "kind": "Birth",
+   "ids": [
+    139
+   ],
+   "place": "Ibafa, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1832,
+    0,
+    0
+   ],
+   "date": "1832",
+   "kind": "Birth",
+   "ids": [
+    28
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1832,
+    0,
+    0
+   ],
+   "date": "1832",
+   "kind": "Death",
+   "ids": [
+    207
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1835,
+    12,
+    16
+   ],
+   "date": "16 December 1835",
+   "kind": "Death",
+   "ids": [
+    141
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1837,
+    0,
+    0
+   ],
+   "date": "1837",
+   "kind": "Birth",
+   "ids": [
+    35
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1839,
+    1,
+    6
+   ],
+   "date": "6 January 1839",
+   "kind": "Birth",
+   "ids": [
+    32
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1842,
+    0,
+    0
+   ],
+   "date": "1842",
+   "kind": "Birth",
+   "ids": [
+    116
+   ],
+   "place": "Sátoraljaújhely, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1842,
+    0,
+    0
+   ],
+   "date": "1842",
+   "kind": "Death",
+   "ids": [
+    142
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1846,
+    5,
+    21
+   ],
+   "date": "21 May 1846",
+   "kind": "Birth",
+   "ids": [
+    137
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1848,
+    0,
+    0
+   ],
+   "date": "1848",
+   "kind": "Birth",
+   "ids": [
+    3
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1850,
+    0,
+    0
+   ],
+   "date": "c. 1850",
+   "kind": "Birth",
+   "ids": [
+    1
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1850,
+    0,
+    0
+   ],
+   "date": "1850",
+   "kind": "Birth",
+   "ids": [
+    111
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1852,
+    0,
+    0
+   ],
+   "date": "1852",
+   "kind": "Birth",
+   "ids": [
+    45
+   ],
+   "place": "Hajdúböszörmény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1852,
+    6,
+    2
+   ],
+   "date": "2 June 1852",
+   "kind": "Birth",
+   "ids": [
+    138
+   ],
+   "place": "Kürtös, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1854,
+    0,
+    0
+   ],
+   "date": "1854",
+   "kind": "Birth",
+   "ids": [
+    164
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1855,
+    0,
+    0
+   ],
+   "date": "1855",
+   "kind": "Death",
+   "ids": [
+    196
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1859,
+    0,
+    0
+   ],
+   "date": "1859",
+   "kind": "Marriage",
+   "ids": [
+    35,
+    116
+   ],
+   "place": "Sátoraljaújhely, Hungary",
+   "group": 48
+  },
+  {
+   "key": [
+    1860,
+    7,
+    10
+   ],
+   "date": "10 July 1860",
+   "kind": "Birth",
+   "ids": [
+    130
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1860,
+    10,
+    28
+   ],
+   "date": "28 October 1860",
+   "kind": "Birth",
+   "ids": [
+    117
+   ],
+   "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1862,
+    0,
+    0
+   ],
+   "date": "1862",
+   "kind": "Surname change from Kohn to Kún",
+   "ids": [
+    17
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1862,
+    0,
+    0
+   ],
+   "date": "1862",
+   "kind": "Surname change from Kohn to Kún",
+   "ids": [
+    22
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1862,
+    0,
+    0
+   ],
+   "date": "1862",
+   "kind": "Surname change from Kohn to Kún",
+   "ids": [
+    23
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1862,
+    0,
+    0
+   ],
+   "date": "c. 1862",
+   "kind": "Birth",
+   "ids": [
+    114
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1867,
+    0,
+    0
+   ],
+   "date": "1867",
+   "kind": "Birth",
+   "ids": [
+    118
+   ],
+   "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1867,
+    0,
+    0
+   ],
+   "date": "1867",
+   "kind": "Birth",
+   "ids": [
+    119
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    3
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    11
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    16
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    18
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    20
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1868,
+    0,
+    0
+   ],
+   "date": "1868",
+   "kind": "Surname change from Weinberger to Szöllösi",
+   "ids": [
+    21
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1869,
+    0,
+    0
+   ],
+   "date": "1869",
+   "kind": "Birth",
+   "ids": [
+    55
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1871,
+    0,
+    0
+   ],
+   "date": "1871",
+   "kind": "Birth",
+   "ids": [
+    64
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1871,
+    10,
+    22
+   ],
+   "date": "22 October 1871",
+   "kind": "Marriage",
+   "ids": [
+    137,
+    138
+   ],
+   "place": "Kürtös, Hungary",
+   "group": 56
+  },
+  {
+   "key": [
+    1872,
+    0,
+    0
+   ],
+   "date": "1872",
+   "kind": "Birth",
+   "ids": [
+    120
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1872,
+    10,
+    13
+   ],
+   "date": "13 October 1872",
+   "kind": "Birth",
+   "ids": [
+    124
+   ],
+   "place": "Pécs, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1873,
+    0,
+    0
+   ],
+   "date": "1873",
+   "kind": "Birth",
+   "ids": [
+    65
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1873,
+    0,
+    0
+   ],
+   "date": "1873",
+   "kind": "Birth",
+   "ids": [
+    152
+   ],
+   "place": "Limanova, Galicia",
+   "group": null
+  },
+  {
+   "key": [
+    1874,
+    10,
+    24
+   ],
+   "date": "24 October 1874",
+   "kind": "Birth",
+   "ids": [
+    153
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1876,
+    0,
+    0
+   ],
+   "date": "1876",
+   "kind": "Birth",
+   "ids": [
+    98
+   ],
+   "place": "Lőcse, Hungary (Levoča, Slovakia)",
+   "group": null
+  },
+  {
+   "key": [
+    1876,
+    8,
+    8
+   ],
+   "date": "8 August 1876",
+   "kind": "Birth",
+   "ids": [
+    154
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1877,
+    0,
+    0
+   ],
+   "date": "1877",
+   "kind": "Marriage",
+   "ids": [
+    45,
+    44
+   ],
+   "place": "Derecske, Hungary",
+   "group": 19
+  },
+  {
+   "key": [
+    1878,
+    9,
+    9
+   ],
+   "date": "9 September 1878",
+   "kind": "Birth",
+   "ids": [
+    155
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1879,
+    0,
+    0
+   ],
+   "date": "1879",
+   "kind": "Birth",
+   "ids": [
+    58
+   ],
+   "place": "Hajdúböszörmény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1879,
+    0,
+    0
+   ],
+   "date": "1879",
+   "kind": "Birth",
+   "ids": [
+    71
+   ],
+   "place": "Nagysomkut",
+   "group": null
+  },
+  {
+   "key": [
+    1879,
+    9,
+    15
+   ],
+   "date": "15 September 1879",
+   "kind": "Birth",
+   "ids": [
+    156
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1882,
+    5,
+    25
+   ],
+   "date": "25 May 1882",
+   "kind": "Birth",
+   "ids": [
+    151
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1882,
+    6,
+    29
+   ],
+   "date": "29 June 1882",
+   "kind": "Death",
+   "ids": [
+    151
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1883,
+    8,
+    10
+   ],
+   "date": "10 August 1883",
+   "kind": "Birth",
+   "ids": [
+    2
+   ],
+   "place": "Tasnádszarvad, Szilágy, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1884,
+    0,
+    0
+   ],
+   "date": "1884",
+   "kind": "Death",
+   "ids": [
+    116
+   ],
+   "place": "Vienna, Austria",
+   "group": null
+  },
+  {
+   "key": [
+    1885,
+    0,
+    0
+   ],
+   "date": "1885",
+   "kind": "Birth",
+   "ids": [
+    121
+   ],
+   "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1885,
+    0,
+    0
+   ],
+   "date": "1885",
+   "kind": "Death",
+   "ids": [
+    198
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    1,
+    17
+   ],
+   "date": "17 January 1886",
+   "kind": "Death",
+   "ids": [
+    31
+   ],
+   "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    7,
+    24
+   ],
+   "date": "24 July 1886",
+   "kind": "Birth",
+   "ids": [
+    74
+   ],
+   "place": "Gyöngyös, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    11,
+    27
+   ],
+   "date": "27 November 1886",
+   "kind": "Death",
+   "ids": [
+    11
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1887,
+    0,
+    0
+   ],
+   "date": "1887",
+   "kind": "Surname change from Fried to Békés (probable match)",
+   "ids": [
+    61
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1887,
+    0,
+    0
+   ],
+   "date": "1887",
+   "kind": "Surname change from Fried to Békés (probable match)",
+   "ids": [
+    62
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1887,
+    0,
+    0
+   ],
+   "date": "1887",
+   "kind": "Surname change from Fried to Békes (probable match)",
+   "ids": [
+    63
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1887,
+    0,
+    0
+   ],
+   "date": "1887",
+   "kind": "Birth",
+   "ids": [
+    122
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1887,
+    0,
+    0
+   ],
+   "date": "1887",
+   "kind": "Birth",
+   "ids": [
+    123
+   ],
+   "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
+   "date": "1890",
+   "kind": "Surname change from Goldhammer to Gerő",
+   "ids": [
+    45
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
+   "date": "1890",
+   "kind": "Surname change from Fried to Békés",
+   "ids": [
+    55
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
+   "date": "1890",
+   "kind": "Surname change from Goldhammer to Gerő",
+   "ids": [
+    58
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
+   "date": "1890",
+   "kind": "Surname change from Fried to Békés",
+   "ids": [
+    64
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
+   "date": "1890",
+   "kind": "Surname change from Fried to Békés",
+   "ids": [
+    65
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    1,
+    14
+   ],
+   "date": "14 January 1890",
+   "kind": "Death",
+   "ids": [
+    28
+   ],
+   "place": "Derecske, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    1,
+    17
+   ],
+   "date": "17 January 1890",
+   "kind": "Death",
+   "ids": [
+    30
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    12,
+    22
+   ],
+   "date": "22 December 1890",
+   "kind": "Birth",
+   "ids": [
+    92
+   ],
+   "place": "Kisvárda, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1891,
+    0,
+    0
+   ],
+   "date": "1891",
+   "kind": "Birth",
+   "ids": [
+    127
+   ],
+   "place": "Kántorjánosi, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1891,
+    7,
+    22
+   ],
+   "date": "22 July 1891",
+   "kind": "Death",
+   "ids": [
+    139
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1893,
+    0,
+    0
+   ],
+   "date": "1893",
+   "kind": "Birth",
+   "ids": [
+    128
+   ],
+   "place": "Baranyaszentlőrincz, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1898,
+    0,
+    0
+   ],
+   "date": "1898",
+   "kind": "Birth",
+   "ids": [
+    91
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    0,
+    0
+   ],
+   "date": "1899",
+   "kind": "Death",
+   "ids": [
+    110
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    2,
+    13
+   ],
+   "date": "13 February 1899",
+   "kind": "Death",
+   "ids": [
+    60
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
+    0,
+    0
+   ],
+   "date": "1900",
+   "kind": "Birth",
+   "ids": [
+    76
+   ],
+   "place": "Nyíregyháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
+    6,
+    1
+   ],
+   "date": "1 June 1900",
+   "kind": "Death",
+   "ids": [
+    12
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1901,
+    0,
+    0
+   ],
+   "date": "1901",
+   "kind": "Birth",
+   "ids": [
+    163
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1902,
+    1,
+    7
+   ],
+   "date": "7 January 1902",
+   "kind": "Marriage",
+   "ids": [
+    152,
+    157
+   ],
+   "place": "",
+   "group": 57
+  },
+  {
+   "key": [
+    1902,
+    11,
+    21
+   ],
+   "date": "21 November 1902",
+   "kind": "Birth",
+   "ids": [
+    158
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1903,
+    0,
+    0
+   ],
+   "date": "1903",
+   "kind": "Birth",
+   "ids": [
+    77
+   ],
+   "place": "Nyíregyháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1904,
+    5,
+    9
+   ],
+   "date": "9 May 1904",
+   "kind": "Death",
+   "ids": [
+    29
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1906,
+    12,
+    0
+   ],
+   "date": "December 1906",
+   "kind": "Marriage",
+   "ids": [
+    8,
+    95
+   ],
+   "place": "",
+   "group": 40
+  },
+  {
+   "key": [
+    1908,
+    0,
+    0
+   ],
+   "date": "1908",
+   "kind": "Death",
+   "ids": [
+    32
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1909,
+    6,
+    3
+   ],
+   "date": "3 June 1909",
+   "kind": "Marriage",
+   "ids": [
+    124,
+    123
+   ],
+   "place": "Budapest, Hungary",
+   "group": 53
+  },
+  {
+   "key": [
+    1910,
+    0,
+    0
+   ],
+   "date": "1910",
+   "kind": "Birth",
+   "ids": [
+    125
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1910,
+    4,
+    9
+   ],
+   "date": "9 April 1910",
+   "kind": "Death",
+   "ids": [
+    138
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1911,
+    0,
+    0
+   ],
+   "date": "1911",
+   "kind": "Birth",
+   "ids": [
+    126
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1911,
+    7,
+    11
+   ],
+   "date": "11 July 1911",
+   "kind": "Marriage",
+   "ids": [
+    6,
+    7
+   ],
+   "place": "",
+   "group": 4
+  },
+  {
+   "key": [
+    1912,
+    0,
+    0
+   ],
+   "date": "1912",
+   "kind": "Death",
+   "ids": [
+    35
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1912,
+    11,
+    12
+   ],
+   "date": "12 November 1912",
+   "kind": "Death",
+   "ids": [
+    137
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1913,
+    0,
+    0
+   ],
+   "date": "1913",
+   "kind": "Marriage",
+   "ids": [
+    155,
+    162
+   ],
+   "place": "",
+   "group": 60
+  },
+  {
+   "key": [
+    1913,
+    2,
+    6
+   ],
+   "date": "6 February 1913",
+   "kind": "Marriage",
+   "ids": [
+    153,
+    160
+   ],
+   "place": "Budapest, Hungary",
+   "group": 58
+  },
+  {
+   "key": [
+    1914,
+    0,
+    0
+   ],
+   "date": "1914",
+   "kind": "Surname change from Fried to Fejér",
+   "ids": [
+    2
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1914,
+    2,
+    18
+   ],
+   "date": "18 February 1914",
+   "kind": "Marriage",
+   "ids": [
+    2,
+    4
+   ],
+   "place": "Sátoraljaújhely, Hungary",
+   "group": 3
+  },
+  {
+   "key": [
+    1915,
+    0,
+    0
+   ],
+   "date": "1915",
+   "kind": "Marriage",
+   "ids": [
+    154,
+    161
+   ],
+   "place": "",
+   "group": 59
+  },
+  {
+   "key": [
+    1915,
+    2,
+    21
+   ],
+   "date": "21 February 1915",
+   "kind": "Death",
+   "ids": [
+    97
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1915,
+    6,
+    30
+   ],
+   "date": "30 June 1915",
+   "kind": "Death",
+   "ids": [
+    152
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1915,
+    7,
+    15
+   ],
+   "date": "15 July 1915",
+   "kind": "Death",
+   "ids": [
+    3
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1916,
+    0,
+    0
+   ],
+   "date": "1916",
+   "kind": "Surname change from Reichmann to Rákosi",
+   "ids": [
+    76
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1916,
+    0,
+    0
+   ],
+   "date": "1916",
+   "kind": "Surname change from Reichmann to Rákosi",
+   "ids": [
+    77
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1917,
+    0,
+    0
+   ],
+   "date": "1917",
+   "kind": "Death",
+   "ids": [
+    164
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1917,
+    6,
+    14
+   ],
+   "date": "14 June 1917",
+   "kind": "Death",
+   "ids": [
+    96
+   ],
+   "place": "Lőcse, Hungary (Levoča, Slovakia)",
+   "group": null
+  },
+  {
+   "key": [
+    1917,
+    10,
+    19
+   ],
+   "date": "19 October 1917",
+   "kind": "Birth",
+   "ids": [
+    5
+   ],
+   "place": "Sátoraljaújhely, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1919,
+    1,
+    11
+   ],
+   "date": "11 January 1919",
+   "kind": "Death",
+   "ids": [
+    124
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1920,
+    0,
+    0
+   ],
+   "date": "1920",
+   "kind": "Marriage",
+   "ids": [
+    156,
+    163
+   ],
+   "place": "",
+   "group": 61
+  },
+  {
+   "key": [
+    1920,
+    6,
+    15
+   ],
+   "date": "15 June 1920",
+   "kind": "Death",
+   "ids": [
+    1
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1920,
+    8,
+    7
+   ],
+   "date": "7 August 1920",
+   "kind": "Death",
+   "ids": [
+    76
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1921,
+    2,
+    10
+   ],
+   "date": "10 February 1921",
+   "kind": "Death",
+   "ids": [
+    9
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1921,
+    6,
+    18
+   ],
+   "date": "18 June 1921",
+   "kind": "Birth",
+   "ids": [
+    94
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1922,
+    0,
+    0
+   ],
+   "date": "1922",
+   "kind": "Death",
+   "ids": [
+    166
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1924,
+    2,
+    20
+   ],
+   "date": "20 February 1924",
+   "kind": "Death",
+   "ids": [
+    63
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1927,
+    6,
+    30
+   ],
+   "date": "30 June 1927",
+   "kind": "Death",
+   "ids": [
+    2
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1933,
+    0,
+    0
+   ],
+   "date": "1933",
+   "kind": "Marriage",
+   "ids": [
+    126,
+    133
+   ],
+   "place": "Bükkösd, Hungary",
+   "group": 55
+  },
+  {
+   "key": [
+    1942,
+    11,
+    18
+   ],
+   "date": "18 November 1942",
+   "kind": "Death",
+   "ids": [
+    117
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1943,
+    0,
+    0
+   ],
+   "date": "1943",
+   "kind": "Death",
+   "ids": [
+    111
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1943,
+    3,
+    24
+   ],
+   "date": "24 March 1943",
+   "kind": "Death",
+   "ids": [
+    154
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "1944",
+   "kind": "Death",
+   "ids": [
+    98
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    0,
+    0
+   ],
+   "date": "1944",
+   "kind": "Death",
+   "ids": [
+    130
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1945,
+    5,
+    0
+   ],
+   "date": "May 1945",
+   "kind": "Death",
+   "ids": [
+    74
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1955,
+    0,
+    0
+   ],
+   "date": "1955",
+   "kind": "Death",
+   "ids": [
+    156
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1979,
+    0,
+    0
+   ],
+   "date": "1979",
+   "kind": "Death",
+   "ids": [
+    163
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1986,
+    10,
+    7
+   ],
+   "date": "7 October 1986",
+   "kind": "Death",
+   "ids": [
+    5
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
   }
  ]
 };

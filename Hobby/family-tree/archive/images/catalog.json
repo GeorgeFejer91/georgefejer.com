@@ -671,5 +671,31 @@
     "credit": "Csehi Foto, Pécs · A Társaság · OSZK, EPA",
     "url": "https://epa.oszk.hu/06300/06394/00964/pdf/EPA06394_a_tarsasag_1934_027.pdf#page=7",
     "license": "Historical press photograph"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejer-kun-1964.png",
+    "title": "Artúr Fejér at the September meeting",
+    "date": "28 Sep 1964",
+    "caption": "The report names Artúr Fejér and Miklós Kun of the National Institute of Neurology and Psychiatry. Compare the spelling of Arthur in their 1965 paper.",
+    "ids": [
+      5
+    ],
+    "credit": "Ideggyógyászati Szemle · p. 384 · REAL-J",
+    "url": "https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34",
+    "license": "Historical journal heading"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejer-kun-1965.png",
+    "title": "Arthur Fejér and Miklós Kun in print",
+    "date": "21 Mar 1965",
+    "caption": "The journal printed Arthur with an h. The same institute, colleague and subject also appear in the report of the 1964 meeting.",
+    "ids": [
+      5
+    ],
+    "credit": "Orvosi Hetilap · p. 535 · REAL-J",
+    "url": "https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103",
+    "license": "Historical journal heading"
   }
 ]

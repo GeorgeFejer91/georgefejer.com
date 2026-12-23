@@ -172,8 +172,9 @@
 2 NOTE Family transcription. The entry’s main column instead gives Arthur Tivadar György.
 2 SOUR @S52@
 1 NAME Arthur /Fejér/
-2 NOTE Form used by the signatories at Bor.
+2 NOTE Form used by the signatories at Bor and in the March 1965 article with Miklós Kun.
 2 SOUR @S47@
+2 SOUR @S110@
 1 NOTE The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.
 1 SOUR @S52@
 1 SOUR @S46@
@@ -192,8 +193,28 @@
 2 NOTE Alternate form in that index.
 2 SOUR @S67@
 1 NAME Artúr /Fejér/
-2 NOTE Short form in a 1986 death index. The day and city agree with the Bor register.
+2 NOTE Form in the 1964 meeting report and a 1986 death index. The day and city agree with the Bor register.
 2 SOUR @S97@
+2 SOUR @S109@
+1 NAME A.Gy. /Fejér/
+2 NOTE Initials in the Lancet publication metadata. Rihmer identifies the doctor's Lancet work and the Hungarian reports match his coauthor and topic.
+2 SOUR @S108@
+2 SOUR @S26@
+1 NAME A /Fejer/
+2 NOTE Unaccented index form in PubMed. The printed byline reads Fejér Arthur dr.
+2 SOUR @S110@
+1 EVEN
+2 TYPE Published The Achilles Reflex with M. Kun in The Lancet
+2 DATE SEP 1964
+2 SOUR @S108@
+1 EVEN
+2 TYPE Presented research with Miklós Kun, National Institute of Neurology and Psychiatry
+2 DATE 28 SEP 1964
+2 SOUR @S109@
+1 EVEN
+2 TYPE Published a Hungarian paper with Miklós Kun in Orvosi Hetilap
+2 DATE 21 MAR 1965
+2 SOUR @S110@
 1 NOTE Csapody identifies Dr. Fejér as the inspiration for Benedek István Gábor’s 2010 novel Artúr. Artúr Fábián is the fictional character and is excluded from the doctor's names.
 1 SOUR @S27@
 1 SOUR @S107@
@@ -3427,4 +3448,15 @@
 0 @S107@ SOUR
 1 TITL Szombat, 21 May 2010. Benedek István Gábor’s Artúr, launch announcement and fictional character
 1 NOTE https://szombat.org/kultura-muveszetek/3259-meghivo-benedek-istvan-gabor-uj-konyvenek-bemutatojara/
+0 @S108@ SOUR
+1 TITL A.Gy. Fejér and M. Kun, The Achilles Reflex. The Lancet 284 (7361), September 1964, p. 695. Crossref and OpenAlex metadata
+1 NOTE https://doi.org/10.1016/S0140-6736(64)92514-0
+1 NOTE https://openalex.org/works/W2989065496
+0 @S109@ SOUR
+1 TITL Ideggyógyászati Szemle, December 1964, p. 384. Dr. Fejér Artúr and Dr. Kun Miklós, 28 September meeting
+1 NOTE https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34
+0 @S110@ SOUR
+1 TITL Orvosi Hetilap 106, 21 March 1965, pp. 535–538. Fejér Arthur dr. and Kun Miklós dr. PMID 14271479
+1 NOTE https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/14271479/
 0 TRLR

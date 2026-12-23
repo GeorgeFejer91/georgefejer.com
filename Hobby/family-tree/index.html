@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fried &amp; Fejér · Family tree</title>
 <meta name="description" content="The family of Elemér Fejér, Ilona Szőllősy and György Artur Fejér, with original Hungarian newspaper scans and research notes.">
-<link rel="stylesheet" href="tree.css?v=family-views-1">
+<link rel="stylesheet" href="tree.css?v=chronology-1">
 </head>
 <body>
 <header>
@@ -24,9 +24,9 @@
   <h1>Fried <i>&amp;</i> Fejér</h1>
   <noscript><p>Open the <a href="archive/research.html">illustrated history</a> or <a href="family.ged">download the family tree</a>. Enable JavaScript for the interactive branches and album.</p></noscript>
   <div id="views" role="group" aria-label="Family tree views" hidden>
-    <a href="#people" data-view="tree" aria-current="true">Continuous tree</a>
-    <a href="#chart-5" data-view="chart">Family chart</a>
-    <a href="#fan-5" data-view="fan">Ancestor fan</a>
+    <a href="#people" data-view="tree" aria-current="true" aria-label="Family tree"><span class="wide-label">Family </span>Tree</a>
+    <a href="#chart-5" data-view="chart" aria-label="Family chart"><span class="wide-label">Family </span>Chart</a>
+    <a href="#fan-5" data-view="fan" aria-label="Ancestor fan"><span class="wide-label">Ancestor </span>Fan</a>
     <a href="#path-2-98" data-view="path">Connections</a>
   </div>
   <section id="charts" hidden aria-label="Interactive family charts">
@@ -75,29 +75,19 @@
         <button id="next" type="button" aria-label="Next match" hidden>→</button>
       </div>
     </form>
-    <div class="tree">
-      <div class="fore fried">
-        <div class="kin">Elemér’s parents</div>
-        <div id="fried" class="pair"></div>
-      </div>
-      <div class="fore szollosy">
-        <div class="kin">Ilona’s father</div>
-        <div id="szollosy" class="pair"></div>
-      </div>
-      <div class="trunk">
-        <div id="couple" class="pair"></div>
-        <a class="wedding" href="archive/sources/EPA04772_zemplen_1914_014.pdf#page=2">Married 18 February 1914 · Sátoraljaújhely</a>
-        <div id="doctor" class="stem"></div>
-        <div id="younger" class="pair"></div>
-      </div>
-      <div id="west" class="wing" role="group" aria-label="József Fried’s relatives"></div>
-      <div id="east" class="wing" role="group" aria-label="Arthur Szőllősy’s relatives"></div>
+    <div class="chronology-tools" role="group" aria-label="Order the family history">
+      <button id="byFamily" type="button" aria-pressed="true">Families</button>
+      <button id="byDate" type="button" aria-pressed="false">Timeline</button>
+      <button id="directLine" type="button" aria-pressed="false">Fejér line</button>
     </div>
+    <p id="chronology-note"></p>
+    <div class="tree" id="households" aria-label="Families from earliest to latest"></div>
+    <div id="dated" class="tree" aria-label="Recorded events in date order" hidden></div>
     <p class="return"><a href="#people">Back to search ↑</a></p>
   </section>
   <section id="album" class="chapter" hidden aria-labelledby="gallery-title">
     <h2 id="gallery-title">Family album</h2>
-    <p>Four portraits, four wedding photographs, eleven views of places and twenty historical documents. Select an image for a closer look and its source.</p>
+    <p>Four portraits, four wedding photographs, eleven views of places and twenty-two historical documents. Select an image for a closer look and its source.</p>
     <div class="filters" id="types" role="group" aria-label="Filter images"></div>
     <div id="pictures" class="pictures"></div>
     <button type="button" class="wide" id="expand">Show all images</button>
@@ -149,8 +139,8 @@
   <div class="toolbar"><button id="back" type="button">← Back</button><button type="button" id="close" aria-label="Close details">Close ×</button></div>
   <div id="contents"></div>
 </dialog>
-<script src="data.js?v=bukkosd-1" defer></script>
-<script src="tree.js?v=bukkosd-1" defer></script>
-<script src="measure.min.js?v=family-views-2" defer></script>
+<script src="data.js?v=chronology-1" defer></script>
+<script src="tree.js?v=chronology-1" defer></script>
+<script src="measure.min.js?v=chronology-1" defer></script>
 </body>
 </html>

@@ -170,6 +170,14 @@ The family’s copy of **civil birth entry 337**, issued in 1944, records **Arth
 
 [Zoltán Rihmer’s memoir](https://real-j.mtak.hu/15690/6/LAM_2021_0304.pdf#page=55) recalls working under **György Artúr Fejér** at Lipótmező in February 1973. [The 1987 journal index](https://real-j.mtak.hu/22507/1/Ideggyogyaszati_szemle_1987_tartalomjegyzek.pdf#page=4) lists István Pataky’s memorial for **György Arthur Fejér** in issue 1, page 47. The index establishes the reference. The memorial itself may contain a photograph or further details.
 
+**Three bylines, one research partnership.** In September 1964 *The Lancet* published [The Achilles Reflex](https://doi.org/10.1016/S0140-6736(64)92514-0) under the names **A.Gy. Fejér** and M. Kun. The [publication record](https://openalex.org/works/W2989065496) gives page 695. A [Hungarian meeting report](https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34) names **Dr. Artúr Fejér** and **Dr. Miklós Kun** at the National Institute of Neurology and Psychiatry on 28 September 1964. The same institute and coauthor appear in [Orvosi Hetilap, 21 March 1965, p. 535](https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103), where the byline reads **Arthur Fejér**. [PubMed](https://pubmed.ncbi.nlm.nih.gov/14271479/) indexes it as **A Fejer**. The subject, coauthor, institute and Rihmer’s recollection of the Lancet paper support the identification. The varying initials and spellings give no evidence of another legal name change.
+
+[![The 1964 meeting abstract names Dr. Fejér Artúr and Dr. Kun Miklós](images/fejer-kun-1964.png)](https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34)
+
+[![The 1965 journal byline reads Fejér Arthur dr. és Kun Miklós dr.](images/fejer-kun-1965.png)](https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103)
+
+The [Hungarian Academy’s 1987 volume record](https://real-j.mtak.hu/22507/) provides an eight-page annual index. The memorial on page 47 of the January issue still needs to be located.
+
 **The doctor’s papers.** [Csapody’s source notes on PDF page 110](https://mek.oszk.hu/16700/16705/16705.pdf#page=110) give a precise military archive reference for Dr. Fejér’s papers, **HM HIM HL VII. 205. Pgy-Jug. 57** (note 281). The author reports separately that Ágnes Godó’s recorded interview with him had been lost and no transcript was available (note 271). The [1986 register of deaths published in Könyvtáros](https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3) lists the abbreviated name **Fejér Artúr** with the same date and city of death. It gives no spouse.
 
 
