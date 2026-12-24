@@ -74,6 +74,25 @@
 1 SOUR @S239@
 1 NOTE The Satu Mare survivor list includes a Fried Elemer born in 1914. He cannot be this man, who died in 1927.
 1 SOUR @S242@
+1 OCCU Chief accountant at Hitelbank Rt. under the name Fried
+2 DATE 31 DEC 1911
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S370@
+1 OCCU Authorized signatory and chief accountant at Hitelbank Rt.
+2 DATE 31 DEC 1912
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S371@
+1 OCCU Chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank
+2 DATE 31 DEC 1913
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S373@
+1 NOTE Hitelbank Rt. held its founding meeting in April 1911. The reports establish the bank’s history. They do not say when Elemér joined.
+1 SOUR @S376@
+1 NOTE The 1913 statement appeared on 31 January 1914. Its closing date does not date the legal name change. The engagement notice of 10 January already calls him Fejér.
+1 SOUR @S372@
+1 NOTE An official named Elemér Fejér was assigned to Nagymihály in 1907. A 1914 soup kitchen list gives a donor’s name without his occupation. The contribution remains unattributed.
+1 SOUR @S375@
+1 SOUR @S374@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
 1 NAME Artur /Szőllősi/
@@ -121,6 +140,22 @@
 1 SOUR @S187@
 1 NOTE He and his brother Gyula appear together as liquidators in the Szegi steam mill accounts dated 12 June 1904.
 1 SOUR @S325@
+1 NAME Arthur /Szőlősy/
+2 NOTE Single l in two attendance lists. Both reports also print Szőllősy for the same speaker.
+2 SOUR @S362@
+2 SOUR @S363@
+1 NOTE The city council report puts Arthur and József Halász together in requesting a finance committee proposal on staffing. The hotel debate lists Arthur among the speakers against the offer.
+1 SOUR @S362@
+1 SOUR @S363@
+1 OCCU Managing director of the county commercial bank
+2 DATE 31 DEC 1909
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S364@
+1 SOUR @S365@
+1 NOTE At a bank banquet Arthur presented cashier Nándor Németh with a bond worth 1,000 crowns to mark thirty years of service.
+1 SOUR @S366@
+1 SOUR @S372@
+1 SOUR @S373@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -155,6 +190,10 @@
 1 SOUR @S141@
 1 NOTE Sátoraljaújhely civil marriages for February 1914 are listed on film 5846765. Jewish births for 1886–95 are catalogued on A3553, unit 417/3. These are finding aids.
 1 SOUR @S298@
+1 NOTE Her age in her son’s 1917 birth extract appears to be 26. If read correctly, it suggests October 1890 to October 1891. The original entry and her own birth record are still needed.
+1 SOUR @S46@
+1 NOTE The engagement notice uses Ilonka Szőllősy and identifies her father as bank director Arthur. Her wedding notice uses Szőllősi for his surname.
+1 SOUR @S372@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -325,6 +364,19 @@
 1 NAME Todor /Szőllősy/
 2 NOTE Todor is the indexed given name of Margot’s husband. Surname supplied from the marriage record.
 2 SOUR @S203@
+1 NAME Tivadar /Szöllősy/
+2 NOTE Printed form under his resignation notice. The advertisement in the same issue uses Szőllősy.
+2 SOUR @S367@
+1 EVEN
+2 TYPE Resignation as managing director of the merchants’, artisans’ and farmers’ credit cooperative
+2 DATE 8 FEB 1908
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S367@
+1 OCCU Sales representative for vineyard supplies in Tokaj-Hegyalja
+2 DATE FEB 1908
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S368@
+2 SOUR @S369@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -546,6 +598,8 @@
 1 SOUR @S311@
 1 NOTE One account of the grant also lists a Pál. His identity and mother remain unresolved. The family chart names three sons.
 1 SOUR @S309@
+1 NOTE Listed as Kozmai Kun Frigyes among the donors of ten crowns each to the Sátoraljaújhely Jewish soup kitchen in March 1914.
+1 SOUR @S374@
 0 @I18@ INDI
 1 NAME Gyula /Szőllősi/
 1 SEX M
@@ -3532,6 +3586,16 @@
 1 SOUR @S137@
 1 SOUR @S141@
 1 FAMS @F87@
+1 OCCU Municipal engineer
+2 DATE DEC 1907
+2 PLAC Fogaras, Hungary (now Făgăraș, Romania)
+2 SOUR @S113@
+1 NOTE In 1920 a MÁV chief engineer named János Haner gave Cornell Emery power of attorney. The 1928 board list also links the two men. Neither record names Paula.
+1 SOUR @S137@
+1 NOTE Possible match only. The lodge register gives 11 March 1875, Fogaras, for a married railway engineer in Csíkszereda, later in Budapest. It does not name his wife. Viktor Haner was his sponsor. Their kinship is unknown.
+1 SOUR @S358@
+1 SOUR @S359@
+1 SOUR @S360@
 0 @I209@ INDI
 1 NAME Margit /Sipos/
 2 SOUR @S119@
@@ -3547,6 +3611,8 @@
 2 NOTE Married name in Hungarian order.
 2 SOUR @S119@
 1 FAMS @F88@
+1 NOTE Possible married form in a 1908 benefit list, Szőllősi Sándorné. Olga Szőllősi appears separately. The report gives neither the woman’s own name nor a relationship.
+1 SOUR @S368@
 0 @I210@ INDI
 1 NAME Olga /Szőllősy/
 2 SOUR @S115@
@@ -3562,6 +3628,10 @@
 2 SOUR @S117@
 1 FAMC @F88@
 1 FAMS @F89@
+1 NOTE The Olga born in 1915 postdates this woman’s engagement. The Ipolyvece records name Patriasz as a birth surname or Eugen as husband. None establishes a wartime fate for Olga, daughter of Margit Sipos.
+1 SOUR @S377@
+1 NOTE A possible early spelling is Olga Szőllősi, listed at a charity evening in 1908. Neither parent is identified in that list.
+1 SOUR @S368@
 0 @I211@ INDI
 1 NAME Dr. Ignác /Balla/
 2 SOUR @S122@
@@ -6964,6 +7034,10 @@
 1 CHIL @I5@
 1 SOUR @S10@
 1 SOUR @S46@
+1 ENGA
+2 DATE BEF 11 JAN 1914
+2 NOTE Public announcement dated 10 January. The date of the engagement itself is unknown.
+2 SOUR @S372@
 0 @F4@ FAM
 1 HUSB @I6@
 1 WIFE @I7@
@@ -7571,6 +7645,8 @@
 1 SOUR @S114@
 1 SOUR @S113@
 1 SOUR @S117@
+1 NOTE The 1907 civil marriage falls on film 5846764. The volume and the Lutheran parish list are finding aids. The couple’s entry has not been seen.
+1 SOUR @S361@
 0 @F88@ FAM
 1 HUSB @I20@
 1 WIFE @I209@
@@ -9497,4 +9573,80 @@
 1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n691/mode/1up
 1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n693/mode/1up
 1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n695/mode/1up
+0 @S358@ SOUR
+1 TITL Mihály Sebestyén, Marosvásárhely keletén. Bethlen Gábor lodge register, entry 56, pp. 33–34. Possible identification of János Haner
+1 NOTE https://magyarnagyoriens.hu/wp-content/uploads/2023/01/A-Bethlen-Gabor-SzK-P.%C2%B7.-anyakonyve.pdf#page=33
+0 @S359@ SOUR
+1 TITL Csíki Lapok, 8 January 1913, no. 2, PDF p. 4. Donation by railway engineer János Haner in Csíkszereda
+1 NOTE https://epa.oszk.hu/02900/02966/01185/pdf/EPA02966_csiki_lapok_1913_02.pdf#page=4
+0 @S360@ SOUR
+1 TITL Kirchliches Zentralarchiv, Sibiu. Fogarasch register copies, entry 664, 215 and 400/354, 1872–84, incomplete, PDF p. 7
+1 NOTE https://www.teutsch.ro/wp-content/uploads/2013/04/kirchliches-zentralarchiv_kirchenb%C3%BCcher-.pdf#page=7
+0 @S361@ SOUR
+1 TITL Sátoraljaújhely. Marriage film 5846764, BAZ film list, p. 9. Lutheran parish list, p. 3. MNL Lutheran marriage film ends in 1897
+1 NOTE https://levlista.theka.hu/pipermail/csaladtortenet/attachments/20190120/0b98f382/BAZmegyepolgriak..pdf#page=9
+1 NOTE https://eol.lutheran.hu/sites/default/files/Kutathato_gyulekezetek_25_12_11.pdf#page=3
+1 NOTE https://eogy.lutheran.hu/node/3259
+1 NOTE https://adatbazisokonline.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/24111
+0 @S362@ SOUR
+1 TITL Zemplén, 7 December 1907, p. 3. Szőlősy and Szőllősy in the council report
+1 NOTE https://epa.oszk.hu/04700/04772/01910/pdf/EPA04772_zemplen_1907_098.pdf#page=3
+0 @S363@ SOUR
+1 TITL Zemplén, 9 January 1909, p. 3. Two spellings in the hotel debate
+1 NOTE https://epa.oszk.hu/04700/04772/02023/pdf/EPA04772_zemplen_1909_003.pdf#page=3
+0 @S364@ SOUR
+1 TITL Zemplén, 29 January 1910, p. 7. Arthur Szőllősy as managing director in the 1909 accounts
+1 NOTE https://epa.oszk.hu/04700/04772/02132/pdf/EPA04772_zemplen_1910_009.pdf#page=7
+0 @S365@ SOUR
+1 TITL Zemplén, 28 January 1911, p. 7. The county bank’s 1910 accounts
+1 NOTE https://epa.oszk.hu/04700/04772/02234/pdf/EPA04772_zemplen_1911_008.pdf#page=7
+0 @S366@ SOUR
+1 TITL Zemplén, 22 January 1908, p. 2. Arthur Szőllősi speaks at Nándor Németh’s jubilee
+1 NOTE https://epa.oszk.hu/04700/04772/01923/pdf/EPA04772_zemplen_1908_007.pdf#page=2
+0 @S367@ SOUR
+1 TITL Zemplén, 8 February 1908, pp. 3 and 5. The new credit cooperative and Tivadar Szöllősy’s resignation
+1 NOTE https://epa.oszk.hu/04700/04772/01928/pdf/EPA04772_zemplen_1908_012.pdf#page=5
+1 NOTE https://epa.oszk.hu/04700/04772/01928/pdf/EPA04772_zemplen_1908_012.pdf#page=3
+1 NOTE https://epa.oszk.hu/04700/04772/01928/pdf/EPA04772_zemplen_1908_012.pdf#page=8
+0 @S368@ SOUR
+1 TITL Zemplén, 12 February 1908, pp. 3–4. Jewish soup kitchen benefit and Tivadar Szőllősy’s advertisement
+1 NOTE https://epa.oszk.hu/04700/04772/01929/pdf/EPA04772_zemplen_1908_013.pdf#page=4
+1 NOTE https://epa.oszk.hu/04700/04772/01929/pdf/EPA04772_zemplen_1908_013.pdf#page=3
+0 @S369@ SOUR
+1 TITL Zemplén, 1 February 1908, p. 11. Tivadar Szőllősy advertises to vineyard owners
+1 NOTE https://epa.oszk.hu/04700/04772/01926/pdf/EPA04772_zemplen_1908_010.pdf#page=11
+0 @S370@ SOUR
+1 TITL Zemplén, 10 January 1912, p. 4. Hitelbank Rt. accounts for 1911. Fried Elemér, chief accountant
+1 NOTE archive/sources/EPA04772_zemplen_1912_003.pdf#page=4
+1 NOTE https://epa.oszk.hu/04700/04772/02331/pdf/EPA04772_zemplen_1912_003.pdf#page=4
+0 @S371@ SOUR
+1 TITL Zemplén, 18 January 1913, p. 8. Hitelbank Rt. accounts for 1912. Fried Elemér, authorized signatory and chief accountant
+1 NOTE archive/sources/EPA04772_zemplen_1913_006.pdf#page=8
+1 NOTE https://epa.oszk.hu/04700/04772/02436/pdf/EPA04772_zemplen_1913_006.pdf#page=8
+0 @S372@ SOUR
+1 TITL Zemplén, 10 January 1914, p. 3. Engagement of Fejér Elemér and Szőllősy Ilonka, daughter of Arthur
+1 NOTE archive/sources/EPA04772_zemplen_1914_003.pdf#page=3
+1 NOTE https://epa.oszk.hu/04700/04772/02536/pdf/EPA04772_zemplen_1914_003.pdf#page=3
+0 @S373@ SOUR
+1 TITL Zemplén, 31 January 1914, p. 8. Fejér Elemér and Szőllősy Arthur on accounts dated 31 December 1913
+1 NOTE archive/sources/EPA04772_zemplen_1914_009.pdf#page=8
+1 NOTE https://epa.oszk.hu/04700/04772/02542/pdf/EPA04772_zemplen_1914_009.pdf#page=8
+0 @S374@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 11 March 1914, p. 3. Jewish soup kitchen contributions, including Frigyes Kun and an Elemér Fejér
+1 NOTE https://epa.oszk.hu/03500/03581/01495/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_020.pdf#page=3
+0 @S375@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 14 December 1907, p. 2. Assignment of a district official named Elemér Fejér to Nagymihály
+1 NOTE https://epa.oszk.hu/03500/03581/00908/pdf/EPA03581_felsomagyarorszagi_hirlap_1907_100.pdf#page=2
+1 NOTE https://epa.oszk.hu/04700/04772/01915/pdf/EPA04772_zemplen_1907_103.pdf#page=2
+0 @S376@ SOUR
+1 TITL Zemplén, 26 April 1911, p. 2. Founding meeting of Hitelbank Rt. in Sátoraljaújhely
+1 NOTE https://epa.oszk.hu/04700/04772/02259/pdf/EPA04772_zemplen_1911_033.pdf#page=2
+1 NOTE https://epa.oszk.hu/04700/04772/02257/pdf/EPA04772_zemplen_1911_031.pdf#page=3
+1 NOTE https://epa.oszk.hu/03500/03581/01202/pdf/EPA03581_felsomagyarorszagi_hirlap_1911_033.pdf#page=2
+0 @S377@ SOUR
+1 TITL Yad Vashem, comparator records for Olga Szőllősy. Four entries checked, none identified as the wife of Ignác Balla
+1 NOTE https://collections.yadvashem.org/en/names/14031415
+1 NOTE https://collections.yadvashem.org/en/names/3653535
+1 NOTE https://collections.yadvashem.org/en/names/5786366
+1 NOTE https://collections.yadvashem.org/en/names/1370704
 0 TRLR
