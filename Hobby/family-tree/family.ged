@@ -31,6 +31,8 @@
 1 SOUR @S238@
 1 NOTE An indexed tree lists Jozsef Fried and Johanna Gutman as the parents of Kornelia Fried, wife of Karl Weisz. Her mother’s identity remains open.
 1 SOUR @S296@
+1 NOTE An 1897 report from Balkány lists Fried Józsefné. It gives no personal name or connection to this household.
+1 SOUR @S378@
 0 @I2@ INDI
 1 NAME Elemér /Fejér/
 1 NAME Elemér /Fried/
@@ -391,6 +393,9 @@
 1 FAMS @F32@
 1 NOTE The engagement announcement for his daughter Erzsike describes József as a local landowner in Nyíregyháza.
 1 SOUR @S219@
+1 NOTE The local paper calls him Reichman József. The correction in Debrecen names both Reichmann József and his daughter Reichmann Anna.
+1 SOUR @S379@
+1 SOUR @S381@
 0 @I10@ INDI
 1 NAME György /Fejér/ Jr.
 2 GIVN György
@@ -1839,6 +1844,8 @@
 2 SOUR @S300@
 1 NOTE The Kozma entry matches her 1908 engagement and gives age 81. A birth around 1890 fits the 1945 census candidate. The census alone cannot identify her.
 1 SOUR @S300@
+1 NOTE Her estimated birth year falls within the Nyíregyháza Jewish register on A3525, unit 324/1. The entry has yet to be verified.
+1 SOUR @S383@
 0 @I79@ INDI
 1 NAME Anna /Reichman/
 1 SEX F
@@ -1846,9 +1853,27 @@
 1 NAME /Kertész/ Béláné
 2 NOTE Married name in Hungarian order
 2 SOUR @S42@
-1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
+1 NOTE The 1921 notice gives Anna and Kertész Béláné. The spelling Reichman with one final n follows her father’s name there.
 1 FAMC @F5@
 1 FAMS @F34@
+1 NAME Anna /Reichmann/
+2 NOTE The 1909 correction prints her own name and her father’s with two final n’s.
+2 SOUR @S381@
+1 BIRT
+2 DATE ABT 1893
+2 SOUR @S379@
+2 SOUR @S380@
+1 NOTE Two reports give her age as 16 in November 1909. The correction identifies her father as József Reichmann, a Nyíregyháza landowner. The age implies a birth in 1892 or 1893.
+1 SOUR @S381@
+1 NOTE The earlier telegram mentions a stepmother without naming her. The paper corrected the account four days later. Anna’s mother remains unidentified.
+1 SOUR @S380@
+1 NOTE If born in Nyíregyháza, check the 1892 and 1893 Jewish births on A3525, unit 324/1. This is a catalogue lead only.
+1 SOUR @S383@
+1 SOUR @S382@
+1 NOTE Nyíregyháza marriage volumes 142–147 cover 1907–21. Her married name was in use by February 1921. The wedding date and town remain open.
+1 SOUR @S389@
+1 NOTE The wartime records for Anni and Aniko Kertesz lack the family details needed for a match. Anna Sebestyen was born Kertesz and her husband was Valer. None establishes Anna Reichmann’s fate.
+1 SOUR @S390@
 0 @I80@ INDI
 1 NAME Ilona /Reichman/
 1 SEX F
@@ -1859,6 +1884,10 @@
 1 NOTE Birth surname inferred from her father. The notice gives her personal and married names.
 1 FAMC @F5@
 1 FAMS @F35@
+1 NOTE Nyíregyháza marriage volumes 142–147 cover 1907–21. Her married name was in use by February 1921. The wedding date and town remain open.
+1 SOUR @S389@
+1 NOTE Two cards name Ilona Mikolasch or Mikolas, born in 1904. Neither establishes the birth surname Reichman or identifies Ödön as her husband. Ilona Reichman’s wartime fate is unknown.
+1 SOUR @S391@
 0 @I81@ INDI
 1 NAME Manó /Friss/
 1 SEX M
@@ -1884,6 +1913,12 @@
 1 SEX M
 1 SOUR @S42@
 1 FAMS @F35@
+1 NOTE Unconfirmed lead. The 1945 Budapest census lists a married merchant named Ödön Miklós, born 2 February 1881. The record omits his wife’s name. His survival cannot be attributed to Ilona’s husband.
+1 SOUR @S384@
+1 NOTE The 1937 trade journal gives the same name and address as the census. It identifies the former owner of the Dankovszky firm but supplies no family connection.
+1 SOUR @S386@
+1 NOTE A Kozma entry for Ödön Miklós gives 25 February 1948 and age 67. It names no spouse. The age fits the merchant, but neither man is securely identified as Ilona’s husband.
+1 SOUR @S385@
 0 @I84@ INDI
 1 NAME Klárika /Fejér/
 1 SEX F
@@ -2008,6 +2043,8 @@
 2 NOTE Béla Gászner certified the signatures of the couple, Lajos Weisz and Ede Hochsinger. The catalogue lists both spouses at Vörösmarty utca 69.
 2 SOUR @S148@
 1 SOUR @S345@
+1 NOTE Possible match only. An 1897 Balkány guest list places Fried Kornél among the girls and Fried Józsefné among the women. It gives no relationship. Neither name identifies Kornélia’s mother.
+1 SOUR @S378@
 0 @I90@ INDI
 1 NAME Károly /Weisz/
 2 SOUR @S142@
@@ -5139,6 +5176,9 @@
 2 RELA Possible match
 2 SOUR @S238@
 2 SOUR @S45@
+1 NOTE The 1891 membership list and 1907 pharmacy directory place a pharmacist named József Fried in Kisvárda. Neither source connects him to the farmer in the 1890 birth index.
+1 SOUR @S387@
+1 SOUR @S388@
 0 @I329@ INDI
 1 NAME Hancsa /Guttman/
 2 SOUR @S238@
@@ -7054,6 +7094,8 @@
 1 CHIL @I78@
 1 CHIL @I79@
 1 CHIL @I80@
+1 SOUR @S379@
+1 SOUR @S381@
 0 @F6@ FAM
 1 HUSB @I5@
 1 CHIL @I10@
@@ -9649,4 +9691,51 @@
 1 NOTE https://collections.yadvashem.org/en/names/3653535
 1 NOTE https://collections.yadvashem.org/en/names/5786366
 1 NOTE https://collections.yadvashem.org/en/names/1370704
+0 @S378@ SOUR
+1 TITL Nyíregyháza, 16 December 1897, no. 11, p. 5. Tánczestély Balkányban. Possible Fried entries
+1 NOTE https://epa.oszk.hu/03600/03693/00011/pdf/EPA03693_nyiregyhaza_1897_11.pdf#page=5
+0 @S379@ SOUR
+1 TITL Szabolcs, 20 November 1909, no. 47, p. 5. Anna, aged 16, daughter of József Reichman
+1 NOTE https://epa.oszk.hu/03600/03659/00299/pdf/EPA03659_szabolcs_1909_47.pdf#page=5
+0 @S380@ SOUR
+1 TITL Debreczeni Ujság, 19 November 1909, no. 264, p. 6. Nyíregyháza telegram, corrected on 23 November
+1 NOTE https://epa.oszk.hu/05500/05567/03993/pdf/EPA05567_debreczeni_ujsag_1909_264.pdf#page=6
+0 @S381@ SOUR
+1 TITL Debreczeni Ujság, 23 November 1909, no. 267, p. 7. Correction naming Anna Reichmann and her father József
+1 NOTE https://epa.oszk.hu/05500/05567/03996/pdf/EPA05567_debreczeni_ujsag_1909_267.pdf#page=7
+0 @S382@ SOUR
+1 TITL Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entry 352, pp. 421–422. Nyíregyháza, IV. A. 425/300, MOL X 5505
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=423
+0 @S383@ SOUR
+1 TITL Hungarian National Archives, Nyíregyháza Jewish births, 1886–95. A3525, X 5505, 324/1, starting at frame 29. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29206
+0 @S384@ SOUR
+1 TITL Yad Vashem, Budapest census, 1945. Ödön Miklós, merchant, item 12645019. Identity unconfirmed
+1 NOTE https://collections.yadvashem.org/en/names/12645019
+0 @S385@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Ödön Miklós, entry 36298. Identity unconfirmed
+1 NOTE archive/kozma-36298.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S386@ SOUR
+1 TITL Vidéki Úri és Hölgyfodrászok, 15 July 1937, PDF pp. 10 and 14. Ödön Miklós at Dohány utca 78. Identity unconfirmed
+1 NOTE https://epa.oszk.hu/03600/03666/00058/pdf/EPA03666_videki_fodrasz_szaklap_1937_07.pdf#page=10
+1 NOTE https://epa.oszk.hu/03600/03666/00058/pdf/EPA03666_videki_fodrasz_szaklap_1937_07.pdf#page=14
+0 @S387@ SOUR
+1 TITL Royal Hungarian Natural Science Society, 1891 membership list, letter F. József Fried, pharmacist at Kisvárda
+1 NOTE https://leporollak.hu/tudomany/eml1892/EML3B.HTM
+0 @S388@ SOUR
+1 TITL Gyógyszerész-naptár, 1907, PDF p. 91. Kisvárda, József Fried, pharmacy listed as Isteni Gondv.
+1 NOTE https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/11/Gy%C3%B3gyszer%C3%A9sz-napt%C3%A1r-1907.pdf#page=91
+0 @S389@ SOUR
+1 TITL Hungarian National Archives, Szabolcs-Szatmár-Bereg civil registers, XXXIII.1.a, p. 4. Nyíregyháza marriages, volumes 142–147
+1 NOTE https://mnl.gov.hu/download/file/fid/668634#page=4
+0 @S390@ SOUR
+1 TITL Yad Vashem, Shoah Names Database. Anni Kertesz, Aniko Kertesz and Anna Sebestyen born Kertesz. Comparison only
+1 NOTE https://collections.yadvashem.org/en/names/7527067
+1 NOTE https://collections.yadvashem.org/en/names/7527042
+1 NOTE https://collections.yadvashem.org/en/names/1258849
+0 @S391@ SOUR
+1 TITL Yad Vashem, Shoah Names Database. Ilona Mikolasch and Ilona Mikolas, born in 1904. Comparison only
+1 NOTE https://collections.yadvashem.org/en/names/7308136
+1 NOTE https://collections.yadvashem.org/en/names/6773094
 0 TRLR

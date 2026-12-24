@@ -17,7 +17,8 @@ window.familyArchive = {
    ],
    "notes": [
     "An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry.",
-    "An indexed tree lists Jozsef Fried and Johanna Gutman as the parents of Kornelia Fried, wife of Karl Weisz. Her mother’s identity remains open."
+    "An indexed tree lists Jozsef Fried and Johanna Gutman as the parents of Kornelia Fried, wife of Karl Weisz. Her mother’s identity remains open.",
+    "An 1897 report from Balkány lists Fried Józsefné. It gives no personal name or connection to this household."
    ],
    "refs": [
     "S1",
@@ -27,6 +28,7 @@ window.familyArchive = {
     "S149",
     "S238",
     "S296",
+    "S378",
     "S8",
     "S45"
    ],
@@ -723,7 +725,9 @@ window.familyArchive = {
     "S42",
     "S41",
     "S218",
-    "S8"
+    "S8",
+    "S379",
+    "S381"
    ],
    "parents": [
     9
@@ -875,13 +879,16 @@ window.familyArchive = {
     "Death · 10 FEB 1921"
    ],
    "notes": [
-    "The engagement announcement for his daughter Erzsike describes József as a local landowner in Nyíregyháza."
+    "The engagement announcement for his daughter Erzsike describes József as a local landowner in Nyíregyháza.",
+    "The local paper calls him Reichman József. The correction in Debrecen names both Reichmann József and his daughter Reichmann Anna."
    ],
    "refs": [
     "S11",
     "S40",
     "S42",
     "S219",
+    "S379",
+    "S381",
     "S43"
    ],
    "parents": [],
@@ -5302,7 +5309,9 @@ window.familyArchive = {
     "S214",
     "S215",
     "S216",
-    "S11"
+    "S11",
+    "S379",
+    "S381"
    ],
    "parents": [
     9
@@ -5388,7 +5397,8 @@ window.familyArchive = {
     "The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.",
     "Possible Budapest census match in 1945. Özv. Friss Manóné, born 28 April 1890. Her own given name and birth surname are absent.",
     "The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice.",
-    "The Kozma entry matches her 1908 engagement and gives age 81. A birth around 1890 fits the 1945 census candidate. The census alone cannot identify her."
+    "The Kozma entry matches her 1908 engagement and gives age 81. A birth around 1890 fits the 1945 census candidate. The census alone cannot identify her.",
+    "Her estimated birth year falls within the Nyíregyháza Jewish register on A3525, unit 324/1. The entry has yet to be verified."
    ],
    "refs": [
     "S42",
@@ -5396,7 +5406,10 @@ window.familyArchive = {
     "S217",
     "S219",
     "S300",
-    "S11"
+    "S383",
+    "S11",
+    "S379",
+    "S381"
    ],
    "parents": [
     9
@@ -5448,14 +5461,35 @@ window.familyArchive = {
      [
       "S42"
      ]
+    ],
+    [
+     "Anna Reichmann",
+     "The 1909 correction prints her own name and her father’s with two final n’s.",
+     [
+      "S381"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · ABT 1893"
+   ],
    "notes": [
-    "Birth surname inferred from her father. The notice gives her personal and married names."
+    "The 1921 notice gives Anna and Kertész Béláné. The spelling Reichman with one final n follows her father’s name there.",
+    "Two reports give her age as 16 in November 1909. The correction identifies her father as József Reichmann, a Nyíregyháza landowner. The age implies a birth in 1892 or 1893.",
+    "The earlier telegram mentions a stepmother without naming her. The paper corrected the account four days later. Anna’s mother remains unidentified.",
+    "If born in Nyíregyháza, check the 1892 and 1893 Jewish births on A3525, unit 324/1. This is a catalogue lead only.",
+    "Nyíregyháza marriage volumes 142–147 cover 1907–21. Her married name was in use by February 1921. The wedding date and town remain open.",
+    "The wartime records for Anni and Aniko Kertesz lack the family details needed for a match. Anna Sebestyen was born Kertesz and her husband was Valer. None establishes Anna Reichmann’s fate."
    ],
    "refs": [
     "S42",
+    "S381",
+    "S379",
+    "S380",
+    "S383",
+    "S382",
+    "S389",
+    "S390",
     "S11"
    ],
    "parents": [
@@ -5475,7 +5509,8 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Reichman Anna",
-    "Kertész Béláné"
+    "Kertész Béláné",
+    "Reichmann Anna"
    ],
    "media": [],
    "section": "reichmann"
@@ -5498,11 +5533,17 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Birth surname inferred from her father. The notice gives her personal and married names."
+    "Birth surname inferred from her father. The notice gives her personal and married names.",
+    "Nyíregyháza marriage volumes 142–147 cover 1907–21. Her married name was in use by February 1921. The wedding date and town remain open.",
+    "Two cards name Ilona Mikolasch or Mikolas, born in 1904. Neither establishes the birth surname Reichman or identifies Ödön as her husband. Ilona Reichman’s wartime fate is unknown."
    ],
    "refs": [
     "S42",
-    "S11"
+    "S389",
+    "S391",
+    "S11",
+    "S379",
+    "S381"
    ],
    "parents": [
     9
@@ -5609,9 +5650,16 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Unconfirmed lead. The 1945 Budapest census lists a married merchant named Ödön Miklós, born 2 February 1881. The record omits his wife’s name. His survival cannot be attributed to Ilona’s husband.",
+    "The 1937 trade journal gives the same name and address as the census. It identifies the former owner of the Dankovszky firm but supplies no family connection.",
+    "A Kozma entry for Ödön Miklós gives 25 February 1948 and age 67. It names no spouse. The age fits the merchant, but neither man is securely identified as Ilona’s husband."
+   ],
    "refs": [
-    "S42"
+    "S42",
+    "S384",
+    "S386",
+    "S385"
    ],
    "parents": [],
    "partners": [
@@ -5879,7 +5927,8 @@ window.familyArchive = {
     "Kozma records her with her husband. Her reported age of 82 suggests a birth around 1876. The cemetery record supports survival beyond the Shoah.",
     "An indexed family tree agrees on her father, husband and exact death date. It names Johanna Gutman as her mother and gives 8 July 1881 in Bodrogszerdahely for her birth. Both claims need a register check.",
     "The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents.",
-    "The Hajdú-Bihar finding aid locates the Debrecen marriage duplicates for 1907 in XXXIII.18.b. The register entry itself remains to be examined."
+    "The Hajdú-Bihar finding aid locates the Debrecen marriage duplicates for 1907 in XXXIII.18.b. The register entry itself remains to be examined.",
+    "Possible match only. An 1897 Balkány guest list places Fried Kornél among the girls and Fried Józsefné among the women. It gives no relationship. Neither name identifies Kornélia’s mother."
    ],
    "refs": [
     "S8",
@@ -5896,6 +5945,7 @@ window.familyArchive = {
     "S297",
     "S326",
     "S345",
+    "S378",
     "S145",
     "S146",
     "S147"
@@ -5919,6 +5969,8 @@ window.familyArchive = {
     "Weisz Károlyné Fried Kornélia",
     "Fried Kornelia",
     "Weisz Károlyné szül. Fried Kornélia",
+    "Fried Kornél",
+    "Kornél Fried",
     "Johanna Gutman",
     "Gutman Johanna",
     "Bodrogszerdahely",
@@ -5935,7 +5987,8 @@ window.familyArchive = {
     90,
     91,
     92,
-    147
+    147,
+    197
    ],
    "war": "Survived the Shoah · the Kozma cemetery index records her death in 1958",
    "section": "kornelia"
@@ -17105,12 +17158,15 @@ window.familyArchive = {
     "Farmer"
    ],
    "notes": [
-    "Béla’s father is indexed as Jozsef, farmer, Kisvarda. The surname follows the child’s entry. The place might describe his origin or residence. He may also be Elemér’s father."
+    "Béla’s father is indexed as Jozsef, farmer, Kisvarda. The surname follows the child’s entry. The place might describe his origin or residence. He may also be Elemér’s father.",
+    "The 1891 membership list and 1907 pharmacy directory place a pharmacist named József Fried in Kisvárda. Neither source connects him to the farmer in the 1890 birth index."
    ],
    "refs": [
     "S238",
     "S241",
-    "S45"
+    "S45",
+    "S387",
+    "S388"
    ],
    "parents": [],
    "partners": [
@@ -26071,6 +26127,95 @@ window.familyArchive = {
     "https://collections.yadvashem.org/en/names/5786366",
     "https://collections.yadvashem.org/en/names/1370704"
    ]
+  ],
+  "S378": [
+   "Nyíregyháza, 16 December 1897, no. 11, p. 5. Tánczestély Balkányban. Possible Fried entries",
+   [
+    "https://epa.oszk.hu/03600/03693/00011/pdf/EPA03693_nyiregyhaza_1897_11.pdf#page=5"
+   ]
+  ],
+  "S379": [
+   "Szabolcs, 20 November 1909, no. 47, p. 5. Anna, aged 16, daughter of József Reichman",
+   [
+    "https://epa.oszk.hu/03600/03659/00299/pdf/EPA03659_szabolcs_1909_47.pdf#page=5"
+   ]
+  ],
+  "S380": [
+   "Debreczeni Ujság, 19 November 1909, no. 264, p. 6. Nyíregyháza telegram, corrected on 23 November",
+   [
+    "https://epa.oszk.hu/05500/05567/03993/pdf/EPA05567_debreczeni_ujsag_1909_264.pdf#page=6"
+   ]
+  ],
+  "S381": [
+   "Debreczeni Ujság, 23 November 1909, no. 267, p. 7. Correction naming Anna Reichmann and her father József",
+   [
+    "https://epa.oszk.hu/05500/05567/03996/pdf/EPA05567_debreczeni_ujsag_1909_267.pdf#page=7"
+   ]
+  ],
+  "S382": [
+   "Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entry 352, pp. 421–422. Nyíregyháza, IV. A. 425/300, MOL X 5505",
+   [
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=423"
+   ]
+  ],
+  "S383": [
+   "Hungarian National Archives, Nyíregyháza Jewish births, 1886–95. A3525, X 5505, 324/1, starting at frame 29. Catalogue only",
+   [
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29206"
+   ]
+  ],
+  "S384": [
+   "Yad Vashem, Budapest census, 1945. Ödön Miklós, merchant, item 12645019. Identity unconfirmed",
+   [
+    "https://collections.yadvashem.org/en/names/12645019"
+   ]
+  ],
+  "S385": [
+   "Kozma Street Jewish Cemetery, Budapest. Ödön Miklós, entry 36298. Identity unconfirmed",
+   [
+    "archive/kozma-36298.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S386": [
+   "Vidéki Úri és Hölgyfodrászok, 15 July 1937, PDF pp. 10 and 14. Ödön Miklós at Dohány utca 78. Identity unconfirmed",
+   [
+    "https://epa.oszk.hu/03600/03666/00058/pdf/EPA03666_videki_fodrasz_szaklap_1937_07.pdf#page=10",
+    "https://epa.oszk.hu/03600/03666/00058/pdf/EPA03666_videki_fodrasz_szaklap_1937_07.pdf#page=14"
+   ]
+  ],
+  "S387": [
+   "Royal Hungarian Natural Science Society, 1891 membership list, letter F. József Fried, pharmacist at Kisvárda",
+   [
+    "https://leporollak.hu/tudomany/eml1892/EML3B.HTM"
+   ]
+  ],
+  "S388": [
+   "Gyógyszerész-naptár, 1907, PDF p. 91. Kisvárda, József Fried, pharmacy listed as Isteni Gondv.",
+   [
+    "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/11/Gy%C3%B3gyszer%C3%A9sz-napt%C3%A1r-1907.pdf#page=91"
+   ]
+  ],
+  "S389": [
+   "Hungarian National Archives, Szabolcs-Szatmár-Bereg civil registers, XXXIII.1.a, p. 4. Nyíregyháza marriages, volumes 142–147",
+   [
+    "https://mnl.gov.hu/download/file/fid/668634#page=4"
+   ]
+  ],
+  "S390": [
+   "Yad Vashem, Shoah Names Database. Anni Kertesz, Aniko Kertesz and Anna Sebestyen born Kertesz. Comparison only",
+   [
+    "https://collections.yadvashem.org/en/names/7527067",
+    "https://collections.yadvashem.org/en/names/7527042",
+    "https://collections.yadvashem.org/en/names/1258849"
+   ]
+  ],
+  "S391": [
+   "Yad Vashem, Shoah Names Database. Ilona Mikolasch and Ilona Mikolas, born in 1904. Comparison only",
+   [
+    "https://collections.yadvashem.org/en/names/7308136",
+    "https://collections.yadvashem.org/en/names/6773094"
+   ]
   ]
  },
  "album": [
@@ -29158,6 +29303,19 @@ window.familyArchive = {
    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
    "url": "https://epa.oszk.hu/03500/03581/01495/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_020.pdf#page=3",
    "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-balkany-1897.jpg",
+   "title": "Possible Fried relatives at a dance in Balkány",
+   "date": "16 December 1897",
+   "caption": "The paper lists Fried Józsefné among the women and Fried Kornél among the girls. The list gives no kinship. The second name could refer to Kornélia Fried.",
+   "ids": [
+    89
+   ],
+   "credit": "Nyíregyháza · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/03600/03693/00011/pdf/EPA03693_nyiregyhaza_1897_11.pdf#page=5",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -31211,6 +31369,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    79,
+    82
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 34
+  },
+  {
+   "ids": [
     128
    ]
   },
@@ -31218,6 +31386,16 @@ window.familyArchive = {
    "ids": [
     377
    ]
+  },
+  {
+   "ids": [
+    83,
+    80
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 35
   },
   {
    "ids": [
@@ -31268,26 +31446,6 @@ window.familyArchive = {
    "ids": [
     433
    ]
-  },
-  {
-   "ids": [
-    82,
-    79
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 34
-  },
-  {
-   "ids": [
-    83,
-    80
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 35
   },
   {
    "ids": [
@@ -34840,6 +34998,20 @@ window.familyArchive = {
     428
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1893,
+    0,
+    0
+   ],
+   "date": "c. 1893",
+   "kind": "Birth",
+   "ids": [
+    79
+   ],
+   "place": "",
    "group": null
   },
   {
