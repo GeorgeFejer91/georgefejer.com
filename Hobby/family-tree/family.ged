@@ -29,6 +29,8 @@
 1 SOUR @S149@
 1 NOTE An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry.
 1 SOUR @S238@
+1 NOTE An indexed tree lists Jozsef Fried and Johanna Gutman as the parents of Kornelia Fried, wife of Karl Weisz. Her mother’s identity remains open.
+1 SOUR @S296@
 0 @I2@ INDI
 1 NAME Elemér /Fejér/
 1 NAME Elemér /Fried/
@@ -149,6 +151,8 @@
 1 SOUR @S136@
 1 SOUR @S137@
 1 SOUR @S141@
+1 NOTE Sátoraljaújhely civil marriages for February 1914 are listed on film 5846765. Jewish births for 1886–95 are catalogued on A3553, unit 417/3. These are finding aids.
+1 SOUR @S298@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -270,6 +274,9 @@
 2 SOUR @S11@
 2 SOUR @S8@
 1 SOUR @S40@
+1 NOTE Nyírmihálydi Jewish births through 1885 are catalogued on film A3526, unit 330/1, starting at frame 366. No entry for Andor has been verified.
+1 SOUR @S299@
+1 SOUR @S297@
 0 @I7@ INDI
 1 NAME Rózsika /Reichmann/
 1 SEX F
@@ -961,12 +968,16 @@
 1 FAMC @F15@
 1 FAMS @F16@
 1 SOUR @S19@
+1 NOTE Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.
+1 SOUR @S307@
 0 @I39@ INDI
 1 NAME Vilma /Mandel/
 1 SEX F
 1 NOTE Wife of Márton, born Mandel.
 1 FAMS @F16@
 1 SOUR @S19@
+1 NOTE Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.
+1 SOUR @S307@
 0 @I40@ INDI
 1 NAME Sarolta /Mandel/
 1 SEX F
@@ -1106,6 +1117,7 @@
 1 OCCU Clothing merchant in Debrecen
 2 SOUR @S160@
 1 SOUR @S161@
+1 SOUR @S304@
 0 @I56@ INDI
 1 NAME /Gutman/
 1 NAME Hänese /Gutman/
@@ -1117,6 +1129,8 @@
 1 FAMS @F24@
 1 NOTE Hancsa Guttman is the name indexed for Béla’s mother in the same village in 1890. It is a clue to the unclear given name here. The two women have separate profiles pending comparison of the registers.
 1 SOUR @S238@
+1 NOTE Johanna Gutman appears as Kornélia’s mother in a compiled tree. A shared surname alone cannot identify her with Elemér’s mother or with Hancsa Guttman.
+1 SOUR @S296@
 0 @I57@ INDI
 1 NAME Gabrielle
 1 SEX F
@@ -1207,6 +1221,24 @@
 2 DATE 1887
 2 NOTE Ministry decree 57006/1887.
 2 SOUR @S39@
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S301@
+1 DEAT
+2 DATE 4 MAY 1924
+2 SOUR @S301@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 17, row 18, grave 22.
+2 SOUR @S301@
+1 OCCU Wholesaler
+2 PLAC Budapest, Hungary
+2 SOUR @S303@
+2 SOUR @S304@
+1 NOTE Debreczen describes him as the eldest of the Békés siblings and reports that his firm had been trading for 35 years.
+1 SOUR @S303@
+1 NOTE The 7 May newspaper names his brothers Lajos and Gyula. Its relative date implies 5 May, one day later than the date in the cemetery index. Check the civil death entry.
+1 SOUR @S304@
 0 @I62@ INDI
 1 NAME Adolf /Békés/
 1 SEX M
@@ -1318,6 +1350,7 @@
 1 OCCU Actor
 2 SOUR @S37@
 1 SOUR @S161@
+1 SOUR @S304@
 0 @I66@ INDI
 1 NAME Gizella /Fried/
 1 SEX F
@@ -1343,6 +1376,22 @@
 1 SEX F
 1 SOUR @S37@
 1 FAMS @F28@
+1 NAME /Békés/ Mártonné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S302@
+1 NAME /Békés/ Mártonné Kohn Fanny
+2 NOTE Married name in Hungarian order.
+2 SOUR @S302@
+1 BIRT
+2 DATE ABT 1864
+2 SOUR @S302@
+1 DEAT
+2 DATE 11 APR 1934
+2 SOUR @S302@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 38, row 2, grave 44.
+2 SOUR @S302@
 0 @I70@ INDI
 1 NAME Ilona /Ehrlich/
 1 SEX F
@@ -1408,6 +1457,18 @@
 1 SEX M
 1 SOUR @S37@
 1 FAMC @F28@
+1 BIRT
+2 DATE ABT 1891
+2 SOUR @S301@
+1 DEAT
+2 DATE 11 MAR 1929
+2 SOUR @S301@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 17, row 18, grave 22.
+2 SOUR @S301@
+1 NOTE The Kozma index lists him with Márton. The family relationship comes from the 1899 notice. His death predates the Shoah.
+1 SOUR @S301@
 0 @I74@ INDI
 1 NAME Kálmán /Békés/
 1 SEX M
@@ -1551,6 +1612,27 @@
 2 DATE 15 AUG 1908
 2 NOTE Szabolcs, Nyíregyháza. Publication date only.
 2 SOUR @S219@
+1 NAME Erzsébet /Reichmann/
+2 NOTE Full birth name recorded alongside the married name at Kozma.
+2 SOUR @S300@
+1 NAME /Frisch/ Manóné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S300@
+1 NAME /Frisch/ Manóné Reichmann Erzsébet
+2 NOTE Married name in Hungarian order.
+2 SOUR @S300@
+1 BIRT
+2 DATE ABT 1890
+2 SOUR @S300@
+1 DEAT
+2 DATE 29 SEP 1971
+2 SOUR @S300@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section F, row 7, grave 20.
+2 SOUR @S300@
+1 NOTE The Kozma entry matches her 1908 engagement and gives age 81. A birth around 1890 fits the 1945 census candidate. The census alone cannot identify her.
+1 SOUR @S300@
 0 @I79@ INDI
 1 NAME Anna /Reichman/
 1 SEX F
@@ -1620,6 +1702,8 @@
 2 SOUR @S217@
 1 NOTE She was the principal tenant. The census identifies two Friss relatives. That combination fits the 1921 family notice, but the form gives no parents.
 2 SOUR @S217@
+1 NOTE Balkány Jewish births on film 53998 include 1913. Check Klára under both Fejér and Fried before assigning the census birth date.
+1 SOUR @S299@
 0 @I85@ INDI
 1 NAME Lilike /Friss/
 1 SEX F
@@ -1680,13 +1764,32 @@
 2 NOTE Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established.
 2 SOUR @S149@
 2 SOUR @S196@
-1 NOTE The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified.
+1 NOTE The 1907 wedding announcements identify her father as József Fried of Balkány. They do not name her mother.
 1 SOUR @S143@
 1 SOUR @S144@
 1 SOUR @S149@
 1 NOTE In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia.
 1 SOUR @S197@
 1 SOUR @S198@
+1 NAME /Weisz/ Károlyné Fried Kornélia
+2 NOTE Married name in Hungarian order.
+2 SOUR @S295@
+1 NAME Kornelia /Fried/
+2 NOTE Unaccented spelling in a compiled tree.
+2 SOUR @S296@
+1 DEAT
+2 DATE 8 JAN 1958
+2 SOUR @S295@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 38/C, row 14, grave 32.
+2 SOUR @S295@
+1 NOTE Kozma records her with her husband. Her reported age of 82 suggests a birth around 1876. The cemetery record supports survival beyond the Shoah.
+1 SOUR @S295@
+1 NOTE An indexed family tree agrees on her father, husband and exact death date. It names Johanna Gutman as her mother and gives 8 July 1881 in Bodrogszerdahely for her birth. Both claims need a register check.
+1 SOUR @S296@
+1 NOTE The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents.
+1 SOUR @S297@
 0 @I90@ INDI
 1 NAME Károly /Weisz/
 2 SOUR @S142@
@@ -1703,6 +1806,23 @@
 2 SOUR @S143@
 1 NOTE The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified.
 1 SOUR @S158@
+1 NAME Karl /Weisz/
+2 NOTE German form in a compiled tree.
+2 SOUR @S296@
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S295@
+1 DEAT
+2 DATE 25 FEB 1945
+2 SOUR @S295@
+1 BURI
+2 PLAC Kozma Street Jewish Cemetery, Budapest, Hungary
+2 NOTE Section 38/C, row 14, grave 32.
+2 SOUR @S295@
+1 NOTE Kozma gives his age as 70. There is no cause of death in this entry. The date alone cannot establish a Shoah death.
+1 SOUR @S295@
+1 NOTE Róza Schnitzer shares a grave with Lajos Weisz. The Schnitzer notice and the 1911 deed give reasons to check this couple. No parentage is established.
+1 SOUR @S305@
 0 @I91@ INDI
 1 NAME Imre /Békés/
 2 SOUR @S59@
@@ -4141,6 +4261,8 @@
 1 NOTE Amália’s daughter. She and her husband both appear under the name Mandel.
 1 FAMC @F15@
 1 FAMS @F117@
+1 NOTE Two Kozma entries for 8 March 1962 name Mandel Gyuláné as Mandl Gizella and Mendel Gizella. This may be one woman indexed twice. Her parents are absent. Identification remains open.
+1 SOUR @S306@
 0 @I286@ INDI
 1 NAME Gyula /Mandel/
 2 SOUR @S159@
@@ -4756,6 +4878,8 @@
 2 RELA Possible match
 2 SOUR @S238@
 2 SOUR @S45@
+1 NOTE The name Johanna Gutman in a compiled tree for Kornélia Fried needs comparison with the original birth entry for Béla. The two identities remain separate.
+1 SOUR @S296@
 0 @I330@ INDI
 1 NAME Pál /Mandel/
 2 SOUR @S251@
@@ -8243,4 +8367,59 @@
 1 NOTE https://collections.yadvashem.org/en/names/1873342
 1 NOTE https://collections.yadvashem.org/en/names/1873335
 1 NOTE https://collections.yadvashem.org/en/names/1817900
+0 @S295@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Weisz Károlyné Fried Kornélia and Weisz Károly, 260473 and 260472
+1 NOTE archive/kozma-260473.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S296@ SOUR
+1 TITL Ancestry, Kornelia Fried (1881–1958). Indexed preview of a compiled family tree. Underlying records unavailable for review
+1 NOTE https://www.ancestry.fr/genealogy/records/kornelia-fried-24-2yp25t
+0 @S297@ SOUR
+1 TITL Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entries 229 and 360, pp. 297–298 and 428
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=299
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=430
+0 @S298@ SOUR
+1 TITL Sátoraljaújhely. MNL BAZVL SFL, register duplicates and amendments, IV.2420 and XXXIII.2. Civil film list, p. 9
+1 NOTE https://mnl.gov.hu/sites/default/files/mnladmin10544-privat/hirek/fondjegyzek_2026.09.03.pdf#page=276
+1 NOTE https://mnl.gov.hu/sites/default/files/mnladmin10544-privat/hirek/fondjegyzek_2026.09.03.pdf#page=26
+1 NOTE https://levlista.theka.hu/pipermail/csaladtortenet/attachments/20190120/0b98f382/BAZmegyepolgriak..pdf#page=9
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29722
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29721
+0 @S299@ SOUR
+1 TITL Hungarian National Archives, Jewish registers of Balkány and Nyírmihálydi. Catalogue entries for films 53998 and A3526
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/51514
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/51519
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29238
+0 @S300@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Frisch Manóné Reichmann Erzsébet, 283732
+1 NOTE archive/kozma-283732.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S301@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Békés Márton and Békés László, 26520 and 208282
+1 NOTE archive/kozma-26520.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S302@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Békés Mártonné Kohn Fanny, 76277
+1 NOTE archive/kozma-76277.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S303@ SOUR
+1 TITL Debreczen, 6 May 1924, p. 4. A Békés-család újabb gyásza
+1 NOTE https://epa.oszk.hu/05500/05568/00041/pdf/EPA05568_debreczen_1924_041.pdf#page=4
+0 @S304@ SOUR
+1 TITL Debreczeni Független Ujság, 7 May 1924, p. 3. Death of Márton Békés and condolences to Lajos and Gyula
+1 NOTE https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3
+0 @S305@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Weisz sz. Schnitzer Róza and Weisz Lajos, 516 and 517. Possible connection only
+1 NOTE archive/kozma-516.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S306@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Mandel Gyuláné, two entries for 8 March 1962. Possible identification
+1 NOTE archive/kozma-245192.json
+1 NOTE archive/kozma-244946.json
+1 NOTE https://database.budapestjewishcemetery.com/
+0 @S307@ SOUR
+1 TITL Kozma Street Jewish Cemetery, Budapest. Martos Márton and Martos Mártonné Mandel Vilma. Unverified comparison
+1 NOTE archive/kozma-28242.json
+1 NOTE archive/kozma-28243.json
+1 NOTE https://database.budapestjewishcemetery.com/
 0 TRLR

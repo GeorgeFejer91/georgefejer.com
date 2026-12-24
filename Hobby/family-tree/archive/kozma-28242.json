@@ -1,0 +1,34 @@
+{
+  "mainresult": {
+    "id": "28242",
+    "id_old": "",
+    "ev": "1926",
+    "modh": "N",
+    "parcella": "17",
+    "sor": "4",
+    "sir": "5",
+    "prefix": "",
+    "nev": "Martos Márton",
+    "hd": "1926-04-17",
+    "kor": "73",
+    "szul": "1853",
+    "nev_s": "Martos Marton"
+  },
+  "others": [
+    {
+      "id": "28242",
+      "id_old": "",
+      "ev": "1926",
+      "modh": "N",
+      "parcella": "17",
+      "sor": "4",
+      "sir": "5",
+      "prefix": "",
+      "nev": "Martos Márton",
+      "hd": "1926-04-17",
+      "kor": "73",
+      "szul": "1853",
+      "nev_s": "Martos Marton"
+    }
+  ]
+}

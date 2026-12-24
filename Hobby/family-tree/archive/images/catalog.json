@@ -2369,5 +2369,117 @@
     "credit": "Veronika Lehotay · University of Miskolc, 2023, p. 313",
     "url": "https://jogikar.uni-miskolc.hu/files/30040/A_Miskolci_Ugyvedi_Kamara_elso_100_eve%20%281%29.pdf#page=313",
     "license": "Historical portrait reproduced in the history of the Miskolc Bar"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kozma-260473.png",
+    "title": "Kornélia Fried and Károly Weisz at Kozma",
+    "date": "1945 and 1958",
+    "caption": "Section 38/C, row 14, grave 32. The expanded entry for Károly gives Kornélia’s married and birth names together. The birth years are estimates from ages.",
+    "ids": [
+      89,
+      90
+    ],
+    "credit": "Friends of Budapest Jewish Cemetery",
+    "url": "https://database.budapestjewishcemetery.com/",
+    "license": "Cemetery index extract"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kozma-283732.png",
+    "title": "Erzsébet Reichmann, also Frisch Manóné",
+    "date": "29 Sep 1971",
+    "caption": "Section F, row 7, grave 20. The index gives her age as 81. Her full name connects the forms Erzsike and Erzsi in the family notices.",
+    "ids": [
+      78
+    ],
+    "credit": "Friends of Budapest Jewish Cemetery",
+    "url": "https://database.budapestjewishcemetery.com/",
+    "license": "Cemetery index extract"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kozma-26520.png",
+    "title": "Márton and László Békés at Kozma",
+    "date": "1924 and 1929",
+    "caption": "Section 17, row 18, grave 22. The 1899 notice identifies László as the son of Márton and Fanny Kohn.",
+    "ids": [
+      61,
+      73
+    ],
+    "credit": "Friends of Budapest Jewish Cemetery",
+    "url": "https://database.budapestjewishcemetery.com/",
+    "license": "Cemetery index extract"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kozma-76277.png",
+    "title": "Fanny Kohn, also Békés Mártonné",
+    "date": "11 Apr 1934",
+    "caption": "Section 38, row 2, grave 44. The index combines her birth name with her husband’s full name.",
+    "ids": [
+      69
+    ],
+    "credit": "Friends of Budapest Jewish Cemetery",
+    "url": "https://database.budapestjewishcemetery.com/",
+    "license": "Cemetery index extract"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-kohn-1899.png",
+    "title": "Regina Kohn’s children and grandchildren",
+    "date": "15 Feb 1899",
+    "caption": "The family names Márton Békés, his wife Fanny Kohn and their son László. The same notice places Margit Mandel with Lajos and names Sándor as a lawyer and Gyula as an actor.",
+    "ids": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      54,
+      55,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "credit": "Debreczen · National Széchényi Library",
+    "url": "archive/sources/EPA05565_debreczen_1899_033.pdf#page=5",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bekes-marton-1924.png",
+    "title": "The eldest of the Békés siblings",
+    "date": "6 May 1924",
+    "caption": "Debreczen reports the death of the Budapest wholesaler Márton Békés and describes his 35 years in business.",
+    "ids": [
+      61
+    ],
+    "credit": "Debreczen · National Széchényi Library",
+    "url": "https://epa.oszk.hu/05500/05568/00041/pdf/EPA05568_debreczen_1924_041.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bekes-brothers-1924.png",
+    "title": "Condolences to Lajos and Gyula",
+    "date": "7 May 1924",
+    "caption": "The paper names two brothers of the Budapest wholesaler. Its wording suggests 5 May for his death. Kozma gives 4 May.",
+    "ids": [
+      61,
+      55,
+      65
+    ],
+    "credit": "Debreczeni Független Ujság · National Széchényi Library",
+    "url": "https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3",
+    "license": "Historical record excerpt"
   }
 ]

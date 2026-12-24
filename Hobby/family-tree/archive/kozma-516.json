@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "516",
+    "id_old": "",
+    "ev": "1904",
+    "modh": "N",
+    "parcella": "1",
+    "sor": "22",
+    "sir": "18",
+    "prefix": "",
+    "nev": "Weisz sz. Schnitzer Róza",
+    "hd": "1904-09-14",
+    "kor": "1",
+    "szul": "0",
+    "nev_s": "Weisz sz. Schnitzer Róza"
+  },
+  "others": [
+    {
+      "id": "516",
+      "id_old": "",
+      "ev": "1904",
+      "modh": "N",
+      "parcella": "1",
+      "sor": "22",
+      "sir": "18",
+      "prefix": "",
+      "nev": "Weisz sz. Schnitzer Róza",
+      "hd": "1904-09-14",
+      "kor": "1",
+      "szul": "0",
+      "nev_s": "Weisz sz. Schnitzer Róza"
+    },
+    {
+      "id": "517",
+      "id_old": "",
+      "ev": "1928",
+      "modh": "N",
+      "parcella": "1",
+      "sor": "22",
+      "sir": "18",
+      "prefix": "",
+      "nev": "Weisz Lajos",
+      "hd": "1928-06-19",
+      "kor": "84",
+      "szul": "1844",
+      "nev_s": "Weisz Lajos"
+    }
+  ]
+}

@@ -16,7 +16,8 @@ window.familyArchive = {
     "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 11, row 7, grave 12."
    ],
    "notes": [
-    "An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry."
+    "An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry.",
+    "An indexed tree lists Jozsef Fried and Johanna Gutman as the parents of Kornelia Fried, wife of Karl Weisz. Her mother’s identity remains open."
    ],
    "refs": [
     "S1",
@@ -25,6 +26,7 @@ window.familyArchive = {
     "S144",
     "S149",
     "S238",
+    "S296",
     "S8",
     "S45"
    ],
@@ -331,7 +333,8 @@ window.familyArchive = {
    "notes": [
     "Also printed as Szőllősi in the marriage announcement. A biographical register of her son gives Szolling.",
     "Róza Mandel was her father’s wife. Ilona’s own maternity remains unverified.",
-    "Possible US record under Ilona Fejer in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
+    "Possible US record under Ilona Fejer in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
+    "Sátoraljaújhely civil marriages for February 1914 are listed on film 5846765. Jewish births for 1886–95 are catalogued on A3553, unit 417/3. These are finding aids."
    ],
    "refs": [
     "S14",
@@ -342,6 +345,7 @@ window.familyArchive = {
     "S136",
     "S137",
     "S141",
+    "S298",
     "S10",
     "S46"
    ],
@@ -596,12 +600,15 @@ window.familyArchive = {
     "Surname change from Fried to Fejér · BET 1911 AND 1920 · The 1917 card is a likely match."
    ],
    "notes": [
-    "A likely match in the surname register was born in Nyírmihálydi in 1885. Decree 82122/1917."
+    "A likely match in the surname register was born in Nyírmihálydi in 1885. Decree 82122/1917.",
+    "Nyírmihálydi Jewish births through 1885 are catalogued on film A3526, unit 330/1, starting at frame 366. No entry for Andor has been verified."
    ],
    "refs": [
     "S8",
     "S11",
-    "S40"
+    "S40",
+    "S299",
+    "S297"
    ],
    "parents": [
     1
@@ -2852,9 +2859,12 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family."
+   ],
    "refs": [
-    "S19"
+    "S19",
+    "S307"
    ],
    "parents": [
     29
@@ -2898,10 +2908,12 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Wife of Márton, born Mandel."
+    "Wife of Márton, born Mandel.",
+    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family."
    ],
    "refs": [
-    "S19"
+    "S19",
+    "S307"
    ],
    "parents": [],
    "partners": [
@@ -3578,7 +3590,8 @@ window.familyArchive = {
     26,
     53,
     55,
-    57
+    57,
+    151
    ]
   },
   "55": {
@@ -3608,6 +3621,7 @@ window.familyArchive = {
     "S38",
     "S160",
     "S161",
+    "S304",
     "S37"
    ],
    "parents": [
@@ -3640,7 +3654,9 @@ window.familyArchive = {
     52,
     53,
     55,
-    57
+    57,
+    151,
+    153
    ],
    "section": "debrecen"
   },
@@ -3663,11 +3679,13 @@ window.familyArchive = {
    "events": [],
    "notes": [
     "The family extract names her as the mother of Elemér. The mother of Andor remains unidentified.",
-    "Hancsa Guttman is the name indexed for Béla’s mother in the same village in 1890. It is a clue to the unclear given name here. The two women have separate profiles pending comparison of the registers."
+    "Hancsa Guttman is the name indexed for Béla’s mother in the same village in 1890. It is a clue to the unclear given name here. The two women have separate profiles pending comparison of the registers.",
+    "Johanna Gutman appears as Kornélia’s mother in a compiled tree. A shared surname alone cannot identify her with Elemér’s mother or with Hancsa Guttman."
    ],
    "refs": [
     "S45",
-    "S238"
+    "S238",
+    "S296"
    ],
    "parents": [],
    "partners": [
@@ -3826,7 +3844,8 @@ window.familyArchive = {
    "media": [
     26,
     52,
-    60
+    60,
+    151
    ],
    "section": "debrecen",
    "grave": [
@@ -3913,7 +3932,8 @@ window.familyArchive = {
    "media": [
     26,
     52,
-    53
+    53,
+    151
    ],
    "section": "debrecen",
    "grave": [
@@ -3938,12 +3958,22 @@ window.familyArchive = {
     ]
    ],
    "events": [
-    "Surname change from Fried to Békés (probable match) · 1887 · Ministry decree 57006/1887."
+    "Surname change from Fried to Békés (probable match) · 1887 · Ministry decree 57006/1887.",
+    "Birth · ABT 1860",
+    "Death · 4 MAY 1924",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 17, row 18, grave 22.",
+    "Wholesaler · Budapest, Hungary"
    ],
-   "notes": [],
+   "notes": [
+    "Debreczen describes him as the eldest of the Békés siblings and reports that his firm had been trading for 35 years.",
+    "The 7 May newspaper names his brothers Lajos and Gyula. Its relative date implies 5 May, one day later than the date in the cemetery index. Check the civil death entry."
+   ],
    "refs": [
     "S37",
     "S39",
+    "S301",
+    "S303",
+    "S304",
     "S161"
    ],
    "parents": [
@@ -3974,8 +4004,13 @@ window.familyArchive = {
    "media": [
     26,
     27,
-    52
-   ]
+    52,
+    149,
+    151,
+    152,
+    153
+   ],
+   "section": "debrecen"
   },
   "62": {
    "sex": "M",
@@ -4031,7 +4066,8 @@ window.familyArchive = {
     26,
     27,
     52,
-    53
+    53,
+    151
    ]
   },
   "63": {
@@ -4123,7 +4159,8 @@ window.familyArchive = {
     27,
     52,
     53,
-    58
+    58,
+    151
    ],
    "section": "debrecen",
    "grave": [
@@ -4212,7 +4249,8 @@ window.familyArchive = {
     26,
     52,
     53,
-    54
+    54,
+    151
    ],
    "section": "debrecen",
    "grave": [
@@ -4246,7 +4284,8 @@ window.familyArchive = {
    "refs": [
     "S37",
     "S38",
-    "S161"
+    "S161",
+    "S304"
    ],
    "parents": [
     59,
@@ -4273,7 +4312,9 @@ window.familyArchive = {
     26,
     27,
     52,
-    53
+    53,
+    151,
+    153
    ],
    "section": "debrecen"
   },
@@ -4318,7 +4359,8 @@ window.familyArchive = {
    "media": [
     26,
     27,
-    53
+    53,
+    151
    ]
   },
   "67": {
@@ -4359,7 +4401,8 @@ window.familyArchive = {
    "media": [
     26,
     27,
-    53
+    53,
+    151
    ]
   },
   "68": {
@@ -4409,7 +4452,8 @@ window.familyArchive = {
    "media": [
     26,
     27,
-    53
+    53,
+    151
    ],
    "section": "debrecen"
   },
@@ -4420,12 +4464,31 @@ window.familyArchive = {
      "Fanny Kohn",
      "",
      []
+    ],
+    [
+     "Békés Mártonné",
+     "Married name in Hungarian order.",
+     [
+      "S302"
+     ]
+    ],
+    [
+     "Békés Mártonné Kohn Fanny",
+     "Married name in Hungarian order.",
+     [
+      "S302"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · ABT 1864",
+    "Death · 11 APR 1934",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38, row 2, grave 44."
+   ],
    "notes": [],
    "refs": [
-    "S37"
+    "S37",
+    "S302"
    ],
    "parents": [],
    "partners": [
@@ -4438,12 +4501,16 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Kohn Fanny",
-    "Békés Mártonné"
+    "Békés Mártonné",
+    "Békés Mártonné Kohn Fanny"
    ],
    "media": [
     26,
-    52
-   ]
+    52,
+    150,
+    151
+   ],
+   "section": "debrecen"
   },
   "70": {
    "sex": "F",
@@ -4500,7 +4567,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    53
+    53,
+    151
    ]
   },
   "71": {
@@ -4588,7 +4656,8 @@ window.familyArchive = {
    "media": [
     26,
     27,
-    53
+    53,
+    151
    ],
    "section": "shoah",
    "war": "Likely survived the Shoah · the Debrecen gravestone dated 1959 conflicts with the memorial book",
@@ -4623,7 +4692,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    53
+    53,
+    151
    ]
   },
   "73": {
@@ -4635,10 +4705,17 @@ window.familyArchive = {
      []
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Birth · ABT 1891",
+    "Death · 11 MAR 1929",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 17, row 18, grave 22."
+   ],
+   "notes": [
+    "The Kozma index lists him with Márton. The family relationship comes from the 1899 notice. His death predates the Shoah."
+   ],
    "refs": [
-    "S37"
+    "S37",
+    "S301"
    ],
    "parents": [
     61,
@@ -4653,8 +4730,11 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    52
-   ]
+    52,
+    149,
+    151
+   ],
+   "section": "debrecen"
   },
   "74": {
    "sex": "M",
@@ -4730,7 +4810,8 @@ window.familyArchive = {
    ],
    "media": [
     26,
-    53
+    53,
+    151
    ],
    "section": "shoah",
    "war": "Shoah victim · died in May 1945 after liberation · Yad Vashem 13742039"
@@ -4941,22 +5022,48 @@ window.familyArchive = {
      [
       "S219"
      ]
+    ],
+    [
+     "Erzsébet Reichmann",
+     "Full birth name recorded alongside the married name at Kozma.",
+     [
+      "S300"
+     ]
+    ],
+    [
+     "Frisch Manóné",
+     "Married name in Hungarian order.",
+     [
+      "S300"
+     ]
+    ],
+    [
+     "Frisch Manóné Reichmann Erzsébet",
+     "Married name in Hungarian order.",
+     [
+      "S300"
+     ]
     ]
    ],
    "events": [
-    "Engagement reported · 15 AUG 1908 · Szabolcs, Nyíregyháza. Publication date only."
+    "Engagement reported · 15 AUG 1908 · Szabolcs, Nyíregyháza. Publication date only.",
+    "Birth · ABT 1890",
+    "Death · 29 SEP 1971",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section F, row 7, grave 20."
    ],
    "notes": [
     "Her father is named in both notices. The 1908 engagement gives Erzsike and the family spelling Reichmann. In 1921 she is Erzsi, Friss Manóné.",
     "The Nyíregyháza entry for Reichman Gyuláné gives her birth name as Erzsébet Schwartz. This is a separate identity.",
     "Possible Budapest census match in 1945. Özv. Friss Manóné, born 28 April 1890. Her own given name and birth surname are absent.",
-    "The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice."
+    "The census describes the widow of Manó Friss as a relative of Klára Fejér. The same married name appears for Erzsi in the 1921 notice.",
+    "The Kozma entry matches her 1908 engagement and gives age 81. A birth around 1890 fits the 1945 census candidate. The census alone cannot identify her."
    ],
    "refs": [
     "S42",
     "S218",
     "S217",
     "S219",
+    "S300",
     "S11"
    ],
    "parents": [
@@ -4983,10 +5090,14 @@ window.familyArchive = {
     "Reichman Erzsi",
     "Friss Manóné",
     "Reichmann Erzsike",
+    "Reichmann Erzsébet",
+    "Frisch Manóné",
+    "Frisch Manóné Reichmann Erzsébet",
     "Özv. Friss Manóné"
    ],
    "media": [
-    108
+    108,
+    148
    ],
    "section": "friss",
    "war": "Possible 1945 census match · Özv. Friss Manóné · Yad Vashem 11694342. Identification unconfirmed."
@@ -5197,12 +5308,14 @@ window.familyArchive = {
     "Listed as a grandchild. The notice does not specify the parents.",
     "The two lists strongly suggest Andor and Rózsi as parents. Await a direct record.",
     "Possible Budapest census match in 1945. Kiss Elemérné, born Klára Fejér, 29 June 1913. The census lists her as divorced.",
-    "She was the principal tenant. The census identifies two Friss relatives. That combination fits the 1921 family notice, but the form gives no parents."
+    "She was the principal tenant. The census identifies two Friss relatives. That combination fits the 1921 family notice, but the form gives no parents.",
+    "Balkány Jewish births on film 53998 include 1913. Check Klára under both Fejér and Fried before assigning the census birth date."
    ],
    "refs": [
     "S42",
     "S8",
-    "S217"
+    "S217",
+    "S299"
    ],
    "parents": [],
    "partners": [],
@@ -5399,14 +5512,33 @@ window.familyArchive = {
      [
       "S8"
      ]
+    ],
+    [
+     "Weisz Károlyné Fried Kornélia",
+     "Married name in Hungarian order.",
+     [
+      "S295"
+     ]
+    ],
+    [
+     "Kornelia Fried",
+     "Unaccented spelling in a compiled tree.",
+     [
+      "S296"
+     ]
     ]
    ],
    "events": [
-    "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established."
+    "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established.",
+    "Death · 8 JAN 1958",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32."
    ],
    "notes": [
-    "The 1907 wedding announcements identify her father as József Fried of Balkány. Her mother remains unidentified.",
-    "In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia."
+    "The 1907 wedding announcements identify her father as József Fried of Balkány. They do not name her mother.",
+    "In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia.",
+    "Kozma records her with her husband. Her reported age of 82 suggests a birth around 1876. The cemetery record supports survival beyond the Shoah.",
+    "An indexed family tree agrees on her father, husband and exact death date. It names Johanna Gutman as her mother and gives 8 July 1881 in Bodrogszerdahely for her birth. Both claims need a register check.",
+    "The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents."
    ],
    "refs": [
     "S8",
@@ -5418,6 +5550,9 @@ window.familyArchive = {
     "S144",
     "S197",
     "S198",
+    "S295",
+    "S296",
+    "S297",
     "S145",
     "S146",
     "S147"
@@ -5437,15 +5572,28 @@ window.familyArchive = {
    "queries": [
     "Fried Kornélia",
     "Weisz Károlyné",
-    "Weiss Károlyné"
+    "Weiss Károlyné",
+    "Weisz Károlyné Fried Kornélia",
+    "Fried Kornelia",
+    "Johanna Gutman",
+    "Gutman Johanna",
+    "Bodrogszerdahely",
+    "Streda nad Bodrogom",
+    "Margarete Weisz",
+    "Margit Weiss",
+    "Weisz Margit",
+    "Weisz Erzsébet",
+    "Weisz Sándor"
    ],
    "media": [
     50,
     51,
     90,
     91,
-    92
+    92,
+    147
    ],
+   "war": "Survived the Shoah · the Kozma cemetery index records her death in 1958",
    "section": "kornelia"
   },
   "90": {
@@ -5466,13 +5614,25 @@ window.familyArchive = {
      [
       "S8"
      ]
+    ],
+    [
+     "Karl Weisz",
+     "German form in a compiled tree.",
+     [
+      "S296"
+     ]
     ]
    ],
    "events": [
-    "Merchant and partner in Schnitzer és Weisz · Budapest, Hungary"
+    "Merchant and partner in Schnitzer és Weisz · Budapest, Hungary",
+    "Birth · ABT 1875",
+    "Death · 25 FEB 1945",
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32."
    ],
    "notes": [
-    "The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified."
+    "The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified.",
+    "Kozma gives his age as 70. There is no cause of death in this entry. The date alone cannot establish a Shoah death.",
+    "Róza Schnitzer shares a grave with Lajos Weisz. The Schnitzer notice and the 1911 deed give reasons to check this couple. No parentage is established."
    ],
    "refs": [
     "S142",
@@ -5481,6 +5641,9 @@ window.familyArchive = {
     "S8",
     "S143",
     "S158",
+    "S296",
+    "S295",
+    "S305",
     "S144",
     "S146",
     "S147"
@@ -5494,10 +5657,12 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Weisz Károly",
-    "Weiss Károly"
+    "Weiss Károly",
+    "Weisz Karl"
    ],
    "media": [
-    51
+    51,
+    147
    ],
    "section": "kornelia"
   },
@@ -14436,11 +14601,13 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Amália’s daughter. She and her husband both appear under the name Mandel."
+    "Amália’s daughter. She and her husband both appear under the name Mandel.",
+    "Two Kozma entries for 8 March 1962 name Mandel Gyuláné as Mandl Gizella and Mendel Gizella. This may be one woman indexed twice. Her parents are absent. Identification remains open."
    ],
    "refs": [
     "S159",
     "S160",
+    "S306",
     "S19"
    ],
    "parents": [
@@ -16585,12 +16752,14 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Béla’s mother. The index reads Guttman Hancsa, Homoroade. Neither an exact village nor the kind of connection to the place is certain. Her identification with Elemér’s mother is a hypothesis."
+    "Béla’s mother. The index reads Guttman Hancsa, Homoroade. Neither an exact village nor the kind of connection to the place is certain. Her identification with Elemér’s mother is a hypothesis.",
+    "The name Johanna Gutman in a compiled tree for Kornélia Fried needs comparison with the original birth entry for Béla. The two identities remain separate."
    ],
    "refs": [
     "S238",
     "S245",
-    "S45"
+    "S45",
+    "S296"
    ],
    "parents": [],
    "partners": [
@@ -23104,6 +23273,100 @@ window.familyArchive = {
     "https://collections.yadvashem.org/en/names/1873335",
     "https://collections.yadvashem.org/en/names/1817900"
    ]
+  ],
+  "S295": [
+   "Kozma Street Jewish Cemetery, Budapest. Weisz Károlyné Fried Kornélia and Weisz Károly, 260473 and 260472",
+   [
+    "archive/kozma-260473.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S296": [
+   "Ancestry, Kornelia Fried (1881–1958). Indexed preview of a compiled family tree. Underlying records unavailable for review",
+   [
+    "https://www.ancestry.fr/genealogy/records/kornelia-fried-24-2yp25t"
+   ]
+  ],
+  "S297": [
+   "Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entries 229 and 360, pp. 297–298 and 428",
+   [
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=299",
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=430"
+   ]
+  ],
+  "S298": [
+   "Sátoraljaújhely. MNL BAZVL SFL, register duplicates and amendments, IV.2420 and XXXIII.2. Civil film list, p. 9",
+   [
+    "https://mnl.gov.hu/sites/default/files/mnladmin10544-privat/hirek/fondjegyzek_2026.09.03.pdf#page=276",
+    "https://mnl.gov.hu/sites/default/files/mnladmin10544-privat/hirek/fondjegyzek_2026.09.03.pdf#page=26",
+    "https://levlista.theka.hu/pipermail/csaladtortenet/attachments/20190120/0b98f382/BAZmegyepolgriak..pdf#page=9",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29722",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29721"
+   ]
+  ],
+  "S299": [
+   "Hungarian National Archives, Jewish registers of Balkány and Nyírmihálydi. Catalogue entries for films 53998 and A3526",
+   [
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/51514",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/51519",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29238"
+   ]
+  ],
+  "S300": [
+   "Kozma Street Jewish Cemetery, Budapest. Frisch Manóné Reichmann Erzsébet, 283732",
+   [
+    "archive/kozma-283732.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S301": [
+   "Kozma Street Jewish Cemetery, Budapest. Békés Márton and Békés László, 26520 and 208282",
+   [
+    "archive/kozma-26520.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S302": [
+   "Kozma Street Jewish Cemetery, Budapest. Békés Mártonné Kohn Fanny, 76277",
+   [
+    "archive/kozma-76277.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S303": [
+   "Debreczen, 6 May 1924, p. 4. A Békés-család újabb gyásza",
+   [
+    "https://epa.oszk.hu/05500/05568/00041/pdf/EPA05568_debreczen_1924_041.pdf#page=4"
+   ]
+  ],
+  "S304": [
+   "Debreczeni Független Ujság, 7 May 1924, p. 3. Death of Márton Békés and condolences to Lajos and Gyula",
+   [
+    "https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3"
+   ]
+  ],
+  "S305": [
+   "Kozma Street Jewish Cemetery, Budapest. Weisz sz. Schnitzer Róza and Weisz Lajos, 516 and 517. Possible connection only",
+   [
+    "archive/kozma-516.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S306": [
+   "Kozma Street Jewish Cemetery, Budapest. Mandel Gyuláné, two entries for 8 March 1962. Possible identification",
+   [
+    "archive/kozma-245192.json",
+    "archive/kozma-244946.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S307": [
+   "Kozma Street Jewish Cemetery, Budapest. Martos Márton and Martos Mártonné Mandel Vilma. Unverified comparison",
+   [
+    "archive/kozma-28242.json",
+    "archive/kozma-28243.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
   ]
  },
  "album": [
@@ -25477,6 +25740,118 @@ window.familyArchive = {
    "credit": "Veronika Lehotay · University of Miskolc, 2023, p. 313",
    "url": "https://jogikar.uni-miskolc.hu/files/30040/A_Miskolci_Ugyvedi_Kamara_elso_100_eve%20%281%29.pdf#page=313",
    "license": "Historical portrait reproduced in the history of the Miskolc Bar"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kozma-260473.png",
+   "title": "Kornélia Fried and Károly Weisz at Kozma",
+   "date": "1945 and 1958",
+   "caption": "Section 38/C, row 14, grave 32. The expanded entry for Károly gives Kornélia’s married and birth names together. The birth years are estimates from ages.",
+   "ids": [
+    89,
+    90
+   ],
+   "credit": "Friends of Budapest Jewish Cemetery",
+   "url": "https://database.budapestjewishcemetery.com/",
+   "license": "Cemetery index extract"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kozma-283732.png",
+   "title": "Erzsébet Reichmann, also Frisch Manóné",
+   "date": "29 Sep 1971",
+   "caption": "Section F, row 7, grave 20. The index gives her age as 81. Her full name connects the forms Erzsike and Erzsi in the family notices.",
+   "ids": [
+    78
+   ],
+   "credit": "Friends of Budapest Jewish Cemetery",
+   "url": "https://database.budapestjewishcemetery.com/",
+   "license": "Cemetery index extract"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kozma-26520.png",
+   "title": "Márton and László Békés at Kozma",
+   "date": "1924 and 1929",
+   "caption": "Section 17, row 18, grave 22. The 1899 notice identifies László as the son of Márton and Fanny Kohn.",
+   "ids": [
+    61,
+    73
+   ],
+   "credit": "Friends of Budapest Jewish Cemetery",
+   "url": "https://database.budapestjewishcemetery.com/",
+   "license": "Cemetery index extract"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kozma-76277.png",
+   "title": "Fanny Kohn, also Békés Mártonné",
+   "date": "11 Apr 1934",
+   "caption": "Section 38, row 2, grave 44. The index combines her birth name with her husband’s full name.",
+   "ids": [
+    69
+   ],
+   "credit": "Friends of Budapest Jewish Cemetery",
+   "url": "https://database.budapestjewishcemetery.com/",
+   "license": "Cemetery index extract"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-kohn-1899.png",
+   "title": "Regina Kohn’s children and grandchildren",
+   "date": "15 Feb 1899",
+   "caption": "The family names Márton Békés, his wife Fanny Kohn and their son László. The same notice places Margit Mandel with Lajos and names Sándor as a lawyer and Gyula as an actor.",
+   "ids": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    54,
+    55,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "credit": "Debreczen · National Széchényi Library",
+   "url": "archive/sources/EPA05565_debreczen_1899_033.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bekes-marton-1924.png",
+   "title": "The eldest of the Békés siblings",
+   "date": "6 May 1924",
+   "caption": "Debreczen reports the death of the Budapest wholesaler Márton Békés and describes his 35 years in business.",
+   "ids": [
+    61
+   ],
+   "credit": "Debreczen · National Széchényi Library",
+   "url": "https://epa.oszk.hu/05500/05568/00041/pdf/EPA05568_debreczen_1924_041.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bekes-brothers-1924.png",
+   "title": "Condolences to Lajos and Gyula",
+   "date": "7 May 1924",
+   "caption": "The paper names two brothers of the Budapest wholesaler. Its wording suggests 5 May for his death. Kozma gives 4 May.",
+   "ids": [
+    61,
+    55,
+    65
+   ],
+   "credit": "Debreczeni Független Ujság · National Széchényi Library",
+   "url": "https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -25907,6 +26282,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    288
+   ]
+  },
+  {
+   "ids": [
+    289
+   ]
+  },
+  {
+   "ids": [
     11,
     12
    ],
@@ -25969,16 +26354,6 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 93
-  },
-  {
-   "ids": [
-    288
-   ]
-  },
-  {
-   "ids": [
-    289
-   ]
   },
   {
    "ids": [
@@ -26069,6 +26444,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 11
+  },
+  {
+   "ids": [
+    59,
+    60
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 27
   },
   {
    "ids": [
@@ -26174,16 +26559,6 @@ window.familyArchive = {
    "ids": [
     318
    ]
-  },
-  {
-   "ids": [
-    59,
-    60
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 27
   },
   {
    "ids": [
@@ -26507,6 +26882,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    61,
+    69
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 28
+  },
+  {
+   "ids": [
     130
    ]
   },
@@ -26815,6 +27200,26 @@ window.familyArchive = {
   },
   {
    "ids": [
+    67
+   ]
+  },
+  {
+   "ids": [
+    68
+   ]
+  },
+  {
+   "ids": [
+    72,
+    66
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 31
+  },
+  {
+   "ids": [
     189
    ]
   },
@@ -26850,36 +27255,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    61,
-    69
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 28
-  },
-  {
-   "ids": [
-    67
-   ]
-  },
-  {
-   "ids": [
-    68
-   ]
-  },
-  {
-   "ids": [
-    72,
-    66
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 31
-  },
-  {
-   "ids": [
     26
    ]
   },
@@ -26897,6 +27272,16 @@ window.familyArchive = {
    "ids": [
     27
    ]
+  },
+  {
+   "ids": [
+    90,
+    89
+   ],
+   "union": "Married December 1907 · Debrecen",
+   "place": "Debrecen, Hungary",
+   "date": "December 1907",
+   "family": 37
   },
   {
    "ids": [
@@ -27102,16 +27487,6 @@ window.familyArchive = {
    "ids": [
     14
    ]
-  },
-  {
-   "ids": [
-    90,
-    89
-   ],
-   "union": "Married December 1907 · Debrecen",
-   "place": "Debrecen, Hungary",
-   "date": "December 1907",
-   "family": 37
   },
   {
    "ids": [
@@ -27335,7 +27710,22 @@ window.familyArchive = {
   },
   {
    "ids": [
+    78,
+    81
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 33
+  },
+  {
+   "ids": [
     327
+   ]
+  },
+  {
+   "ids": [
+    73
    ]
   },
   {
@@ -27375,11 +27765,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    73
-   ]
-  },
-  {
-   "ids": [
     290
    ]
   },
@@ -27392,16 +27777,6 @@ window.familyArchive = {
    "ids": [
     216
    ]
-  },
-  {
-   "ids": [
-    81,
-    78
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 33
   },
   {
    "ids": [
@@ -27590,6 +27965,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    85
+   ]
+  },
+  {
+   "ids": [
     325
    ]
   },
@@ -27621,11 +28001,6 @@ window.familyArchive = {
   {
    "ids": [
     166
-   ]
-  },
-  {
-   "ids": [
-    85
    ]
   },
   {
@@ -29224,6 +29599,20 @@ window.familyArchive = {
   {
    "key": [
     1860,
+    0,
+    0
+   ],
+   "date": "c. 1860",
+   "kind": "Birth",
+   "ids": [
+    61
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1860,
     7,
     10
    ],
@@ -29357,6 +29746,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     215
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1864,
+    0,
+    0
+   ],
+   "date": "c. 1864",
+   "kind": "Birth",
+   "ids": [
+    69
    ],
    "place": "",
    "group": null
@@ -29668,6 +30071,20 @@ window.familyArchive = {
     153
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1875,
+    0,
+    0
+   ],
+   "date": "c. 1875",
+   "kind": "Birth",
+   "ids": [
+    90
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -30308,6 +30725,20 @@ window.familyArchive = {
     0,
     0
    ],
+   "date": "c. 1890",
+   "kind": "Birth",
+   "ids": [
+    78
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    0,
+    0
+   ],
    "date": "1890",
    "kind": "Birth",
    "ids": [
@@ -30398,6 +30829,20 @@ window.familyArchive = {
     92
    ],
    "place": "Kisvárda, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1891,
+    0,
+    0
+   ],
+   "date": "c. 1891",
+   "kind": "Birth",
+   "ids": [
+    73
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -31536,6 +31981,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1924,
+    5,
+    4
+   ],
+   "date": "4 May 1924",
+   "kind": "Death",
+   "ids": [
+    61
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1925,
     0,
     0
@@ -31575,6 +32034,20 @@ window.familyArchive = {
     373
    ],
    "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1929,
+    3,
+    11
+   ],
+   "date": "11 March 1929",
+   "kind": "Death",
+   "ids": [
+    73
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -31633,6 +32106,20 @@ window.familyArchive = {
    ],
    "place": "Bükkösd, Hungary",
    "group": 55
+  },
+  {
+   "key": [
+    1934,
+    4,
+    11
+   ],
+   "date": "11 April 1934",
+   "kind": "Death",
+   "ids": [
+    69
+   ],
+   "place": "",
+   "group": null
   },
   {
    "key": [
@@ -32197,6 +32684,20 @@ window.familyArchive = {
   {
    "key": [
     1945,
+    2,
+    25
+   ],
+   "date": "25 February 1945",
+   "kind": "Death",
+   "ids": [
+    90
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1945,
     5,
     0
    ],
@@ -32239,6 +32740,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1958,
+    1,
+    8
+   ],
+   "date": "8 January 1958",
+   "kind": "Death",
+   "ids": [
+    89
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1959,
     12,
     5
@@ -32275,6 +32790,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     426
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1971,
+    9,
+    29
+   ],
+   "date": "29 September 1971",
+   "kind": "Death",
+   "ids": [
+    78
    ],
    "place": "",
    "group": null

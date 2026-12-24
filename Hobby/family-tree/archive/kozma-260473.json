@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "260473",
+    "id_old": "36",
+    "ev": "1958",
+    "modh": "N",
+    "parcella": "38/C",
+    "sor": "14",
+    "sir": "32",
+    "prefix": "",
+    "nev": "Weisz Károlyné Fried Kornélia",
+    "hd": "1958-01-08",
+    "kor": "82",
+    "szul": "1876",
+    "nev_s": "Weisz Karolyne Fried Kornelia"
+  },
+  "others": [
+    {
+      "id": "260473",
+      "id_old": "36",
+      "ev": "1958",
+      "modh": "N",
+      "parcella": "38/C",
+      "sor": "14",
+      "sir": "32",
+      "prefix": "",
+      "nev": "Weisz Károlyné Fried Kornélia",
+      "hd": "1958-01-08",
+      "kor": "82",
+      "szul": "1876",
+      "nev_s": "Weisz Karolyne Fried Kornelia"
+    },
+    {
+      "id": "260472",
+      "id_old": "4397",
+      "ev": "1945",
+      "modh": "N",
+      "parcella": "38/C",
+      "sor": "14",
+      "sir": "32",
+      "prefix": "",
+      "nev": "Weisz Károly",
+      "hd": "1945-02-25",
+      "kor": "70",
+      "szul": "1875",
+      "nev_s": "Weisz Karoly"
+    }
+  ]
+}

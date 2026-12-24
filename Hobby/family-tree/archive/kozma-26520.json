@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "26520",
+    "id_old": "",
+    "ev": "1924",
+    "modh": "N",
+    "parcella": "17",
+    "sor": "18",
+    "sir": "22",
+    "prefix": "",
+    "nev": "Békés Márton",
+    "hd": "1924-05-04",
+    "kor": "64",
+    "szul": "1860",
+    "nev_s": "Bekes Marton"
+  },
+  "others": [
+    {
+      "id": "26520",
+      "id_old": "",
+      "ev": "1924",
+      "modh": "N",
+      "parcella": "17",
+      "sor": "18",
+      "sir": "22",
+      "prefix": "",
+      "nev": "Békés Márton",
+      "hd": "1924-05-04",
+      "kor": "64",
+      "szul": "1860",
+      "nev_s": "Bekes Marton"
+    },
+    {
+      "id": "208282",
+      "id_old": "",
+      "ev": "1929",
+      "modh": "N",
+      "parcella": "17",
+      "sor": "18",
+      "sir": "22A",
+      "prefix": "Dr.",
+      "nev": "Békés László",
+      "hd": "1929-03-11",
+      "kor": "38",
+      "szul": "1891",
+      "nev_s": "Bekes Laszlo"
+    }
+  ]
+}

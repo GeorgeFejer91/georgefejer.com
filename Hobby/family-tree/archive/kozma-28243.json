@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "28243",
+    "id_old": "",
+    "ev": "1945",
+    "modh": "N",
+    "parcella": "17",
+    "sor": "4",
+    "sir": "6",
+    "prefix": "",
+    "nev": "Martos Mártonné Mandel Vilma",
+    "hd": "1945-09-21",
+    "kor": "80",
+    "szul": "1865",
+    "nev_s": "Martos Martonne Mandel Vilma"
+  },
+  "others": [
+    {
+      "id": "28243",
+      "id_old": "",
+      "ev": "1945",
+      "modh": "N",
+      "parcella": "17",
+      "sor": "4",
+      "sir": "6",
+      "prefix": "",
+      "nev": "Martos Mártonné Mandel Vilma",
+      "hd": "1945-09-21",
+      "kor": "80",
+      "szul": "1865",
+      "nev_s": "Martos Martonne Mandel Vilma"
+    },
+    {
+      "id": "208498",
+      "id_old": "",
+      "ev": "1927",
+      "modh": "N",
+      "parcella": "17",
+      "sor": "4",
+      "sir": "6A",
+      "prefix": "",
+      "nev": "Weisz Samu",
+      "hd": "1927-09-11",
+      "kor": "78",
+      "szul": "1849",
+      "nev_s": "Weisz Samu"
+    }
+  ]
+}

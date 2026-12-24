@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "244946",
+    "id_old": "306",
+    "ev": "1962",
+    "modh": "N",
+    "parcella": "32/1",
+    "sor": "24",
+    "sir": "1",
+    "prefix": "",
+    "nev": "Mandel Gyuláné Mendel Gizella",
+    "hd": "1962-03-08",
+    "kor": "91",
+    "szul": "1871",
+    "nev_s": "Mandel Gyulane Mendel Gizella"
+  },
+  "others": [
+    {
+      "id": "244947",
+      "id_old": "421",
+      "ev": "1972",
+      "modh": "N",
+      "parcella": "32/1",
+      "sor": "24",
+      "sir": "1",
+      "prefix": "",
+      "nev": "Hermes Lászlóné Mandel Erzsébet",
+      "hd": "1972-05-18",
+      "kor": "66",
+      "szul": "1906",
+      "nev_s": "Hermes Laszlone Mandel Erzsebet"
+    },
+    {
+      "id": "244946",
+      "id_old": "306",
+      "ev": "1962",
+      "modh": "N",
+      "parcella": "32/1",
+      "sor": "24",
+      "sir": "1",
+      "prefix": "",
+      "nev": "Mandel Gyuláné Mendel Gizella",
+      "hd": "1962-03-08",
+      "kor": "91",
+      "szul": "1871",
+      "nev_s": "Mandel Gyulane Mendel Gizella"
+    }
+  ]
+}

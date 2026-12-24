@@ -245,12 +245,14 @@
       const [name,refs]=sources[key];
       const row=el('p','','reference');
       const path=refs[0];
-      row.append(path?link(name,path):name);
+      if(path?.endsWith('.json')) row.append(name,' · ',link('Cemetery record (JSON)',path));
+      else row.append(path?link(name,path):name);
       if(path?.startsWith('https://gis.erda.hu/'))row.append(' · ',link('Search cemetery',refs.at(-1)));
       else for(const [i,url] of refs.entries()){
         if(!i)continue;
         const yv=url.match(/yadvashem\.org\/en\/names\/(\d+)/);
-        const label=yv?'Yad Vashem '+yv[1]:url.endsWith('.xls')?'Download index (XLS)':refs.length>2?'Online source '+i:'Online source';
+        const label=url.endsWith('.json')?'Cemetery record '+(i+1)+' (JSON)':
+          url==='https://database.budapestjewishcemetery.com/'?'Search cemetery':yv?'Yad Vashem '+yv[1]:url.endsWith('.xls')?'Download index (XLS)':refs.length>2?'Online source '+i:'Online source';
         row.append(' · ',link(label,url));
       }
       content.append(row);
@@ -313,7 +315,7 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={330:'ifj. Mandl Pál · Szécskeresztúr',332:'Mariska Holländer · Mária Hollender',347:'Lawyer in Pécs',345:'Erzsike · Dr. Mandel Károlyné',379:'Dr. Béla Holländer',383:'Earlier Géza Holländer',385:'Ilonka Holländer · Dr. Fűrész Viktorné',389:'Earlier Mária Hollaender · Gyenes Péterné · Jánossy Ferencné',350:'Mother of Samu',327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={69:'Békés Mártonné',78:'Erzsébet Reichmann · Frisch Manóné · Friss Manóné',89:'Weisz Károlyné · Weiss Károlyné',90:'Karl Weisz · Károly Weiss',330:'ifj. Mandl Pál · Szécskeresztúr',332:'Mariska Holländer · Mária Hollender',347:'Lawyer in Pécs',345:'Erzsike · Dr. Mandel Károlyné',379:'Dr. Béla Holländer',383:'Earlier Géza Holländer',385:'Ilonka Holländer · Dr. Fűrész Viktorné',389:'Earlier Mária Hollaender · Gyenes Péterné · Jánossy Ferencné',350:'Mother of Samu',327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases.find(s=>clean(s)!==clean(names(p)[0]));
   }
