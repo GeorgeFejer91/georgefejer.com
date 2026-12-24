@@ -46,7 +46,13 @@
     274:'notary in Császár',275:'minister in Dömsöd',279:'born 1792',
     41:'husband of Sarolta Mandel',317:'brother of Berta Fuchs',
     23:'born 1861',429:'born 1894',24:'born 1863',432:'born 1896',
-    440:'born 1886',444:'father of the novelist'
+    440:'born 1886',444:'father of the novelist',
+    482:'born 1891',518:'town official in 1697',483:'born 1894',506:'priest in Kurima',
+    513:'blacksmith',529:'husband of Dorottya Oszvald',484:'engineer',533:'father of the engineer',
+    491:'pastor in Kuková',523:'husband of Zsófia Marcsek',502:'tailor',504:'pastor in Abos',
+    521:'husband of Zsófia Kirek',503:'wife of the tailor',532:'daughter of Ádám',
+    507:'pastor in Korompa',511:'furrier',519:'town judge in 1628',527:'mason and zither player',
+    509:'blacksmith',515:'clerk and mason'
   };
   const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
@@ -590,7 +596,7 @@
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90,327,328,329].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326||b===464||b===465)||
-      branch==='Kun'&&([16,17,22,23,24].includes(b)||b>=427&&b<=463)||
+      branch==='Kun'&&people[b].section==='kun'||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=426)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||

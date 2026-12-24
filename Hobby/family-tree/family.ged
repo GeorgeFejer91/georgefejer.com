@@ -373,6 +373,10 @@
 1 NAME Gy. Artur /Fejér/
 2 NOTE Abbreviated by the Bor index.
 2 SOUR @S67@
+1 NOTE The 1939–40 almanac includes a medical student named Fejér György. The year agrees with his final certificate. The short form lacks the other given names and may refer to a different student.
+1 SOUR @S457@
+1 NOTE The archive assigns 76/369 to the second examination and 117/163 to the fourth. Volume 111 records the third examination and clinical placements. The student at 111/440 lacks the given name György.
+1 SOUR @S454@
 0 @I6@ INDI
 1 NAME Andor /Fejér/
 1 NAME Andor /Fried/
@@ -1004,7 +1008,7 @@
 2 SOUR @S435@
 2 SOUR @S436@
 1 EVEN
-2 TYPE Completed university studies in Vienna
+2 TYPE Finished university studies in Vienna according to Gyárfás
 2 DATE 1889
 2 PLAC Vienna, Austria
 2 SOUR @S434@
@@ -1036,6 +1040,33 @@
 1 NOTE The ELTE catalogue identifies a register of students in Vienna for 1867–90. His individual university entry still needs checking under both surnames.
 1 SOUR @S439@
 1 SOUR @S444@
+1 NAME Mór /Szőlösi/
+2 NOTE Spelling on the 1885–86 Budapest medical roll. The enrolment column repeats winter 1882.
+2 SOUR @S450@
+1 NAME Mór /Szőlősi/ (Weinberger)
+2 NOTE The examination index puts Weinberger in parentheses. The entry points to 87/189.
+2 SOUR @S455@
+1 NAME Dr. Mór /Szőllősi/
+2 NOTE Surgical trainee in the 1893–94 Budapest university almanac.
+2 SOUR @S453@
+1 EVEN
+2 TYPE Probable Budapest medical student, listed under both family names
+2 DATE FROM 1882 TO 1888
+2 PLAC Budapest, Hungary
+2 SOUR @S450@
+2 SOUR @S452@
+1 SOUR @S451@
+1 SOUR @S454@
+1 NOTE The 1882–85 rolls give Weinberger. In 1885–86 and 1886–87 the surname changes in print, with the same faculty and entry term. The 1868 decree is much earlier. These records lack parents and birthplace.
+1 SOUR @S455@
+1 NOTE The Budapest index points to a third practical medical examination in volume 87, covering 1885–89. The original page and the Vienna degree record are unverified. A Budapest examination could precede further studies in Vienna.
+1 SOUR @S456@
+1 EVEN
+2 TYPE Surgical trainee under Imre Réczey at the second surgical institute
+2 DATE FROM 1893 TO 1894
+2 PLAC Budapest, Hungary
+2 SOUR @S453@
+2 SOUR @S434@
 0 @I22@ INDI
 1 NAME Viktor /Kun/
 1 SEX M
@@ -1580,6 +1611,10 @@
 2 SOUR @S160@
 1 OCCU Physician in Nagyvárad
 2 SOUR @S160@
+1 NOTE The Budapest almanacs trace a medical student enrolled in 1878 and a trainee with Frigyes Korányi in 1884–85. The name and profession fit the physician in Nagyvárad. A direct link is still missing.
+1 SOUR @S458@
+1 NOTE Compare examination entries 4028, Berkovics Miklós, and 4044, Berkovits Miklós. The index does not establish that they refer to one student.
+1 SOUR @S58@
 0 @I52@ INDI
 1 NAME Béla /Mandel/
 1 SEX M
@@ -5148,6 +5183,12 @@
 2 SOUR @S192@
 1 FAMS @F123@
 1 FAMC @F124@
+1 EVEN
+2 TYPE Trainee under Vilmos Tauffer at the second clinic for obstetrics and gynaecology
+2 DATE FROM 1887 TO 1888
+2 PLAC Budapest, Hungary
+2 SOUR @S452@
+1 SOUR @S453@
 0 @I307@ INDI
 1 NAME Jakab /Schultz/
 2 SOUR @S190@
@@ -6952,6 +6993,8 @@
 2 SOUR @S317@
 1 FAMS @F172@
 1 FAMC @F177@
+1 SOUR @S459@
+1 SOUR @S463@
 0 @I435@ INDI
 1 NAME Béla /Sulyok/
 2 SOUR @S317@
@@ -7178,6 +7221,33 @@
 2 SOUR @S317@
 1 FAMS @F177@
 1 FAMC @F179@
+1 NAME Dr. Eugen /Schulek/
+2 NOTE German form paired with Dr. Schulek Jenő in the Hungarian mining directory.
+2 SOUR @S462@
+1 EVEN
+2 TYPE Passed his school leaving examinations with distinction in all subjects
+2 DATE 1872
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S467@
+2 SOUR @S466@
+1 EVEN
+2 TYPE Physician at the Salgó-Tarján coal company
+2 DATE 1896
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S462@
+1 EVEN
+2 TYPE Director of the Petrozsény savings bank in the accounts drawn up at year end
+2 DATE 31 DEC 1902
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S460@
+1 EVEN
+2 TYPE District doctor and chief physician of the mining company
+2 DATE 1909
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S461@
+1 NOTE The university index has a Jenő Schulek at 15/141, 175, 245 and 251. Volume 15 covers 1875–80. An assistant listed under the same name after 1907 could be a different person.
+1 SOUR @S454@
+1 SOUR @S58@
 0 @I450@ INDI
 1 NAME Ilona /Waltherr/
 2 SOUR @S317@
@@ -7186,26 +7256,47 @@
 2 DATE 1869
 2 SOUR @S317@
 1 DEAT
-2 DATE JAN 1903
+2 DATE 7 JAN 1903
+2 SOUR @S459@
 2 PLAC Petrozsény (Petroșani), now Romania
 2 SOUR @S317@
 1 NAME Dr. /Schulek/ Jenőné
 2 NOTE Married name in Hungarian order.
 2 SOUR @S317@
-1 NOTE The genealogy gives 3 January. The death notice reproduced in footnote 181 of the same volume gives 7 January.
+1 NOTE The genealogy gives 3 January, but its note 181 and the family announcement printed on 11 January agree on 7 January. The announcement gives the time as 11 pm.
 1 SOUR @S317@
 1 FAMS @F177@
 1 FAMC @F178@
+1 BURI
+2 DATE 10 JAN 1903
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S459@
+1 SOUR @S460@
+1 NOTE The notice calls Margit and Marianne Waltherr her nieces. It does not specify their parents. They remain unplaced.
+1 SOUR @S459@
+1 ASSO @I470@
+2 RELA Brother
+2 SOUR @S459@
+1 ASSO @I472@
+2 RELA Sister
+2 SOUR @S459@
 0 @I451@ INDI
 1 NAME Lóránd /Waltherr/
 2 SOUR @S317@
 1 SEX M
 1 FAMS @F178@
+1 NAME Loránd /Waltherr/
+2 NOTE Spelling implied by the form Lorándné in the announcement. The genealogy uses Lóránd.
+2 SOUR @S459@
 0 @I452@ INDI
 1 NAME Berta /Czagányi/
 2 SOUR @S317@
 1 SEX F
 1 FAMS @F178@
+1 SOUR @S459@
+1 NAME volt /Waltherr/ Lorándné
+2 NOTE As printed alongside her own name, Czagányi Berta, in her daughter’s notice.
+2 SOUR @S459@
 0 @I453@ INDI
 1 NAME Gusztáv /Schulek/
 2 SOUR @S317@
@@ -7219,6 +7310,25 @@
 2 PLAC Eperjes (Prešov), now Slovakia
 2 SOUR @S317@
 1 FAMS @F179@
+1 SOUR @S469@
+1 EVEN
+2 TYPE Elected to teach law at the Lutheran college
+2 DATE 1851
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S468@
+1 EVEN
+2 TYPE Dean of the law academy
+2 DATE FROM 1880 TO 1881
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S468@
+1 EVEN
+2 TYPE Dean of the law academy
+2 DATE FROM 1883 TO 1884
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S465@
+1 NOTE The college memorial identifies his father as András, the pastor of Kükemező, and names his older brother Frigyes. It records his marriage to Sarolta and notes three surviving children.
+1 SOUR @S464@
+1 FAMC @F196@
 0 @I454@ INDI
 1 NAME Sarolta /Balla/
 2 SOUR @S317@
@@ -7233,6 +7343,9 @@
 2 SOUR @S317@
 1 FAMS @F179@
 1 FAMC @F180@
+1 NAME /Schulek/ Gusztávné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S463@
 0 @I455@ INDI
 1 NAME Sámuel /Balla/
 2 SOUR @S317@
@@ -7369,6 +7482,773 @@
 1 SOUR @S348@
 1 SOUR @S230@
 1 FAMS @F185@
+0 @I466@ INDI
+1 NAME Márta /Schulek/
+2 SOUR @S463@
+2 SOUR @S459@
+2 SOUR @S461@
+1 SEX F
+1 BIRT
+2 DATE 22 DEC 1890
+2 PLAC Orosháza, Hungary
+2 SOUR @S463@
+1 NAME Mártha /Schulek/
+2 NOTE Printed in her mother’s death notice.
+2 SOUR @S459@
+1 NOTE In April 1909 a local paper announced her engagement to Oszkár Bátori, an engineer. The genealogy gives Lajos Bátori as her first husband. Neither the wedding nor the discrepancy in the given names has been resolved.
+1 SOUR @S461@
+1 NOTE The genealogy names Ernő Kenessey as her second husband. The Bátori connection is kept in the notes until the names can be reconciled.
+1 SOUR @S463@
+1 FAMC @F177@
+1 FAMS @F188@
+0 @I467@ INDI
+1 NAME Ágnes /Schulek/
+2 SOUR @S463@
+2 SOUR @S459@
+1 SEX F
+1 BIRT
+2 DATE 31 JAN 1893
+2 PLAC Orosháza, Hungary
+2 SOUR @S463@
+1 NAME /Martius/ Victorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S463@
+1 FAMC @F177@
+1 FAMS @F189@
+0 @I468@ INDI
+1 NAME Dénes Gábor Menyhért /Schulek/
+2 SOUR @S463@
+2 SOUR @S459@
+1 SEX M
+1 BIRT
+2 DATE 27 MAR 1894
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S463@
+1 DEAT
+2 DATE 25 MAR 1955
+2 PLAC Nagybánya (Baia Mare), now Romania
+2 SOUR @S463@
+1 NAME Dénes /Schulek/
+2 NOTE Short form in the family notice.
+2 SOUR @S459@
+1 OCCU Employee of the Petrozsény mining company
+2 SOUR @S463@
+1 FAMC @F177@
+1 FAMS @F190@
+1 FAMS @F191@
+0 @I469@ INDI
+1 NAME Eszter /Schulek/
+2 SOUR @S463@
+2 SOUR @S459@
+1 SEX F
+1 BIRT
+2 DATE 11 FEB 1896
+2 PLAC Petrozsény (Petroșani), now Romania
+2 SOUR @S463@
+1 NAME Eszti /Schulek/
+2 NOTE Her mother’s death notice, 1903.
+2 SOUR @S459@
+1 NAME Esztike /Schulek/
+2 NOTE Her grandfather’s death notice, 1905.
+2 SOUR @S463@
+1 OCCU Employee of the Petrozsény mining company
+2 SOUR @S463@
+1 FAMC @F177@
+0 @I470@ INDI
+1 NAME László /Waltherr/
+2 SOUR @S459@
+2 SOUR @S463@
+1 SEX M
+1 NOTE Named as a sibling of Ilona Waltherr in her death notice. The parents of this sibling are not listed separately.
+1 SOUR @S459@
+1 FAMS @F186@
+0 @I471@ INDI
+1 NAME Margit /Meczner/
+2 SOUR @S459@
+2 SOUR @S463@
+1 SEX F
+1 FAMS @F186@
+0 @I472@ INDI
+1 NAME Mariska /Waltherr/
+2 SOUR @S459@
+2 SOUR @S463@
+1 SEX F
+1 NOTE Named as a sibling of Ilona Waltherr in her death notice. The parents of this sibling are not listed separately.
+1 SOUR @S459@
+1 FAMS @F187@
+0 @I473@ INDI
+1 NAME Lajos /Mandl/
+2 SOUR @S459@
+2 SOUR @S463@
+1 SEX M
+1 NOTE Named as Mariska’s husband. No second relationship to the Mandel or Mandl families has been established.
+1 FAMS @F187@
+0 @I474@ INDI
+1 NAME Ernő /Kenessey/
+2 SOUR @S463@
+1 SEX M
+1 FAMS @F188@
+0 @I475@ INDI
+1 NAME Viktor /Martius/
+2 SOUR @S463@
+1 SEX M
+1 NAME Victor /Martius/
+2 NOTE Spelling in Béla’s 1971 death notice, footnote 182.
+2 SOUR @S463@
+1 FAMS @F189@
+0 @I476@ INDI
+1 NAME Irén /Striffler/
+2 SOUR @S463@
+1 SEX F
+1 DEAT
+2 DATE 1949
+2 SOUR @S463@
+1 FAMS @F190@
+0 @I477@ INDI
+1 NAME Emília /Szontagh/
+2 SOUR @S463@
+1 SEX F
+1 FAMS @F191@
+0 @I478@ INDI
+1 NAME Dr. Géza /Schulek/
+2 SOUR @S467@
+2 SOUR @S463@
+2 SOUR @S469@
+1 SEX M
+1 BIRT
+2 DATE 31 JUL 1853
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S467@
+1 DEAT
+2 DATE 1917
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 OCCU Lawyer and company director
+2 SOUR @S469@
+1 NOTE Sipos gives 7 July 1917 in the entry and 7 August in the quoted death notice. Papp cites a notice dated 17 August. Check the original civil death record before choosing a day.
+1 SOUR @S463@
+1 FAMC @F179@
+1 FAMS @F192@
+0 @I479@ INDI
+1 NAME Anna /Csáthy Szabó/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1869
+2 PLAC Miskolc, Hungary
+2 SOUR @S463@
+1 DEAT
+2 DATE 19 OCT 1962
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 NAME /Schulek/ Gézáné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S463@
+1 NAME csáthi /Szabó/ Anna
+2 NOTE Name in her father-in-law’s death announcement, in Hungarian order.
+2 SOUR @S463@
+1 FAMS @F192@
+1 FAMC @F195@
+0 @I480@ INDI
+1 NAME Ilona /Schulek/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 23 JAN 1887
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 DEAT
+2 DATE 1962
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 NAME Ilonka /Schulek/
+2 NOTE Granddaughter in the 1905 notice.
+2 SOUR @S463@
+1 NAME /Mikuleczky/ Istvánné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S463@
+1 FAMC @F192@
+1 FAMS @F193@
+0 @I481@ INDI
+1 NAME Gizella /Schulek/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1889
+2 SOUR @S463@
+1 DEAT
+2 DATE 26 SEP 1890
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 FAMC @F192@
+0 @I482@ INDI
+1 NAME István /Schulek/
+2 SOUR @S463@
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 SOUR @S463@
+1 DEAT
+2 DATE 26 MAR 1893
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 FAMC @F192@
+0 @I483@ INDI
+1 NAME György /Schulek/
+2 SOUR @S463@
+1 SEX M
+1 BIRT
+2 DATE 22 MAY 1894
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 DEAT
+2 DATE 28 FEB 1915
+2 PLAC Babin, near Stanislau
+2 SOUR @S463@
+1 NAME ifj. /Schulek/ György
+2 NOTE The grandfather’s death notice uses the younger designation.
+2 SOUR @S463@
+1 NOTE Law student and reserve hussar lieutenant killed in the First World War. The year 2015 in footnote 179 conflicts with the entry, his age and the pictured grave. The entry gives 1915.
+1 SOUR @S463@
+1 FAMC @F192@
+0 @I484@ INDI
+1 NAME István /Mikuleczky/
+2 SOUR @S463@
+1 SEX M
+1 BIRT
+2 DATE 1882
+2 SOUR @S463@
+1 DEAT
+2 DATE 15 FEB 1956
+2 PLAC Budapest, Hungary
+2 SOUR @S463@
+1 NOTE Mechanical engineer. The genealogy dates his wedding to 29 December 1902. The bride’s age and the sequence of family notices warrant checking the year.
+1 FAMS @F193@
+1 FAMC @F216@
+0 @I485@ INDI
+1 NAME Thea /Schulek/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S463@
+1 NAME /Melitskó/ Frigyesné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S463@
+1 NAME özvegy /Melitskó/ Frigyesné
+2 NOTE Widowed form in the notice for her brother Géza.
+2 SOUR @S463@
+1 FAMC @F179@
+1 FAMS @F194@
+0 @I486@ INDI
+1 NAME Frigyes /Melitskó/
+2 SOUR @S463@
+1 SEX M
+1 BIRT
+2 DATE 1849
+2 SOUR @S463@
+1 DEAT
+2 DATE 27 AUG 1914
+2 PLAC Kolozsvár (Cluj-Napoca), now Romania
+2 SOUR @S463@
+1 NOTE Mechanical engineer and railway inspector. His first wife was Ida Ákeszman.
+1 FAMS @F218@
+1 FAMS @F194@
+0 @I487@ INDI
+1 NAME Sarolta /Melitskó/
+2 SOUR @S463@
+1 SEX F
+1 FAMC @F194@
+0 @I488@ INDI
+1 NAME Margit /Melitskó/
+2 SOUR @S463@
+1 SEX F
+1 FAMC @F194@
+0 @I489@ INDI
+1 NAME Dr. István /Csáthy Szabó/
+2 SOUR @S463@
+1 SEX M
+1 BIRT
+2 DATE 1836
+2 SOUR @S463@
+1 DEAT
+2 DATE 4 MAY 1903
+2 PLAC Miskolc, Hungary
+2 SOUR @S463@
+1 FAMS @F195@
+0 @I490@ INDI
+1 NAME Gizella /Benczúr/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1843
+2 SOUR @S463@
+1 DEAT
+2 DATE 11 OCT 1912
+2 PLAC Miskolc, Hungary
+2 SOUR @S463@
+1 NAME jasszenovai /Benczúr/ Gizella
+2 NOTE Hungarian order with the territorial designation.
+2 SOUR @S463@
+1 FAMS @F195@
+0 @I491@ INDI
+1 NAME András /Schulek/
+2 SOUR @S470@
+2 SOUR @S464@
+2 SOUR @S471@
+1 SEX M
+1 BIRT
+2 DATE 1767
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S470@
+1 DEAT
+2 DATE 21 APR 1836
+2 PLAC Kükemező (Kuková), now Slovakia
+2 SOUR @S470@
+1 NAME Ondrej /Šulek/
+2 NOTE Slovak name in the congregation’s list of pastors.
+2 SOUR @S471@
+1 NAME Andreas /Schulek/
+2 NOTE Latin name on the memorial plaque pictured on page 70.
+2 SOUR @S470@
+1 EVEN
+2 TYPE Lutheran pastor
+2 DATE FROM 1793 TO 1836
+2 PLAC Kükemező (Kuková), now Slovakia
+2 SOUR @S471@
+2 SOUR @S470@
+1 NOTE The congregation confirms his ministry. The college identifies his sons Gusztáv and Frigyes. His parents and his place in the earlier family of Nagyfalu follow Sipos, G2.
+1 SOUR @S470@
+1 FAMS @F196@
+1 FAMC @F199@
+0 @I492@ INDI
+1 NAME Borbála /Fábry/
+2 SOUR @S470@
+1 SEX F
+1 FAMS @F196@
+0 @I493@ INDI
+1 NAME Frigyes /Schulek/
+2 SOUR @S470@
+2 SOUR @S464@
+1 SEX M
+1 BIRT
+2 DATE 1809
+2 PLAC Kükemező (Kuková), now Slovakia
+2 SOUR @S470@
+1 DEAT
+2 DATE 1850
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S470@
+1 EVEN
+2 TYPE Teacher at the Lutheran college
+2 DATE FROM 1832 TO 1850
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S464@
+1 FAMC @F196@
+1 FAMS @F197@
+0 @I494@ INDI
+1 NAME Karolina Johanna /Dietz/
+2 SOUR @S470@
+1 SEX F
+1 FAMS @F197@
+0 @I495@ INDI
+1 NAME Imre /Schulek/
+2 SOUR @S470@
+1 SEX M
+1 BIRT
+2 DATE 1809
+2 PLAC Kükemező (Kuková), now Slovakia
+2 SOUR @S470@
+1 NOTE Sipos gives 1809 for both Imre and Frigyes. Their exact birth dates and any twin relationship remain unverified.
+1 FAMC @F196@
+1 FAMS @F198@
+0 @I496@ INDI
+1 NAME Sarolta /Schreck/
+2 SOUR @S470@
+1 SEX F
+1 FAMS @F198@
+1 FAMC @F217@
+0 @I497@ INDI
+1 NAME Karolin /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE One of five daughters who reached adulthood according to Sipos, page 69. Their dates and birth order are unknown.
+1 FAMC @F196@
+0 @I498@ INDI
+1 NAME Anna /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE One of five daughters who reached adulthood according to Sipos, page 69. Their dates and birth order are unknown.
+1 FAMC @F196@
+0 @I499@ INDI
+1 NAME Borbála /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE One of five daughters who reached adulthood according to Sipos, page 69. Their dates and birth order are unknown.
+1 FAMC @F196@
+0 @I500@ INDI
+1 NAME Amália /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE One of five daughters who reached adulthood according to Sipos, page 69. Their dates and birth order are unknown.
+1 FAMC @F196@
+0 @I501@ INDI
+1 NAME Vilma /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE One of five daughters who reached adulthood according to Sipos, page 69. Their dates and birth order are unknown.
+1 FAMC @F196@
+0 @I502@ INDI
+1 NAME János /Schulek/
+2 SOUR @S470@
+2 SOUR @S472@
+1 SEX M
+1 DEAT
+2 DATE 19 AUG 1780
+2 SOUR @S470@
+1 NOTE Tailor in the F3 entry. Sipos gives the additional name Missul in note 145. This branch before András follows the compiled pedigree and needs register confirmation.
+1 NAME János /Missul/
+2 NOTE Alternative family name in note 145. No dated change is known.
+2 SOUR @S472@
+1 FAMS @F199@
+1 FAMC @F202@
+0 @I503@ INDI
+1 NAME Zsuzsanna /Schulek/
+2 SOUR @S470@
+1 SEX F
+1 NOTE Sipos gives Schulek for both spouses. Her own parents are unidentified.
+1 FAMS @F199@
+0 @I504@ INDI
+1 NAME János /Schulek/
+2 SOUR @S470@
+1 SEX M
+1 BIRT
+2 DATE 17 JUL 1762
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S470@
+1 DEAT
+2 DATE 17 JUL 1816
+2 PLAC Abos (Obišovce), now Slovakia
+2 SOUR @S470@
+1 NOTE Lutheran pastor at Abos. The dates follow Sipos, who sometimes uses a baptism or burial date.
+1 NAME János /Missul/
+2 NOTE Family name also given in note 146.
+2 SOUR @S470@
+1 FAMC @F199@
+1 FAMS @F200@
+0 @I505@ INDI
+1 NAME Zsuzsanna /Saltzer/
+2 SOUR @S470@
+1 SEX F
+1 FAMS @F200@
+0 @I506@ INDI
+1 NAME György /Schulek/
+2 SOUR @S470@
+1 SEX M
+1 BIRT
+2 DATE ABT 1769
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S470@
+1 DEAT
+2 DATE 1833
+2 PLAC Kurima, now Slovakia
+2 SOUR @S470@
+1 NOTE Parish priest in Kurima. The approximate year follows Sipos.
+1 FAMC @F199@
+0 @I507@ INDI
+1 NAME Mihály /Schulek/
+2 SOUR @S470@
+1 SEX M
+1 BIRT
+2 DATE 1776
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S470@
+1 DEAT
+2 DATE 1818
+2 PLAC Korompa (Krompachy), now Slovakia
+2 SOUR @S470@
+1 NOTE Rector in Gölnicbánya in 1808 and pastor in Korompa in 1818.
+1 FAMC @F199@
+1 FAMS @F201@
+0 @I508@ INDI
+1 NAME Dr. Sándor /Schulek/
+2 SOUR @S470@
+1 SEX M
+1 BIRT
+2 DATE ABT 1800
+2 PLAC Gölnicbánya (Gelnica), now Slovakia
+2 SOUR @S470@
+1 NOTE Sipos reports his death in Dayton, Ohio before 1877. Neither an exact date nor his American name has been verified.
+1 EVEN
+2 TYPE Reported migration to the United States
+2 DATE 1846
+2 SOUR @S470@
+1 FAMC @F201@
+0 @I509@ INDI
+1 NAME Mátyás /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Blacksmith, E2. His father, the clerk and mason, is D1. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMS @F202@
+1 FAMC @F205@
+0 @I510@ INDI
+1 NAME Katalin /Zasskaliczky/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F202@
+0 @I511@ INDI
+1 NAME Mihály /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Furrier, F1. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F202@
+1 FAMS @F203@
+0 @I512@ INDI
+1 NAME Zsófia /Zgúth/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F203@
+0 @I513@ INDI
+1 NAME György /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Blacksmith, F2. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F202@
+1 FAMS @F204@
+0 @I514@ INDI
+1 NAME Zsuzsanna /Fabricius/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F204@
+0 @I515@ INDI
+1 NAME Mátyás /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Clerk and mason, D1. His son of the same name was a blacksmith. This link follows the published pedigree. The original town and parish records still need checking.
+1 EVEN
+2 TYPE Recorded as a clerk and mason
+2 DATE 1705
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 FAMS @F205@
+1 FAMC @F207@
+0 @I516@ INDI
+1 NAME Jakab /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Shoemaker, E1. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F205@
+1 FAMS @F206@
+0 @I517@ INDI
+1 NAME Zsuzsanna /Lomász/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F206@
+0 @I518@ INDI
+1 NAME István /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Town official, C2. Distinct from the conjectural István of about 1565. This link follows the published pedigree. The original town and parish records still need checking.
+1 EVEN
+2 TYPE Town legal representative
+2 DATE 1697
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 FAMS @F207@
+1 FAMC @F208@
+0 @I519@ INDI
+1 NAME Mihály /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Town judge. The dates refer to his office. Neither his birth year nor the identity of his father is established. Sipos marks the proposed earlier István as conjectural.
+1 NAME Mihály /Missul/
+2 NOTE Additional family name printed in note 144. No dated change is known.
+2 SOUR @S472@
+1 EVEN
+2 TYPE Town judge
+2 DATE 1628
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 EVEN
+2 TYPE Town judge
+2 DATE 1629
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 EVEN
+2 TYPE Town judge
+2 DATE 1634
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 FAMS @F208@
+0 @I520@ INDI
+1 NAME Pál /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE C1, brother of István. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F208@
+1 FAMS @F209@
+0 @I521@ INDI
+1 NAME János /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE D1 under Pál. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F209@
+1 FAMS @F210@
+0 @I522@ INDI
+1 NAME Zsófia /Kirek/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F210@
+0 @I523@ INDI
+1 NAME András /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE E1 under János and Zsófia. The pastor in Kuková belongs to a later generation.
+1 FAMC @F210@
+1 FAMS @F211@
+0 @I524@ INDI
+1 NAME Zsófia /Marcsek/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F211@
+0 @I525@ INDI
+1 NAME Tamás /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE F4, following the children of János the tailor. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F202@
+1 FAMS @F212@
+0 @I526@ INDI
+1 NAME Zsuzsanna /Pantocha/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F212@
+0 @I527@ INDI
+1 NAME Mihály /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE Mason and zither player, E3. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F205@
+1 FAMS @F213@
+0 @I528@ INDI
+1 NAME Dorottya /Bohács/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F213@
+0 @I529@ INDI
+1 NAME György /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 NOTE E4 under Mátyás. This link follows the published pedigree. The original town and parish records still need checking.
+1 FAMC @F205@
+1 FAMS @F214@
+0 @I530@ INDI
+1 NAME Dorottya /Oszvald/
+2 SOUR @S472@
+1 SEX F
+1 FAMS @F214@
+0 @I531@ INDI
+1 NAME Ádám /Schulek/
+2 SOUR @S472@
+1 SEX M
+1 BIRT
+2 DATE 6 AUG 1735
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 NOTE Sipos uses a single symbol for birth and baptism. The date may be a baptism. He names Mária without a surname beside Ádám.
+1 FAMC @F213@
+1 FAMS @F215@
+0 @I532@ INDI
+1 NAME Zsuzsanna /Schulek/
+2 SOUR @S472@
+1 SEX F
+1 BIRT
+2 DATE 27 MAR 1757
+2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
+2 SOUR @S472@
+1 NOTE The date may be a baptism. The pedigree names her father and lists Mária beside his name without a surname.
+1 FAMC @F215@
+0 @I533@ INDI
+1 NAME István /Mikuleczky/
+2 SOUR @S463@
+1 SEX M
+1 NOTE Father of the engineer of the same name.
+1 FAMS @F216@
+0 @I534@ INDI
+1 NAME Ilona /Kúun/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1852
+2 SOUR @S463@
+1 DEAT
+2 DATE 30 JAN 1911
+2 PLAC Miskolc, Hungary
+2 SOUR @S463@
+1 NOTE Sipos gives the designation kisújszállási. No link to the kozmai Kun family has been shown.
+1 NAME kisújszállási /Kúun/ Ilona
+2 NOTE Territorial designation in Hungarian order.
+2 SOUR @S463@
+1 FAMS @F216@
+0 @I535@ INDI
+1 NAME Márton /Schreck/
+2 SOUR @S470@
+1 SEX M
+1 FAMS @F217@
+0 @I536@ INDI
+1 NAME Magdolna /Schmutzier/
+2 SOUR @S470@
+1 SEX F
+1 FAMS @F217@
+0 @I537@ INDI
+1 NAME Ida /Ákeszman/
+2 SOUR @S463@
+1 SEX F
+1 BIRT
+2 DATE 1855
+2 SOUR @S463@
+1 DEAT
+2 DATE 5 JAN 1886
+2 PLAC Kolozsvár (Cluj-Napoca), now Romania
+2 SOUR @S463@
+1 FAMS @F218@
+1 FAMC @F219@
+0 @I538@ INDI
+1 NAME Sámuel /Ákeszman/
+2 SOUR @S463@
+1 SEX M
+1 FAMS @F219@
+0 @I539@ INDI
+1 NAME Miklós /Melitskó/
+2 SOUR @S463@
+1 SEX M
+1 NOTE Child of Frigyes and his first wife, Ida Ákeszman, according to note 186.
+1 FAMC @F218@
+0 @I540@ INDI
+1 NAME Aladár /Melitskó/
+2 SOUR @S463@
+1 SEX M
+1 NOTE Child of Frigyes and his first wife, Ida Ákeszman, according to note 186.
+1 FAMC @F218@
+1 FAMS @F220@
+0 @I541@ INDI
+1 NAME Ida /Melitskó/
+2 SOUR @S463@
+1 SEX F
+1 NOTE Child of Frigyes and his first wife, Ida Ákeszman, according to note 186.
+1 FAMC @F218@
+1 FAMS @F221@
+0 @I542@ INDI
+1 NAME Rózsi /Kovács/
+2 SOUR @S463@
+1 SEX F
+1 FAMS @F220@
+0 @I543@ INDI
+1 NAME Dr. Lajos /Nagy/
+2 SOUR @S463@
+1 SEX M
+1 FAMS @F221@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -8633,11 +9513,17 @@
 0 @F177@ FAM
 1 HUSB @I449@
 1 WIFE @I450@
+1 CHIL @I466@
 1 CHIL @I434@
+1 CHIL @I467@
+1 CHIL @I468@
+1 CHIL @I469@
 1 MARR
 2 DATE 22 FEB 1890
 2 SOUR @S317@
 1 SOUR @S317@
+1 SOUR @S459@
+1 SOUR @S463@
 0 @F178@ FAM
 1 HUSB @I451@
 1 WIFE @I452@
@@ -8646,11 +9532,17 @@
 0 @F179@ FAM
 1 HUSB @I453@
 1 WIFE @I454@
+1 CHIL @I478@
 1 CHIL @I449@
+1 CHIL @I485@
 1 MARR
-2 DATE 1852
+2 DATE 24 MAR 1852
+2 SOUR @S464@
 2 SOUR @S317@
 1 SOUR @S317@
+1 SOUR @S464@
+1 SOUR @S463@
+1 SOUR @S469@
 0 @F180@ FAM
 1 HUSB @I455@
 1 CHIL @I454@
@@ -8687,6 +9579,212 @@
 1 SOUR @S349@
 1 SOUR @S348@
 1 NOTE The 1910 directory names the widow’s husband. The matching census address supports her identity. No date of marriage or of Frank’s death is known.
+0 @F186@ FAM
+1 HUSB @I470@
+1 WIFE @I471@
+1 SOUR @S459@
+1 SOUR @S463@
+0 @F187@ FAM
+1 HUSB @I473@
+1 WIFE @I472@
+1 SOUR @S459@
+1 SOUR @S463@
+0 @F188@ FAM
+1 HUSB @I474@
+1 WIFE @I466@
+1 SOUR @S463@
+0 @F189@ FAM
+1 HUSB @I475@
+1 WIFE @I467@
+1 SOUR @S463@
+0 @F190@ FAM
+1 HUSB @I468@
+1 WIFE @I476@
+1 SOUR @S463@
+0 @F191@ FAM
+1 HUSB @I468@
+1 WIFE @I477@
+1 MARR
+2 DATE 2 JUL 1952
+2 PLAC Nagybánya (Baia Mare), now Romania
+2 SOUR @S463@
+1 SOUR @S463@
+0 @F192@ FAM
+1 HUSB @I478@
+1 WIFE @I479@
+1 CHIL @I480@
+1 CHIL @I481@
+1 CHIL @I482@
+1 CHIL @I483@
+1 MARR
+2 DATE 1885
+2 PLAC Miskolc, Hungary
+2 SOUR @S463@
+1 SOUR @S463@
+1 SOUR @S469@
+0 @F193@ FAM
+1 HUSB @I484@
+1 WIFE @I480@
+1 SOUR @S463@
+0 @F194@ FAM
+1 HUSB @I486@
+1 WIFE @I485@
+1 CHIL @I487@
+1 CHIL @I488@
+1 MARR
+2 DATE 1890
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S463@
+1 SOUR @S463@
+0 @F195@ FAM
+1 HUSB @I489@
+1 WIFE @I490@
+1 CHIL @I479@
+1 MARR
+2 DATE 1863
+2 SOUR @S463@
+1 SOUR @S463@
+0 @F196@ FAM
+1 HUSB @I491@
+1 WIFE @I492@
+1 CHIL @I495@
+1 CHIL @I493@
+1 CHIL @I453@
+1 CHIL @I497@
+1 CHIL @I498@
+1 CHIL @I499@
+1 CHIL @I500@
+1 CHIL @I501@
+1 MARR
+2 DATE 30 JUL 1797
+2 PLAC Kükemező (Kuková), now Slovakia
+2 SOUR @S470@
+1 SOUR @S470@
+1 SOUR @S464@
+0 @F197@ FAM
+1 HUSB @I493@
+1 WIFE @I494@
+1 SOUR @S470@
+0 @F198@ FAM
+1 HUSB @I495@
+1 WIFE @I496@
+1 MARR
+2 DATE 1829
+2 PLAC Zára (Zadar), now Croatia
+2 SOUR @S470@
+1 SOUR @S470@
+0 @F199@ FAM
+1 HUSB @I502@
+1 WIFE @I503@
+1 CHIL @I504@
+1 CHIL @I491@
+1 CHIL @I506@
+1 CHIL @I507@
+1 SOUR @S470@
+1 SOUR @S472@
+0 @F200@ FAM
+1 HUSB @I504@
+1 WIFE @I505@
+1 SOUR @S470@
+0 @F201@ FAM
+1 HUSB @I507@
+1 CHIL @I508@
+1 SOUR @S470@
+0 @F202@ FAM
+1 HUSB @I509@
+1 WIFE @I510@
+1 CHIL @I511@
+1 CHIL @I513@
+1 CHIL @I502@
+1 CHIL @I525@
+1 SOUR @S472@
+0 @F203@ FAM
+1 HUSB @I511@
+1 WIFE @I512@
+1 SOUR @S472@
+0 @F204@ FAM
+1 HUSB @I513@
+1 WIFE @I514@
+1 SOUR @S472@
+0 @F205@ FAM
+1 HUSB @I515@
+1 CHIL @I516@
+1 CHIL @I509@
+1 CHIL @I527@
+1 CHIL @I529@
+1 SOUR @S472@
+0 @F206@ FAM
+1 HUSB @I516@
+1 WIFE @I517@
+1 SOUR @S472@
+0 @F207@ FAM
+1 HUSB @I518@
+1 CHIL @I515@
+1 SOUR @S472@
+0 @F208@ FAM
+1 HUSB @I519@
+1 CHIL @I520@
+1 CHIL @I518@
+1 SOUR @S472@
+0 @F209@ FAM
+1 HUSB @I520@
+1 CHIL @I521@
+1 SOUR @S472@
+0 @F210@ FAM
+1 HUSB @I521@
+1 WIFE @I522@
+1 CHIL @I523@
+1 SOUR @S472@
+0 @F211@ FAM
+1 HUSB @I523@
+1 WIFE @I524@
+1 SOUR @S472@
+0 @F212@ FAM
+1 HUSB @I525@
+1 WIFE @I526@
+1 SOUR @S472@
+0 @F213@ FAM
+1 HUSB @I527@
+1 WIFE @I528@
+1 CHIL @I531@
+1 SOUR @S472@
+0 @F214@ FAM
+1 HUSB @I529@
+1 WIFE @I530@
+1 SOUR @S472@
+0 @F215@ FAM
+1 HUSB @I531@
+1 CHIL @I532@
+1 SOUR @S472@
+0 @F216@ FAM
+1 HUSB @I533@
+1 WIFE @I534@
+1 CHIL @I484@
+1 SOUR @S463@
+0 @F217@ FAM
+1 HUSB @I535@
+1 WIFE @I536@
+1 CHIL @I496@
+1 SOUR @S470@
+0 @F218@ FAM
+1 HUSB @I486@
+1 WIFE @I537@
+1 CHIL @I539@
+1 CHIL @I540@
+1 CHIL @I541@
+1 SOUR @S463@
+0 @F219@ FAM
+1 HUSB @I538@
+1 CHIL @I537@
+1 SOUR @S463@
+0 @F220@ FAM
+1 HUSB @I540@
+1 WIFE @I542@
+1 SOUR @S463@
+0 @F221@ FAM
+1 HUSB @I543@
+1 WIFE @I541@
+1 SOUR @S463@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -10275,4 +11373,113 @@
 1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Mrs Frigyes Kun and the founding gifts to the society providing winter meals for schoolchildren
 1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=65
 1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=64
+0 @S450@ SOUR
+1 TITL Budapest Royal Hungarian University, medical rolls for 1882–83 through 1885–86. Weinberger Mór and Szőlösi Mór, winter entry 82
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=225
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=359
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=490
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=617
+0 @S451@ SOUR
+1 TITL Budapest Royal Hungarian University, 1886–87 almanac. Szőllősi Mór, medical student with winter entry 82
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201886-87%201888-89%201891-92%201892-93%201893-94_.pdf#page=112
+0 @S452@ SOUR
+1 TITL Budapest Royal Hungarian University, 1887–88 almanac. Extraordinary students and the second obstetrics clinic
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201887-88_.pdf#page=125
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201887-88_.pdf#page=121
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201887-88_.pdf#page=46
+0 @S453@ SOUR
+1 TITL Budapest Royal Hungarian University, 1893–94 almanac, pp. 49–50. Imre Réczey’s surgical trainees and Vilmos Tauffer’s staff
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201886-87%201888-89%201891-92%201892-93%201893-94_.pdf#page=631
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201886-87%201888-89%201891-92%201892-93%201893-94_.pdf#page=632
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201886-87%201888-89%201891-92%201892-93%201893-94_.pdf#page=583
+0 @S454@ SOUR
+1 TITL Semmelweis University Archives, series 1/c. Name index guide and register inventory, pp. 11–16. Volume and page references, subjects and date ranges
+1 NOTE https://semmelweis.hu/leveltar/files/2024/04/Hasznalati-utmutato-a-szigorlati-jegyzokonyvek-mutatojahoz.pdf#page=1
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=11
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=12
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=13
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=14
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=15
+1 NOTE https://semmelweis.hu/leveltar/files/2017/11/Fond001.pdf#page=16
+0 @S455@ SOUR
+1 TITL Semmelweis University Archives, medical examinations. OUTPUT 52213, Szőlősi (Weinberger) Mór, 87/189. Compare 52161, 52162, 52214 and 57505
+1 NOTE https://semmelweis.hu/leveltar/files/2014/03/osszesitett.xls
+1 NOTE https://semmelweis.hu/leveltar/sote-leveltar/sote-segedletek-mutatok/
+0 @S456@ SOUR
+1 TITL University of Vienna Archives, research guide. Student card index, registration forms before 1918, examinations and doctoral records
+1 NOTE https://bibliothek.univie.ac.at/archiv/archivrecherche.html
+0 @S457@ SOUR
+1 TITL Pázmány Péter University, Budapest, 1939–40 almanac, p. 158. Medical students. Fejér György without additional given names
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201939-40_.pdf#page=160
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201939-40_.pdf#page=159
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201939-40_.pdf#page=3
+0 @S458@ SOUR
+1 TITL Budapest Royal Hungarian University, 1880–81 and 1882–83 student rolls, and 1884–85 staff of the second medical clinic. Dr. Miklós Berkovits
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=420
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=52
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=174
+0 @S459@ SOUR
+1 TITL Petrozsény és Vidéke, 11 January 1903, p. 2. Dr. Schulek Jenőné, born Ilona Waltherr. Family announcement and funeral report
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/231083/1/Petroseny%20es%20Videke_1903_02.%20szam_1903-01-11.pdf#page=2
+0 @S460@ SOUR
+1 TITL Petrozsény és Vidéke, 18 January 1903. Dr. Jenő Schulek’s acknowledgement of condolences on p. 2 and savings bank accounts on p. 4
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/231084/1/Petroseny%20es%20Videke_1903_03.%20szam_1903-01-18.pdf#page=2
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/231084/1/Petroseny%20es%20Videke_1903_03.%20szam_1903-01-18.pdf#page=4
+0 @S461@ SOUR
+1 TITL Petrozsény és Vidéke, 25 April 1909, p. 2. Engagement of Márta Schulek, daughter of Dr. Jenő, and Oszkár Bátori
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/231407/1/Petroseny%20es%20Videke_1909_17.%20szam_1909-04-25.pdf#page=2
+0 @S462@ SOUR
+1 TITL Magyar bánya-kalauz, 1896. The Salgó-Tarján company’s doctors in Petrozsény. Hungarian p. 96 and parallel German text
+1 NOTE https://epa.oszk.hu/02000/02000/00004/pdf/EPA02000_magyar_banya-kalauz_1896_092-103.pdf#page=9
+1 NOTE https://epa.oszk.hu/02000/02000/00004/pdf/EPA02000_magyar_banya-kalauz_1896_092-103.pdf#page=10
+0 @S463@ SOUR
+1 TITL Béla Sipos, A Schulek (felvidéki) család története és családfája, pp. 71–74. Waltherr, Schulek, Csáthy Szabó and Melitskó households. Notes 175–182 and 186
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=71
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=72
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=73
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=74
+0 @S464@ SOUR
+1 TITL Eperjes Lutheran College, report for 1905–06, printed pp. 13–19. Gusztáv Schulek, 1820–1905. His father, brother, wedding and career
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=21
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=23
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=22
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=24
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=25
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=26
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1905_1906.pdf#page=27
+0 @S465@ SOUR
+1 TITL Eperjes Lutheran College, 1883–84, p. 19. Gusztáv Schulek, dean of the law academy
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1883_1884.pdf#page=25
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1883_1884.pdf#page=26
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1883_1884.pdf#page=27
+0 @S466@ SOUR
+1 TITL Eperjes Lutheran College, 1871–72. Jenő Schulek in the school roll
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1871_1872.pdf#page=13
+0 @S467@ SOUR
+1 TITL Eperjes Lutheran College, 1872–73, pp. 19 and 22. Géza Schulek’s birth details and the results for Jenő in 1871–72
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1872_1873.pdf#page=25
+1 NOTE https://medit.lutheran.hu/files/ertesito_eperjes_kollegium_1872_1873.pdf#page=28
+0 @S468@ SOUR
+1 TITL Jogászprofesszorok Miskolcon, edited by Zoltán Nagy, 2021, p. 34, note 44. Career of Gusztáv Schulek. Cites the college memorial
+1 NOTE https://jogikar.uni-miskolc.hu/files/15995/Miskolci%20Jog%C3%A1szprofesszorok%201.pdf#page=36
+0 @S469@ SOUR
+1 TITL Viktor Papp, Gyenge kötésekkel a gazdaságban, Magyar Gazdaságtörténeti Évkönyv 2020, p. 302, note 52. Géza Schulek and his father. Cites MNL OL P 965, 2
+1 NOTE https://real.mtak.hu/154441/1/MGE2020_Papp.pdf#page=16
+0 @S470@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 64 and 69–71. The pastors of Abos and Kükemező. András and Borbála Fábry, G2, and their children. See also G3 and G4 on p. 74
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=69
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=70
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=71
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=64
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=74
+0 @S471@ SOUR
+1 TITL Lutheran congregation of Kuková, História. List of pastors. Ondrej Šulek, 1793–1836
+1 NOTE https://www.kukova.ecav.sk/historia
+0 @S472@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 4, 6, 63–64 and 74. Árvanagyfalu register coverage, notation and the B2 family of Mihály Schulek. The proposed A1 ancestor is conjectural
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=63
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=64
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=74
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=6
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=4
 0 TRLR
