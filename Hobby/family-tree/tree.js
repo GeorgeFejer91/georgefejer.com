@@ -1,5 +1,14 @@
 (() => {
   'use strict';
+  // Saved profile, chart and relationship links can predate an identification.
+  const mergedIds = {331:330, 348:330, 349:332, 346:347};
+  function resolveOldLinks(){
+    if(!/^#(?:person|tree|chart|fan|path)-\d+(?:-\d+)?$/.test(location.hash))return;
+    const target=location.hash.replace(/\d+/g, id=>mergedIds[id]||id);
+    if(target!==location.hash)history.replaceState(history.state,'',target);
+  }
+  resolveOldLinks();
+  window.addEventListener('hashchange',resolveOldLinks);
   const {people, sources, album} = window.familyArchive;
   const $ = id => document.getElementById(id);
   const el = (tag, text, cls) => {
@@ -23,9 +32,9 @@
   const names = p => [...new Set(p.names.map(n => n[0]))];
   const branchLabels = {
     1:'father of Elemér',328:'father of Béla Jeremiás',
-    330:'son of Eduárd',331:'father of Irén',348:'father of Károly',
-    337:'father of Jenő',346:'husband of Erzsébet',347:'lawyer in Pécs',
-    338:'mother of Jenő',350:'mother of Samu',332:'mother of Irén',349:'mother of Károly',
+    330:'son of Eduárd',351:'wife of Eduárd',356:'wife of Pál Vadász',
+    337:'father of Jenő',347:'lawyer in Pécs',357:'father of Elek',363:'son of Elek',
+    338:'mother of Jenő',350:'mother of Samu',332:'mother of Irén',372:'born 1893',375:'father of Fülöp',
     112:'mother of Gizella',336:'born 1938',345:'daughter of Dezső',
     125:'born 1910',126:'wife of Béla Somogyi',137:'born 1846',139:'born 1822',141:'died 1835',
     143:'born 1749',147:'father of János',151:'born 1882',158:'born 1902',159:'daughter of Manó',
@@ -304,7 +313,7 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={330:'ifj. Mandl Pál · Szécskeresztúr',331:'Father of Irén and Éva',346:'Husband of Erzsébet',347:'Lawyer in Pécs',348:'Father of the lawyer',349:'Mother of the lawyer',350:'Mother of Samu',327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={330:'ifj. Mandl Pál · Szécskeresztúr',332:'Mariska Holländer · Mária Hollender',347:'Lawyer in Pécs',345:'Erzsike · Dr. Mandel Károlyné',379:'Dr. Béla Holländer',383:'Earlier Géza Holländer',385:'Ilonka Holländer · Dr. Fűrész Viktorné',389:'Earlier Mária Hollaender · Gyenes Péterné · Jánossy Ferencné',350:'Mother of Samu',327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
     return short||forms.join(' · ')||aliases.find(s=>clean(s)!==clean(names(p)[0]));
   }
@@ -451,6 +460,7 @@
   // Guests may also be named in the caption. Only associate a photograph
   // with the wedding of the identified couple.
   const weddingMedia=new Map([
+    [142,['archive/images/mandel-wedding-zemplen-1903.png','archive/images/mandel-wedding-egyenloseg-1903.png','archive/images/mandel-wedding-naplo-1903.png']],
     [40,['archive/images/tivadar-1906.png']],
     [3,['archive/sources/wedding.png']],
     [37,['archive/images/fried-weisz-1907.png']],
@@ -482,7 +492,7 @@
         img.loading='lazy';img.src=album[media[0]].file;img.alt='';
         const size=({3:[657,255],37:[811,190],40:[741,186],55:[2138,956],87:[822,545],88:[885,168],91:[931,314]})[e.group];
         if(size)[img.width,img.height]=size;
-        view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+' wedding photos'));
+        view.append(img,el('span',media.length===1?'View wedding notice':'View '+media.length+(e.group===142?' wedding notices':' wedding photos')));
         box.append(view);
       }
     }else{
@@ -576,7 +586,7 @@
       branch==='Core'&&(b<=10||[56,57,89,90,327,328,329].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=350)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=426)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108||b===319||b===320)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||

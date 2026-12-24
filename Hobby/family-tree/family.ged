@@ -864,6 +864,11 @@
 2 SOUR @S189@
 1 NOTE Egyenlőség calls the MP a nephew of the deceased Eduard Mandel. The landowner Pál in the same article was Eduard’s son.
 1 SOUR @S246@
+1 EVEN
+2 TYPE Násznagy at the wedding of Károly and Erzsike Mandel
+2 DATE 10 NOV 1903
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S270@
 0 @I33@ INDI
 1 NAME Berta /Fuchs/
 2 SOUR @S188@
@@ -2104,6 +2109,7 @@
 1 SOUR @S248@
 1 NOTE Another report gives 34 grandchildren in the headline and 35 in the text. Its general comment about Hungarian names cannot establish any particular change of surname.
 1 SOUR @S250@
+1 FAMS @F144@
 0 @I111@ INDI
 1 NAME Dezső /Mandel/
 2 SOUR @S82@
@@ -2131,8 +2137,10 @@
 1 NAME Mária /Mandel/
 2 SOUR @S82@
 1 SEX F
-1 FAMC @F45@
 1 FAMS @F46@
+1 FAMC @F144@
+1 NOTE Eduárd’s daughter according to the town biography. The family list in Éva’s death notice does not establish Mária’s mother.
+1 SOUR @S266@
 0 @I113@ INDI
 1 NAME Leopold /Kern/
 2 SOUR @S82@
@@ -2444,6 +2452,9 @@
 1 SOUR @S95@
 1 SOUR @S96@
 1 FAMC @F45@
+1 NAME ifj. /Mandel/ József
+2 NOTE Form in his mother’s death notice.
+2 SOUR @S266@
 0 @I131@ INDI
 1 NAME Johanna /Jeszenszky/
 2 SOUR @S98@
@@ -4751,8 +4762,12 @@
 2 SOUR @S252@
 2 SOUR @S246@
 2 SOUR @S247@
+2 SOUR @S256@
+2 SOUR @S257@
+2 SOUR @S263@
+2 SOUR @S266@
+2 SOUR @S270@
 1 SEX M
-1 NOTE Eduárd’s son. The obituary names the younger Pál separately from the MP, Eduárd’s nephew. The place and date suggest a match to the father of Irén and Éva.
 1 NAME ifj. /Mandl/ Pál
 2 NOTE Younger Pál in the obituary. The prefix distinguishes a namesake.
 2 SOUR @S246@
@@ -4762,24 +4777,14 @@
 2 SOUR @S246@
 2 SOUR @S247@
 1 FAMC @F45@
-0 @I331@ INDI
-1 NAME Pál /Mandel/
-2 SOUR @S256@
-2 SOUR @S257@
-1 SEX M
-1 NOTE Father of two daughters born in Szécskeresztúr. Neither memorial entry names their grandfather. The link to the landowner is probable.
+1 NOTE Eduárd and Éva’s son. The 1903 wedding report names him as the estate tenant in Szécskeresztúr and the groom’s father. The MP of the same name was the násznagy.
+1 SOUR @S270@
 1 NAME Pal /Mandel/
-2 NOTE Spelling in the Yad Vashem index.
+2 NOTE Form in the Yad Vashem index.
 2 SOUR @S256@
-1 ASSO @I330@
-2 RELA Probable match
-2 SOUR @S246@
-2 SOUR @S247@
-2 SOUR @S251@
-2 SOUR @S252@
-2 SOUR @S256@
-2 SOUR @S257@
+2 SOUR @S263@
 1 FAMS @F135@
+1 SOUR @S263@
 0 @I332@ INDI
 1 NAME Mária /Holländer/
 2 SOUR @S256@
@@ -4790,10 +4795,17 @@
 1 NAME Mária /Hollender/
 2 NOTE The spelling beside both daughters on the local list.
 2 SOUR @S254@
+2 SOUR @S263@
 1 NAME Maria /Hollaender/
 2 NOTE Spelling in the Yad Vashem index.
 2 SOUR @S256@
 1 FAMS @F135@
+1 NAME Mariska /Holländer/
+2 NOTE Wife of Pál in the 1898 family notice.
+2 SOUR @S266@
+1 NAME Maria /Hollender/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S263@
 0 @I333@ INDI
 1 NAME Irén /Mandel/
 2 SOUR @S256@
@@ -5031,32 +5043,28 @@
 2 SOUR @S262@
 1 FAMC @F47@
 1 FAMS @F142@
-0 @I346@ INDI
-1 NAME Dr. Károly /Mandel/
-2 SOUR @S262@
-1 SEX M
-1 NOTE Identified as Erzsébet’s husband. A lawyer of this name practised in her birthplace, but a marriage record is needed to identify him securely.
-1 NAME Dr. Karoly /Mandel/
-2 NOTE Spelling in the Yad Vashem index.
-2 SOUR @S262@
-1 FAMS @F142@
+1 NAME Erzsike /Mandel/
+2 NOTE Name in the wedding report.
+2 SOUR @S270@
 0 @I347@ INDI
 1 NAME Dr. Károly /Mandel/
 2 SOUR @S263@
 2 SOUR @S255@
+2 SOUR @S262@
+2 SOUR @S270@
 1 SEX M
 1 BIRT
 2 DATE 1876
 2 PLAC Somos
 2 SOUR @S263@
-1 NOTE The lawyer and the Budapest memorial entry agree on name, title, year and birthplace. The possible match to Erzsébet’s husband also rests on his practice in Nyírbátor and the reported deaths in May 1944.
 1 NAME Dr. Karoly /Mandel/
 2 NOTE Spelling in the Yad Vashem index.
 2 SOUR @S263@
+2 SOUR @S262@
 1 OCCU Lawyer
-2 DATE FROM 1906
+2 DATE 1903
 2 PLAC Nyírbátor, Hungary
-2 SOUR @S255@
+2 SOUR @S270@
 1 OCCU Lawyer
 2 DATE FROM 1927
 2 PLAC Pécs, Hungary
@@ -5067,40 +5075,12 @@
 2 PLAC Germany
 2 NOTE Reported month and country. The Budapest entry gives a death. Yad Vashem lists the person as murdered but its source status reads missing.
 2 SOUR @S263@
-1 ASSO @I346@
-2 RELA Probable match
-2 SOUR @S262@
-2 SOUR @S263@
-2 SOUR @S255@
-1 FAMC @F143@
-0 @I348@ INDI
-1 NAME Pál /Mandel/
-2 SOUR @S263@
-1 SEX M
-1 NOTE Father of Károly born in Somos. The names of both parents resemble those of Irén and Éva, born in another town 19 and 22 years later.
-1 NAME Pal /Mandel/
-2 NOTE Spelling in the Yad Vashem index.
-2 SOUR @S263@
-1 ASSO @I331@
-2 RELA Possible match
-2 SOUR @S263@
-2 SOUR @S256@
-2 SOUR @S257@
-1 FAMS @F143@
-0 @I349@ INDI
-1 NAME Mária /Hollender/
-2 SOUR @S263@
-1 SEX F
-1 NOTE The memorial record for Dr. Károly Mandel names Hollender Mária. A common name and similar spelling alone cannot establish that she also bore Irén and Éva.
-1 NAME Maria /Hollender/
-2 NOTE Spelling in the Yad Vashem index.
-2 SOUR @S263@
-1 ASSO @I332@
-2 RELA Possible match
-2 SOUR @S263@
-2 SOUR @S256@
-2 SOUR @S257@
-1 FAMS @F143@
+1 FAMC @F135@
+1 FAMS @F142@
+1 SOUR @S95@
+1 SOUR @S271@
+1 NOTE The 1934 biography dates his Nyírbátor practice from 1906. The 1903 wedding report already calls him a lawyer there. It identifies his bride as Erzsike, daughter of Dezső.
+1 SOUR @S255@
 0 @I350@ INDI
 1 NAME Mária /Kaimovits/
 2 SOUR @S254@
@@ -5113,6 +5093,969 @@
 2 SOUR @S264@
 2 SOUR @S258@
 1 FAMS @F141@
+0 @I351@ INDI
+1 NAME Éva /Mandel/
+2 SOUR @S266@
+2 SOUR @S267@
+1 SEX F
+1 DEAT
+2 DATE 15 JAN 1898
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S266@
+1 NOTE Born Mandel. Her family placed her in her 77th year and the 62nd year of marriage. The funeral report recalls her charitable work.
+1 NAME /Mandel/ Eduárdné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S266@
+1 BURI
+2 DATE 17 JAN 1898
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S267@
+1 FAMS @F45@
+0 @I352@ INDI
+1 NAME Fánny /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 NAME özv. /Kern/ Ignáczné
+2 NOTE Widowed name in Hungarian order.
+2 SOUR @S266@
+1 ASSO @I351@
+2 RELA Sister
+2 SOUR @S266@
+1 FAMS @F145@
+0 @I353@ INDI
+1 NAME Ignácz /Kern/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F145@
+0 @I354@ INDI
+1 NAME Johanna /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 FAMC @F45@
+1 FAMS @F146@
+0 @I355@ INDI
+1 NAME Zsigmond /Ausländer/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F146@
+0 @I356@ INDI
+1 NAME Hermina /Mandel/
+2 SOUR @S266@
+2 SOUR @S279@
+2 SOUR @S283@
+2 SOUR @S285@
+2 SOUR @S289@
+1 SEX F
+1 NAME Hermin /Mandel/
+2 NOTE Mother of Elek on the alternative birth record in the memorial collection.
+2 SOUR @S279@
+1 FAMC @F45@
+1 FAMS @F147@
+0 @I357@ INDI
+1 NAME Pál /Vadász/
+2 SOUR @S266@
+2 SOUR @S279@
+2 SOUR @S283@
+2 SOUR @S285@
+2 SOUR @S289@
+1 SEX M
+1 NAME Pal /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S279@
+1 FAMS @F147@
+0 @I358@ INDI
+1 NAME Lenke /Mandel/
+2 SOUR @S272@
+2 SOUR @S266@
+1 SEX F
+1 DEAT
+2 DATE 1 DEC 1935
+2 SOUR @S272@
+1 NOTE Her family gave her age as 73 and announced a funeral in Miskolc on 3 December 1935.
+1 NAME Dr. /Hollaender/ Gusztávné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S272@
+1 FAMC @F45@
+1 FAMS @F148@
+0 @I359@ INDI
+1 NAME Dr. Gusztáv /Hollaender/
+2 SOUR @S272@
+2 SOUR @S292@
+1 SEX M
+1 NAME Dr. Gusztáv /Holländer/
+2 NOTE Spelling in the 1898 family notice.
+2 SOUR @S266@
+1 NAME Gusztav /Hollaender/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S292@
+1 OCCU Lawyer
+2 SOUR @S274@
+1 FAMS @F148@
+0 @I360@ INDI
+1 NAME Elek /Vadász/
+2 SOUR @S279@
+2 SOUR @S266@
+1 SEX M
+1 BIRT
+2 DATE 6 AUG 1883
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S279@
+1 NOTE Budapest gives 6 August. A second record with his mother Hermin Mandel and the same town gives 16 August 1883.
+1 NAME Elek /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S279@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Reported spring 1944. The Budapest list appears at Yad Vashem with source status missing.
+2 SOUR @S279@
+1 FAMS @F149@
+1 FAMC @F147@
+0 @I361@ INDI
+1 NAME Emma /Rosenbaum/
+2 SOUR @S280@
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1890
+2 SOUR @S280@
+1 NAME /Vadász/ Elekné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S280@
+1 NAME Emma /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S280@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Reported spring 1944. The Yad Vashem transcription of the Budapest list gives source status missing.
+2 SOUR @S280@
+1 FAMS @F149@
+1 FAMC @F150@
+0 @I362@ INDI
+1 NAME Gábor /Vadász/
+2 SOUR @S281@
+1 SEX M
+1 BIRT
+2 DATE 22 JUN 1913
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S281@
+1 NOTE The forced labour list gives his mother as Emma Rosenbaum and his unit as VIII KMSZ, with the place Boldyrevka.
+1 NAME Gabor /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S281@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1943
+2 PLAC Russia, USSR
+2 NOTE Hungarian forced labour service. Budapest reports death in 1943. The labour list gives status missing.
+2 SOUR @S281@
+1 FAMC @F149@
+0 @I363@ INDI
+1 NAME Pál /Vadász/
+2 SOUR @S282@
+1 SEX M
+1 BIRT
+2 DATE 17 SEP 1920
+2 SOUR @S282@
+1 NOTE Budapest repeats the date given for his cousin Pál Zéger. The IX KMSZ record for a Pál born in Nyírbátor to Emma Rosenbaum has 16 June 1919. Birth date unresolved.
+1 NAME Pal /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S282@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1943
+2 PLAC Russia, USSR
+2 NOTE Hungarian forced labour service. Budapest reports death in 1943. The labour list gives status missing.
+2 SOUR @S282@
+1 FAMC @F149@
+0 @I364@ INDI
+1 NAME Adolf /Rosenbaum/
+2 SOUR @S280@
+1 SEX M
+1 FAMS @F150@
+0 @I365@ INDI
+1 NAME Berta /Roschlitz/
+2 SOUR @S280@
+1 SEX F
+1 FAMS @F150@
+0 @I366@ INDI
+1 NAME Sándor /Vadász/
+2 SOUR @S283@
+2 SOUR @S266@
+1 SEX M
+1 BIRT
+2 DATE 4 SEP 1884
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S283@
+1 NOTE The Page of Testimony names his wife Ella Lichtman and gives his age as 50. That age differs from the Budapest birth date by about ten years.
+1 OCCU Deputy bank director
+2 SOUR @S283@
+1 NAME Sandor /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S283@
+1 NAME Sandor /Vadas/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S283@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 NOTE Summer 1944 according to the Budapest memorial. No death place given.
+2 SOUR @S283@
+1 FAMS @F151@
+1 FAMC @F147@
+0 @I367@ INDI
+1 NAME Etel /Lichtmann/
+2 SOUR @S284@
+1 SEX F
+1 BIRT
+2 DATE 15 MAY 1898
+2 PLAC Kaba, Hungary
+2 SOUR @S284@
+1 NAME /Vadász/ Sándorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S284@
+1 NAME Etel /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 NAME Ella /Lichtman/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 NAME Ela /Likhtman/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 NAME Ella /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 NAME Ela /Vadas/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Summer 1944 according to the Budapest memorial.
+2 SOUR @S284@
+1 FAMS @F151@
+1 FAMC @F152@
+0 @I368@ INDI
+1 NAME Dávid /Lichtmann/
+2 SOUR @S284@
+1 SEX M
+1 NAME David /Lichtmann/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 FAMS @F152@
+0 @I369@ INDI
+1 NAME Róza /Rosenberg/
+2 SOUR @S284@
+1 SEX F
+1 NAME Roza /Rosenberg/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S284@
+1 FAMS @F152@
+0 @I370@ INDI
+1 NAME Vilma /Vadász/
+2 SOUR @S266@
+1 SEX F
+1 NOTE Named among Éva’s grandchildren with the other four Vadász children. Her parents are likely Pál and Hermina but are not individually specified.
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+0 @I371@ INDI
+1 NAME Ilona /Vadász/
+2 SOUR @S285@
+2 SOUR @S266@
+1 SEX F
+1 BIRT
+2 DATE 25 SEP 1891
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S285@
+1 NAME /Zéger/ Fülöpné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S285@
+1 NAME Ilona /Zeger/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S285@
+1 NAME Ilona /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S285@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Budapest reports summer 1944. Its Yad Vashem entry carries source status missing.
+2 SOUR @S285@
+1 NOTE The similarly named Zeger family in the Pages of Testimony is a comparison only.
+1 SOUR @S294@
+1 FAMS @F153@
+1 FAMC @F147@
+0 @I372@ INDI
+1 NAME Fülöp /Zéger/
+2 SOUR @S286@
+1 SEX M
+1 BIRT
+2 DATE 4 AUG 1893
+2 PLAC Beregszász, Hungary
+2 SOUR @S286@
+1 NOTE Beregszász is now Berehove, Ukraine. A testimony for Ferens, Ferentz or Frank Zeger suggests a similar family but differs in forename and birth year.
+1 NAME Fulop /Zeger/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S286@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Budapest reports summer 1944. Its Yad Vashem entry carries source status missing.
+2 SOUR @S286@
+1 NOTE The similarly named Zeger family in the Pages of Testimony is a comparison only.
+1 SOUR @S294@
+1 FAMS @F153@
+1 FAMC @F154@
+0 @I373@ INDI
+1 NAME Anna Éva /Zéger/
+2 SOUR @S287@
+1 SEX F
+1 BIRT
+2 DATE 9 JAN 1929
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S287@
+1 NOTE Compare the testimony for Anna or Ana Zeger born in 1927. The name of her father differs.
+1 NAME Anna Eva /Zeger/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S287@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Budapest reports summer 1944. Its Yad Vashem entry carries source status missing.
+2 SOUR @S287@
+1 NOTE The similarly named Zeger family in the Pages of Testimony is a comparison only.
+1 SOUR @S294@
+1 FAMC @F153@
+0 @I374@ INDI
+1 NAME Pál /Zéger/
+2 SOUR @S288@
+1 SEX M
+1 BIRT
+2 DATE 17 SEP 1920
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S288@
+1 NOTE Budapest gives the same birthday as for his cousin Pál Vadász. A testimony for Paul Zeger born 5 September 1922 reports forced labour in the USSR. Different father’s name. Identity unresolved.
+1 NAME Pal /Zeger/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S288@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Budapest reports summer 1944. Its Yad Vashem entry carries source status missing.
+2 SOUR @S288@
+1 NOTE The similarly named Zeger family in the Pages of Testimony is a comparison only.
+1 SOUR @S294@
+1 FAMC @F153@
+0 @I375@ INDI
+1 NAME Fülöp /Zéger/
+2 SOUR @S286@
+1 SEX M
+1 NAME Fulop /Zeger/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S286@
+1 FAMS @F154@
+0 @I376@ INDI
+1 NAME Róza /Weisz/
+2 SOUR @S286@
+1 SEX F
+1 NAME Roza /Weisz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S286@
+1 FAMS @F154@
+0 @I377@ INDI
+1 NAME Klementina /Vadász/
+2 SOUR @S289@
+2 SOUR @S266@
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1893
+2 SOUR @S289@
+1 NOTE Probably the pharmacist Klemmi or Klimi Vadasz in a Page of Testimony. The age there is 55 and the parents are not named.
+1 NAME Klemmy /Vadász/
+2 NOTE Childhood form in the 1898 family notice.
+2 SOUR @S266@
+1 NAME Klementina /Vadasz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S289@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Reported spring 1944. The Yad Vashem transcription of the Budapest entry gives source status missing.
+2 SOUR @S289@
+1 FAMC @F147@
+0 @I378@ INDI
+1 NAME Dr. József /Hollaender/
+2 SOUR @S272@
+2 SOUR @S266@
+1 SEX M
+1 NAME Jóska /Holländer/
+2 NOTE Childhood name in 1898.
+2 SOUR @S266@
+1 FAMC @F148@
+0 @I379@ INDI
+1 NAME Dr. Béla /Hollaender/
+2 SOUR @S274@
+2 SOUR @S272@
+2 SOUR @S266@
+2 SOUR @S290@
+2 SOUR @S275@
+2 SOUR @S277@
+1 SEX M
+1 BIRT
+2 DATE 1886
+2 PLAC Miskolc, Hungary
+2 SOUR @S274@
+1 NOTE The biography heading ends in 1942, also the last year on his presidential portrait. The same volume describes his murder by gendarmes in June 1944. Budapest instead records Auschwitz.
+1 NAME Béla /Holländer/
+2 NOTE Spelling in his grandmother’s notice.
+2 SOUR @S266@
+1 NAME Dr. Béla /Holländer/
+2 NOTE Form at the Budapest memorial.
+2 SOUR @S290@
+1 NAME Dr. Bela /Hollander/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S290@
+1 NAME Dr. Bela /Hollaender/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S290@
+1 OCCU President of the Miskolc Bar
+2 DATE 1936
+2 SOUR @S274@
+1 OBJE
+2 FILE archive/images/bela-hollaender.jpg
+3 FORM jpeg
+2 TITL Dr. Béla Hollaender, Miskolc Bar
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE JUN 1944
+2 PLAC Miskolc, Hungary
+2 NOTE The Bar history and evidence from the postwar investigation support a local murder in early June.
+2 SOUR @S274@
+1 FAMC @F148@
+1 FAMS @F159@
+0 @I380@ INDI
+1 NAME Etelka /Schrecker/
+2 SOUR @S291@
+2 SOUR @S272@
+2 SOUR @S274@
+2 SOUR @S275@
+2 SOUR @S277@
+1 SEX F
+1 BIRT
+2 DATE 23 APR 1894
+2 PLAC Budapest, Hungary
+2 SOUR @S291@
+1 OCCU Teacher and primary school head
+2 SOUR @S277@
+1 NAME szegilongi /Schrecker/ Etta
+2 NOTE Form in Lenke’s death notice.
+2 SOUR @S272@
+1 NAME szegilongi /Schrecker/ Etel
+2 NOTE Full form in the Bar history.
+2 SOUR @S274@
+1 NAME Etel /Schrecker/
+2 NOTE Short form in the Bar history.
+2 SOUR @S274@
+1 NAME Dr. /Hollender/ Béláné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S291@
+1 NAME Etelka /Hollaender/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S291@
+1 NAME Etelka /Hollender/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S291@
+1 NAME Etelka /Schrächer/
+2 NOTE Transcription in the Miskolc ghetto list.
+2 SOUR @S291@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE 1944
+2 NOTE Budapest gives June at Auschwitz, another entry 15 July there. A local account suggests she died in Miskolc. Place and exact date unresolved.
+2 SOUR @S291@
+1 FAMC @F155@
+1 FAMS @F159@
+0 @I381@ INDI
+1 NAME Salamon Lipót /Schrecker/
+2 SOUR @S291@
+1 SEX M
+1 NAME Salamon Lipot /Schrecker/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S291@
+1 FAMS @F155@
+0 @I382@ INDI
+1 NAME Ilka /Deutsch/
+2 SOUR @S291@
+1 SEX F
+1 FAMS @F155@
+0 @I383@ INDI
+1 NAME Dr. Géza /Holló/
+2 SOUR @S272@
+2 SOUR @S266@
+1 SEX M
+1 NOTE Named as Géza Holländer with his siblings in 1898 and Dr. Géza Holló with the same siblings in 1935. The legal date of the change is unknown.
+1 NAME Géza /Holländer/
+2 NOTE Earlier surname in the 1898 family notice.
+2 SOUR @S266@
+1 FAMS @F156@
+1 FAMC @F148@
+0 @I384@ INDI
+1 NAME Erzsébet /Kemény/
+2 SOUR @S272@
+1 SEX F
+1 FAMS @F156@
+0 @I385@ INDI
+1 NAME Ilona /Hollaender/
+2 SOUR @S292@
+2 SOUR @S272@
+2 SOUR @S273@
+2 SOUR @S266@
+1 SEX F
+1 BIRT
+2 DATE 1890
+2 PLAC Miskolc, Hungary
+2 SOUR @S292@
+1 NOTE Her parents match the two family notices. The ghetto list gives 1880. The couple lived in Mezőcsát.
+1 NAME Ilonka /Holländer/
+2 NOTE Form in the engagement notice and in 1898.
+2 SOUR @S273@
+1 NAME Dr. /Fűrész/ Viktorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S272@
+1 NAME Ilona /Furesz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S292@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Deported from the Mezőcsát community. Reported by the Budapest memorial.
+2 SOUR @S292@
+1 FAMC @F148@
+1 FAMS @F157@
+0 @I386@ INDI
+1 NAME Dr. Viktor /Fűrész/
+2 SOUR @S293@
+2 SOUR @S273@
+2 SOUR @S272@
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 PLAC Miskolc, Hungary
+2 SOUR @S293@
+1 NOTE The ghetto list gives 1878. The Budapest record names his father as Herman Friedmann. An earlier personal surname of Friedmann remains unproved.
+1 NAME Dr. Viktor /Furesz/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S293@
+1 OCCU Lawyer
+2 DATE 1909
+2 PLAC Mezőcsát, Hungary
+2 SOUR @S273@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Deported from the Mezőcsát community. Reported by the Budapest memorial.
+2 SOUR @S293@
+1 FAMS @F157@
+1 FAMC @F158@
+0 @I387@ INDI
+1 NAME Herman /Friedmann/
+2 SOUR @S293@
+1 SEX M
+1 FAMS @F158@
+0 @I388@ INDI
+1 NAME Eszter /Lőwy/
+2 SOUR @S293@
+1 SEX F
+1 NAME Eszter /Loewy/
+2 NOTE Form in the Yad Vashem index.
+2 SOUR @S293@
+1 FAMS @F158@
+0 @I389@ INDI
+1 NAME Mária /Holló/
+2 SOUR @S277@
+2 SOUR @S278@
+2 SOUR @S272@
+1 SEX F
+1 BIRT
+2 DATE 16 JAN 1924
+2 PLAC Miskolc, Hungary
+2 SOUR @S277@
+1 DEAT
+2 DATE 24 MAR 1972
+2 PLAC Budapest, Hungary
+2 SOUR @S277@
+1 NOTE Survived deportation and imprisonment in a concentration camp. Both parents were victims of the Shoah. She studied economics and chemistry and researched aluminium corrosion.
+1 NAME Mária /Hollaender/
+2 NOTE Earlier surname. The date of the change is unknown.
+2 SOUR @S277@
+1 NAME Marika /Hollaender/
+2 NOTE Childhood form in her grandmother’s death notice.
+2 SOUR @S272@
+1 NAME /Gyenes/ Péterné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S277@
+1 NAME /Gyenesné/ Holló Mária
+2 NOTE Name in the Academy catalogue.
+2 SOUR @S277@
+1 NAME /Jánossy/ Ferencné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S277@
+1 BURI
+2 DATE 31 MAR 1972
+2 PLAC Farkasrét, Budapest, Hungary
+2 SOUR @S277@
+1 OCCU Chemist and economist
+2 SOUR @S277@
+1 FAMC @F159@
+1 FAMS @F160@
+1 FAMS @F161@
+0 @I390@ INDI
+1 NAME Péter /Gyenes/
+2 SOUR @S277@
+1 SEX M
+1 NOTE Chemist. His marriage to Mária lasted from 1947 until 1956.
+1 FAMS @F160@
+1 FAMC @F162@
+0 @I391@ INDI
+1 NAME Ferenc /Jánossy/
+2 SOUR @S278@
+2 SOUR @S277@
+1 SEX M
+1 BIRT
+2 DATE 3 JUL 1914
+2 PLAC Budapest, Hungary
+2 SOUR @S278@
+1 DEAT
+2 DATE 18 MAR 1997
+2 PLAC Budapest, Hungary
+2 SOUR @S278@
+1 NOTE Engineer and economist. Névpont identifies Mária as his second wife.
+1 FAMS @F161@
+1 FAMC @F163@
+0 @I392@ INDI
+1 NAME Sándor /Gyenes/
+2 SOUR @S277@
+1 SEX M
+1 FAMS @F162@
+0 @I393@ INDI
+1 NAME Imre /Jánossy/
+2 SOUR @S278@
+1 SEX M
+1 BIRT
+2 DATE 1884
+2 SOUR @S278@
+1 DEAT
+2 DATE 1920
+2 SOUR @S278@
+1 NOTE Mathematician and astronomer.
+1 FAMS @F163@
+0 @I394@ INDI
+1 NAME Gertrúd /Bortstieber/
+2 SOUR @S278@
+1 SEX F
+1 BIRT
+2 DATE 1882
+2 SOUR @S278@
+1 DEAT
+2 DATE 1963
+2 SOUR @S278@
+1 NOTE Mathematician and translator. After Imre’s death she married philosopher György Lukács.
+1 FAMS @F163@
+1 FAMS @F169@
+0 @I395@ INDI
+1 NAME Lajos /Jánossy/
+2 SOUR @S278@
+1 SEX M
+1 BIRT
+2 DATE 1912
+2 SOUR @S278@
+1 DEAT
+2 DATE 1978
+2 SOUR @S278@
+1 NOTE Physicist and brother of Ferenc.
+1 FAMC @F163@
+0 @I396@ INDI
+1 NAME Jenny /Kern/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+1 NAME özv. /Budai/ Zsigmondné
+2 NOTE Widowed name in Hungarian order.
+2 SOUR @S266@
+1 FAMS @F164@
+0 @I397@ INDI
+1 NAME Zsigmond /Budai/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F164@
+0 @I398@ INDI
+1 NAME Cornélia /Kern/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+1 FAMS @F165@
+0 @I399@ INDI
+1 NAME Emil /Szalkai/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F165@
+0 @I400@ INDI
+1 NAME Sándor /Kende/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I401@ INDI
+1 NAME Leona /Fuchs/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+1 FAMS @F166@
+0 @I402@ INDI
+1 NAME Gyula /Adorján/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F166@
+0 @I403@ INDI
+1 NAME Róza /Ausländer/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+1 FAMS @F167@
+0 @I404@ INDI
+1 NAME Zsigmond /Bauer/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F167@
+0 @I405@ INDI
+1 NAME Erzsébet /Ausländer/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+1 FAMS @F168@
+0 @I406@ INDI
+1 NAME József /Török/
+2 SOUR @S266@
+1 SEX M
+1 FAMS @F168@
+0 @I407@ INDI
+1 NAME Berta /Ausländer/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I408@ INDI
+1 NAME Ida /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I409@ INDI
+1 NAME Alice /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I410@ INDI
+1 NAME Gyula /Mandel/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I411@ INDI
+1 NAME Imre /Budai/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I412@ INDI
+1 NAME Margit /Budai/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I413@ INDI
+1 NAME Poldika /Mandel/
+2 SOUR @S266@
+1 SEX U
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I414@ INDI
+1 NAME Anna /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I415@ INDI
+1 NAME Matild /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I416@ INDI
+1 NAME Ilonka /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I417@ INDI
+1 NAME Boriska /Mandel/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I418@ INDI
+1 NAME Mór /Szalkai/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I419@ INDI
+1 NAME Imre /Szalkai/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I420@ INDI
+1 NAME Barna /Szalkai/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I421@ INDI
+1 NAME Zsófika /Szalkai/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I422@ INDI
+1 NAME Veronka /Szőke/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I423@ INDI
+1 NAME Margit /Bauer/
+2 SOUR @S266@
+1 SEX F
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I424@ INDI
+1 NAME Bandi /Török/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I425@ INDI
+1 NAME Imre /Török/
+2 SOUR @S266@
+1 SEX M
+1 ASSO @I351@
+2 RELA Great-grandmother
+2 SOUR @S266@
+1 NOTE Éva’s family listed the grandchildren and great-grandchildren by generation. The intervening parentage needs a separate record.
+1 SOUR @S266@
+0 @I426@ INDI
+1 NAME György /Lukács/
+2 SOUR @S278@
+1 SEX M
+1 BIRT
+2 DATE 1885
+2 SOUR @S278@
+1 DEAT
+2 DATE 1971
+2 SOUR @S278@
+1 NOTE Philosopher. Stepfather of Ferenc Jánossy.
+1 FAMS @F169@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -5435,16 +6378,21 @@
 1 SOUR @S79@
 0 @F45@ FAM
 1 HUSB @I110@
+1 WIFE @I351@
 1 CHIL @I111@
-1 CHIL @I112@
 1 CHIL @I130@
 1 CHIL @I330@
+1 CHIL @I354@
+1 CHIL @I356@
+1 CHIL @I358@
 1 SOUR @S93@
 1 SOUR @S96@
 1 SOUR @S80@
 1 SOUR @S82@
 1 SOUR @S246@
 1 SOUR @S247@
+1 SOUR @S266@
+1 SOUR @S267@
 0 @F46@ FAM
 1 HUSB @I113@
 1 WIFE @I112@
@@ -5457,6 +6405,8 @@
 1 CHIL @I345@
 1 SOUR @S82@
 1 SOUR @S262@
+1 SOUR @S266@
+1 SOUR @S270@
 0 @F48@ FAM
 1 HUSB @I35@
 1 WIFE @I116@
@@ -6050,13 +7000,18 @@
 1 SOUR @S238@
 1 NOTE The birth index supplies both parents. It does not give a marriage date or establish that this is the same household as the parents of Elemér Fried.
 0 @F135@ FAM
-1 HUSB @I331@
+1 HUSB @I330@
 1 WIFE @I332@
+1 CHIL @I347@
 1 CHIL @I333@
 1 CHIL @I334@
 1 SOUR @S256@
 1 SOUR @S257@
 1 SOUR @S254@
+1 SOUR @S266@
+1 SOUR @S263@
+1 SOUR @S269@
+1 SOUR @S270@
 0 @F136@ FAM
 1 HUSB @I335@
 1 WIFE @I334@
@@ -6095,14 +7050,170 @@
 1 SOUR @S254@
 1 SOUR @S264@
 0 @F142@ FAM
-1 HUSB @I346@
+1 HUSB @I347@
 1 WIFE @I345@
+1 MARR
+2 DATE 10 NOV 1903
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S270@
+1 NOTE The fathers were brothers. The couple were first cousins.
+1 SOUR @S266@
+1 SOUR @S268@
+1 SOUR @S269@
+1 SOUR @S270@
 1 SOUR @S262@
-0 @F143@ FAM
-1 HUSB @I348@
-1 WIFE @I349@
-1 CHIL @I347@
 1 SOUR @S263@
+0 @F144@ FAM
+1 HUSB @I110@
+1 CHIL @I112@
+1 SOUR @S82@
+0 @F145@ FAM
+1 HUSB @I353@
+1 WIFE @I352@
+1 SOUR @S266@
+0 @F146@ FAM
+1 HUSB @I355@
+1 WIFE @I354@
+1 SOUR @S266@
+0 @F147@ FAM
+1 HUSB @I357@
+1 WIFE @I356@
+1 CHIL @I360@
+1 CHIL @I366@
+1 CHIL @I371@
+1 CHIL @I377@
+1 SOUR @S266@
+1 SOUR @S279@
+1 SOUR @S283@
+1 SOUR @S285@
+1 SOUR @S289@
+0 @F148@ FAM
+1 HUSB @I359@
+1 WIFE @I358@
+1 CHIL @I378@
+1 CHIL @I379@
+1 CHIL @I383@
+1 CHIL @I385@
+1 SOUR @S266@
+1 SOUR @S272@
+1 SOUR @S292@
+0 @F149@ FAM
+1 HUSB @I360@
+1 WIFE @I361@
+1 CHIL @I362@
+1 CHIL @I363@
+1 SOUR @S279@
+1 SOUR @S280@
+1 SOUR @S281@
+1 SOUR @S282@
+0 @F150@ FAM
+1 HUSB @I364@
+1 WIFE @I365@
+1 CHIL @I361@
+1 SOUR @S280@
+0 @F151@ FAM
+1 HUSB @I366@
+1 WIFE @I367@
+1 SOUR @S283@
+1 SOUR @S284@
+0 @F152@ FAM
+1 HUSB @I368@
+1 WIFE @I369@
+1 CHIL @I367@
+1 SOUR @S284@
+0 @F153@ FAM
+1 HUSB @I372@
+1 WIFE @I371@
+1 CHIL @I373@
+1 CHIL @I374@
+1 SOUR @S285@
+1 SOUR @S286@
+1 SOUR @S287@
+1 SOUR @S288@
+0 @F154@ FAM
+1 HUSB @I375@
+1 WIFE @I376@
+1 CHIL @I372@
+1 SOUR @S286@
+0 @F155@ FAM
+1 HUSB @I381@
+1 WIFE @I382@
+1 CHIL @I380@
+1 SOUR @S291@
+0 @F156@ FAM
+1 HUSB @I383@
+1 WIFE @I384@
+1 SOUR @S272@
+0 @F157@ FAM
+1 HUSB @I386@
+1 WIFE @I385@
+1 SOUR @S272@
+1 SOUR @S273@
+1 SOUR @S292@
+1 SOUR @S293@
+0 @F158@ FAM
+1 HUSB @I387@
+1 WIFE @I388@
+1 CHIL @I386@
+1 SOUR @S293@
+0 @F159@ FAM
+1 HUSB @I379@
+1 WIFE @I380@
+1 CHIL @I389@
+1 SOUR @S272@
+1 SOUR @S274@
+1 SOUR @S277@
+1 SOUR @S290@
+1 SOUR @S291@
+0 @F160@ FAM
+1 HUSB @I390@
+1 WIFE @I389@
+1 MARR
+2 DATE 1947
+2 SOUR @S277@
+1 SOUR @S277@
+1 DIV
+2 DATE 1956
+2 SOUR @S277@
+0 @F161@ FAM
+1 HUSB @I391@
+1 WIFE @I389@
+1 SOUR @S277@
+1 SOUR @S278@
+0 @F162@ FAM
+1 HUSB @I392@
+1 CHIL @I390@
+1 SOUR @S277@
+0 @F163@ FAM
+1 HUSB @I393@
+1 WIFE @I394@
+1 CHIL @I395@
+1 CHIL @I391@
+1 SOUR @S278@
+0 @F164@ FAM
+1 HUSB @I397@
+1 WIFE @I396@
+1 SOUR @S266@
+0 @F165@ FAM
+1 HUSB @I399@
+1 WIFE @I398@
+1 SOUR @S266@
+0 @F166@ FAM
+1 HUSB @I402@
+1 WIFE @I401@
+1 SOUR @S266@
+0 @F167@ FAM
+1 HUSB @I404@
+1 WIFE @I403@
+1 SOUR @S266@
+0 @F168@ FAM
+1 HUSB @I406@
+1 WIFE @I405@
+1 SOUR @S266@
+0 @F169@ FAM
+1 HUSB @I426@
+1 WIFE @I394@
+1 SOUR @S278@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -7012,4 +8123,124 @@
 0 @S265@ SOUR
 1 TITL Yad Vashem, Nyíregyháza list. Emil Moskovitz, son of Sarolta Kohn, recorded in the census
 1 NOTE https://collections.yadvashem.org/en/names/11318211
+0 @S266@ SOUR
+1 TITL Nyíregyháza, 20 January 1898. Family notice for Éva Mandel, dated 15 January, Nyírbátor
+1 NOTE archive/sources/EPA03693_nyiregyhaza_1898_03.pdf#page=4
+1 NOTE https://epa.oszk.hu/03600/03693/00016/pdf/EPA03693_nyiregyhaza_1898_03.pdf#page=4
+0 @S267@ SOUR
+1 TITL Egyenlőség, 23 January 1898. Funeral of Mandel Eduárdné in Nyírbátor
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91154/1/XVII-04-18980123.pdf#page=12
+0 @S268@ SOUR
+1 TITL Budapesti Napló, 7 November 1903. Forthcoming wedding of Dr. Károly Mandel and Erzsike Mandel
+1 NOTE https://epa.oszk.hu/04300/04337/01734/pdf/EPA04337_budapesti_naplo_1903_305.pdf#page=11
+0 @S269@ SOUR
+1 TITL Egyenlőség, 8 November 1903. The bride and groom and their fathers
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91443/1/XXII-45-19031108.pdf#page=12
+0 @S270@ SOUR
+1 TITL Zemplén, 14 November 1903. Wedding in Nyírbátor on 10 November, both fathers and the MP
+1 NOTE https://epa.oszk.hu/04700/04772/01408/pdf/EPA04772_zemplen_1903_135.pdf#page=3
+0 @S271@ SOUR
+1 TITL Szabolcs, 18 June 1910. Appointment of Dr. Károly Mandel, lawyer in Nyírbátor
+1 NOTE https://epa.oszk.hu/03600/03659/00327/pdf/EPA03659_szabolcs_1910_23.pdf#page=6
+0 @S272@ SOUR
+1 TITL A Reggel, 2 December 1935. Family notice for Lenke Mandel, Dr. Hollaender Gusztávné
+1 NOTE https://epa.oszk.hu/04000/04004/00686/pdf/EPA04004_a_reggel_1935_49.pdf#page=12
+0 @S273@ SOUR
+1 TITL Üstökös, 26 December 1909. Engagement of Ilonka Holländer and Dr. Viktor Fűrész
+1 NOTE https://epa.oszk.hu/03000/03016/02644/pdf/EPA03016_ustokos_52_evf_2726_sz_1909_deczember_26.pdf#page=21
+0 @S274@ SOUR
+1 TITL Veronika Lehotay, A Miskolci Ügyvédi Kamara első 100 éve (2023), pp. 219 and 313. Dr. Béla Hollaender, portrait and biography
+1 NOTE https://jogikar.uni-miskolc.hu/files/30040/A_Miskolci_Ugyvedi_Kamara_elso_100_eve%20%281%29.pdf#page=313
+1 NOTE https://jogikar.uni-miskolc.hu/files/30040/A_Miskolci_Ugyvedi_Kamara_elso_100_eve%20%281%29.pdf#page=219
+0 @S275@ SOUR
+1 TITL Miskolc, 1944. Szombat, report on mass murders near Miskolc and the postwar investigation. Herman Ottó Museum yearbook 40, pp. 335–345
+1 NOTE https://www.szombat.org/hirek-lapszemle/tomeggyilkossagok-miskolc-kornyeken-1944-ben-konferencia/
+1 NOTE https://epa.oszk.hu/02000/02030/00033/pdf/HOM_Evkonyv_40_335-345.pdf#page=7
+0 @S276@ SOUR
+1 TITL Hungarian National Archives, Szabolcs-Szatmár-Bereg civil registers, XXXIII.1.a, pp. 6 and 9
+1 NOTE https://mnl.gov.hu/download/file/fid/668634#page=9
+0 @S277@ SOUR
+1 TITL Névpont, Holló Mária, family, studies and career. Hungarian Academy of Sciences catalogue, Gyenesné Holló Mária
+1 NOTE https://www.nevpont.hu/palyakep/hollo-maria-8ef99
+1 NOTE https://real-eod.mtak.hu/63/1/KANDI_1962-1963.pdf#page=75
+0 @S278@ SOUR
+1 TITL Névpont, Jánossy Ferenc. Tempevölgy 2025/4, PDF page 37
+1 NOTE https://www.nevpont.hu/palyakep/janossy-ferenc-9db6f
+1 NOTE https://epa.oszk.hu/03000/03099/00071/pdf/EPA03099_tempevolgy_2025_4.pdf#page=37
+0 @S279@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Elek (87695). Yad Vashem, 5784437, 7737875
+1 NOTE https://nevek.hdke.hu/en/person/87695
+1 NOTE https://collections.yadvashem.org/en/names/5784437
+1 NOTE https://collections.yadvashem.org/en/names/7737875
+0 @S280@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Elekné, Rosenbaum Emma (80926). Yad Vashem, 5784436
+1 NOTE https://nevek.hdke.hu/en/person/80926
+1 NOTE https://collections.yadvashem.org/en/names/5784436
+0 @S281@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Gábor (22825). Yad Vashem, 5803606, 5304063
+1 NOTE https://nevek.hdke.hu/en/person/22825
+1 NOTE https://collections.yadvashem.org/en/names/5803606
+1 NOTE https://collections.yadvashem.org/en/names/5304063
+0 @S282@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Pál (78466). Yad Vashem, 5803607, 5304078
+1 NOTE https://nevek.hdke.hu/en/person/78466
+1 NOTE https://collections.yadvashem.org/en/names/5803607
+1 NOTE https://collections.yadvashem.org/en/names/5304078
+0 @S283@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Sándor (51189). Yad Vashem, 5809508, 1172700
+1 NOTE https://nevek.hdke.hu/en/person/51189
+1 NOTE https://collections.yadvashem.org/en/names/5809508
+1 NOTE https://collections.yadvashem.org/en/names/1172700
+0 @S284@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Sándorné, Lichtmann Etel (12498). Yad Vashem, 5794798, 1146600
+1 NOTE https://nevek.hdke.hu/en/person/12498
+1 NOTE https://collections.yadvashem.org/en/names/5794798
+1 NOTE https://collections.yadvashem.org/en/names/1146600
+0 @S285@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Zéger Fülöpné, Vadász Ilona (75461). Yad Vashem, 5794708
+1 NOTE https://nevek.hdke.hu/en/person/75461
+1 NOTE https://collections.yadvashem.org/en/names/5794708
+0 @S286@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Zéger Fülöp (45446). Yad Vashem, 5794804
+1 NOTE https://nevek.hdke.hu/en/person/45446
+1 NOTE https://collections.yadvashem.org/en/names/5794804
+0 @S287@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Zéger Anna Éva (75521). Yad Vashem, 5794717
+1 NOTE https://nevek.hdke.hu/en/person/75521
+1 NOTE https://collections.yadvashem.org/en/names/5794717
+0 @S288@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Zéger Pál (56768). Yad Vashem, 5794718
+1 NOTE https://nevek.hdke.hu/en/person/56768
+1 NOTE https://collections.yadvashem.org/en/names/5794718
+0 @S289@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, Vadász Klementina (9923). Yad Vashem, 5784438, 1137015
+1 NOTE https://nevek.hdke.hu/en/person/9923
+1 NOTE https://collections.yadvashem.org/en/names/5784438
+1 NOTE https://collections.yadvashem.org/en/names/1137015
+0 @S290@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, dr Holländer Béla (104800). Yad Vashem, 5044532, 7698261
+1 NOTE https://nevek.hdke.hu/en/person/104800
+1 NOTE https://collections.yadvashem.org/en/names/5044532
+1 NOTE https://collections.yadvashem.org/en/names/7698261
+0 @S291@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, dr Hollender Béláné, Schrecker Etelka (74393). Yad Vashem, 5827736, 6689422, 7698533
+1 NOTE https://nevek.hdke.hu/en/person/74393
+1 NOTE https://collections.yadvashem.org/en/names/5827736
+1 NOTE https://collections.yadvashem.org/en/names/6689422
+1 NOTE https://collections.yadvashem.org/en/names/7698533
+0 @S292@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, dr Fűrész Viktorné, Hollaender Ilona (32742). Yad Vashem, 5827137, 7876783
+1 NOTE https://nevek.hdke.hu/en/person/32742
+1 NOTE https://collections.yadvashem.org/en/names/5827137
+1 NOTE https://collections.yadvashem.org/en/names/7876783
+0 @S293@ SOUR
+1 TITL Holocaust Memorial Center, Budapest, dr Fűrész Viktor (49522). Yad Vashem, 5827128, 7876778
+1 NOTE https://nevek.hdke.hu/en/person/49522
+1 NOTE https://collections.yadvashem.org/en/names/5827128
+1 NOTE https://collections.yadvashem.org/en/names/7876778
+0 @S294@ SOUR
+1 TITL Yad Vashem. Comparison only. Pages of Testimony for Paul, Anna and Ferens Zeger, conflicting dates and father’s given name
+1 NOTE https://collections.yadvashem.org/en/names/1873342
+1 NOTE https://collections.yadvashem.org/en/names/1873335
+1 NOTE https://collections.yadvashem.org/en/names/1817900
 0 TRLR

@@ -2170,12 +2170,204 @@
     "file": "archive/images/mandel-karoly-lawyer-1934.png",
     "title": "Dr. Károly Mandel, lawyer",
     "date": "1934",
-    "caption": "Born in Somos in 1876, he practised in Nyírbátor from 1906 and in Pécs from 1927. The biography names no wife.",
+    "caption": "The biography places his practice in Nyírbátor from 1906 and in Pécs from 1927. The local wedding report already describes him as a Nyírbátor lawyer in 1903.",
     "ids": [
       347
     ],
     "credit": "Pécs-Baranyai Ismertető · MédiaDigitár",
     "url": "https://www.mediadigitar.hu/idoszaki/kezi_konyvtar/pecsbaranyaiismerteto_01_1934.pdf#page=398",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eva-family-1898.png",
+    "title": "Four generations in Éva Mandel’s death notice",
+    "date": "20 Jan 1898",
+    "caption": "Eduárd and the family name Éva, born Mandel, her sister Fánny, children, spouses, grandchildren and great-grandchildren. The lists give generations without assigning each child to a couple.",
+    "ids": [
+      110,
+      111,
+      114,
+      130,
+      330,
+      332,
+      333,
+      347,
+      345,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      366,
+      370,
+      371,
+      377,
+      378,
+      379,
+      383,
+      385,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425
+    ],
+    "credit": "Nyíregyháza · OSZK EPA",
+    "url": "archive/sources/EPA03693_nyiregyhaza_1898_03.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eva-burial-1898.png",
+    "title": "Éva’s funeral in Nyírbátor",
+    "date": "23 Jan 1898",
+    "caption": "A rabbi and a Reformed pastor remembered her generosity. The report dates the funeral to 17 January.",
+    "ids": [
+      351,
+      110
+    ],
+    "credit": "Egyenlőség · BCU Cluj",
+    "url": "https://dspace.bcucluj.ro/bitstream/123456789/91154/1/XVII-04-18980123.pdf#page=12",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-wedding-naplo-1903.png",
+    "title": "An invitation for 10 November",
+    "date": "7 Nov 1903",
+    "caption": "Budapesti Napló announces the wedding of Károly and Erzsike Mandel in Nyírbátor.",
+    "ids": [
+      345,
+      347
+    ],
+    "credit": "Budapesti Napló · OSZK EPA",
+    "url": "https://epa.oszk.hu/04300/04337/01734/pdf/EPA04337_budapesti_naplo_1903_305.pdf#page=11",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-wedding-egyenloseg-1903.png",
+    "title": "The two Mandel families",
+    "date": "8 Nov 1903",
+    "caption": "The announcement names both fathers. The groom was a lawyer and the bride’s father directed the Bóni works.",
+    "ids": [
+      111,
+      330,
+      345,
+      347
+    ],
+    "credit": "Egyenlőség · BCU Cluj",
+    "url": "https://dspace.bcucluj.ro/bitstream/123456789/91443/1/XXII-45-19031108.pdf#page=12",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-wedding-zemplen-1903.png",
+    "title": "Erzsike and Károly marry in Nyírbátor",
+    "date": "14 Nov 1903",
+    "caption": "On 10 November the son of Pál Mandel of Szécskeresztúr married the daughter of Dezső Mandel. The MP Dr. Pál Mandel served as násznagy.",
+    "ids": [
+      32,
+      111,
+      330,
+      345,
+      347
+    ],
+    "credit": "Zemplén · OSZK EPA",
+    "url": "https://epa.oszk.hu/04700/04772/01408/pdf/EPA04772_zemplen_1903_135.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-karoly-appointment-1910.png",
+    "title": "Dr. Károly Mandel’s appointment",
+    "date": "18 Jun 1910",
+    "caption": "The Nyírbátor lawyer was appointed to represent the prosecution in the Nyíregyháza district.",
+    "ids": [
+      347
+    ],
+    "credit": "Szabolcs · OSZK EPA",
+    "url": "https://epa.oszk.hu/03600/03659/00327/pdf/EPA03659_szabolcs_1910_23.pdf#page=6",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-lenke-1935.png",
+    "title": "Lenke Mandel, Dr. Hollaender Gusztávné",
+    "date": "2 Dec 1935",
+    "caption": "Her children announced her death on 1 December and a funeral in Miskolc two days later. The full notice identifies Géza by his later surname Holló.",
+    "ids": [
+      358,
+      359,
+      378,
+      379,
+      380,
+      383,
+      384,
+      385,
+      386,
+      389
+    ],
+    "credit": "A Reggel · OSZK EPA",
+    "url": "https://epa.oszk.hu/04000/04004/00686/pdf/EPA04004_a_reggel_1935_49.pdf#page=12",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/hollander-furesz-1909.png",
+    "title": "Ilonka Holländer and Dr. Viktor Fűrész",
+    "date": "26 Dec 1909",
+    "caption": "The engagement notice connects Miskolc and Mezőcsát. The family notice of 1935 confirms the marriage.",
+    "ids": [
+      385,
+      386
+    ],
+    "credit": "Üstökös · OSZK EPA",
+    "url": "https://epa.oszk.hu/03000/03016/02644/pdf/EPA03016_ustokos_52_evf_2726_sz_1909_deczember_26.pdf#page=21",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/bela-hollaender.jpg",
+    "title": "Dr. Béla Hollaender",
+    "date": "Undated",
+    "caption": "Elected president of the Miskolc Bar in 1936. The frame reads 1936–1942. The account on page 219 places his murder in June 1944.",
+    "ids": [
+      379
+    ],
+    "credit": "Veronika Lehotay · University of Miskolc, 2023, p. 313",
+    "url": "https://jogikar.uni-miskolc.hu/files/30040/A_Miskolci_Ugyvedi_Kamara_elso_100_eve%20%281%29.pdf#page=313",
+    "license": "Historical portrait reproduced in the history of the Miskolc Bar"
   }
 ]
