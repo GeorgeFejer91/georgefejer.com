@@ -58,9 +58,10 @@
     593:'postmaster in Zomba',599:'bookseller',603:'tailor in Hőgyész',612:'railway worker',
     617:'wife of József Ságvári',626:'mother of Ilona Kovács',631:'died at one',632:'younger sister',
     635:'first of two in the genealogy',637:'second of two in the genealogy',597:'daughter of Mihály',
-    453:'law lecturer',449:'mining official',595:'wife of Mihály'
+    640:'daughter of Jenny Spiegel',642:'wife of Jenő',643:'director in Debrecen',
+    644:'wife of Miksa',652:'notary in Debrecen',453:'law lecturer',449:'mining official',595:'wife of Mihály'
   };
-  const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
+  const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton Mandel',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
   let kind = 'All', moreImages = false;
   const pages = [];
@@ -361,9 +362,11 @@
   function addPartners(host,g,forEvent=false){
     const paired=g.ids.length===2;
     const pair=el('div','',paired?'partners':g.unions?'marriages':'individual');
+    const extended=g.ids.length>3;
+    if(extended)pair.classList.add('extended');
     if(g.family===3&&!forEvent)pair.id='couple';
     for(const id of g.ids){
-      if(g.unions&&pair.childElementCount){
+      if(!extended&&g.unions&&pair.childElementCount){
         const union=g.unions[g.ids.indexOf(id)-1];
         const line=el('div','','union');
         line.append(el('span','','rings'),el('span',union.union));
@@ -388,6 +391,12 @@
         if(other.length)node.append(links);
         pair.append(node);
       }
+    }
+    if(extended)for(const union of g.unions){
+      const line=el('div','','union');
+      line.dataset.couple=union.ids.join(' ');
+      line.append(el('span','','rings'),el('span',union.ids.map(familyName).join(' & ')+' · '+union.union));
+      pair.append(line);
     }
     if(paired){
       const marker=el('span','',g.parentsOnly?'common-child':'rings');
@@ -699,7 +708,7 @@
     if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
     e.preventDefault();open('person',a.dataset.person);
   }));
-  filters('types',{All:'All',Portrait:'Portraits',Wedding:'Weddings',Place:'Places',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
+  filters('types',{All:'All',Portrait:'Portraits',Wedding:'Weddings',Place:'Places',Grave:'Graves',Document:'Documents'},v=>{kind=v;moreImages=false;gallery();});
   $('album').hidden=$('people').hidden=false;
   menu.hidden=$('find-person').hidden=false;
   closeMenu();

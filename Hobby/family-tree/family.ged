@@ -116,9 +116,11 @@
 1 SOUR @S415@
 1 NOTE A Fejér Elemér described as a district official in Homonna in 1917 is kept separate from the bank accountant.
 1 SOUR @S398@
+1 SOUR @S555@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
 1 NAME Artur /Szőllősi/
+2 SOUR @S539@
 1 SEX M
 1 BIRT
 2 DATE 1848
@@ -234,6 +236,19 @@
 2 DATE SEP 1906
 2 PLAC Sátoraljaújhely, Hungary
 2 SOUR @S523@
+1 SOUR @S539@
+1 SOUR @S561@
+1 SOUR @S563@
+1 NOTE The 1879 search should cover Derecske as well as Sátoraljaújhely. The Derecske mixed registers contain marriage sections starting at frames 465 and 117. No wedding entry has been verified.
+
+1 EVEN
+2 TYPE Advertised 461 hectolitres from his own 1912 Tokaj harvest at Szemszúró for auction on 25 February
+2 DATE 8 FEB 1913
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S559@
+1 NOTE He signed the offer after a buyer fell behind on payment. The wine had not yet been delivered. The notice gives no result of the auction.
+1 SOUR @S559@
+1 SOUR @S565@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -286,6 +301,11 @@
 1 SOUR @S446@
 1 NOTE The report on the 1906 carriage accident names Tivadar’s mother and sister Paula. It gives no evidence about Ilona’s mother.
 1 SOUR @S523@
+1 SOUR @S555@
+1 NOTE A second engagement notice on 10 January 1914 calls her Ilonka and places her in Sátoraljaújhely. The first part of the printed surname is indistinct. The next paragraph belongs to the Bettelheim wedding.
+
+1 NOTE The inventory lists Sephardic, Orthodox and Status Quo birth records around 1890–91. Use all three without assuming a congregation. Check the original entry for her mother’s name.
+1 SOUR @S563@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -661,6 +681,11 @@
 1 SOUR @S530@
 1 NOTE The report calls Mrs Arthur Szőllősy his mother and Paula his sister, using nővére. They were riding in his carriage. It does not say he was a passenger.
 1 SOUR @S523@
+1 EVEN
+2 TYPE Listed among contributors to the soup kitchen
+2 DATE 3 JAN 1912
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S560@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -859,6 +884,11 @@
 2 DATE 25 SEP 1906
 2 PLAC Sátoraljaújhely, Hungary
 2 SOUR @S523@
+1 SOUR @S539@
+1 SOUR @S561@
+1 SOUR @S563@
+1 NOTE The January 1890 notice lists Róza, her husband Artur and their children together. None of the children is named. This does not identify Ilona’s mother.
+
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
@@ -1527,6 +1557,14 @@
 1 SOUR @S180@
 1 NOTE In June 1879 his Derecske farm advertised tobacco seedlings ready for planting.
 1 SOUR @S253@
+1 SOUR @S539@
+1 SOUR @S540@
+1 SOUR @S562@
+1 SOUR @S563@
+1 NOTE His family named twelve children and reported his death at 3.45 pm in the 58th year of his life and 37th of marriage. The paper’s introduction instead says 48th year. The funeral was set for 3 pm on 16 January at the Jewish cemetery.
+
+1 NOTE The archive lists Derecske death registers on A3413 and A3414. Check January 1890 for the age, parents and spouse in the original entry.
+
 0 @I29@ INDI
 1 NAME Amália /Nagy/
 1 SEX F
@@ -1535,7 +1573,6 @@
 2 SOUR @S19@
 1 NOTE Widow of Jakab Mandel. The death notice says she was in her 68th year.
 1 FAMS @F11@
-1 FAMS @F15@
 1 SOUR @S19@
 1 SOUR @S21@
 1 SOUR @S23@
@@ -1558,6 +1595,10 @@
 2 NOTE Transliteration of the Hebrew cemetery entry.
 2 SOUR @S169@
 1 FAMC @F118@
+1 SOUR @S539@
+1 SOUR @S540@
+1 NOTE Her announcement as Jakab’s widow names twelve children. The same twelve recur in her own notice in 1904. The list includes both a daughter named Vilma and Márton’s wife Vilma.
+
 0 @I30@ INDI
 1 NAME Ábrahám /Mandel/
 1 SEX M
@@ -1582,6 +1623,13 @@
 2 SOUR @S180@
 1 NOTE His obituary describes fifty years of daily notes and says he died in the room where he was born. Its heading prints 1889. The issue date, Friday and the family notice support 1890.
 1 SOUR @S180@
+1 SOUR @S539@
+1 SOUR @S540@
+1 NOTE His family dates the death to 1 am on 17 January. The funeral was announced for 3 pm on 19 January in the Jewish cemetery. The widowed Johanna Mandel on this list is not identified as a relative of any particular degree.
+
+1 SOUR @S541@
+1 OCCU Landowner and county committee member
+2 SOUR @S541@
 0 @I31@ INDI
 1 NAME Johanna /Képes/
 1 SEX F
@@ -1658,6 +1706,8 @@
 2 DATE 10 NOV 1903
 2 PLAC Nyírbátor, Hungary
 2 SOUR @S270@
+1 SOUR @S539@
+1 SOUR @S540@
 0 @I33@ INDI
 1 NAME Berta /Fuchs/
 2 SOUR @S188@
@@ -1684,6 +1734,7 @@
 2 SOUR @S189@
 1 NOTE Her family said she was in her 60th year and the 42nd year of marriage. The paper announced burial on 29 June at 11 am. A later account confirms the burial and names Rabbi Sámuel Kohn.
 1 SOUR @S189@
+1 SOUR @S540@
 0 @I34@ INDI
 1 NAME Mór /Mandel/
 1 SEX M
@@ -1695,6 +1746,8 @@
 1 SOUR @S177@
 1 OCCU Landowner in Piricse
 2 SOUR @S180@
+1 SOUR @S539@
+1 SOUR @S540@
 0 @I35@ INDI
 1 NAME Ignácz /Mandel/
 1 SEX M
@@ -1730,6 +1783,8 @@
 1 OCCU Former district official at Kántorjánosi
 2 SOUR @S180@
 1 SOUR @S187@
+1 SOUR @S539@
+1 SOUR @S540@
 0 @I36@ INDI
 1 NAME József /Mandel/
 1 SEX M
@@ -1739,19 +1794,28 @@
 1 SOUR @S177@
 1 OCCU Landowner
 2 SOUR @S180@
+1 SOUR @S539@
+1 SOUR @S540@
+1 NOTE His father’s family listed his wife as Zseni Spiegel. The 1928 notice calls her Jenny Spiegel, widow of József Mandel. Their children planned a joint burial in Nyírbátor and said their father had died fourteen years earlier.
+1 SOUR @S542@
+1 SOUR @S543@
+1 FAMS @F265@
 0 @I37@ INDI
 1 NAME Amália /Sternberg/
 1 SEX F
 1 FAMS @F14@
 1 SOUR @S21@
+1 SOUR @S540@
 0 @I38@ INDI
 1 NAME Márton /Mandel/
 1 SEX M
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F16@
 1 SOUR @S19@
 1 NOTE Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.
 1 SOUR @S307@
+1 NOTE Another household included Vilma, widow of Márton Martos, in 1928. The 1890 and 1904 notices call this man Márton Mandel. A common couple is possible but no surname change has been established.
+1 SOUR @S542@
 0 @I39@ INDI
 1 NAME Vilma /Mandel/
 1 SEX F
@@ -1760,10 +1824,13 @@
 1 SOUR @S19@
 1 NOTE Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.
 1 SOUR @S307@
+1 SOUR @S539@
+1 NOTE Compare Jenny Spiegel’s daughter Vilma, widow of Márton Martos in 1928. The names alone do not yet establish that these two women were one person.
+1 SOUR @S542@
 0 @I40@ INDI
 1 NAME Sarolta /Mandel/
 1 SEX F
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F17@
 1 SOUR @S19@
 0 @I41@ INDI
@@ -1776,10 +1843,11 @@
 2 SOUR @S160@
 1 NOTE A brother of Berta Fuchs appears as Hermann Fuchs in 1906. A shared name is insufficient to identify him as Sarolta’s husband.
 1 SOUR @S188@
+1 SOUR @S539@
 0 @I42@ INDI
 1 NAME Mihály /Mandel/
 1 SEX M
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F18@
 1 SOUR @S19@
 0 @I43@ INDI
@@ -1787,10 +1855,11 @@
 1 SEX F
 1 FAMS @F18@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @I44@ INDI
 1 NAME Anna /Mandel/
 1 SEX F
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F19@
 1 SOUR @S19@
 0 @I45@ INDI
@@ -1802,6 +1871,7 @@
 1 NAME Albert /Goldhammer/
 2 NOTE Earlier surname
 2 SOUR @S36@
+2 SOUR @S539@
 1 EVEN
 2 TYPE Surname change from Goldhammer to Gerő
 2 DATE 1890
@@ -1811,10 +1881,13 @@
 2 DATE 1852
 2 PLAC Hajdúböszörmény, Hungary
 2 SOUR @S36@
+1 SOUR @S539@
+1 NOTE In January 1890 the family still used Albert Goldhammer for Anna’s husband, the same year as the decree changing his surname to Gerő.
+
 0 @I46@ INDI
 1 NAME Dezső /Mandel/
 1 SEX M
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F20@
 1 SOUR @S19@
 0 @I47@ INDI
@@ -1826,7 +1899,7 @@
 1 NAME Hermina /Mandel/
 1 SEX F
 1 NOTE Listed as widow of Ernő Popper.
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F21@
 1 SOUR @S19@
 1 NAME /Popper/ Ernőné
@@ -1837,11 +1910,12 @@
 1 SEX M
 1 FAMS @F21@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @I50@ INDI
 1 NAME Vilma /Mandel/
 1 SEX F
 1 NOTE Wife of Dr. Miklós Berkovits.
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F22@
 1 SOUR @S19@
 0 @I51@ INDI
@@ -1861,10 +1935,11 @@
 1 SOUR @S458@
 1 NOTE Compare examination entries 4028, Berkovics Miklós, and 4044, Berkovits Miklós. The index does not establish that they refer to one student.
 1 SOUR @S58@
+1 SOUR @S539@
 0 @I52@ INDI
 1 NAME Béla /Mandel/
 1 SEX M
-1 FAMC @F15@
+1 FAMC @F11@
 1 SOUR @S19@
 1 FAMS @F116@
 1 NOTE A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York.
@@ -1879,16 +1954,18 @@
 1 SOUR @S354@
 1 SOUR @S355@
 1 SOUR @S357@
+1 NOTE The 1890 family announcement places Béla between Hermina and Vilma. The married couples appear separately in the 1904 notice. The notices do not locate Béla in New York.
+1 SOUR @S539@
 0 @I53@ INDI
 1 NAME Pál /Mandel/
 1 SEX M
 1 NOTE Listed in the younger generation in 1904. Distinct from the parliamentarian.
-1 FAMC @F15@
+1 FAMC @F11@
 1 SOUR @S19@
 0 @I54@ INDI
 1 NAME Margit /Mandel/
 1 SEX F
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F23@
 1 SOUR @S19@
 0 @I55@ INDI
@@ -3098,6 +3175,7 @@
 1 NOTE Another report gives 34 grandchildren in the headline and 35 in the text. Its general comment about Hungarian names cannot establish any particular change of surname.
 1 SOUR @S250@
 1 FAMS @F144@
+1 SOUR @S540@
 0 @I111@ INDI
 1 NAME Dezső /Mandel/
 2 SOUR @S82@
@@ -4363,6 +4441,20 @@
 2 SOUR @S116@
 1 NOTE A November 1914 report names Dr. Jakab Bettelheim as secretary of the Jewish soup kitchen association. The identification is likely, pending an address or another identifier.
 1 SOUR @S529@
+1 EVEN
+2 TYPE Listed as the senior lawyer at Főutca 14 in a letting notice
+2 DATE 21 JAN 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S558@
+1 SOUR @S555@
+1 SOUR @S556@
+1 SOUR @S557@
+1 SOUR @S564@
+1 SOUR @S565@
+1 NOTE A Sátoraljaújhely savings bank lawyer named Dr. Jakab Bettelheim was engaged to Ilonka Speiser of Homonna. Two newspapers announce their wedding for 11 January 1914 in Miskolc, spelling her name Speizer.
+
+1 NOTE The engagement does not give the senior designation, unlike a donation list three days later and the Főutca notice. Check the Miskolc marriage entry for the groom’s parents. The bride remains unassigned.
+
 0 @I215@ INDI
 1 NAME Béla /Gerenday/
 2 SOUR @S134@
@@ -5165,7 +5257,7 @@
 2 SOUR @S160@
 1 SEX F
 1 NOTE Amália’s daughter. She and her husband both appear under the name Mandel.
-1 FAMC @F15@
+1 FAMC @F11@
 1 FAMS @F117@
 1 NOTE Two Kozma entries for 8 March 1962 name Mandel Gyuláné as Mandl Gizella and Mendel Gizella. This may be one woman indexed twice. Her parents are absent. Identification remains open.
 1 SOUR @S306@
@@ -6180,6 +6272,7 @@
 2 PLAC Nyírbátor, Hungary
 2 SOUR @S267@
 1 FAMS @F45@
+1 SOUR @S540@
 0 @I352@ INDI
 1 NAME Fánny /Mandel/
 2 SOUR @S266@
@@ -9850,6 +9943,528 @@
 2 SOUR @S488@
 1 NOTE The genealogy places Klára under Gyula without naming her mother separately.
 1 FAMC @F264@
+0 @I639@ INDI
+1 NAME Jenny /Spiegel/
+2 SOUR @S542@
+2 SOUR @S540@
+2 SOUR @S543@
+1 SEX F
+1 DEAT
+2 DATE 25 AUG 1928
+2 SOUR @S542@
+1 NAME Zseni /Spiegel/
+2 NOTE Name at birth as printed in her father-in-law’s family notice in 1890.
+2 SOUR @S540@
+1 NAME özv. /Mandel/ Józsefné
+2 NOTE Widowed name in Hungarian order. Her family printed her birth name beside it.
+2 SOUR @S542@
+2 SOUR @S543@
+1 NOTE The 1928 report gives age 86. Her family writes that she was in her 86th year. The same husband, birth surname and Nyírbátor burial link Jenny with Zseni in 1890. No exact birth year is assigned.
+1 SOUR @S542@
+1 EVEN
+2 TYPE Joint burial with her husband announced for 3 pm
+2 DATE 26 AUG 1928
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S542@
+1 FAMS @F265@
+0 @I640@ INDI
+1 NAME Vilma /Mandel/
+2 SOUR @S542@
+1 SEX F
+1 NOTE The notice names Vilma as the widow of Márton Martos. Her birth surname follows her parents. The separate Kozma record gives that full name but no parents. Compare the other Vilma married to Márton Mandel.
+1 NAME özv. /Martos/ Mártonné
+2 NOTE Widowed name as printed by her mother’s family.
+2 SOUR @S542@
+1 SOUR @S307@
+1 ASSO @I39@
+2 RELA Possible match
+2 SOUR @S307@
+2 SOUR @S542@
+1 FAMC @F265@
+1 FAMS @F266@
+0 @I641@ INDI
+1 NAME Márton /Martos/
+2 SOUR @S542@
+1 SEX M
+1 NOTE His name is preserved in his widow’s name. The 1926 Kozma record and the connection with Márton Mandel are possible matches.
+1 SOUR @S307@
+1 ASSO @I38@
+2 RELA Possible match
+2 SOUR @S307@
+2 SOUR @S542@
+1 FAMS @F266@
+0 @I642@ INDI
+1 NAME Gizella /Mandel/
+2 SOUR @S542@
+2 SOUR @S544@
+2 SOUR @S546@
+2 SOUR @S547@
+2 SOUR @S548@
+2 SOUR @S550@
+2 SOUR @S554@
+1 SEX F
+1 NOTE Both she and her husband used Mandel. She was the daughter of Jenny Spiegel and József Mandel, distinct from Jakab’s daughter Gizella who married Gyula Mandel.
+1 NAME özv. /Mandel/ Jenőné
+2 NOTE Widowed name beside her birth name. Also used in two reports of April 1940.
+2 SOUR @S544@
+2 SOUR @S547@
+2 SOUR @S548@
+2 SOUR @S554@
+1 NAME Gizella /Mándi/
+2 NOTE Parenthetical form in her son’s biography. Her own change of surname is unconfirmed.
+2 SOUR @S550@
+1 NOTE The Debrecen index gives 4 April 1954 for a widow of the same name, but the Hebrew year reads 5704. The photograph shows the memorial of her son-in-law Dr. József Jakobovits. The date is not assigned here.
+1 SOUR @S554@
+1 FAMC @F265@
+1 FAMS @F267@
+0 @I643@ INDI
+1 NAME Jenő /Mandel/
+2 SOUR @S553@
+2 SOUR @S544@
+2 SOUR @S542@
+2 SOUR @S546@
+2 SOUR @S550@
+1 SEX M
+1 BIRT
+2 DATE 1859
+2 SOUR @S553@
+1 DEAT
+2 DATE 5 AUG 1933
+2 SOUR @S553@
+1 NOTE His mother-in-law’s newspaper obituary calls him her son. The attached family notice identifies him as her daughter Gizella’s husband. Her son-in-law is distinct from Dr. Jenő Mandel, husband of Éva Mandel.
+1 NAME יעקב בן ישראל
+2 NOTE Hebrew name in the Debrecen cemetery index. The given name of his father is not enough to assign a civil identity.
+2 SOUR @S553@
+1 NAME Yaakov ben Yisrael
+2 NOTE Transliteration of the Hebrew name in the index.
+2 SOUR @S553@
+1 OCCU Landowner and former director of the Tiszántúli Mezőgazdák Szövetkezete
+2 SOUR @S544@
+1 BURI
+2 DATE 6 AUG 1933
+2 PLAC Jewish Cemetery, Debrecen, Hungary
+2 NOTE Announced for noon. Cemetery section XI, row 108, grave 11.
+2 SOUR @S544@
+2 SOUR @S553@
+1 FAMS @F267@
+0 @I644@ INDI
+1 NAME Matild /Mandel/
+2 SOUR @S542@
+1 SEX F
+1 NOTE Listed as Matild, daughter of the widow of József Mandel and wife of Miksa Lázár. Surname from the parents’ names.
+1 FAMC @F265@
+1 FAMS @F268@
+0 @I645@ INDI
+1 NAME Miksa /Lázár/
+2 SOUR @S542@
+1 SEX M
+1 FAMS @F268@
+0 @I646@ INDI
+1 NAME Mariska /Mandel/
+2 SOUR @S546@
+2 SOUR @S545@
+1 SEX F
+1 DEAT
+2 DATE 13 JUN 1933
+2 PLAC Debrecen, Hungary
+2 SOUR @S546@
+1 NOTE The report gives her age as 40 and describes 23 years of marriage. She died on Tuesday at 11 pm. The notice of 13 June identifies both parents as living. Her father died in August.
+1 NAME Dr. /Hajnal/ Dezsőné
+2 NOTE Married name in her death notice.
+2 SOUR @S546@
+1 NAME /Hajnal/ Dezsőné
+2 NOTE Married form in the list of Jenny Spiegel’s grandchildren, with her husband’s title.
+2 SOUR @S542@
+1 EVEN
+2 TYPE Jewish funeral announced for 11 am
+2 DATE 15 JUN 1933
+2 PLAC Debrecen, Hungary
+2 SOUR @S546@
+1 FAMC @F267@
+1 FAMS @F269@
+1 ASSO @I660@
+2 RELA Brother-in-law
+2 SOUR @S546@
+0 @I647@ INDI
+1 NAME Dr. Dezső /Hajnal/
+2 SOUR @S545@
+2 SOUR @S546@
+2 SOUR @S544@
+1 SEX M
+1 NOTE His wife’s notice names Jakab Hochfelder as her father-in-law. No source here dates a change of surname for Dezső or supplies his birth name.
+1 OCCU Dentist
+2 PLAC Debrecen, Hungary
+2 SOUR @S546@
+1 FAMS @F269@
+1 FAMC @F278@
+0 @I648@ INDI
+1 NAME Erzsébet /Mandel/
+2 SOUR @S547@
+2 SOUR @S548@
+2 SOUR @S549@
+2 SOUR @S544@
+2 SOUR @S546@
+1 SEX F
+1 NAME Böske /Mandel/
+2 NOTE Familiar name in her sister’s and father’s notices.
+2 SOUR @S546@
+2 SOUR @S544@
+1 NAME Dr. /Jakobovits/ Józsefné
+2 NOTE Married name in the April 1940 reports and in her grandmother’s obituary.
+2 SOUR @S548@
+2 SOUR @S542@
+1 NAME /Jakobovits/ Józsefné
+2 NOTE Married name printed without the title.
+2 SOUR @S547@
+1 NAME özv. Dr. /Jakobovits/ Józsefné
+2 NOTE Widowed name beside Mandel Erzsébet in September 1940.
+2 SOUR @S549@
+1 FAMC @F267@
+1 FAMS @F270@
+0 @I649@ INDI
+1 NAME Dr. József /Jakobovits/
+2 SOUR @S549@
+2 SOUR @S546@
+2 SOUR @S544@
+2 SOUR @S548@
+2 SOUR @S554@
+1 SEX M
+1 BIRT
+2 DATE 1883
+2 PLAC Debrecen, Hungary
+2 SOUR @S549@
+1 DEAT
+2 DATE 8 SEP 1940
+2 SOUR @S549@
+1 NOTE The 10 September report says he died on Sunday evening and dates his marriage to 1913. The family announced the funeral for 10 September. His central monument is visible on the photograph indexed for his mother-in-law.
+1 OCCU Lawyer and honorary chief counsel to the city
+2 PLAC Debrecen, Hungary
+2 SOUR @S549@
+1 FAMS @F270@
+0 @I650@ INDI
+1 NAME Teréz /Mandel/
+2 SOUR @S547@
+2 SOUR @S548@
+2 SOUR @S546@
+2 SOUR @S544@
+1 SEX F
+1 NAME Terka /Mandel/
+2 NOTE Familiar name beside her husband’s name in June 1933.
+2 SOUR @S546@
+2 SOUR @S544@
+1 NAME Dr. /Radó/ Vilmosné
+2 NOTE Married name in the April 1940 report.
+2 SOUR @S548@
+1 NAME /Radó/ Vilmosné
+2 NOTE Married form without the title.
+2 SOUR @S547@
+1 FAMC @F267@
+1 FAMS @F271@
+0 @I651@ INDI
+1 NAME Dr. Vilmos /Radó/
+2 SOUR @S552@
+2 SOUR @S551@
+2 SOUR @S546@
+2 SOUR @S544@
+2 SOUR @S548@
+1 SEX M
+1 BIRT
+2 DATE 1 MAY 1890
+2 PLAC Nagybánya (Baia Mare), now Romania
+2 SOUR @S552@
+1 DEAT
+2 DATE 6 NOV 1954
+2 PLAC Budapest, Hungary
+2 SOUR @S552@
+1 NOTE Néplap reports his death in Budapest overnight before Saturday, age 64. The indexed family biography gives the exact dates. His sons are named in two generations of family reports.
+1 OCCU District medical officer in Debrecen, previously in Hajdúszoboszló
+2 SOUR @S551@
+1 FAMS @F271@
+1 SOUR @S566@
+1 SOUR @S567@
+1 SOUR @S568@
+1 EVEN
+2 TYPE Announced that he had resumed his medical practice
+2 DATE 9 JUN 1945
+2 PLAC Debrecen, Hungary
+2 SOUR @S566@
+1 EVEN
+2 TYPE Advertised his private practice as a municipal physician, obstetrician and gynaecologist
+2 DATE 24 APR 1949
+2 PLAC Debrecen, Hungary
+2 SOUR @S567@
+1 NOTE Emlékháló 77 says he did not return. Two notices place him in medical practice after the war. The 1954 death report names both sons, also named in 1933. Deportation and route remain unverified.
+
+1 FAMC @F280@
+0 @I652@ INDI
+1 NAME Dr. András /Mándi/
+2 SOUR @S550@
+2 SOUR @S544@
+2 SOUR @S546@
+2 SOUR @S542@
+1 SEX M
+1 BIRT
+2 DATE 11 MAR 1890
+2 PLAC Máramarossziget (Sighetu Marmației), now Romania
+2 SOUR @S550@
+1 DEAT
+2 DATE 14 MAR 1949
+2 PLAC Debrecen, Hungary
+2 SOUR @S550@
+1 NOTE Son of Jenő Mandel and Gizella Mandel. The notarial biography cites the original Debrecen death entry 432/1949. His grandmother’s 1928 obituary spells his surname Mándy.
+1 NAME András /Mandel/
+2 NOTE Birth surname. The notarial biography dates the change to 1913.
+2 SOUR @S550@
+1 NAME Dr. András /Mándy/
+2 NOTE Spelling in the account of his grandmother’s death. The 1933 announcement and his biography give Mándi.
+2 SOUR @S542@
+1 EVEN
+2 TYPE Surname change from Mandel to Mándi
+2 DATE 1913
+2 SOUR @S550@
+1 OCCU Royal notary
+2 DATE FROM 1933 TO 1947
+2 PLAC Hajdúnánás, Hungary
+2 SOUR @S550@
+1 OCCU Notary
+2 DATE FROM 1947 TO 1949
+2 PLAC Debrecen, Hungary
+2 SOUR @S550@
+1 FAMC @F267@
+1 FAMS @F272@
+1 FAMS @F273@
+1 FAMS @F275@
+0 @I653@ INDI
+1 NAME Alice /Gál/
+2 SOUR @S550@
+1 SEX F
+1 NOTE First wife of Dr. András Mándi. The published biography reports a divorce before his 1929 marriage.
+1 FAMS @F272@
+1 FAMC @F276@
+0 @I654@ INDI
+1 NAME Rózsa /Rády/
+2 SOUR @S550@
+2 SOUR @S544@
+2 SOUR @S546@
+1 SEX F
+1 NOTE The biography names his second wife as Rózsa and cites marriage 412/1929, Budapest VIII. The family called her Dódi in June and August 1933. Their divorce came in 1935.
+1 NAME irályi Rózsa /Rády/
+2 NOTE The biography uses the territorial designation irályi with Rády Rózsa.
+2 SOUR @S550@
+1 NAME Dódi /Rády/
+2 NOTE Familiar name. The 1933 family notices identify her as András’s wife.
+2 SOUR @S546@
+2 SOUR @S544@
+1 NAME Dr. /Mándi/ Andrásné
+2 NOTE Married form printed with the name Rády Dódi.
+2 SOUR @S544@
+1 FAMS @F273@
+1 FAMC @F277@
+0 @I655@ INDI
+1 NAME Sarolta /Hanák/
+2 SOUR @S550@
+1 SEX F
+1 NOTE Previously married to György Bajnay. The biography cites Hajdúnánás marriage entry 92/1935 for her marriage to András Mándi.
+1 FAMS @F274@
+1 FAMS @F275@
+0 @I656@ INDI
+1 NAME Dr. Béla /Gál/
+2 SOUR @S550@
+1 SEX M
+1 OCCU Chief city attorney
+2 PLAC Gyulafehérvár (Alba Iulia), now Romania
+2 SOUR @S550@
+1 FAMS @F276@
+0 @I657@ INDI
+1 NAME Béla /Rády/
+2 SOUR @S550@
+1 SEX M
+1 NAME irályi Béla /Rády/
+2 NOTE Name with the territorial designation as cited in the biography’s source list.
+2 SOUR @S550@
+1 OCCU Chief veterinary officer
+2 SOUR @S550@
+1 FAMS @F277@
+0 @I658@ INDI
+1 NAME György /Bajnay/
+2 SOUR @S550@
+1 SEX M
+1 OCCU Lawyer
+2 PLAC Debrecen, Hungary
+2 SOUR @S550@
+1 FAMS @F274@
+0 @I659@ INDI
+1 NAME Jakab /Hochfelder/
+2 SOUR @S546@
+1 SEX M
+1 NOTE Named as Mariska Mandel’s father-in-law. The announcement gives no surname history for the Hajnal family.
+1 FAMS @F278@
+0 @I660@ INDI
+1 NAME Arthur /Hajnal/
+2 SOUR @S546@
+1 SEX M
+1 NOTE Mariska’s family calls Arthur her brother-in-law. His relationship to Dezső is shown through that description. No parents are assigned.
+1 FAMS @F279@
+1 NOTE The shared surname suggests that Arthur was Dezső’s brother. The exact relationship beyond the in-law designation needs confirmation.
+1 SOUR @S546@
+0 @I661@ INDI
+1 NAME Ilona /Pálfy/
+2 SOUR @S546@
+1 SEX F
+1 FAMS @F279@
+0 @I662@ INDI
+1 NAME István /Radó/
+2 SOUR @S552@
+2 SOUR @S551@
+2 SOUR @S544@
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1919
+2 PLAC Hajdúszoboszló, Hungary
+2 SOUR @S552@
+1 DEAT
+2 DATE 11 JUL 1973
+2 PLAC Slano, Yugoslavia (now Croatia)
+2 SOUR @S552@
+1 NOTE The indexed family biography supplies dates. The newspaper names István and György as Vilmos’s sons. Jenő’s family lists both among his grandchildren.
+1 OCCU Journalist and first editor of Néplap
+2 SOUR @S551@
+1 FAMC @F271@
+0 @I663@ INDI
+1 NAME Dr. György /Radó/
+2 SOUR @S552@
+2 SOUR @S551@
+2 SOUR @S544@
+1 SEX M
+1 BIRT
+2 DATE 1918
+2 PLAC Debrecen, Hungary
+2 SOUR @S552@
+1 DEAT
+2 DATE 15 NOV 1998
+2 PLAC Budapest, Hungary
+2 SOUR @S552@
+1 NOTE The indexed biography provides the dates. In 1954 Néplap identified György as a colonel and one of Vilmos’s two sons.
+1 OCCU Physician
+2 SOUR @S552@
+1 FAMC @F271@
+0 @I664@ INDI
+1 NAME Emília /Steinfeld/
+2 SOUR @S552@
+2 SOUR @S568@
+1 SEX F
+1 NOTE Named as Vilmos’s mother by Emlékháló. The family section of Béla Berényi’s indexed biography lists her among his grandparents.
+1 FAMS @F280@
+0 @I665@ INDI
+1 NAME Dezső /Radó/
+2 SOUR @S552@
+1 SEX M
+1 NOTE Maternal grandfather in the indexed family biography of Béla Berényi. Original birth and marriage records remain to be checked.
+1 FAMS @F280@
+0 @I666@ INDI
+1 NAME Amália /Radó/
+2 SOUR @S552@
+2 SOUR @S546@
+1 SEX F
+1 BIRT
+2 DATE 23 MAY 1888
+2 PLAC Nagybánya (Baia Mare), now Romania
+2 SOUR @S552@
+1 DEAT
+2 DATE 9 SEP 1975
+2 PLAC Budapest, Hungary
+2 SOUR @S552@
+1 NOTE The indexed biography of her son identifies Vilmos as her brother. The 1933 family announcement for Mariska lists Dr. István Berényi and his wife without naming the wife.
+1 FAMC @F280@
+1 FAMS @F281@
+0 @I667@ INDI
+1 NAME Dr. István /Berényi/
+2 SOUR @S552@
+2 SOUR @S546@
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1886
+2 PLAC Apa, Szatmár County, now Romania
+2 SOUR @S552@
+1 DEAT
+2 DATE 22 JAN 1967
+2 PLAC Budapest, Hungary
+2 SOUR @S552@
+1 NOTE Named with his wife in Mariska Mandel’s family announcement. The indexed account of his son’s family supplies the dates and identifies his brother and parents.
+1 OCCU Municipal physician, obstetrician and gynaecologist
+2 PLAC Debrecen, Hungary
+2 SOUR @S552@
+1 FAMS @F281@
+1 FAMC @F282@
+0 @I668@ INDI
+1 NAME Dr. Béla /Berényi/
+2 SOUR @S570@
+2 SOUR @S569@
+2 SOUR @S552@
+1 SEX M
+1 BIRT
+2 DATE 26 OCT 1911
+2 PLAC Debrecen, Hungary
+2 SOUR @S570@
+1 DEAT
+2 DATE 2 MAY 2005
+2 PLAC Budapest, Hungary
+2 SOUR @S570@
+1 NOTE The university confirms his dates, career and wartime service. His family relationships come from the indexed Névpont biography and still need a register check.
+1 OCCU Oral surgeon
+2 SOUR @S569@
+1 EVEN
+2 TYPE Qualified in medicine
+2 DATE 1935
+2 PLAC Debrecen, Hungary
+2 SOUR @S569@
+1 EVEN
+2 TYPE Forced labour in the surgical department of the hospital
+2 DATE FROM 1941 TO 1942
+2 PLAC Nagybánya (Baia Mare), now Romania
+2 SOUR @S570@
+1 EVEN
+2 TYPE Head of oral surgery at the military hospital
+2 DATE 1949
+2 PLAC Budapest, Hungary
+2 SOUR @S569@
+1 EVEN
+2 TYPE Appointed professor and director of the clinic
+2 DATE 1967
+2 PLAC Budapest, Hungary
+2 SOUR @S570@
+1 FAMC @F281@
+0 @I669@ INDI
+1 NAME Dr. László /Berényi/
+2 SOUR @S552@
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1884
+2 PLAC Kismajtény, Szatmár County, now Romania
+2 SOUR @S552@
+1 DEAT
+2 DATE 25 JUN 1964
+2 PLAC Debrecen, Hungary
+2 SOUR @S552@
+1 NOTE The indexed biography identifies him as István’s brother. The original birth entry remains to be checked.
+1 OCCU Senior adviser to the Hungarian State Railways
+2 SOUR @S552@
+1 FAMC @F282@
+0 @I670@ INDI
+1 NAME Sándor /Berényi/
+2 SOUR @S552@
+1 SEX M
+1 NOTE Paternal grandfather in the indexed biography. It equates the given names Sándor and Izidor without dating a change.
+1 NAME Izidor /Berényi/
+2 NOTE Alternative given name in the biography of Béla Berényi.
+2 SOUR @S552@
+1 FAMS @F282@
+0 @I671@ INDI
+1 NAME Matild /Sipos/
+2 SOUR @S552@
+1 SEX F
+1 NOTE Paternal grandmother in the indexed biography of Béla Berényi. No marriage date has been confirmed.
+1 FAMS @F282@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -9958,10 +10573,28 @@
 0 @F11@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
+1 CHIL @I38@
+1 CHIL @I40@
+1 CHIL @I44@
+1 CHIL @I42@
 1 CHIL @I13@
+1 CHIL @I46@
+1 CHIL @I48@
+1 CHIL @I52@
+1 CHIL @I50@
+1 CHIL @I53@
+1 CHIL @I285@
+1 CHIL @I54@
 1 SOUR @S18@
 1 SOUR @S19@
 1 SOUR @S23@
+1 MARR Y
+2 NOTE The family reported the 37th year of marriage in January 1890. The wedding date is unknown.
+2 SOUR @S539@
+1 NOTE Children in the order of the 1890 family announcement. This need not be birth order.
+1 SOUR @S539@
+1 SOUR @S159@
+1 SOUR @S160@
 0 @F12@ FAM
 1 HUSB @I30@
 1 WIFE @I31@
@@ -9978,6 +10611,8 @@
 1 SOUR @S24@
 1 SOUR @S29@
 1 SOUR @S30@
+1 SOUR @S539@
+1 SOUR @S540@
 0 @F13@ FAM
 1 HUSB @I32@
 1 WIFE @I33@
@@ -10000,33 +10635,21 @@
 1 HUSB @I34@
 1 WIFE @I37@
 1 SOUR @S21@
-0 @F15@ FAM
-1 WIFE @I29@
-1 CHIL @I38@
-1 CHIL @I40@
-1 CHIL @I42@
-1 CHIL @I44@
-1 CHIL @I46@
-1 CHIL @I48@
-1 CHIL @I50@
-1 CHIL @I52@
-1 CHIL @I285@
-1 CHIL @I53@
-1 CHIL @I54@
-1 NOTE Children identified through their mother’s 1904 death notice. Jakab was her husband. Paternity has not been separately established for these children.
-1 SOUR @S19@
 0 @F16@ FAM
 1 HUSB @I38@
 1 WIFE @I39@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @F17@ FAM
 1 HUSB @I41@
 1 WIFE @I40@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @F18@ FAM
 1 HUSB @I42@
 1 WIFE @I43@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @F19@ FAM
 1 HUSB @I45@
 1 WIFE @I44@
@@ -10035,6 +10658,7 @@
 2 DATE 1877
 2 PLAC Derecske, Hungary
 2 SOUR @S35@
+1 SOUR @S539@
 0 @F20@ FAM
 1 HUSB @I46@
 1 WIFE @I47@
@@ -10043,10 +10667,12 @@
 1 HUSB @I49@
 1 WIFE @I48@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @F22@ FAM
 1 HUSB @I51@
 1 WIFE @I50@
 1 SOUR @S19@
+1 SOUR @S539@
 0 @F23@ FAM
 1 HUSB @I55@
 1 WIFE @I54@
@@ -11674,6 +12300,134 @@
 1 HUSB @I622@
 1 CHIL @I638@
 1 SOUR @S488@
+0 @F265@ FAM
+1 HUSB @I36@
+1 WIFE @I639@
+1 CHIL @I640@
+1 CHIL @I642@
+1 CHIL @I644@
+1 SOUR @S540@
+1 SOUR @S542@
+0 @F266@ FAM
+1 HUSB @I641@
+1 WIFE @I640@
+1 SOUR @S542@
+0 @F267@ FAM
+1 HUSB @I643@
+1 WIFE @I642@
+1 CHIL @I652@
+1 CHIL @I646@
+1 CHIL @I648@
+1 CHIL @I650@
+1 SOUR @S544@
+1 SOUR @S546@
+1 SOUR @S550@
+0 @F268@ FAM
+1 HUSB @I645@
+1 WIFE @I644@
+1 SOUR @S542@
+0 @F269@ FAM
+1 HUSB @I647@
+1 WIFE @I646@
+1 SOUR @S545@
+1 SOUR @S546@
+1 SOUR @S544@
+0 @F270@ FAM
+1 HUSB @I649@
+1 WIFE @I648@
+1 MARR
+2 DATE 1913
+2 SOUR @S546@
+1 SOUR @S546@
+1 SOUR @S547@
+1 SOUR @S548@
+1 SOUR @S549@
+0 @F271@ FAM
+1 HUSB @I651@
+1 WIFE @I650@
+1 CHIL @I663@
+1 CHIL @I662@
+1 SOUR @S546@
+1 SOUR @S547@
+1 SOUR @S548@
+1 SOUR @S544@
+1 SOUR @S551@
+1 SOUR @S552@
+1 NOTE The 1933 notices place the two Radó grandchildren in the Mandel family and identify Teréz’s husband. The father’s obituary names both sons. Their birth entries have not been seen.
+0 @F272@ FAM
+1 HUSB @I652@
+1 WIFE @I653@
+1 MARR
+2 DATE 1914
+2 SOUR @S550@
+1 SOUR @S550@
+1 DIV Y
+2 SOUR @S550@
+0 @F273@ FAM
+1 HUSB @I652@
+1 WIFE @I654@
+1 MARR
+2 DATE 1929
+2 PLAC Budapest VIII, Hungary
+2 SOUR @S550@
+1 SOUR @S550@
+1 SOUR @S544@
+1 SOUR @S546@
+1 DIV
+2 DATE 1935
+2 SOUR @S550@
+0 @F274@ FAM
+1 HUSB @I658@
+1 WIFE @I655@
+1 SOUR @S550@
+1 DIV Y
+2 SOUR @S550@
+0 @F275@ FAM
+1 HUSB @I652@
+1 WIFE @I655@
+1 MARR
+2 DATE 1935
+2 PLAC Hajdúnánás, Hungary
+2 SOUR @S550@
+1 SOUR @S550@
+0 @F276@ FAM
+1 HUSB @I656@
+1 CHIL @I653@
+1 SOUR @S550@
+0 @F277@ FAM
+1 HUSB @I657@
+1 CHIL @I654@
+1 SOUR @S550@
+0 @F278@ FAM
+1 HUSB @I659@
+1 CHIL @I647@
+1 SOUR @S546@
+0 @F279@ FAM
+1 HUSB @I660@
+1 WIFE @I661@
+1 SOUR @S546@
+0 @F280@ FAM
+1 HUSB @I665@
+1 WIFE @I664@
+1 CHIL @I666@
+1 CHIL @I651@
+1 SOUR @S552@
+1 SOUR @S568@
+1 NOTE Family reconstructed from the indexed Névpont entry for Béla Berényi. Check against the civil and religious registers.
+0 @F281@ FAM
+1 HUSB @I667@
+1 WIFE @I666@
+1 CHIL @I668@
+1 SOUR @S552@
+1 SOUR @S546@
+1 NOTE Family reconstructed from the indexed Névpont entry for Béla Berényi. Check against the civil and religious registers.
+0 @F282@ FAM
+1 HUSB @I670@
+1 WIFE @I671@
+1 CHIL @I669@
+1 CHIL @I667@
+1 SOUR @S552@
+1 NOTE Family reconstructed from the indexed Névpont entry for Béla Berényi. Check against the civil and religious registers.
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -13619,4 +14373,112 @@
 1 TITL Trow’s directory of Manhattan and the Bronx, 1917, pp. 705 and 2265. Cornell Emery, importer, 115 Broadway, room 619
 1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n684/mode/1up
 1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up
+0 @S539@ SOUR
+1 TITL Egyetértés, 17 January 1890, no. 16, p. 5. Family announcement for Jakab Mandel dated 14 January in Derecske. Read across columns 1 and 2
+1 NOTE https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5
+0 @S540@ SOUR
+1 TITL Egyetértés, 21 January 1890, no. 20, p. 5. Notice dated 18 January in Nyírbátor for Ábrahám Mandel, naming sons and their wives
+1 NOTE https://epa.oszk.hu/06000/06048/04967/pdf/EPA06048_egyetertes_1890_020.pdf#page=5
+0 @S541@ SOUR
+1 TITL Debreczen, 21 January 1890, no. 14, p. 1. Ábrahám Mandel, landowner and savings bank officer in his 83rd year
+1 NOTE https://epa.oszk.hu/05500/05565/05254/pdf/EPA05565_debreczen_1890_014.pdf#page=1
+0 @S542@ SOUR
+1 TITL Debreceni Független Újság, 26 August 1928, no. 193, p. 6. Obituary and family notice for the widow of József Mandel, born Jenny Spiegel
+1 NOTE https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6
+0 @S543@ SOUR
+1 TITL Debreczen, 26 August 1928, no. 193, p. 5. Funeral listing for the widow of József Mandel, age 86
+1 NOTE https://epa.oszk.hu/05500/05568/01276/pdf/EPA05568_debreczen_1928_193.pdf#page=5
+0 @S544@ SOUR
+1 TITL Debreczeni Független Újság, 6 August 1933, no. 177, p. 8. Jenő Mandel. Report and family notice listing his widow, children, in-laws and grandchildren
+1 NOTE https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8
+0 @S545@ SOUR
+1 TITL Debreczeni Újság, 27 November 1910, no. 259, p. 7. Weekly engagement list, Dr. Dezső Hajnal and Mariska Mandel
+1 NOTE https://epa.oszk.hu/05500/05567/04187/pdf/EPA05567_debreczeni_ujsag_1910_259.pdf#page=7
+0 @S546@ SOUR
+1 TITL Debreczeni Független Újság, 14 June 1933, no. 133, p. 2. Dr. Hajnal Dezsőné, born Mariska Mandel. Obituary and family announcement dated 13 June
+1 NOTE https://epa.oszk.hu/05500/05563/09056/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_133.pdf#page=2
+0 @S547@ SOUR
+1 TITL Debreczen, 9 April 1940, no. 79, p. 5. The married and birth names of Erzsébet and Teréz Mandel
+1 NOTE https://epa.oszk.hu/05500/05568/04726/pdf/EPA05568_debreczen_1940_079.pdf#page=5
+0 @S548@ SOUR
+1 TITL Tiszántúli Független Újság, 9 April 1940, no. 79, p. 5. Names of the widow of Jenő Mandel and the wives of Drs. Jakobovits and Radó
+1 NOTE https://epa.oszk.hu/05500/05552/00551/pdf/EPA05552_tiszantuli_fuggetlen_ujsag_1940_079.pdf#page=5
+0 @S549@ SOUR
+1 TITL Debreczen, 10 September 1940, no. 205, pp. 5 and 7. Lawyer József Jakobovits, his marriage in 1913 and the family notice
+1 NOTE https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=5
+1 NOTE https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=7
+0 @S550@ SOUR
+1 TITL Gábor Rokolya, A polgári közjegyzőség prozopográfiája, vol. 2 (Budapest City Archives, 2025), pp. 495–496. Dr. András Mándi, formerly Mandel. Includes register citations
+1 NOTE https://real.mtak.hu/89915/2/Prozopografia_2_kotet.pdf#page=119
+1 NOTE https://real.mtak.hu/89915/2/Prozopografia_2_kotet.pdf#page=120
+0 @S551@ SOUR
+1 TITL Néplap, 7 November 1954, no. 267, p. 8. Death of Dr. Vilmos Radó and identification of his two sons
+1 NOTE https://epa.oszk.hu/05500/05503/01531/pdf/EPA05503_neplap_1954_267.pdf#page=8
+0 @S552@ SOUR
+1 TITL Névpont, Berényi Béla, family section on Amália Radó, her brother Vilmos and his sons. Indexed preview. Dates need checking against the original registers
+1 NOTE https://nevpont.hu/index.php/palyakep/berenyi-bela-5caf4
+0 @S553@ SOUR
+1 TITL Debrecen Jewish Cemetery, XI / 108 / 11. Jenő Mandel, 1859–1933. Index gives 5 August, age 74, and the Hebrew patronymic
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/186.jpg
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/185.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S554@ SOUR
+1 TITL Debrecen Jewish Cemetery, XI / 109 / 12. The index lists the widow of Jenő Mandel, née Gizella Mandel. The central monument in the photograph names Dr. József Jakobovits
+1 NOTE https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/148.jpg
+1 NOTE https://debrecenizsidotemeto.erda.hu/
+0 @S555@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 10 January 1914, no. 3, p. 3. Two consecutive notices, Fejér and Szőllősy, then Bettelheim and Speizer
+1 NOTE https://epa.oszk.hu/03500/03581/01478/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_003.pdf#page=3
+0 @S556@ SOUR
+1 TITL Zemplén, 10 December 1913, no. 98, p. 3. Engagement of a Sátoraljaújhely savings bank lawyer and Ilonka Speiser of Homonna
+1 NOTE https://epa.oszk.hu/04700/04772/02528/pdf/EPA04772_zemplen_1913_098.pdf#page=3
+0 @S557@ SOUR
+1 TITL Zemplén, 7 January 1914, no. 2, p. 2. Wedding planned in Miskolc for Dr. Jakab Bettelheim and Ilonka Speizer
+1 NOTE https://epa.oszk.hu/04700/04772/02535/pdf/EPA04772_zemplen_1914_002.pdf#page=2
+0 @S558@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 21 January 1914, no. 6, p. 4. Rental notice signed with the address of senior lawyer Dr. Jakab Bettelheim
+1 NOTE https://epa.oszk.hu/03500/03581/01481/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_006.pdf#page=4
+0 @S559@ SOUR
+1 TITL Zemplén, 8 February 1913, no. 12, p. 5. Arthur Szőllősy advertises an auction of his 1912 Tokaj wine at Szemszúró
+1 NOTE https://epa.oszk.hu/04700/04772/02442/pdf/EPA04772_zemplen_1913_012.pdf#page=5
+0 @S560@ SOUR
+1 TITL Zemplén, 3 January 1912, no. 1, p. 3. Soup kitchen contributions include Tivadar Szőllősy
+1 NOTE https://epa.oszk.hu/04700/04772/02329/pdf/EPA04772_zemplen_1912_001.pdf#page=3
+0 @S561@ SOUR
+1 TITL Hungarian National Archives, Derecske, Jewish marriages X 5370, 50/1 and 50/3. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27637
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27641
+0 @S562@ SOUR
+1 TITL Hungarian National Archives, Derecske, Jewish deaths X 5370, 50/1 and 50/3. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27638
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27642
+0 @S563@ SOUR
+1 TITL Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entries 105 and 420, pp. 166–167 and 482–484. Derecske and Sátoraljaújhely, holdings and gaps
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=168
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=169
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=484
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=485
+1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=486
+0 @S564@ SOUR
+1 TITL Zemplén, 13 June 1908, no. 48, p. 3. Appointment of Dr. Jakab Bettelheim as the second counsel to the Sátoraljaújhely savings bank. Identity under review
+1 NOTE https://epa.oszk.hu/04700/04772/01964/pdf/EPA04772_zemplen_1908_048.pdf#page=3
+0 @S565@ SOUR
+1 TITL Zemplén, 13 December 1913, no. 99, p. 4. List naming senior Dr. Jakab Bettelheim, Dr. György Bettelheim and Arthur Szőllősy
+1 NOTE https://epa.oszk.hu/04700/04772/02529/pdf/EPA04772_zemplen_1913_099.pdf#page=4
+0 @S566@ SOUR
+1 TITL Tiszántúli Népszava, 9 June 1945, no. 85, p. 2. Dr. Vilmos Radó resumes medical practice in Debrecen
+1 NOTE https://epa.oszk.hu/05500/05534/00083/pdf/EPA05534_tiszantuli_nepszava_1945_085.pdf#page=2
+0 @S567@ SOUR
+1 TITL Tiszántúli Néplap, 24 April 1949, no. 94, p. 8. Dr. Vilmos Radó, municipal physician and obstetrician
+1 NOTE https://epa.oszk.hu/05500/05502/00295/pdf/EPA05502_tiszantuli_neplap_1949_094.pdf#page=8
+0 @S568@ SOUR
+1 TITL Emlékháló, Debreceni áldozatok, entry 77. Dr. Vilmos Radó. The statement of non-return conflicts with postwar records
+1 NOTE https://emlekhalo.webnode.hu/debreceni-aldozatok/
+0 @S569@ SOUR
+1 TITL Semmelweis Egyetem Baráti Köre, Berényi Béla. Portrait and biography of the oral surgeon
+1 NOTE https://semmelweis.hu/baratikor/galeria/teljes-nevlista/berenyi-bela/
+1 NOTE https://semmelweis.hu/baratikor/files/2022/06/198_11.jpg
+0 @S570@ SOUR
+1 TITL Semmelweis University, Faculty of Dentistry, 50th anniversary volume, p. 216. Béla Berényi, portrait, dates and forced labour in 1941–42
+1 NOTE https://semmelweis.hu/fok/files/2025/05/50-eves_csokkentett.pdf#page=218
 0 TRLR

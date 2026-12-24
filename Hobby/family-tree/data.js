@@ -136,6 +136,7 @@ window.familyArchive = {
     "S414",
     "S415",
     "S398",
+    "S555",
     "S14",
     "S10"
    ],
@@ -181,7 +182,8 @@ window.familyArchive = {
     194,
     210,
     211,
-    213
+    213,
+    307
    ],
    "section": "name"
   },
@@ -196,7 +198,9 @@ window.familyArchive = {
     [
      "Artur Szőllősi",
      "",
-     []
+     [
+      "S539"
+     ]
     ],
     [
      "Arthur Szőllősi",
@@ -283,6 +287,7 @@ window.familyArchive = {
     "Elected to the legal and finance committees of the city council · 26 SEP 1905 · Sátoraljaújhely, Hungary",
     "Reported the carriage collision involving his wife and Paula to the local police · SEP 1906 · Sátoraljaújhely, Hungary",
     "Managing director of the county commercial bank · 31 DEC 1909 · Sátoraljaújhely, Hungary",
+    "Advertised 461 hectolitres from his own 1912 Tokaj harvest at Szemszúró for auction on 25 February · 8 FEB 1913 · Sátoraljaújhely, Hungary",
     "Death · 15 JUL 1915",
     "Lawyer",
     "Bank director",
@@ -294,9 +299,12 @@ window.familyArchive = {
     "The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year.",
     "He and his brother Gyula appear together as liquidators in the Szegi steam mill accounts dated 12 June 1904.",
     "The city council report puts Arthur and József Halász together in requesting a finance committee proposal on staffing. The hotel debate lists Arthur among the speakers against the offer.",
-    "At a bank banquet Arthur presented cashier Nándor Németh with a bond worth 1,000 crowns to mark thirty years of service."
+    "At a bank banquet Arthur presented cashier Nándor Németh with a bond worth 1,000 crowns to mark thirty years of service.",
+    "The 1879 search should cover Derecske as well as Sátoraljaújhely. The Derecske mixed registers contain marriage sections starting at frames 465 and 117. No wedding entry has been verified.",
+    "He signed the offer after a buyer fell behind on payment. The wine had not yet been delivered. The notice gives no result of the auction."
    ],
    "refs": [
+    "S539",
     "S25",
     "S18",
     "S4",
@@ -333,6 +341,10 @@ window.familyArchive = {
     "S443",
     "S447",
     "S523",
+    "S561",
+    "S563",
+    "S559",
+    "S565",
     "S14",
     "S13",
     "S426"
@@ -411,7 +423,9 @@ window.familyArchive = {
     225,
     276,
     277,
-    285
+    285,
+    294,
+    310
    ],
    "section": "weinberger"
   },
@@ -480,7 +494,9 @@ window.familyArchive = {
     "A November 1906 contribution list gives Fejér Elemérné at Nagymihály. This predates Ilona’s 1914 wedding and cannot document her married name.",
     "An August 1928 guest list pairs Fejér Elemérné and Fejér Andorné. Other households used the same names. The list gives no birth surnames, family ties or identifying addresses.",
     "In addition to 417/3 from frame 210, the archive lists mixed registers 417/11 and 417/20 for the period of Ilona’s likely birth. None of the three entries in the catalogue identifies her parents.",
-    "The report on the 1906 carriage accident names Tivadar’s mother and sister Paula. It gives no evidence about Ilona’s mother."
+    "The report on the 1906 carriage accident names Tivadar’s mother and sister Paula. It gives no evidence about Ilona’s mother.",
+    "A second engagement notice on 10 January 1914 calls her Ilonka and places her in Sátoraljaújhely. The first part of the printed surname is indistinct. The next paragraph belongs to the Bettelheim wedding.",
+    "The inventory lists Sephardic, Orthodox and Status Quo birth records around 1890–91. Use all three without assuming a congregation. Check the original entry for her mother’s name."
    ],
    "refs": [
     "S14",
@@ -501,6 +517,8 @@ window.familyArchive = {
     "S442",
     "S446",
     "S523",
+    "S555",
+    "S563",
     "S10"
    ],
    "parents": [
@@ -525,7 +543,9 @@ window.familyArchive = {
     "Szőllősi Ilona",
     "Fejér Elemérné",
     "Szőllőssy Ilona",
-    "Feyér özv. Elemérné"
+    "Feyér özv. Elemérné",
+    "Szőlősy Ilonka",
+    "Ilonka Szőlősy"
    ],
    "media": [
     1,
@@ -537,7 +557,8 @@ window.familyArchive = {
     49,
     212,
     214,
-    229
+    229,
+    307
    ],
    "section": "wedding"
   },
@@ -1066,6 +1087,7 @@ window.familyArchive = {
     "Engagement to Margit Beer reported in the local press · 13 OCT 1906 · Sátoraljaújhely, Hungary",
     "Sales representative for vineyard supplies in Tokaj-Hegyalja · FEB 1908 · Sátoraljaújhely, Hungary",
     "Resignation as managing director of the merchants’, artisans’ and farmers’ credit cooperative · 8 FEB 1908 · Sátoraljaújhely, Hungary",
+    "Listed among contributors to the soup kitchen · 3 JAN 1912 · Sátoraljaújhely, Hungary",
     "Company director at Budapesti Élelmezési Rt.",
     "Wine wholesaler and sparkling wine producer in Sátoraljaújhely"
    ],
@@ -1106,6 +1128,7 @@ window.familyArchive = {
     "S525",
     "S524",
     "S523",
+    "S560",
     "S18",
     "S425",
     "S426",
@@ -1155,7 +1178,8 @@ window.familyArchive = {
     284,
     285,
     286,
-    287
+    287,
+    311
    ],
    "section": "beer"
   },
@@ -1574,7 +1598,8 @@ window.familyArchive = {
     "Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula.",
     "Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
     "A week after Arthur’s death his widow offered the Szemszúró vineyard for sale, in whole or in part. The outcome is unknown.",
-    "A local relief collection names Szőllösy Arthurné in January 1880, about a year after the engagement. It probably refers to Róza. The wedding date is still unknown."
+    "A local relief collection names Szőllösy Arthurné in January 1880, about a year after the engagement. It probably refers to Róza. The wedding date is still unknown.",
+    "The January 1890 notice lists Róza, her husband Artur and their children together. None of the children is named. This does not identify Ilona’s mother."
    ],
    "refs": [
     "S16",
@@ -1601,6 +1626,9 @@ window.familyArchive = {
     "S428",
     "S447",
     "S518",
+    "S539",
+    "S561",
+    "S563",
     "S13",
     "S23"
    ],
@@ -1619,14 +1647,14 @@ window.familyArchive = {
    "siblings": [
     38,
     40,
-    42,
     44,
+    42,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -1666,7 +1694,8 @@ window.familyArchive = {
     220,
     223,
     279,
-    285
+    285,
+    294
    ],
    "section": "mandel"
   },
@@ -3163,7 +3192,9 @@ window.familyArchive = {
    "notes": [
     "Birth year from two histories. Newspaper ages differ.",
     "The 19 January issue puts him in his 58th year. The 26 January issue places his funeral one day before his father died.",
-    "In June 1879 his Derecske farm advertised tobacco seedlings ready for planting."
+    "In June 1879 his Derecske farm advertised tobacco seedlings ready for planting.",
+    "His family named twelve children and reported his death at 3.45 pm in the 58th year of his life and 37th of marriage. The paper’s introduction instead says 48th year. The funeral was set for 3 pm on 16 January at the Jewish cemetery.",
+    "The archive lists Derecske death registers on A3413 and A3414. Check January 1890 for the age, parents and spouse in the original entry."
    ],
    "refs": [
     "S23",
@@ -3175,7 +3206,13 @@ window.familyArchive = {
     "S180",
     "S181",
     "S253",
+    "S539",
+    "S540",
+    "S562",
+    "S563",
     "S19",
+    "S159",
+    "S160",
     "S29",
     "S30"
    ],
@@ -3187,7 +3224,18 @@ window.familyArchive = {
     29
    ],
    "children": [
-    13
+    38,
+    40,
+    44,
+    42,
+    13,
+    46,
+    48,
+    52,
+    50,
+    53,
+    285,
+    54
    ],
    "siblings": [
     34,
@@ -3211,7 +3259,10 @@ window.familyArchive = {
     68,
     69,
     70,
-    132
+    132,
+    293,
+    294,
+    295
    ],
    "section": "mandy"
   },
@@ -3257,7 +3308,8 @@ window.familyArchive = {
     "Burial · Jewish Cemetery, Debrecen, Hungary · Plot XIII / 120 / 13."
    ],
    "notes": [
-    "Widow of Jakab Mandel. The death notice says she was in her 68th year."
+    "Widow of Jakab Mandel. The death notice says she was in her 68th year.",
+    "Her announcement as Jakab’s widow names twelve children. The same twelve recur in her own notice in 1904. The list includes both a daughter named Vilma and Márton’s wife Vilma."
    ],
    "refs": [
     "S19",
@@ -3266,6 +3318,8 @@ window.familyArchive = {
     "S159",
     "S160",
     "S169",
+    "S539",
+    "S540",
     "S18"
    ],
    "parents": [
@@ -3275,17 +3329,17 @@ window.familyArchive = {
     28
    ],
    "children": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "siblings": [],
@@ -3301,7 +3355,10 @@ window.familyArchive = {
     17,
     55,
     56,
-    57
+    57,
+    293,
+    294,
+    295
    ],
    "section": "mandel",
    "grave": [
@@ -3322,11 +3379,13 @@ window.familyArchive = {
     "Death · 17 JAN 1890 · Nyírbátor, Hungary",
     "Deputy director of the Nyírbátor savings bank",
     "Birth · Nyírbátor, Hungary",
-    "President of the Nyírbátor Jewish community"
+    "President of the Nyírbátor Jewish community",
+    "Landowner and county committee member"
    ],
    "notes": [
     "In his 83rd year at death. Burial announced for 19 January in Nyírbátor.",
-    "His obituary describes fifty years of daily notes and says he died in the room where he was born. Its heading prints 1889. The issue date, Friday and the family notice support 1890."
+    "His obituary describes fifty years of daily notes and says he died in the room where he was born. Its heading prints 1889. The issue date, Friday and the family notice support 1890.",
+    "His family dates the death to 1 am on 17 January. The funeral was announced for 3 pm on 19 January in the Jewish cemetery. The widowed Johanna Mandel on this list is not identified as a relative of any particular degree."
    ],
    "refs": [
     "S180",
@@ -3334,6 +3393,9 @@ window.familyArchive = {
     "S23",
     "S24",
     "S29",
+    "S539",
+    "S540",
+    "S541",
     "S20",
     "S22",
     "S30",
@@ -3368,7 +3430,9 @@ window.familyArchive = {
     67,
     69,
     70,
-    71
+    71,
+    294,
+    295
    ],
    "section": "mandy"
   },
@@ -3419,7 +3483,9 @@ window.familyArchive = {
     "S21",
     "S22",
     "S24",
-    "S29"
+    "S29",
+    "S539",
+    "S540"
    ],
    "parents": [],
    "partners": [
@@ -3498,6 +3564,8 @@ window.familyArchive = {
     "S189",
     "S246",
     "S270",
+    "S539",
+    "S540",
     "S23",
     "S29",
     "S30",
@@ -3593,7 +3661,9 @@ window.familyArchive = {
     84,
     87,
     125,
-    142
+    142,
+    294,
+    295
    ],
    "section": "mandy"
   },
@@ -3635,6 +3705,7 @@ window.familyArchive = {
     "S188",
     "S189",
     "S21",
+    "S540",
     "S83",
     "S84",
     "S177",
@@ -3692,7 +3763,8 @@ window.familyArchive = {
    "media": [
     79,
     80,
-    81
+    81,
+    295
    ]
   },
   "34": {
@@ -3718,6 +3790,8 @@ window.familyArchive = {
     "S22",
     "S177",
     "S180",
+    "S539",
+    "S540",
     "S20",
     "S23",
     "S24",
@@ -3746,8 +3820,11 @@ window.familyArchive = {
    "media": [
     11,
     63,
-    70
-   ]
+    70,
+    294,
+    295
+   ],
+   "section": "mandel"
   },
   "35": {
    "sex": "M",
@@ -3805,6 +3882,8 @@ window.familyArchive = {
     "S177",
     "S180",
     "S187",
+    "S539",
+    "S540",
     "S20",
     "S23",
     "S24",
@@ -3845,7 +3924,9 @@ window.familyArchive = {
     34,
     63,
     70,
-    76
+    76,
+    294,
+    295
    ],
    "section": "mandy"
   },
@@ -3861,12 +3942,18 @@ window.familyArchive = {
    "events": [
     "Landowner"
    ],
-   "notes": [],
+   "notes": [
+    "His father’s family listed his wife as Zseni Spiegel. The 1928 notice calls her Jenny Spiegel, widow of József Mandel. Their children planned a joint burial in Nyírbátor and said their father had died fourteen years earlier."
+   ],
    "refs": [
     "S21",
     "S22",
     "S177",
     "S180",
+    "S539",
+    "S540",
+    "S542",
+    "S543",
     "S20",
     "S23",
     "S24",
@@ -3877,8 +3964,14 @@ window.familyArchive = {
     30,
     31
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    639
+   ],
+   "children": [
+    640,
+    642,
+    644
+   ],
    "siblings": [
     34,
     28,
@@ -3892,8 +3985,12 @@ window.familyArchive = {
    "media": [
     11,
     63,
-    70
-   ]
+    70,
+    294,
+    295,
+    296
+   ],
+   "section": "mandel"
   },
   "37": {
    "sex": "F",
@@ -3907,7 +4004,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S21"
+    "S21",
+    "S540"
    ],
    "parents": [],
    "partners": [
@@ -3920,7 +4018,10 @@ window.familyArchive = {
     "Sternberg Amália",
     "Mandel Mórné"
    ],
-   "media": []
+   "media": [
+    295
+   ],
+   "section": "mandel"
   },
   "38": {
    "sex": "M",
@@ -3933,13 +4034,21 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family."
+    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.",
+    "Another household included Vilma, widow of Márton Martos, in 1928. The 1890 and 1904 notices call this man Márton Mandel. A common couple is possible but no surname change has been established."
    ],
    "refs": [
     "S19",
-    "S307"
+    "S307",
+    "S542",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -3947,19 +4056,24 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
-   "other": [],
+   "other": [
+    [
+     641,
+     "Possible match"
+    ]
+   ],
    "queries": [
     "Mandel Márton"
    ],
@@ -3967,8 +4081,11 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    293,
+    296
+   ],
+   "section": "mandel"
   },
   "39": {
    "sex": "F",
@@ -3982,11 +4099,14 @@ window.familyArchive = {
    "events": [],
    "notes": [
     "Wife of Márton, born Mandel.",
-    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family."
+    "Adjacent graves bear the names Martos Márton and Martos Mártonné Mandel Vilma. No verified change from Mandel to Martos connects this pair to the family.",
+    "Compare Jenny Spiegel’s daughter Vilma, widow of Márton Martos in 1928. The names alone do not yet establish that these two women were one person."
    ],
    "refs": [
     "S19",
-    "S307"
+    "S307",
+    "S539",
+    "S542"
    ],
    "parents": [],
    "partners": [
@@ -3994,7 +4114,12 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [],
-   "other": [],
+   "other": [
+    [
+     640,
+     "Possible match"
+    ]
+   ],
    "queries": [
     "Mandel Vilma",
     "Mandel Mártonné"
@@ -4002,8 +4127,11 @@ window.familyArchive = {
    "media": [
     17,
     55,
-    56
-   ]
+    56,
+    293,
+    296
+   ],
+   "section": "mandel"
   },
   "40": {
    "sex": "F",
@@ -4017,9 +4145,15 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4027,16 +4161,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4048,8 +4182,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    293
+   ],
+   "section": "mandel"
   },
   "41": {
    "sex": "M",
@@ -4074,7 +4210,8 @@ window.familyArchive = {
    "refs": [
     "S19",
     "S160",
-    "S188"
+    "S188",
+    "S539"
    ],
    "parents": [],
    "partners": [
@@ -4090,7 +4227,8 @@ window.familyArchive = {
    "media": [
     17,
     55,
-    56
+    56,
+    293
    ],
    "section": "mandel"
   },
@@ -4106,9 +4244,15 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4116,16 +4260,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
     44,
+    13,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4136,8 +4280,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    293
+   ],
+   "section": "mandel"
   },
   "43": {
    "sex": "F",
@@ -4151,7 +4297,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S539"
    ],
    "parents": [],
    "partners": [
@@ -4167,8 +4314,10 @@ window.familyArchive = {
    "media": [
     17,
     55,
-    56
-   ]
+    56,
+    293
+   ],
+   "section": "mandel"
   },
   "44": {
    "sex": "F",
@@ -4183,9 +4332,15 @@ window.familyArchive = {
    "notes": [],
    "refs": [
     "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160",
     "S35"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4193,16 +4348,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
     42,
+    13,
     46,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4214,8 +4369,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    293
+   ],
+   "section": "mandel"
   },
   "45": {
    "sex": "M",
@@ -4229,7 +4386,8 @@ window.familyArchive = {
      "Albert Goldhammer",
      "Earlier surname",
      [
-      "S36"
+      "S36",
+      "S539"
      ]
     ]
    ],
@@ -4237,10 +4395,13 @@ window.familyArchive = {
     "Birth · 1852 · Hajdúböszörmény, Hungary",
     "Surname change from Goldhammer to Gerő · 1890 · Ministry decree 94526/1890."
    ],
-   "notes": [],
+   "notes": [
+    "In January 1890 the family still used Albert Goldhammer for Anna’s husband, the same year as the decree changing his surname to Gerő."
+   ],
    "refs": [
     "S19",
     "S36",
+    "S539",
     "S35"
    ],
    "parents": [],
@@ -4259,8 +4420,10 @@ window.familyArchive = {
    "media": [
     17,
     55,
-    56
-   ]
+    56,
+    293
+   ],
+   "section": "mandel"
   },
   "46": {
    "sex": "M",
@@ -4274,9 +4437,15 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4284,16 +4453,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     48,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4304,8 +4473,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    294
+   ],
+   "section": "mandel"
   },
   "47": {
    "sex": "F",
@@ -4336,7 +4507,8 @@ window.familyArchive = {
     17,
     55,
     56
-   ]
+   ],
+   "section": "mandel"
   },
   "48": {
    "sex": "F",
@@ -4359,9 +4531,15 @@ window.familyArchive = {
     "Listed as widow of Ernő Popper."
    ],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4369,16 +4547,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
-    50,
     52,
-    285,
+    50,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4390,8 +4568,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    294
+   ],
+   "section": "mandel"
   },
   "49": {
    "sex": "M",
@@ -4405,7 +4585,8 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S539"
    ],
    "parents": [],
    "partners": [
@@ -4418,8 +4599,10 @@ window.familyArchive = {
     "Popper Ernő"
    ],
    "media": [
-    17
-   ]
+    17,
+    294
+   ],
+   "section": "mandel"
   },
   "50": {
    "sex": "F",
@@ -4435,9 +4618,15 @@ window.familyArchive = {
     "Wife of Dr. Miklós Berkovits."
    ],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4445,16 +4634,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
     52,
-    285,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4466,8 +4655,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
-   ]
+    56,
+    294
+   ],
+   "section": "mandel"
   },
   "51": {
    "sex": "M",
@@ -4504,7 +4695,8 @@ window.familyArchive = {
     "S159",
     "S160",
     "S458",
-    "S58"
+    "S58",
+    "S539"
    ],
    "parents": [],
    "partners": [
@@ -4523,7 +4715,8 @@ window.familyArchive = {
     17,
     55,
     56,
-    230
+    230,
+    294
    ],
    "section": "mandel"
   },
@@ -4540,7 +4733,8 @@ window.familyArchive = {
    "notes": [
     "A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York.",
     "The 1905 New York directory places a carrier named Bert Mandel at 172 East End Avenue, a possible reading of Kornél’s 1904 destination. The entries for that building in 1900 and 1910 do not establish this identification.",
-    "A second lead is Bela J. Mandel, a laundry operator. The 1917 directory separately lists a shoe company officer of the same name. Neither man is linked to Gizella Böhm in these records."
+    "A second lead is Bela J. Mandel, a laundry operator. The 1917 directory separately lists a shoe company officer of the same name. Neither man is linked to Gizella Böhm in these records.",
+    "The 1890 family announcement places Béla between Hermina and Vilma. The married couples appear separately in the 1904 notice. The notices do not locate Béla in New York."
    ],
    "refs": [
     "S19",
@@ -4553,9 +4747,13 @@ window.familyArchive = {
     "S354",
     "S355",
     "S357",
+    "S539",
+    "S18",
+    "S23",
     "S159"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4563,16 +4761,16 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
     50,
-    285,
     53,
+    285,
     54
    ],
    "other": [],
@@ -4586,7 +4784,8 @@ window.familyArchive = {
     56,
     117,
     181,
-    182
+    182,
+    294
    ],
    "section": "mandel"
   },
@@ -4604,23 +4803,29 @@ window.familyArchive = {
     "Listed in the younger generation in 1904. Distinct from the parliamentarian."
    ],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
+    50,
     285,
     54
    ],
@@ -4632,8 +4837,10 @@ window.familyArchive = {
     7,
     17,
     55,
-    57
-   ]
+    57,
+    294
+   ],
+   "section": "mandel"
   },
   "54": {
    "sex": "F",
@@ -4647,9 +4854,15 @@ window.familyArchive = {
    "events": [],
    "notes": [],
    "refs": [
-    "S19"
+    "S19",
+    "S18",
+    "S23",
+    "S539",
+    "S159",
+    "S160"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -4657,17 +4870,17 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
-    285,
-    53
+    50,
+    53,
+    285
    ],
    "other": [],
    "queries": [
@@ -4681,8 +4894,10 @@ window.familyArchive = {
     53,
     55,
     57,
-    151
-   ]
+    151,
+    294
+   ],
+   "section": "mandel"
   },
   "55": {
    "sex": "M",
@@ -8021,6 +8236,7 @@ window.familyArchive = {
     "S180",
     "S248",
     "S250",
+    "S540",
     "S79",
     "S96",
     "S82",
@@ -8061,7 +8277,8 @@ window.familyArchive = {
     128,
     129,
     138,
-    139
+    139,
+    295
    ],
    "section": "nyiregyhaza"
   },
@@ -12860,19 +13077,28 @@ window.familyArchive = {
    ],
    "events": [
     "Birth · 1880 · Pusztaliget",
+    "Listed as the senior lawyer at Főutca 14 in a letting notice · 21 JAN 1914 · Sátoraljaújhely, Hungary",
     "Murdered in the Shoah · 1944 · Auschwitz"
    ],
    "notes": [
     "Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz.",
     "The Budapest memorial records death at Auschwitz in 1944. Yad Vashem 5847990 indexes the same collection. Its summary reports murder while the source status reads missing.",
     "The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab.",
-    "A November 1914 report names Dr. Jakab Bettelheim as secretary of the Jewish soup kitchen association. The identification is likely, pending an address or another identifier."
+    "A November 1914 report names Dr. Jakab Bettelheim as secretary of the Jewish soup kitchen association. The identification is likely, pending an address or another identifier.",
+    "A Sátoraljaújhely savings bank lawyer named Dr. Jakab Bettelheim was engaged to Ilonka Speiser of Homonna. Two newspapers announce their wedding for 11 January 1914 in Miskolc, spelling her name Speizer.",
+    "The engagement does not give the senior designation, unlike a donation list three days later and the Főutca notice. Check the Miskolc marriage entry for the groom’s parents. The bride remains unassigned."
    ],
    "refs": [
     "S126",
     "S116",
     "S417",
     "S529",
+    "S558",
+    "S555",
+    "S556",
+    "S557",
+    "S564",
+    "S565",
     "S122",
     "S124"
    ],
@@ -12890,11 +13116,16 @@ window.familyArchive = {
     "Bettelheim Dr. Jakab Sr.",
     "Bettelheim Dr. Jakab",
     "Bettelheim Jakab Sr.",
-    "Bettelheim Jakab"
+    "Bettelheim Jakab",
+    "Speiser Ilonka",
+    "Speizer Ilonka"
    ],
    "media": [
     48,
-    289
+    289,
+    307,
+    308,
+    309
    ],
    "section": "bettelheim",
    "war": "Murdered in the Shoah · Auschwitz · 1944 · Holocaust Memorial Center 64293"
@@ -15840,9 +16071,13 @@ window.familyArchive = {
     "S159",
     "S160",
     "S306",
-    "S19"
+    "S18",
+    "S19",
+    "S23",
+    "S539"
    ],
    "parents": [
+    28,
     29
    ],
    "partners": [
@@ -15850,15 +16085,15 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    13,
     38,
     40,
-    42,
     44,
+    42,
+    13,
     46,
     48,
-    50,
     52,
+    50,
     53,
     54
    ],
@@ -15870,7 +16105,8 @@ window.familyArchive = {
    "media": [
     55,
     56,
-    57
+    57,
+    294
    ],
    "section": "mandel"
   },
@@ -19141,6 +19377,7 @@ window.familyArchive = {
    "refs": [
     "S266",
     "S267",
+    "S540",
     "S93",
     "S96",
     "S80",
@@ -19277,7 +19514,8 @@ window.familyArchive = {
    ],
    "media": [
     138,
-    139
+    139,
+    295
    ],
    "section": "nyiregyhaza"
   },
@@ -32370,6 +32608,1635 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "kun"
+  },
+  "639": {
+   "sex": "F",
+   "names": [
+    [
+     "Jenny Spiegel",
+     "",
+     [
+      "S542",
+      "S540",
+      "S543"
+     ]
+    ],
+    [
+     "Zseni Spiegel",
+     "Name at birth as printed in her father-in-law’s family notice in 1890.",
+     [
+      "S540"
+     ]
+    ],
+    [
+     "özv. Mandel Józsefné",
+     "Widowed name in Hungarian order. Her family printed her birth name beside it.",
+     [
+      "S542",
+      "S543"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 25 AUG 1928",
+    "Joint burial with her husband announced for 3 pm · 26 AUG 1928 · Nyírbátor, Hungary"
+   ],
+   "notes": [
+    "The 1928 report gives age 86. Her family writes that she was in her 86th year. The same husband, birth surname and Nyírbátor burial link Jenny with Zseni in 1890. No exact birth year is assigned."
+   ],
+   "refs": [
+    "S542",
+    "S540",
+    "S543"
+   ],
+   "parents": [],
+   "partners": [
+    36
+   ],
+   "children": [
+    640,
+    642,
+    644
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Spiegel Jenny",
+    "Spiegel Zseni",
+    "Mandel özv. Józsefné",
+    "Mandel Józsefné"
+   ],
+   "media": [
+    295,
+    296,
+    297
+   ],
+   "section": "spiegel"
+  },
+  "640": {
+   "sex": "F",
+   "names": [
+    [
+     "Vilma Mandel",
+     "",
+     [
+      "S542"
+     ]
+    ],
+    [
+     "özv. Martos Mártonné",
+     "Widowed name as printed by her mother’s family.",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The notice names Vilma as the widow of Márton Martos. Her birth surname follows her parents. The separate Kozma record gives that full name but no parents. Compare the other Vilma married to Márton Mandel."
+   ],
+   "refs": [
+    "S542",
+    "S307",
+    "S540"
+   ],
+   "parents": [
+    36,
+    639
+   ],
+   "partners": [
+    641
+   ],
+   "children": [],
+   "siblings": [
+    642,
+    644
+   ],
+   "other": [
+    [
+     39,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Mandel Vilma",
+    "Martos özv. Mártonné",
+    "Martos Mártonné"
+   ],
+   "media": [
+    296
+   ],
+   "section": "spiegel"
+  },
+  "641": {
+   "sex": "M",
+   "names": [
+    [
+     "Márton Martos",
+     "",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "His name is preserved in his widow’s name. The 1926 Kozma record and the connection with Márton Mandel are possible matches."
+   ],
+   "refs": [
+    "S542",
+    "S307"
+   ],
+   "parents": [],
+   "partners": [
+    640
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     38,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Martos Márton"
+   ],
+   "media": [
+    296
+   ],
+   "section": "spiegel"
+  },
+  "642": {
+   "sex": "F",
+   "names": [
+    [
+     "Gizella Mandel",
+     "",
+     [
+      "S542",
+      "S544",
+      "S546",
+      "S547",
+      "S548",
+      "S550",
+      "S554"
+     ]
+    ],
+    [
+     "özv. Mandel Jenőné",
+     "Widowed name beside her birth name. Also used in two reports of April 1940.",
+     [
+      "S544",
+      "S547",
+      "S548",
+      "S554"
+     ]
+    ],
+    [
+     "Gizella Mándi",
+     "Parenthetical form in her son’s biography. Her own change of surname is unconfirmed.",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Both she and her husband used Mandel. She was the daughter of Jenny Spiegel and József Mandel, distinct from Jakab’s daughter Gizella who married Gyula Mandel.",
+    "The Debrecen index gives 4 April 1954 for a widow of the same name, but the Hebrew year reads 5704. The photograph shows the memorial of her son-in-law Dr. József Jakobovits. The date is not assigned here."
+   ],
+   "refs": [
+    "S542",
+    "S544",
+    "S546",
+    "S547",
+    "S548",
+    "S550",
+    "S554",
+    "S540"
+   ],
+   "parents": [
+    36,
+    639
+   ],
+   "partners": [
+    643
+   ],
+   "children": [
+    652,
+    646,
+    648,
+    650
+   ],
+   "siblings": [
+    640,
+    644
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Gizella",
+    "Mandel özv. Jenőné",
+    "Mándi Gizella",
+    "Mandel Jenőné"
+   ],
+   "media": [
+    296,
+    297,
+    298,
+    302,
+    303,
+    305
+   ],
+   "section": "spiegel"
+  },
+  "643": {
+   "sex": "M",
+   "names": [
+    [
+     "Jenő Mandel",
+     "",
+     [
+      "S553",
+      "S544",
+      "S542",
+      "S546",
+      "S550"
+     ]
+    ],
+    [
+     "יעקב בן ישראל",
+     "Hebrew name in the Debrecen cemetery index. The given name of his father is not enough to assign a civil identity.",
+     [
+      "S553"
+     ]
+    ],
+    [
+     "Yaakov ben Yisrael",
+     "Transliteration of the Hebrew name in the index.",
+     [
+      "S553"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1859",
+    "Death · 5 AUG 1933",
+    "Burial · 6 AUG 1933 · Jewish Cemetery, Debrecen, Hungary · Announced for noon. Cemetery section XI, row 108, grave 11.",
+    "Landowner and former director of the Tiszántúli Mezőgazdák Szövetkezete"
+   ],
+   "notes": [
+    "His mother-in-law’s newspaper obituary calls him her son. The attached family notice identifies him as her daughter Gizella’s husband. Her son-in-law is distinct from Dr. Jenő Mandel, husband of Éva Mandel."
+   ],
+   "refs": [
+    "S553",
+    "S544",
+    "S542",
+    "S546",
+    "S550"
+   ],
+   "parents": [],
+   "partners": [
+    642
+   ],
+   "children": [
+    652,
+    646,
+    648,
+    650
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Jenő"
+   ],
+   "media": [
+    296,
+    297,
+    298,
+    299,
+    300,
+    302
+   ],
+   "grave": [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/186.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/185.jpg"
+   ],
+   "section": "spiegel"
+  },
+  "644": {
+   "sex": "F",
+   "names": [
+    [
+     "Matild Mandel",
+     "",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Listed as Matild, daughter of the widow of József Mandel and wife of Miksa Lázár. Surname from the parents’ names."
+   ],
+   "refs": [
+    "S542",
+    "S540"
+   ],
+   "parents": [
+    36,
+    639
+   ],
+   "partners": [
+    645
+   ],
+   "children": [],
+   "siblings": [
+    640,
+    642
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Matild",
+    "Lázár Miksané"
+   ],
+   "media": [
+    296
+   ],
+   "section": "spiegel"
+  },
+  "645": {
+   "sex": "M",
+   "names": [
+    [
+     "Miksa Lázár",
+     "",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S542"
+   ],
+   "parents": [],
+   "partners": [
+    644
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Lázár Miksa"
+   ],
+   "media": [
+    296
+   ],
+   "section": "spiegel"
+  },
+  "646": {
+   "sex": "F",
+   "names": [
+    [
+     "Mariska Mandel",
+     "",
+     [
+      "S546",
+      "S545"
+     ]
+    ],
+    [
+     "Dr. Hajnal Dezsőné",
+     "Married name in her death notice.",
+     [
+      "S546"
+     ]
+    ],
+    [
+     "Hajnal Dezsőné",
+     "Married form in the list of Jenny Spiegel’s grandchildren, with her husband’s title.",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 13 JUN 1933 · Debrecen, Hungary",
+    "Jewish funeral announced for 11 am · 15 JUN 1933 · Debrecen, Hungary"
+   ],
+   "notes": [
+    "The report gives her age as 40 and describes 23 years of marriage. She died on Tuesday at 11 pm. The notice of 13 June identifies both parents as living. Her father died in August."
+   ],
+   "refs": [
+    "S546",
+    "S545",
+    "S542",
+    "S544",
+    "S550"
+   ],
+   "parents": [
+    643,
+    642
+   ],
+   "partners": [
+    647
+   ],
+   "children": [],
+   "siblings": [
+    652,
+    648,
+    650
+   ],
+   "other": [
+    [
+     660,
+     "Brother-in-law"
+    ]
+   ],
+   "queries": [
+    "Mandel Mariska",
+    "Hajnal Dr. Dezsőné",
+    "Hajnal Dezsőné"
+   ],
+   "media": [
+    297,
+    301,
+    302
+   ],
+   "section": "spiegel"
+  },
+  "647": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Dezső Hajnal",
+     "",
+     [
+      "S545",
+      "S546",
+      "S544"
+     ]
+    ]
+   ],
+   "events": [
+    "Dentist · Debrecen, Hungary"
+   ],
+   "notes": [
+    "His wife’s notice names Jakab Hochfelder as her father-in-law. No source here dates a change of surname for Dezső or supplies his birth name."
+   ],
+   "refs": [
+    "S545",
+    "S546",
+    "S544"
+   ],
+   "parents": [
+    659
+   ],
+   "partners": [
+    646
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hajnal Dr. Dezső",
+    "Hajnal Dezső"
+   ],
+   "media": [
+    298,
+    301,
+    302
+   ],
+   "section": "spiegel"
+  },
+  "648": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Mandel",
+     "",
+     [
+      "S547",
+      "S548",
+      "S549",
+      "S544",
+      "S546"
+     ]
+    ],
+    [
+     "Böske Mandel",
+     "Familiar name in her sister’s and father’s notices.",
+     [
+      "S546",
+      "S544"
+     ]
+    ],
+    [
+     "Dr. Jakobovits Józsefné",
+     "Married name in the April 1940 reports and in her grandmother’s obituary.",
+     [
+      "S548",
+      "S542"
+     ]
+    ],
+    [
+     "Jakobovits Józsefné",
+     "Married name printed without the title.",
+     [
+      "S547"
+     ]
+    ],
+    [
+     "özv. Dr. Jakobovits Józsefné",
+     "Widowed name beside Mandel Erzsébet in September 1940.",
+     [
+      "S549"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S547",
+    "S548",
+    "S549",
+    "S544",
+    "S546",
+    "S542",
+    "S550"
+   ],
+   "parents": [
+    643,
+    642
+   ],
+   "partners": [
+    649
+   ],
+   "children": [],
+   "siblings": [
+    652,
+    646,
+    650
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Erzsébet",
+    "Mandel Böske",
+    "Jakobovits Dr. Józsefné",
+    "Jakobovits Józsefné",
+    "Jakobovits özv. Dr. Józsefné",
+    "Jakobovits özv. Józsefné"
+   ],
+   "media": [
+    297,
+    298,
+    302,
+    303,
+    304
+   ],
+   "section": "spiegel"
+  },
+  "649": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. József Jakobovits",
+     "",
+     [
+      "S549",
+      "S546",
+      "S544",
+      "S548",
+      "S554"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1883 · Debrecen, Hungary",
+    "Death · 8 SEP 1940",
+    "Lawyer and honorary chief counsel to the city · Debrecen, Hungary"
+   ],
+   "notes": [
+    "The 10 September report says he died on Sunday evening and dates his marriage to 1913. The family announced the funeral for 10 September. His central monument is visible on the photograph indexed for his mother-in-law."
+   ],
+   "refs": [
+    "S549",
+    "S546",
+    "S544",
+    "S548",
+    "S554",
+    "S547"
+   ],
+   "parents": [],
+   "partners": [
+    648
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Jakobovits Dr. József",
+    "Jakobovits József"
+   ],
+   "media": [
+    298,
+    302,
+    303,
+    304,
+    305
+   ],
+   "section": "spiegel"
+  },
+  "650": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Mandel",
+     "",
+     [
+      "S547",
+      "S548",
+      "S546",
+      "S544"
+     ]
+    ],
+    [
+     "Terka Mandel",
+     "Familiar name beside her husband’s name in June 1933.",
+     [
+      "S546",
+      "S544"
+     ]
+    ],
+    [
+     "Dr. Radó Vilmosné",
+     "Married name in the April 1940 report.",
+     [
+      "S548"
+     ]
+    ],
+    [
+     "Radó Vilmosné",
+     "Married form without the title.",
+     [
+      "S547"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S547",
+    "S548",
+    "S546",
+    "S544",
+    "S550",
+    "S551",
+    "S552"
+   ],
+   "parents": [
+    643,
+    642
+   ],
+   "partners": [
+    651
+   ],
+   "children": [
+    663,
+    662
+   ],
+   "siblings": [
+    652,
+    646,
+    648
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Teréz",
+    "Mandel Terka",
+    "Radó Dr. Vilmosné",
+    "Radó Vilmosné"
+   ],
+   "media": [
+    298,
+    302,
+    303
+   ],
+   "section": "spiegel"
+  },
+  "651": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Vilmos Radó",
+     "",
+     [
+      "S552",
+      "S551",
+      "S546",
+      "S544",
+      "S548"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 MAY 1890 · Nagybánya (Baia Mare), now Romania",
+    "Announced that he had resumed his medical practice · 9 JUN 1945 · Debrecen, Hungary",
+    "Advertised his private practice as a municipal physician, obstetrician and gynaecologist · 24 APR 1949 · Debrecen, Hungary",
+    "Death · 6 NOV 1954 · Budapest, Hungary",
+    "District medical officer in Debrecen, previously in Hajdúszoboszló"
+   ],
+   "notes": [
+    "Néplap reports his death in Budapest overnight before Saturday, age 64. The indexed family biography gives the exact dates. His sons are named in two generations of family reports.",
+    "Emlékháló 77 says he did not return. Two notices place him in medical practice after the war. The 1954 death report names both sons, also named in 1933. Deportation and route remain unverified."
+   ],
+   "refs": [
+    "S552",
+    "S551",
+    "S546",
+    "S544",
+    "S548",
+    "S566",
+    "S567",
+    "S568",
+    "S547"
+   ],
+   "parents": [
+    665,
+    664
+   ],
+   "partners": [
+    650
+   ],
+   "children": [
+    663,
+    662
+   ],
+   "siblings": [
+    666
+   ],
+   "other": [],
+   "queries": [
+    "Radó Dr. Vilmos",
+    "Radó Vilmos"
+   ],
+   "media": [
+    298,
+    302,
+    303,
+    306,
+    312,
+    313
+   ],
+   "war": "Survived the Shoah · postwar medical notices and 1954 death report. Deportation unverified.",
+   "section": "spiegel"
+  },
+  "652": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. András Mándi",
+     "",
+     [
+      "S550",
+      "S544",
+      "S546",
+      "S542"
+     ]
+    ],
+    [
+     "András Mandel",
+     "Birth surname. The notarial biography dates the change to 1913.",
+     [
+      "S550"
+     ]
+    ],
+    [
+     "Dr. András Mándy",
+     "Spelling in the account of his grandmother’s death. The 1933 announcement and his biography give Mándi.",
+     [
+      "S542"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 11 MAR 1890 · Máramarossziget (Sighetu Marmației), now Romania",
+    "Surname change from Mandel to Mándi · 1913",
+    "Royal notary · FROM 1933 TO 1947 · Hajdúnánás, Hungary",
+    "Notary · FROM 1947 TO 1949 · Debrecen, Hungary",
+    "Death · 14 MAR 1949 · Debrecen, Hungary"
+   ],
+   "notes": [
+    "Son of Jenő Mandel and Gizella Mandel. The notarial biography cites the original Debrecen death entry 432/1949. His grandmother’s 1928 obituary spells his surname Mándy."
+   ],
+   "refs": [
+    "S550",
+    "S544",
+    "S546",
+    "S542"
+   ],
+   "parents": [
+    643,
+    642
+   ],
+   "partners": [
+    653,
+    654,
+    655
+   ],
+   "children": [],
+   "siblings": [
+    646,
+    648,
+    650
+   ],
+   "other": [],
+   "queries": [
+    "Mándi Dr. András",
+    "Mandel András",
+    "Mándy Dr. András",
+    "Mándi András",
+    "Mándy András"
+   ],
+   "media": [
+    297,
+    298,
+    302
+   ],
+   "section": "spiegel"
+  },
+  "653": {
+   "sex": "F",
+   "names": [
+    [
+     "Alice Gál",
+     "",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "First wife of Dr. András Mándi. The published biography reports a divorce before his 1929 marriage."
+   ],
+   "refs": [
+    "S550"
+   ],
+   "parents": [
+    656
+   ],
+   "partners": [
+    652
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gál Alice",
+    "Mándi Dr. Andrásné",
+    "Mándi Andrásné"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "654": {
+   "sex": "F",
+   "names": [
+    [
+     "Rózsa Rády",
+     "",
+     [
+      "S550",
+      "S544",
+      "S546"
+     ]
+    ],
+    [
+     "irályi Rózsa Rády",
+     "The biography uses the territorial designation irályi with Rády Rózsa.",
+     [
+      "S550"
+     ]
+    ],
+    [
+     "Dódi Rády",
+     "Familiar name. The 1933 family notices identify her as András’s wife.",
+     [
+      "S546",
+      "S544"
+     ]
+    ],
+    [
+     "Dr. Mándi Andrásné",
+     "Married form printed with the name Rády Dódi.",
+     [
+      "S544"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The biography names his second wife as Rózsa and cites marriage 412/1929, Budapest VIII. The family called her Dódi in June and August 1933. Their divorce came in 1935."
+   ],
+   "refs": [
+    "S550",
+    "S544",
+    "S546"
+   ],
+   "parents": [
+    657
+   ],
+   "partners": [
+    652
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Rády Rózsa",
+    "Rády irályi Rózsa",
+    "Rády Dódi",
+    "Mándi Dr. Andrásné",
+    "Mándi Andrásné",
+    "irályi Rády Rózsa",
+    "Dr. Mándi Andrásné Rády Dódi"
+   ],
+   "media": [
+    298,
+    302
+   ],
+   "section": "spiegel"
+  },
+  "655": {
+   "sex": "F",
+   "names": [
+    [
+     "Sarolta Hanák",
+     "",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Previously married to György Bajnay. The biography cites Hajdúnánás marriage entry 92/1935 for her marriage to András Mándi."
+   ],
+   "refs": [
+    "S550"
+   ],
+   "parents": [],
+   "partners": [
+    658,
+    652
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hanák Sarolta",
+    "Bajnay Györgyné",
+    "Mándi Dr. Andrásné",
+    "Mándi Andrásné"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "656": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Béla Gál",
+     "",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [
+    "Chief city attorney · Gyulafehérvár (Alba Iulia), now Romania"
+   ],
+   "notes": [],
+   "refs": [
+    "S550"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    653
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gál Dr. Béla",
+    "Gál Béla"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "657": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Rády",
+     "",
+     [
+      "S550"
+     ]
+    ],
+    [
+     "irályi Béla Rády",
+     "Name with the territorial designation as cited in the biography’s source list.",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [
+    "Chief veterinary officer"
+   ],
+   "notes": [],
+   "refs": [
+    "S550"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    654
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Rády Béla",
+    "Rády irályi Béla",
+    "irályi Rády Béla"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "658": {
+   "sex": "M",
+   "names": [
+    [
+     "György Bajnay",
+     "",
+     [
+      "S550"
+     ]
+    ]
+   ],
+   "events": [
+    "Lawyer · Debrecen, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S550"
+   ],
+   "parents": [],
+   "partners": [
+    655
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bajnay György"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "659": {
+   "sex": "M",
+   "names": [
+    [
+     "Jakab Hochfelder",
+     "",
+     [
+      "S546"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as Mariska Mandel’s father-in-law. The announcement gives no surname history for the Hajnal family."
+   ],
+   "refs": [
+    "S546"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    647
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hochfelder Jakab"
+   ],
+   "media": [
+    302
+   ],
+   "section": "spiegel"
+  },
+  "660": {
+   "sex": "M",
+   "names": [
+    [
+     "Arthur Hajnal",
+     "",
+     [
+      "S546"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Mariska’s family calls Arthur her brother-in-law. His relationship to Dezső is shown through that description. No parents are assigned.",
+    "The shared surname suggests that Arthur was Dezső’s brother. The exact relationship beyond the in-law designation needs confirmation."
+   ],
+   "refs": [
+    "S546"
+   ],
+   "parents": [],
+   "partners": [
+    661
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     646,
+     "Sister-in-law"
+    ]
+   ],
+   "queries": [
+    "Hajnal Arthur"
+   ],
+   "media": [
+    302
+   ],
+   "section": "spiegel"
+  },
+  "661": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Pálfy",
+     "",
+     [
+      "S546"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S546"
+   ],
+   "parents": [],
+   "partners": [
+    660
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Pálfy Ilona",
+    "Hajnal Arthurné"
+   ],
+   "media": [
+    302
+   ],
+   "section": "spiegel"
+  },
+  "662": {
+   "sex": "M",
+   "names": [
+    [
+     "István Radó",
+     "",
+     [
+      "S552",
+      "S551",
+      "S544"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 3 OCT 1919 · Hajdúszoboszló, Hungary",
+    "Death · 11 JUL 1973 · Slano, Yugoslavia (now Croatia)",
+    "Journalist and first editor of Néplap"
+   ],
+   "notes": [
+    "The indexed family biography supplies dates. The newspaper names István and György as Vilmos’s sons. Jenő’s family lists both among his grandchildren."
+   ],
+   "refs": [
+    "S552",
+    "S551",
+    "S544",
+    "S546",
+    "S547",
+    "S548"
+   ],
+   "parents": [
+    651,
+    650
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    663
+   ],
+   "other": [],
+   "queries": [
+    "Radó István"
+   ],
+   "media": [
+    306
+   ],
+   "section": "spiegel"
+  },
+  "663": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. György Radó",
+     "",
+     [
+      "S552",
+      "S551",
+      "S544"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1918 · Debrecen, Hungary",
+    "Death · 15 NOV 1998 · Budapest, Hungary",
+    "Physician"
+   ],
+   "notes": [
+    "The indexed biography provides the dates. In 1954 Néplap identified György as a colonel and one of Vilmos’s two sons."
+   ],
+   "refs": [
+    "S552",
+    "S551",
+    "S544",
+    "S546",
+    "S547",
+    "S548"
+   ],
+   "parents": [
+    651,
+    650
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    662
+   ],
+   "other": [],
+   "queries": [
+    "Radó Dr. György",
+    "Radó György"
+   ],
+   "media": [
+    306
+   ],
+   "section": "spiegel"
+  },
+  "664": {
+   "sex": "F",
+   "names": [
+    [
+     "Emília Steinfeld",
+     "",
+     [
+      "S552",
+      "S568"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Named as Vilmos’s mother by Emlékháló. The family section of Béla Berényi’s indexed biography lists her among his grandparents."
+   ],
+   "refs": [
+    "S552",
+    "S568"
+   ],
+   "parents": [],
+   "partners": [
+    665
+   ],
+   "children": [
+    666,
+    651
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Steinfeld Emília",
+    "Radó Dezsőné"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "665": {
+   "sex": "M",
+   "names": [
+    [
+     "Dezső Radó",
+     "",
+     [
+      "S552"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Maternal grandfather in the indexed family biography of Béla Berényi. Original birth and marriage records remain to be checked."
+   ],
+   "refs": [
+    "S552",
+    "S568"
+   ],
+   "parents": [],
+   "partners": [
+    664
+   ],
+   "children": [
+    666,
+    651
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Radó Dezső"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "666": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Radó",
+     "",
+     [
+      "S552",
+      "S546"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 23 MAY 1888 · Nagybánya (Baia Mare), now Romania",
+    "Death · 9 SEP 1975 · Budapest, Hungary"
+   ],
+   "notes": [
+    "The indexed biography of her son identifies Vilmos as her brother. The 1933 family announcement for Mariska lists Dr. István Berényi and his wife without naming the wife."
+   ],
+   "refs": [
+    "S552",
+    "S546",
+    "S568"
+   ],
+   "parents": [
+    665,
+    664
+   ],
+   "partners": [
+    667
+   ],
+   "children": [
+    668
+   ],
+   "siblings": [
+    651
+   ],
+   "other": [],
+   "queries": [
+    "Radó Amália",
+    "Berényi Dr. Istvánné",
+    "Berényi Istvánné"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "667": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. István Berényi",
+     "",
+     [
+      "S552",
+      "S546"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 3 MAY 1886 · Apa, Szatmár County, now Romania",
+    "Death · 22 JAN 1967 · Budapest, Hungary",
+    "Municipal physician, obstetrician and gynaecologist · Debrecen, Hungary"
+   ],
+   "notes": [
+    "Named with his wife in Mariska Mandel’s family announcement. The indexed account of his son’s family supplies the dates and identifies his brother and parents."
+   ],
+   "refs": [
+    "S552",
+    "S546"
+   ],
+   "parents": [
+    670,
+    671
+   ],
+   "partners": [
+    666
+   ],
+   "children": [
+    668
+   ],
+   "siblings": [
+    669
+   ],
+   "other": [],
+   "queries": [
+    "Berényi Dr. István",
+    "Berényi István"
+   ],
+   "media": [
+    302
+   ],
+   "section": "spiegel"
+  },
+  "668": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Béla Berényi",
+     "",
+     [
+      "S570",
+      "S569",
+      "S552"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 26 OCT 1911 · Debrecen, Hungary",
+    "Qualified in medicine · 1935 · Debrecen, Hungary",
+    "Forced labour in the surgical department of the hospital · FROM 1941 TO 1942 · Nagybánya (Baia Mare), now Romania",
+    "Head of oral surgery at the military hospital · 1949 · Budapest, Hungary",
+    "Appointed professor and director of the clinic · 1967 · Budapest, Hungary",
+    "Death · 2 MAY 2005 · Budapest, Hungary",
+    "Oral surgeon"
+   ],
+   "notes": [
+    "The university confirms his dates, career and wartime service. His family relationships come from the indexed Névpont biography and still need a register check."
+   ],
+   "refs": [
+    "S570",
+    "S569",
+    "S552",
+    "S546"
+   ],
+   "parents": [
+    667,
+    666
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Berényi Dr. Béla",
+    "Berényi Béla"
+   ],
+   "media": [
+    314,
+    315
+   ],
+   "war": "Survived the Shoah · forced labour at Nagybánya hospital, 1941–42",
+   "section": "spiegel"
+  },
+  "669": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. László Berényi",
+     "",
+     [
+      "S552"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 23 OCT 1884 · Kismajtény, Szatmár County, now Romania",
+    "Death · 25 JUN 1964 · Debrecen, Hungary",
+    "Senior adviser to the Hungarian State Railways"
+   ],
+   "notes": [
+    "The indexed biography identifies him as István’s brother. The original birth entry remains to be checked."
+   ],
+   "refs": [
+    "S552"
+   ],
+   "parents": [
+    670,
+    671
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    667
+   ],
+   "other": [],
+   "queries": [
+    "Berényi Dr. László",
+    "Berényi László"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "670": {
+   "sex": "M",
+   "names": [
+    [
+     "Sándor Berényi",
+     "",
+     [
+      "S552"
+     ]
+    ],
+    [
+     "Izidor Berényi",
+     "Alternative given name in the biography of Béla Berényi.",
+     [
+      "S552"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Paternal grandfather in the indexed biography. It equates the given names Sándor and Izidor without dating a change."
+   ],
+   "refs": [
+    "S552"
+   ],
+   "parents": [],
+   "partners": [
+    671
+   ],
+   "children": [
+    669,
+    667
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Berényi Sándor",
+    "Berényi Izidor"
+   ],
+   "media": [],
+   "section": "spiegel"
+  },
+  "671": {
+   "sex": "F",
+   "names": [
+    [
+     "Matild Sipos",
+     "",
+     [
+      "S552"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Paternal grandmother in the indexed biography of Béla Berényi. No marriage date has been confirmed."
+   ],
+   "refs": [
+    "S552"
+   ],
+   "parents": [],
+   "partners": [
+    670
+   ],
+   "children": [
+    669,
+    667
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sipos Matild",
+    "Berényi Sándorné"
+   ],
+   "media": [],
+   "section": "spiegel"
   }
  },
  "sources": {
@@ -35923,6 +37790,210 @@ window.familyArchive = {
    [
     "https://archive.org/details/trowsgeneraldire1917trow/page/n684/mode/1up",
     "https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up"
+   ]
+  ],
+  "S539": [
+   "Egyetértés, 17 January 1890, no. 16, p. 5. Family announcement for Jakab Mandel dated 14 January in Derecske. Read across columns 1 and 2",
+   [
+    "https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5"
+   ]
+  ],
+  "S540": [
+   "Egyetértés, 21 January 1890, no. 20, p. 5. Notice dated 18 January in Nyírbátor for Ábrahám Mandel, naming sons and their wives",
+   [
+    "https://epa.oszk.hu/06000/06048/04967/pdf/EPA06048_egyetertes_1890_020.pdf#page=5"
+   ]
+  ],
+  "S541": [
+   "Debreczen, 21 January 1890, no. 14, p. 1. Ábrahám Mandel, landowner and savings bank officer in his 83rd year",
+   [
+    "https://epa.oszk.hu/05500/05565/05254/pdf/EPA05565_debreczen_1890_014.pdf#page=1"
+   ]
+  ],
+  "S542": [
+   "Debreceni Független Újság, 26 August 1928, no. 193, p. 6. Obituary and family notice for the widow of József Mandel, born Jenny Spiegel",
+   [
+    "https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6"
+   ]
+  ],
+  "S543": [
+   "Debreczen, 26 August 1928, no. 193, p. 5. Funeral listing for the widow of József Mandel, age 86",
+   [
+    "https://epa.oszk.hu/05500/05568/01276/pdf/EPA05568_debreczen_1928_193.pdf#page=5"
+   ]
+  ],
+  "S544": [
+   "Debreczeni Független Újság, 6 August 1933, no. 177, p. 8. Jenő Mandel. Report and family notice listing his widow, children, in-laws and grandchildren",
+   [
+    "https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8"
+   ]
+  ],
+  "S545": [
+   "Debreczeni Újság, 27 November 1910, no. 259, p. 7. Weekly engagement list, Dr. Dezső Hajnal and Mariska Mandel",
+   [
+    "https://epa.oszk.hu/05500/05567/04187/pdf/EPA05567_debreczeni_ujsag_1910_259.pdf#page=7"
+   ]
+  ],
+  "S546": [
+   "Debreczeni Független Újság, 14 June 1933, no. 133, p. 2. Dr. Hajnal Dezsőné, born Mariska Mandel. Obituary and family announcement dated 13 June",
+   [
+    "https://epa.oszk.hu/05500/05563/09056/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_133.pdf#page=2"
+   ]
+  ],
+  "S547": [
+   "Debreczen, 9 April 1940, no. 79, p. 5. The married and birth names of Erzsébet and Teréz Mandel",
+   [
+    "https://epa.oszk.hu/05500/05568/04726/pdf/EPA05568_debreczen_1940_079.pdf#page=5"
+   ]
+  ],
+  "S548": [
+   "Tiszántúli Független Újság, 9 April 1940, no. 79, p. 5. Names of the widow of Jenő Mandel and the wives of Drs. Jakobovits and Radó",
+   [
+    "https://epa.oszk.hu/05500/05552/00551/pdf/EPA05552_tiszantuli_fuggetlen_ujsag_1940_079.pdf#page=5"
+   ]
+  ],
+  "S549": [
+   "Debreczen, 10 September 1940, no. 205, pp. 5 and 7. Lawyer József Jakobovits, his marriage in 1913 and the family notice",
+   [
+    "https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=5",
+    "https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=7"
+   ]
+  ],
+  "S550": [
+   "Gábor Rokolya, A polgári közjegyzőség prozopográfiája, vol. 2 (Budapest City Archives, 2025), pp. 495–496. Dr. András Mándi, formerly Mandel. Includes register citations",
+   [
+    "https://real.mtak.hu/89915/2/Prozopografia_2_kotet.pdf#page=119",
+    "https://real.mtak.hu/89915/2/Prozopografia_2_kotet.pdf#page=120"
+   ]
+  ],
+  "S551": [
+   "Néplap, 7 November 1954, no. 267, p. 8. Death of Dr. Vilmos Radó and identification of his two sons",
+   [
+    "https://epa.oszk.hu/05500/05503/01531/pdf/EPA05503_neplap_1954_267.pdf#page=8"
+   ]
+  ],
+  "S552": [
+   "Névpont, Berényi Béla, family section on Amália Radó, her brother Vilmos and his sons. Indexed preview. Dates need checking against the original registers",
+   [
+    "https://nevpont.hu/index.php/palyakep/berenyi-bela-5caf4"
+   ]
+  ],
+  "S553": [
+   "Debrecen Jewish Cemetery, XI / 108 / 11. Jenő Mandel, 1859–1933. Index gives 5 August, age 74, and the Hebrew patronymic",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/186.jpg",
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/185.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S554": [
+   "Debrecen Jewish Cemetery, XI / 109 / 12. The index lists the widow of Jenő Mandel, née Gizella Mandel. The central monument in the photograph names Dr. József Jakobovits",
+   [
+    "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/148.jpg",
+    "https://debrecenizsidotemeto.erda.hu/"
+   ]
+  ],
+  "S555": [
+   "Felsőmagyarországi Hírlap, 10 January 1914, no. 3, p. 3. Two consecutive notices, Fejér and Szőllősy, then Bettelheim and Speizer",
+   [
+    "https://epa.oszk.hu/03500/03581/01478/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_003.pdf#page=3"
+   ]
+  ],
+  "S556": [
+   "Zemplén, 10 December 1913, no. 98, p. 3. Engagement of a Sátoraljaújhely savings bank lawyer and Ilonka Speiser of Homonna",
+   [
+    "https://epa.oszk.hu/04700/04772/02528/pdf/EPA04772_zemplen_1913_098.pdf#page=3"
+   ]
+  ],
+  "S557": [
+   "Zemplén, 7 January 1914, no. 2, p. 2. Wedding planned in Miskolc for Dr. Jakab Bettelheim and Ilonka Speizer",
+   [
+    "https://epa.oszk.hu/04700/04772/02535/pdf/EPA04772_zemplen_1914_002.pdf#page=2"
+   ]
+  ],
+  "S558": [
+   "Felsőmagyarországi Hírlap, 21 January 1914, no. 6, p. 4. Rental notice signed with the address of senior lawyer Dr. Jakab Bettelheim",
+   [
+    "https://epa.oszk.hu/03500/03581/01481/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_006.pdf#page=4"
+   ]
+  ],
+  "S559": [
+   "Zemplén, 8 February 1913, no. 12, p. 5. Arthur Szőllősy advertises an auction of his 1912 Tokaj wine at Szemszúró",
+   [
+    "https://epa.oszk.hu/04700/04772/02442/pdf/EPA04772_zemplen_1913_012.pdf#page=5"
+   ]
+  ],
+  "S560": [
+   "Zemplén, 3 January 1912, no. 1, p. 3. Soup kitchen contributions include Tivadar Szőllősy",
+   [
+    "https://epa.oszk.hu/04700/04772/02329/pdf/EPA04772_zemplen_1912_001.pdf#page=3"
+   ]
+  ],
+  "S561": [
+   "Hungarian National Archives, Derecske, Jewish marriages X 5370, 50/1 and 50/3. Catalogue only",
+   [
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27637",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27641"
+   ]
+  ],
+  "S562": [
+   "Hungarian National Archives, Derecske, Jewish deaths X 5370, 50/1 and 50/3. Catalogue only",
+   [
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27638",
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/27642"
+   ]
+  ],
+  "S563": [
+   "Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entries 105 and 420, pp. 166–167 and 482–484. Derecske and Sátoraljaújhely, holdings and gaps",
+   [
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=168",
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=169",
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=484",
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=485",
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=486"
+   ]
+  ],
+  "S564": [
+   "Zemplén, 13 June 1908, no. 48, p. 3. Appointment of Dr. Jakab Bettelheim as the second counsel to the Sátoraljaújhely savings bank. Identity under review",
+   [
+    "https://epa.oszk.hu/04700/04772/01964/pdf/EPA04772_zemplen_1908_048.pdf#page=3"
+   ]
+  ],
+  "S565": [
+   "Zemplén, 13 December 1913, no. 99, p. 4. List naming senior Dr. Jakab Bettelheim, Dr. György Bettelheim and Arthur Szőllősy",
+   [
+    "https://epa.oszk.hu/04700/04772/02529/pdf/EPA04772_zemplen_1913_099.pdf#page=4"
+   ]
+  ],
+  "S566": [
+   "Tiszántúli Népszava, 9 June 1945, no. 85, p. 2. Dr. Vilmos Radó resumes medical practice in Debrecen",
+   [
+    "https://epa.oszk.hu/05500/05534/00083/pdf/EPA05534_tiszantuli_nepszava_1945_085.pdf#page=2"
+   ]
+  ],
+  "S567": [
+   "Tiszántúli Néplap, 24 April 1949, no. 94, p. 8. Dr. Vilmos Radó, municipal physician and obstetrician",
+   [
+    "https://epa.oszk.hu/05500/05502/00295/pdf/EPA05502_tiszantuli_neplap_1949_094.pdf#page=8"
+   ]
+  ],
+  "S568": [
+   "Emlékháló, Debreceni áldozatok, entry 77. Dr. Vilmos Radó. The statement of non-return conflicts with postwar records",
+   [
+    "https://emlekhalo.webnode.hu/debreceni-aldozatok/"
+   ]
+  ],
+  "S569": [
+   "Semmelweis Egyetem Baráti Köre, Berényi Béla. Portrait and biography of the oral surgeon",
+   [
+    "https://semmelweis.hu/baratikor/galeria/teljes-nevlista/berenyi-bela/",
+    "https://semmelweis.hu/baratikor/files/2022/06/198_11.jpg"
+   ]
+  ],
+  "S570": [
+   "Semmelweis University, Faculty of Dentistry, 50th anniversary volume, p. 216. Béla Berényi, portrait, dates and forced labour in 1941–42",
+   [
+    "https://semmelweis.hu/fok/files/2025/05/50-eves_csokkentett.pdf#page=218"
    ]
   ]
  },
@@ -40335,6 +42406,388 @@ window.familyArchive = {
    "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
    "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up",
    "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-jakab-1.jpg",
+   "title": "Jakab’s children · first column",
+   "date": "17 Jan 1890",
+   "caption": "Amália Nagy names Márton, Sarolta, Anna and Mihály with their spouses. The introduction prints 48th year. The family gives 58th in the continuation.",
+   "ids": [
+    28,
+    29,
+    38,
+    39,
+    40,
+    41,
+    44,
+    45,
+    42,
+    43
+   ],
+   "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-jakab-2.jpg",
+   "title": "Jakab’s children · second column",
+   "date": "17 Jan 1890",
+   "caption": "The column resumes with Mihály’s children, then Róza and Artur Szőllősi, seven more children of Jakab and Amália, Jakab’s father and his four brothers. The funeral was set for 16 January.",
+   "ids": [
+    28,
+    29,
+    13,
+    3,
+    46,
+    48,
+    49,
+    52,
+    50,
+    51,
+    53,
+    285,
+    54,
+    30,
+    34,
+    35,
+    36,
+    32
+   ],
+   "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-abraham-1890.jpg",
+   "title": "A second loss in four days",
+   "date": "21 Jan 1890",
+   "caption": "The family names the newly widowed Amália Nagy and identifies József’s wife as Zseni Spiegel. The notice gives Ábrahám’s date and time of death and the funeral arrangements in Nyírbátor.",
+   "ids": [
+    30,
+    28,
+    29,
+    34,
+    37,
+    35,
+    36,
+    639,
+    32,
+    33,
+    110,
+    351
+   ],
+   "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/06000/06048/04967/pdf/EPA06048_egyetertes_1890_020.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/spiegel-jenny.jpg",
+   "title": "The daughters of Jenny Spiegel",
+   "date": "26 Aug 1928",
+   "caption": "The family lists Vilma, widow of Márton Martos, Gizella with Jenő Mandel, and Matild with Miksa Lázár. They planned to lay their mother beside their father in Nyírbátor.",
+   "ids": [
+    36,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    38,
+    39
+   ],
+   "credit": "Debreceni Független Újság · National Széchényi Library, EPA · PDF p. 6",
+   "url": "https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/spiegel-obituary.jpg",
+   "title": "Son or son-in-law?",
+   "date": "26 Aug 1928",
+   "caption": "The account above the family notice calls Jenő a son. The family’s own list identifies him as Gizella’s husband. The report calls András a notary and spells his name Mándy.",
+   "ids": [
+    639,
+    642,
+    643,
+    652,
+    646,
+    648
+   ],
+   "credit": "Debreceni Független Újság · National Széchényi Library, EPA · PDF p. 6",
+   "url": "https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-jeno-family.jpg",
+   "title": "The family of Jenő Mandel",
+   "date": "6 Aug 1933",
+   "caption": "His widow Gizella names András, Böske and Terka. Their sister Mariska had died in June. Her husband is still listed among the three sons-in-law.",
+   "ids": [
+    643,
+    642,
+    652,
+    648,
+    650,
+    654,
+    647,
+    649,
+    651
+   ],
+   "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 8",
+   "url": "https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-jeno-work.jpg",
+   "title": "The agricultural cooperative",
+   "date": "6 Aug 1933",
+   "caption": "The Debrecen newspaper describes Jenő’s work in agriculture and finance and names the cooperative he directed.",
+   "ids": [
+    643
+   ],
+   "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 8",
+   "url": "https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Grave",
+   "file": "archive/images/mandel-jeno-stone.jpg",
+   "title": "Jenő Mandel · Debrecen",
+   "date": "1859–1933",
+   "caption": "The slab reads Mandel Jenő, 1859–1933. The cemetery index gives section XI, row 108, grave 11.",
+   "ids": [
+    643
+   ],
+   "credit": "Debrecen Jewish Cemetery · ERDA · Photograph 186",
+   "url": "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/186.jpg",
+   "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mariska-engagement.jpg",
+   "title": "The engagement list",
+   "date": "27 Nov 1910",
+   "caption": "The civil registry column pairs Dr. Dezső Hajnal with Mariska Mandel in November 1910.",
+   "ids": [
+    646,
+    647
+   ],
+   "credit": "Debreczeni Újság · National Széchényi Library, EPA · PDF p. 7",
+   "url": "https://epa.oszk.hu/05500/05567/04187/pdf/EPA05567_debreczeni_ujsag_1910_259.pdf#page=7",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mariska-family.jpg",
+   "title": "Mariska’s family in June 1933",
+   "date": "14 Jun 1933",
+   "caption": "The notice identifies Jenő Mandel and his wife as her parents and names her siblings with their spouses. It names Jakab Hochfelder as her father-in-law, Arthur Hajnal as her brother-in-law and Ilona Pálfy as Arthur’s wife.",
+   "ids": [
+    642,
+    643,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    652,
+    654,
+    659,
+    660,
+    661,
+    667
+   ],
+   "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 2",
+   "url": "https://epa.oszk.hu/05500/05563/09056/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_133.pdf#page=2",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-sisters.jpg",
+   "title": "Böske and Terka in the civic record",
+   "date": "9 Apr 1940",
+   "caption": "The report gives the sisters’ full names, Erzsébet Mandel and Teréz Mandel, alongside the married forms Dr. Jakobovits Józsefné and Dr. Radó Vilmosné.",
+   "ids": [
+    642,
+    648,
+    649,
+    650,
+    651
+   ],
+   "credit": "Tiszántúli Független Újság · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/05500/05552/00551/pdf/EPA05552_tiszantuli_fuggetlen_ujsag_1940_079.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/jakobovits-1913.jpg",
+   "title": "A lawyer and a landowner’s daughter",
+   "date": "10 Sep 1940",
+   "caption": "The obituary says the lawyer married Erzsébet Mandel in 1913 and places her father’s estate in Nyírmihálydi.",
+   "ids": [
+    649,
+    648
+   ],
+   "credit": "Debreczen · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Grave",
+   "file": "archive/images/jakobovits-stone.jpg",
+   "title": "The Jakobovits monument",
+   "date": "1883–1940",
+   "caption": "The central inscription identifies Dr. József Jakobovits, lawyer, 1883–1940. The cemetery index attaches this photograph to the entry for Gizella Mandel. The photograph cannot resolve her dates.",
+   "ids": [
+    649,
+    642
+   ],
+   "credit": "Debrecen Jewish Cemetery · ERDA · Photograph 148",
+   "url": "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/148.jpg",
+   "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rado-vilmos.jpg",
+   "title": "A doctor and his two sons",
+   "date": "7 Nov 1954",
+   "caption": "Néplap names the district medical officer’s sons István, the newspaper’s first editor, and Dr. György, a colonel.",
+   "ids": [
+    651,
+    662,
+    663
+   ],
+   "credit": "Néplap · National Széchényi Library, EPA · PDF p. 8",
+   "url": "https://epa.oszk.hu/05500/05503/01531/pdf/EPA05503_neplap_1954_267.pdf#page=8",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-ilonka-1914.jpg",
+   "title": "Two notices, two brides",
+   "date": "10 Jan 1914",
+   "caption": "The first paragraph announces Elemér Fejér’s engagement to Ilonka. The second announces a different wedding in Miskolc. The printed name does not distinguish the two lawyers called Jakab Bettelheim.",
+   "ids": [
+    2,
+    4,
+    214
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/03500/03581/01478/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_003.pdf#page=3",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/speiser-bettelheim.jpg",
+   "title": "A lawyer and a bride from Homonna",
+   "date": "10 Dec 1913",
+   "caption": "The engagement notice identifies the groom by his role at the savings bank. The bride’s surname appears here as Speiser and in the January announcements as Speizer. The groom’s identity needs a register entry.",
+   "ids": [
+    214
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/04700/04772/02528/pdf/EPA04772_zemplen_1913_098.pdf#page=3",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bettelheim-senior.jpg",
+   "title": "Senior counsel’s address",
+   "date": "21 Jan 1914",
+   "caption": "An advertisement gives Főutca 14 as the contact address of senior lawyer Dr. Jakab Bettelheim.",
+   "ids": [
+    214
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/03500/03581/01481/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_006.pdf#page=4",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/arthur-wine.jpg",
+   "title": "The 1912 Tokaj harvest at Szemszúró",
+   "date": "8 Feb 1913",
+   "caption": "Arthur signed this notice for the auction of 461 hectolitres of wine. His buyer had fallen behind on payment. The wine was still in Arthur’s hands.",
+   "ids": [
+    3
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/04700/04772/02442/pdf/EPA04772_zemplen_1913_012.pdf#page=5",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/tivadar-soup.jpg",
+   "title": "A contribution to the soup kitchen",
+   "date": "3 Jan 1912",
+   "caption": "The list of contributors includes Tivadar Szőllősy between Sándor Stern and Dr. Benő Friedman.",
+   "ids": [
+    8
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/04700/04772/02329/pdf/EPA04772_zemplen_1912_001.pdf#page=3",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rado-1945.jpg",
+   "title": "Back in practice",
+   "date": "9 Jun 1945",
+   "caption": "Dr. Vilmos Radó announces his return to practice as a municipal physician and obstetrician at the Steinfeld building in Debrecen.",
+   "ids": [
+    651
+   ],
+   "credit": "Tiszántúli Népszava · National Széchényi Library, EPA · PDF p. 2",
+   "url": "https://epa.oszk.hu/05500/05534/00083/pdf/EPA05534_tiszantuli_nepszava_1945_085.pdf#page=2",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/rado-1949.jpg",
+   "title": "A second postwar notice",
+   "date": "24 Apr 1949",
+   "caption": "The physician at number 59 identifies himself as Dr. Vilmos Radó, an obstetrician and gynaecologist employed by the city.",
+   "ids": [
+    651
+   ],
+   "credit": "Tiszántúli Néplap · National Széchényi Library, EPA · PDF p. 8",
+   "url": "https://epa.oszk.hu/05500/05502/00295/pdf/EPA05502_tiszantuli_neplap_1949_094.pdf#page=8",
+   "license": "Historical document excerpt"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/berenyi-bela.jpg",
+   "title": "Dr. Béla Berényi",
+   "date": "Undated",
+   "caption": "Béla Berényi studied medicine in Debrecen and went on to lead the oral surgery department at the military hospital in Budapest.",
+   "ids": [
+    668
+   ],
+   "credit": "Semmelweis Egyetem Baráti Köre · portrait gallery",
+   "url": "https://semmelweis.hu/baratikor/galeria/teljes-nevlista/berenyi-bela/",
+   "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/berenyi-professor.jpg",
+   "title": "Professor Béla Berényi",
+   "date": "Undated",
+   "caption": "The faculty history records his forced labour in the surgical department at Nagybánya in 1941–42 and his appointment as professor in 1967.",
+   "ids": [
+    668
+   ],
+   "credit": "Semmelweis University · Faculty of Dentistry · 50th anniversary volume, p. 216",
+   "url": "https://semmelweis.hu/fok/files/2025/05/50-eves_csokkentett.pdf#page=218",
+   "license": "Archive photograph · credit retained · rights with original holder"
   }
  ],
  "timeline": [
@@ -41278,7 +43731,7 @@ window.familyArchive = {
     28,
     29
    ],
-   "union": "Married · date unknown",
+   "union": "Married · 37th year in 1890",
    "place": "",
    "date": "",
    "family": 11
@@ -41302,6 +43755,16 @@ window.familyArchive = {
    "place": "",
    "date": "27 July 1858",
    "family": 9
+  },
+  {
+   "ids": [
+    36,
+    639
+   ],
+   "union": "Married by 1890",
+   "place": "",
+   "date": "",
+   "family": 265
   },
   {
    "ids": [
@@ -41352,11 +43815,6 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 14
-  },
-  {
-   "ids": [
-    36
-   ]
   },
   {
    "ids": [
@@ -41999,6 +44457,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    643,
+    642
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 267
+  },
+  {
+   "ids": [
     22
    ]
   },
@@ -42012,6 +44480,36 @@ window.familyArchive = {
    "date": "",
    "family": 152,
    "parentsOnly": true
+  },
+  {
+   "ids": [
+    641,
+    640
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 266
+  },
+  {
+   "ids": [
+    645,
+    644
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 268
+  },
+  {
+   "ids": [
+    670,
+    671
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 282
   },
   {
    "ids": [
@@ -42181,6 +44679,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    665,
+    664
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 280
+  },
+  {
+   "ids": [
     21
    ]
   },
@@ -42344,6 +44852,21 @@ window.familyArchive = {
    "date": "",
    "family": 134,
    "parentsOnly": true
+  },
+  {
+   "ids": [
+    656
+   ]
+  },
+  {
+   "ids": [
+    657
+   ]
+  },
+  {
+   "ids": [
+    659
+   ]
   },
   {
    "ids": [
@@ -42838,6 +45361,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    649,
+    648
+   ],
+   "union": "Married 1913",
+   "place": "",
+   "date": "1913",
+   "family": 270
+  },
+  {
+   "ids": [
     360,
     361
    ],
@@ -42885,6 +45418,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 151
+  },
+  {
+   "ids": [
+    669
+   ]
   },
   {
    "ids": [
@@ -42950,6 +45488,16 @@ window.familyArchive = {
     }
    ],
    "family": 229
+  },
+  {
+   "ids": [
+    667,
+    666
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 281
   },
   {
    "ids": [
@@ -43108,8 +45656,70 @@ window.familyArchive = {
   },
   {
    "ids": [
+    653,
+    652,
+    654,
+    655,
+    658
+   ],
+   "unions": [
+    {
+     "ids": [
+      652,
+      653
+     ],
+     "union": "First marriage · 1914 · divorced",
+     "place": "",
+     "date": "1914",
+     "family": 272
+    },
+    {
+     "ids": [
+      652,
+      654
+     ],
+     "union": "Second marriage · 1929 · divorced 1935 · Budapest VIII",
+     "place": "Budapest VIII, Hungary",
+     "date": "1929",
+     "family": 273
+    },
+    {
+     "ids": [
+      652,
+      655
+     ],
+     "union": "Third marriage · 1935 · Hajdúnánás",
+     "place": "Hajdúnánás, Hungary",
+     "date": "1935",
+     "family": 275
+    },
+    {
+     "ids": [
+      658,
+      655
+     ],
+     "union": "Marriage ended in divorce",
+     "place": "",
+     "date": "",
+     "family": 274
+    }
+   ],
+   "family": 272
+  },
+  {
+   "ids": [
     578
    ]
+  },
+  {
+   "ids": [
+    651,
+    650
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 271
   },
   {
    "ids": [
@@ -43125,6 +45735,26 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 188
+  },
+  {
+   "ids": [
+    647,
+    646
+   ],
+   "union": "Married · 23 years in 1933",
+   "place": "",
+   "date": "",
+   "family": 269
+  },
+  {
+   "ids": [
+    660,
+    661
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 279
   },
   {
    "ids": [
@@ -43513,6 +46143,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    668
+   ]
+  },
+  {
+   "ids": [
     323
    ]
   },
@@ -43605,6 +46240,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 25
+  },
+  {
+   "ids": [
+    663
+   ]
+  },
+  {
+   "ids": [
+    662
+   ]
   },
   {
    "ids": [
@@ -46024,6 +48669,20 @@ window.familyArchive = {
     0
    ],
    "date": "1859",
+   "kind": "Birth",
+   "ids": [
+    643
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1859,
+    0,
+    0
+   ],
+   "date": "1859",
    "kind": "Marriage",
    "ids": [
     35,
@@ -47247,6 +49906,20 @@ window.familyArchive = {
   {
    "key": [
     1883,
+    0,
+    0
+   ],
+   "date": "1883",
+   "kind": "Birth",
+   "ids": [
+    649
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1883,
     8,
     6
    ],
@@ -47354,6 +50027,20 @@ window.familyArchive = {
     366
    ],
    "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1884,
+    10,
+    23
+   ],
+   "date": "23 October 1884",
+   "kind": "Birth",
+   "ids": [
+    669
+   ],
+   "place": "Kismajtény, Szatmár County, now Romania",
    "group": null
   },
   {
@@ -47501,6 +50188,20 @@ window.familyArchive = {
    "key": [
     1886,
     5,
+    3
+   ],
+   "date": "3 May 1886",
+   "kind": "Birth",
+   "ids": [
+    667
+   ],
+   "place": "Apa, Szatmár County, now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    5,
     12
    ],
    "date": "12 May 1886",
@@ -47635,6 +50336,20 @@ window.familyArchive = {
     219
    ],
    "place": "Piszke",
+   "group": null
+  },
+  {
+   "key": [
+    1888,
+    5,
+    23
+   ],
+   "date": "23 May 1888",
+   "kind": "Birth",
+   "ids": [
+    666
+   ],
+   "place": "Nagybánya (Baia Mare), now Romania",
    "group": null
   },
   {
@@ -47853,6 +50568,20 @@ window.familyArchive = {
   {
    "key": [
     1890,
+    3,
+    11
+   ],
+   "date": "11 March 1890",
+   "kind": "Birth",
+   "ids": [
+    652
+   ],
+   "place": "Máramarossziget (Sighetu Marmației), now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
     4,
     22
    ],
@@ -47890,6 +50619,20 @@ window.familyArchive = {
     578
    ],
    "place": "Ólubló (Stará Ľubovňa), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    5,
+    1
+   ],
+   "date": "1 May 1890",
+   "kind": "Birth",
+   "ids": [
+    651
+   ],
+   "place": "Nagybánya (Baia Mare), now Romania",
    "group": null
   },
   {
@@ -49282,6 +52025,20 @@ window.familyArchive = {
   {
    "key": [
     1911,
+    10,
+    26
+   ],
+   "date": "26 October 1911",
+   "kind": "Birth",
+   "ids": [
+    668
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1911,
     12,
     2
    ],
@@ -49370,6 +52127,20 @@ window.familyArchive = {
     0
    ],
    "date": "1913",
+   "kind": "Surname change from Mandel to Mándi",
+   "ids": [
+    652
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1913,
+    0,
+    0
+   ],
+   "date": "1913",
    "kind": "Marriage",
    "ids": [
     155,
@@ -49392,6 +52163,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 174
+  },
+  {
+   "key": [
+    1913,
+    0,
+    0
+   ],
+   "date": "1913",
+   "kind": "Marriage",
+   "ids": [
+    649,
+    648
+   ],
+   "place": "",
+   "group": 270
   },
   {
    "key": [
@@ -49478,6 +52264,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": null
+  },
+  {
+   "key": [
+    1914,
+    0,
+    0
+   ],
+   "date": "1914",
+   "kind": "Marriage",
+   "ids": [
+    652,
+    653
+   ],
+   "place": "",
+   "group": 272
   },
   {
    "key": [
@@ -49764,6 +52565,20 @@ window.familyArchive = {
   {
    "key": [
     1918,
+    0,
+    0
+   ],
+   "date": "1918",
+   "kind": "Birth",
+   "ids": [
+    663
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1918,
     2,
     23
    ],
@@ -49801,6 +52616,20 @@ window.familyArchive = {
     449
    ],
    "place": "Petrozsény (Petroșani), now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1919,
+    10,
+    3
+   ],
+   "date": "3 October 1919",
+   "kind": "Birth",
+   "ids": [
+    662
+   ],
+   "place": "Hajdúszoboszló, Hungary",
    "group": null
   },
   {
@@ -50218,6 +53047,35 @@ window.familyArchive = {
   },
   {
    "key": [
+    1928,
+    8,
+    25
+   ],
+   "date": "25 August 1928",
+   "kind": "Death",
+   "ids": [
+    639
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1929,
+    0,
+    0
+   ],
+   "date": "1929",
+   "kind": "Marriage",
+   "ids": [
+    652,
+    654
+   ],
+   "place": "Budapest VIII, Hungary",
+   "group": 273
+  },
+  {
+   "key": [
     1929,
     1,
     9
@@ -50417,6 +53275,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1933,
+    6,
+    13
+   ],
+   "date": "13 June 1933",
+   "kind": "Death",
+   "ids": [
+    646
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1933,
+    8,
+    5
+   ],
+   "date": "5 August 1933",
+   "kind": "Death",
+   "ids": [
+    643
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1934,
     4,
     11
@@ -50484,6 +53370,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": null
+  },
+  {
+   "key": [
+    1935,
+    0,
+    0
+   ],
+   "date": "1935",
+   "kind": "Marriage",
+   "ids": [
+    652,
+    655
+   ],
+   "place": "Hajdúnánás, Hungary",
+   "group": 275
   },
   {
    "key": [
@@ -50581,6 +53482,20 @@ window.familyArchive = {
     213
    ],
    "place": "Sátoraljaújhely",
+   "group": null
+  },
+  {
+   "key": [
+    1940,
+    9,
+    8
+   ],
+   "date": "8 September 1940",
+   "kind": "Death",
+   "ids": [
+    649
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -51231,6 +54146,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1949,
+    3,
+    14
+   ],
+   "date": "14 March 1949",
+   "kind": "Death",
+   "ids": [
+    652
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1950,
     0,
     0
@@ -51310,6 +54239,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     578
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1954,
+    11,
+    6
+   ],
+   "date": "6 November 1954",
+   "kind": "Death",
+   "ids": [
+    651
    ],
    "place": "Budapest, Hungary",
    "group": null
@@ -51471,6 +54414,20 @@ window.familyArchive = {
   {
    "key": [
     1964,
+    6,
+    25
+   ],
+   "date": "25 June 1964",
+   "kind": "Death",
+   "ids": [
+    669
+   ],
+   "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1964,
     10,
     14
    ],
@@ -51508,6 +54465,20 @@ window.familyArchive = {
     624
    ],
    "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1967,
+    1,
+    22
+   ],
+   "date": "22 January 1967",
+   "kind": "Death",
+   "ids": [
+    667
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -51639,6 +54610,20 @@ window.familyArchive = {
   {
    "key": [
     1973,
+    7,
+    11
+   ],
+   "date": "11 July 1973",
+   "kind": "Death",
+   "ids": [
+    662
+   ],
+   "place": "Slano, Yugoslavia (now Croatia)",
+   "group": null
+  },
+  {
+   "key": [
+    1973,
     12,
     29
    ],
@@ -51690,6 +54675,20 @@ window.familyArchive = {
     442
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1975,
+    9,
+    9
+   ],
+   "date": "9 September 1975",
+   "kind": "Death",
+   "ids": [
+    666
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -51848,6 +54847,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1998,
+    11,
+    15
+   ],
+   "date": "15 November 1998",
+   "kind": "Death",
+   "ids": [
+    663
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1999,
     0,
     0
@@ -51856,6 +54869,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     638
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    2005,
+    5,
+    2
+   ],
+   "date": "2 May 2005",
+   "kind": "Death",
+   "ids": [
+    668
    ],
    "place": "Budapest, Hungary",
    "group": null

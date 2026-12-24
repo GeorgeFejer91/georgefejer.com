@@ -4407,5 +4407,387 @@
     "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
     "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-jakab-1.jpg",
+    "title": "Jakab’s children · first column",
+    "date": "17 Jan 1890",
+    "caption": "Amália Nagy names Márton, Sarolta, Anna and Mihály with their spouses. The introduction prints 48th year. The family gives 58th in the continuation.",
+    "ids": [
+      28,
+      29,
+      38,
+      39,
+      40,
+      41,
+      44,
+      45,
+      42,
+      43
+    ],
+    "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-jakab-2.jpg",
+    "title": "Jakab’s children · second column",
+    "date": "17 Jan 1890",
+    "caption": "The column resumes with Mihály’s children, then Róza and Artur Szőllősi, seven more children of Jakab and Amália, Jakab’s father and his four brothers. The funeral was set for 16 January.",
+    "ids": [
+      28,
+      29,
+      13,
+      3,
+      46,
+      48,
+      49,
+      52,
+      50,
+      51,
+      53,
+      285,
+      54,
+      30,
+      34,
+      35,
+      36,
+      32
+    ],
+    "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/06000/06048/04963/pdf/EPA06048_egyetertes_1890_016.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-abraham-1890.jpg",
+    "title": "A second loss in four days",
+    "date": "21 Jan 1890",
+    "caption": "The family names the newly widowed Amália Nagy and identifies József’s wife as Zseni Spiegel. The notice gives Ábrahám’s date and time of death and the funeral arrangements in Nyírbátor.",
+    "ids": [
+      30,
+      28,
+      29,
+      34,
+      37,
+      35,
+      36,
+      639,
+      32,
+      33,
+      110,
+      351
+    ],
+    "credit": "Egyetértés · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/06000/06048/04967/pdf/EPA06048_egyetertes_1890_020.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/spiegel-jenny.jpg",
+    "title": "The daughters of Jenny Spiegel",
+    "date": "26 Aug 1928",
+    "caption": "The family lists Vilma, widow of Márton Martos, Gizella with Jenő Mandel, and Matild with Miksa Lázár. They planned to lay their mother beside their father in Nyírbátor.",
+    "ids": [
+      36,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      38,
+      39
+    ],
+    "credit": "Debreceni Független Újság · National Széchényi Library, EPA · PDF p. 6",
+    "url": "https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/spiegel-obituary.jpg",
+    "title": "Son or son-in-law?",
+    "date": "26 Aug 1928",
+    "caption": "The account above the family notice calls Jenő a son. The family’s own list identifies him as Gizella’s husband. The report calls András a notary and spells his name Mándy.",
+    "ids": [
+      639,
+      642,
+      643,
+      652,
+      646,
+      648
+    ],
+    "credit": "Debreceni Független Újság · National Széchényi Library, EPA · PDF p. 6",
+    "url": "https://epa.oszk.hu/05500/05563/07639/pdf/EPA05563_debreceni_fuggetlen_ujsag_1928_193.pdf#page=6",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-jeno-family.jpg",
+    "title": "The family of Jenő Mandel",
+    "date": "6 Aug 1933",
+    "caption": "His widow Gizella names András, Böske and Terka. Their sister Mariska had died in June. Her husband is still listed among the three sons-in-law.",
+    "ids": [
+      643,
+      642,
+      652,
+      648,
+      650,
+      654,
+      647,
+      649,
+      651
+    ],
+    "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 8",
+    "url": "https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-jeno-work.jpg",
+    "title": "The agricultural cooperative",
+    "date": "6 Aug 1933",
+    "caption": "The Debrecen newspaper describes Jenő’s work in agriculture and finance and names the cooperative he directed.",
+    "ids": [
+      643
+    ],
+    "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 8",
+    "url": "https://epa.oszk.hu/05500/05563/09100/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_177.pdf#page=8",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Grave",
+    "file": "archive/images/mandel-jeno-stone.jpg",
+    "title": "Jenő Mandel · Debrecen",
+    "date": "1859–1933",
+    "caption": "The slab reads Mandel Jenő, 1859–1933. The cemetery index gives section XI, row 108, grave 11.",
+    "ids": [
+      643
+    ],
+    "credit": "Debrecen Jewish Cemetery · ERDA · Photograph 186",
+    "url": "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/186.jpg",
+    "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mariska-engagement.jpg",
+    "title": "The engagement list",
+    "date": "27 Nov 1910",
+    "caption": "The civil registry column pairs Dr. Dezső Hajnal with Mariska Mandel in November 1910.",
+    "ids": [
+      646,
+      647
+    ],
+    "credit": "Debreczeni Újság · National Széchényi Library, EPA · PDF p. 7",
+    "url": "https://epa.oszk.hu/05500/05567/04187/pdf/EPA05567_debreczeni_ujsag_1910_259.pdf#page=7",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mariska-family.jpg",
+    "title": "Mariska’s family in June 1933",
+    "date": "14 Jun 1933",
+    "caption": "The notice identifies Jenő Mandel and his wife as her parents and names her siblings with their spouses. It names Jakab Hochfelder as her father-in-law, Arthur Hajnal as her brother-in-law and Ilona Pálfy as Arthur’s wife.",
+    "ids": [
+      642,
+      643,
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652,
+      654,
+      659,
+      660,
+      661,
+      667
+    ],
+    "credit": "Debreczeni Független Újság · National Széchényi Library, EPA · PDF p. 2",
+    "url": "https://epa.oszk.hu/05500/05563/09056/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1933_133.pdf#page=2",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-sisters.jpg",
+    "title": "Böske and Terka in the civic record",
+    "date": "9 Apr 1940",
+    "caption": "The report gives the sisters’ full names, Erzsébet Mandel and Teréz Mandel, alongside the married forms Dr. Jakobovits Józsefné and Dr. Radó Vilmosné.",
+    "ids": [
+      642,
+      648,
+      649,
+      650,
+      651
+    ],
+    "credit": "Tiszántúli Független Újság · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/05500/05552/00551/pdf/EPA05552_tiszantuli_fuggetlen_ujsag_1940_079.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/jakobovits-1913.jpg",
+    "title": "A lawyer and a landowner’s daughter",
+    "date": "10 Sep 1940",
+    "caption": "The obituary says the lawyer married Erzsébet Mandel in 1913 and places her father’s estate in Nyírmihálydi.",
+    "ids": [
+      649,
+      648
+    ],
+    "credit": "Debreczen · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/05500/05568/04852/pdf/EPA05568_debreczen_1940_205.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Grave",
+    "file": "archive/images/jakobovits-stone.jpg",
+    "title": "The Jakobovits monument",
+    "date": "1883–1940",
+    "caption": "The central inscription identifies Dr. József Jakobovits, lawyer, 1883–1940. The cemetery index attaches this photograph to the entry for Gizella Mandel. The photograph cannot resolve her dates.",
+    "ids": [
+      649,
+      642
+    ],
+    "credit": "Debrecen Jewish Cemetery · ERDA · Photograph 148",
+    "url": "https://gis.erda.hu/erda/write/temeto_debrecen_zsido_upload/148.jpg",
+    "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rado-vilmos.jpg",
+    "title": "A doctor and his two sons",
+    "date": "7 Nov 1954",
+    "caption": "Néplap names the district medical officer’s sons István, the newspaper’s first editor, and Dr. György, a colonel.",
+    "ids": [
+      651,
+      662,
+      663
+    ],
+    "credit": "Néplap · National Széchényi Library, EPA · PDF p. 8",
+    "url": "https://epa.oszk.hu/05500/05503/01531/pdf/EPA05503_neplap_1954_267.pdf#page=8",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejer-ilonka-1914.jpg",
+    "title": "Two notices, two brides",
+    "date": "10 Jan 1914",
+    "caption": "The first paragraph announces Elemér Fejér’s engagement to Ilonka. The second announces a different wedding in Miskolc. The printed name does not distinguish the two lawyers called Jakab Bettelheim.",
+    "ids": [
+      2,
+      4,
+      214
+    ],
+    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 3",
+    "url": "https://epa.oszk.hu/03500/03581/01478/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_003.pdf#page=3",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/speiser-bettelheim.jpg",
+    "title": "A lawyer and a bride from Homonna",
+    "date": "10 Dec 1913",
+    "caption": "The engagement notice identifies the groom by his role at the savings bank. The bride’s surname appears here as Speiser and in the January announcements as Speizer. The groom’s identity needs a register entry.",
+    "ids": [
+      214
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+    "url": "https://epa.oszk.hu/04700/04772/02528/pdf/EPA04772_zemplen_1913_098.pdf#page=3",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bettelheim-senior.jpg",
+    "title": "Senior counsel’s address",
+    "date": "21 Jan 1914",
+    "caption": "An advertisement gives Főutca 14 as the contact address of senior lawyer Dr. Jakab Bettelheim.",
+    "ids": [
+      214
+    ],
+    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 4",
+    "url": "https://epa.oszk.hu/03500/03581/01481/pdf/EPA03581_felsomagyarorszagi_hirlap_1914_006.pdf#page=4",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/arthur-wine.jpg",
+    "title": "The 1912 Tokaj harvest at Szemszúró",
+    "date": "8 Feb 1913",
+    "caption": "Arthur signed this notice for the auction of 461 hectolitres of wine. His buyer had fallen behind on payment. The wine was still in Arthur’s hands.",
+    "ids": [
+      3
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 5",
+    "url": "https://epa.oszk.hu/04700/04772/02442/pdf/EPA04772_zemplen_1913_012.pdf#page=5",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/tivadar-soup.jpg",
+    "title": "A contribution to the soup kitchen",
+    "date": "3 Jan 1912",
+    "caption": "The list of contributors includes Tivadar Szőllősy between Sándor Stern and Dr. Benő Friedman.",
+    "ids": [
+      8
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+    "url": "https://epa.oszk.hu/04700/04772/02329/pdf/EPA04772_zemplen_1912_001.pdf#page=3",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rado-1945.jpg",
+    "title": "Back in practice",
+    "date": "9 Jun 1945",
+    "caption": "Dr. Vilmos Radó announces his return to practice as a municipal physician and obstetrician at the Steinfeld building in Debrecen.",
+    "ids": [
+      651
+    ],
+    "credit": "Tiszántúli Népszava · National Széchényi Library, EPA · PDF p. 2",
+    "url": "https://epa.oszk.hu/05500/05534/00083/pdf/EPA05534_tiszantuli_nepszava_1945_085.pdf#page=2",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/rado-1949.jpg",
+    "title": "A second postwar notice",
+    "date": "24 Apr 1949",
+    "caption": "The physician at number 59 identifies himself as Dr. Vilmos Radó, an obstetrician and gynaecologist employed by the city.",
+    "ids": [
+      651
+    ],
+    "credit": "Tiszántúli Néplap · National Széchényi Library, EPA · PDF p. 8",
+    "url": "https://epa.oszk.hu/05500/05502/00295/pdf/EPA05502_tiszantuli_neplap_1949_094.pdf#page=8",
+    "license": "Historical document excerpt"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/berenyi-bela.jpg",
+    "title": "Dr. Béla Berényi",
+    "date": "Undated",
+    "caption": "Béla Berényi studied medicine in Debrecen and went on to lead the oral surgery department at the military hospital in Budapest.",
+    "ids": [
+      668
+    ],
+    "credit": "Semmelweis Egyetem Baráti Köre · portrait gallery",
+    "url": "https://semmelweis.hu/baratikor/galeria/teljes-nevlista/berenyi-bela/",
+    "license": "Archive photograph · credit retained · rights with original holder"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/berenyi-professor.jpg",
+    "title": "Professor Béla Berényi",
+    "date": "Undated",
+    "caption": "The faculty history records his forced labour in the surgical department at Nagybánya in 1941–42 and his appointment as professor in 1967.",
+    "ids": [
+      668
+    ],
+    "credit": "Semmelweis University · Faculty of Dentistry · 50th anniversary volume, p. 216",
+    "url": "https://semmelweis.hu/fok/files/2025/05/50-eves_csokkentett.pdf#page=218",
+    "license": "Archive photograph · credit retained · rights with original holder"
   }
 ]

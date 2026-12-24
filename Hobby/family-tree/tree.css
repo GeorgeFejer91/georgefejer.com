@@ -388,6 +388,8 @@ html{scroll-padding-top:var(--header-size,0px)}
 #tree-world text{fill:#e2c99e;font-size:16px;stroke:var(--paper);stroke-width:6;paint-order:stroke}
 .branch-box{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:absolute;width:31rem;line-height:1.26;background:var(--panel);border:1.5px solid #8a7960;border-radius:7px;--paper-color:var(--panel)}
 .branch-box:not(:has(.leaf+.leaf)){width:15.5rem}
+.branch-box.extended{grid-auto-flow:row;width:46.5rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.extended>.leaf-union{grid-column:1/-1;grid-row:auto;min-width:0;overflow-wrap:anywhere}
 .branch-box.remarriage{width:46.5rem;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto auto}
 .remarriage>.leaf{grid-row:1}
 .remarriage>.leaf:nth-child(1){grid-column:1/3}
@@ -402,6 +404,12 @@ html{scroll-padding-top:var(--header-size,0px)}
 @media(min-width:64rem){
  html:not(.large-text) .marriages{grid-template-columns:minmax(0,1fr) 8rem minmax(0,1fr) 8rem minmax(0,1fr);align-items:center}
  html:not(.large-text) .marriages>.union{flex-direction:column}
+}
+.marriages.extended{width:100%;min-width:0}
+.marriages.extended>.union{grid-column:1/-1;max-width:100%;overflow-wrap:anywhere}
+@media(min-width:800px){
+ html:not(.large-text) .marriages.extended{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html:not(.large-text) .marriages.extended>.union{flex-direction:row}
 }
 .branch-box.trunk{background:#2b251c;--paper-color:#2b251c;border-color:#efc380;box-shadow:0 0 0 1px #efc380}
 .branch-box.trunk .leaf-name{color:#ffdfa8}
@@ -447,7 +455,7 @@ body:has(#grove.immersive){overflow:hidden}
  .map-bar{padding:0 4px;gap:0}
  #tree-count{padding:0 4px;font-size:.83rem}
  .branch-box{width:19rem}
- .branch-box.remarriage{width:28.5rem}
+ .branch-box.remarriage,.branch-box.extended{width:28.5rem}
  .branch-box:not(:has(.leaf+.leaf)){width:9.5rem}
  .leaf{padding:12px 5px;font-size:1.04rem}
  .leaf-union{font-size:1.04rem;padding:6px 16px}
