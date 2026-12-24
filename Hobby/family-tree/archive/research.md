@@ -719,11 +719,33 @@ The [1939–40 medical roll](https://lib.semmelweis.hu/files/evkonyvek/Almanach/
 
 **Three bylines, one research partnership.** In September 1964 *The Lancet* published [The Achilles Reflex](https://doi.org/10.1016/S0140-6736(64)92514-0) under the names **A.Gy. Fejér** and M. Kun. The [publication record](https://openalex.org/works/W2989065496) gives page 695. A [Hungarian meeting report](https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34) names **Dr. Artúr Fejér** and **Dr. Miklós Kun** at the National Institute of Neurology and Psychiatry on 28 September 1964. The same institute and coauthor appear in [Orvosi Hetilap, 21 March 1965, p. 535](https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103), where the byline reads **Arthur Fejér**. [PubMed](https://pubmed.ncbi.nlm.nih.gov/14271479/) indexes it as **A Fejer**. The subject, coauthor, institute and Rihmer’s recollection of the Lancet paper support the identification. The varying initials and spellings give no evidence of another legal name change.
 
+**The medical ward at Lipótmező.** The [institute’s history](http://www.opmi.hu/PHP-3/Elemzesek/lipot_mezo_tortenet/lipotmezo_tortenet.htm) calls him **Fejér Artúr György**. It dates his arrival to 1950 and credits him with creating a ward that combined psychiatry and internal medicine in 1953. Those dates come from the retrospective account. A [June 1956 article with István Tariska](https://real-j.mtak.hu/22181/1/Ideggyogyaszati_Szemle_1956_3.pdf#page=3) places **Arthur Fejér** at the institute. The journal also lists him in a [1957 meeting programme](https://real-j.mtak.hu/11215/11/650.1957.11.03.pdf#page=32) and as a [lecturer on headaches](https://real-j.mtak.hu/22333/12/Ideggyogyaszati_szemle_1960_12.pdf#page=34) in the autumn of 1960.
+
+In October 1962 the [heading above his paper with Magda Szabó and Veronika Dallos](https://real-j.mtak.hu/22343/10/Ideggyogyaszati_szemle_1962_10.pdf#page=10) names the combined ward, *Elme-belosztály*. His [paper on vascular headache](https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=159) appeared that same month. A later article cites this work as [Fejér A. Gy., reference 10](https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=119).
+
+**Two spellings on one page.** On [17 September 1967](https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=117) *Orvosi Hetilap* named **Fejér Artur** as chief physician of internal medicine. A few lines below, the authors are **Fejér Artúr** and **Hun Nándor**. This places him in charge six years before the period Rihmer describes. His appointment date remains unknown.
+
+[![The department heading identifies Artur Fejér as chief physician and the byline spells his name Artúr](images/fejer-chief.jpg)](https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=117)
+
+**The dissertation in Budapest.** In 1969 he investigated whether the time an Achilles tendon reflex takes to relax could help measure anxiety. The [cover](https://real-d.mtak.hu/1905/2/D_4428.pdf#page=1) says **Dr. Fejér Artur**. The [title page](https://real-d.mtak.hu/1905/2/D_4428.pdf#page=2) says **Dr. Fejér Arthur**. The [Academy catalogue](https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=77) identifies the same work by title and year under **Fejér Artur**, shelfmark **Diss. 4428**. The [Academy’s digital record](https://real-d.mtak.hu/1905/) links the manuscript and a separate letter.
+
+His [bibliography, p. 273](https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294) connects his own name to the earlier bylines. References 134 and 135 pair **A.Gy. Fejér** with Miklós Kun for the 1964 and 1965 papers above. Reference 130 gives the same initials for [Adrenergic Receptors](https://doi.org/10.1016/S0140-6736(66)93014-5), published under **A.G. Fejér** in *The Lancet* on 1 October 1966. Reference 133 matches the [1967 paper signed Arthur Fejér](https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1967/09). He returned to reflex timing in a [March 1975 study with Ilona Kelen and Zsuzsa Major](https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1975/03).
+
+[![References 133 to 135 in Fejér’s dissertation list the two articles with Kun](images/fejer-bibliography.jpg)](https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294)
+
+On **19 October 1970** the scientific qualifications committee [wrote to the Academy Library](https://real-d.mtak.hu/1905/1/D_4428_meghivo.pdf#page=1) setting **12 November 1970** for the public defence.
+
+[![Letter dated 19 October 1970 scheduling the public defence for 12 November](images/fejer-defence.jpg)](https://real-d.mtak.hu/1905/1/D_4428_meghivo.pdf#page=1)
+
+**The degree was awarded.** The committee’s [report in the April 1971 issue of *Magyar Tudomány*, p. 268](https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292) names **Fejér Artur**, gives the title of the dissertation and records his qualification as **Candidate of Medical Sciences** (*az orvostudományok kandidátusa*). The [heading on p. 266](https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=290) covers December 1970 and January 1971 together. The report gives no individual award date.
+
+[![The committee records Fejér Artur as a Candidate of Medical Sciences](images/fejer-award.jpg)](https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292)
+
 [![The 1964 meeting abstract names Dr. Fejér Artúr and Dr. Kun Miklós](images/fejer-kun-1964.png)](https://real-j.mtak.hu/22344/11/Ideggyogyaszati_szemle_1964_12.pdf#page=34)
 
 [![The 1965 journal byline reads Fejér Arthur dr. és Kun Miklós dr.](images/fejer-kun-1965.png)](https://real-j.mtak.hu/11226/2/650.1965.03.07.pdf#page=103)
 
-The [Hungarian Academy’s 1987 volume record](https://real-j.mtak.hu/22507/) provides an eight-page annual index. The memorial on page 47 of the January issue still needs to be located.
+The [Hungarian Academy’s 1987 volume record](https://real-j.mtak.hu/22507/) provides an eight-page annual index. The memorial on page 47 of the January issue still needs to be located. The [January issue’s online contents](https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1987/01) include an *In memoriam* by Ferenc Szakács about Ferenc Mérei. Pataky’s tribute to Fejér is a separate item.
 
 **The doctor’s papers.** [Csapody’s source notes on PDF page 110](https://mek.oszk.hu/16700/16705/16705.pdf#page=110) give a precise military archive reference for Dr. Fejér’s papers, **HM HIM HL VII. 205. Pgy-Jug. 57** (note 281). The author reports separately that Ágnes Godó’s recorded interview with him had been lost and no transcript was available (note 271). The [1986 register of deaths published in Könyvtáros](https://epa.oszk.hu/03900/03971/00328/pdf/EPA03971_konyvtaros_1987_06_363-369.pdf#page=3) lists the abbreviated name **Fejér Artúr** with the same date and city of death. It gives no spouse.
 

@@ -578,7 +578,14 @@ window.familyArchive = {
      "Form used by the signatories at Bor and in the March 1965 article with Miklós Kun.",
      [
       "S47",
-      "S110"
+      "S110",
+      "S496",
+      "S499",
+      "S502",
+      "S504",
+      "S506",
+      "S507",
+      "S509"
      ]
     ],
     [
@@ -607,7 +614,12 @@ window.familyArchive = {
      "Form in the 1964 meeting report and a 1986 death index. The day and city agree with the Bor register.",
      [
       "S97",
-      "S109"
+      "S109",
+      "S497",
+      "S498",
+      "S505",
+      "S510",
+      "S511"
      ]
     ],
     [
@@ -615,7 +627,8 @@ window.familyArchive = {
      "Initials in the Lancet publication metadata. Rihmer identifies the doctor's Lancet work and the Hungarian reports match his coauthor and topic.",
      [
       "S108",
-      "S26"
+      "S26",
+      "S507"
      ]
     ],
     [
@@ -631,16 +644,76 @@ window.familyArchive = {
      [
       "S67"
      ]
+    ],
+    [
+     "Artúr György Fejér",
+     "Given names in the Lipótmező history, in the reverse order to the memoir by his colleague.",
+     [
+      "S494"
+     ]
+    ],
+    [
+     "Artur Fejér",
+     "The department heading spells it Artur and the byline Artúr on the same page. Artur also appears on the dissertation cover and in the Academy catalogue.",
+     [
+      "S505",
+      "S500",
+      "S501",
+      "S507",
+      "S508",
+      "S511",
+      "S514"
+     ]
+    ],
+    [
+     "A. Gy. Fejér",
+     "Initials in reference 10 of the 1967 paper, pointing to his 1962 paper on vascular headache.",
+     [
+      "S505",
+      "S502"
+     ]
+    ],
+    [
+     "A Fejér",
+     "Fejér A in the MEDLINE entry for the 1968 paper. The printed article gives Arthur.",
+     [
+      "S506"
+     ]
+    ],
+    [
+     "A.G. Fejér",
+     "The Lancet metadata for Adrenergic Receptors. His bibliography gives A.Gy. for the same title and date.",
+     [
+      "S503",
+      "S507"
+     ]
     ]
    ],
    "events": [
     "Birth · 19 OCT 1917 · Sátoraljaújhely, Hungary",
     "University final certificate index, no. 124 · FROM 1939 TO 1940 · Budapest, Hungary",
     "Forced labour service as a physician · 1944 · Bor, Serbia",
+    "Joined the institute at Lipótmező, according to its history · 1950 · Lipótmező, Budapest, Hungary",
+    "Credited with founding the combined psychiatry and internal medicine ward · 1953 · Lipótmező, Budapest, Hungary",
+    "Published with István Tariska at the National Institute of Neurology and Psychiatry · JUN 1956 · Budapest, Hungary",
+    "Listed in the programme of the institute’s scientific meeting · 15 NOV 1957 · Budapest, Hungary",
+    "Lecturer on headaches in a continuing education course · FROM 31 OCT 1960 TO 12 NOV 1960 · Budapest, Hungary",
+    "Conference abstract with Tibor Nagy and Magda Szabó · FROM 18 DEC 1961 TO 19 DEC 1961 · Debrecen, Hungary",
+    "Published with Magda Szabó and Veronika Dallos from the combined ward · OCT 1962 · Budapest, Hungary",
+    "Listed for three contributions to the neurology and psychiatry congress · FROM 18 OCT 1962 TO 20 OCT 1962 · Budapest, Hungary",
+    "Published on vascular headache under the name Arthur Fejér · 28 OCT 1962 · Budapest, Hungary",
     "Published The Achilles Reflex with M. Kun in The Lancet · SEP 1964",
     "Presented research with Miklós Kun, National Institute of Neurology and Psychiatry · 28 SEP 1964",
     "Published a Hungarian paper with Miklós Kun in Orvosi Hetilap · 21 MAR 1965",
+    "Published Adrenergic Receptors in The Lancet · 1 OCT 1966",
+    "Published a study of anxiety and the Achilles tendon reflex · SEP 1967",
+    "Named as chief physician of internal medicine in Orvosi Hetilap · 17 SEP 1967 · Lipótmező, Budapest, Hungary",
+    "Published with György Bánky and colleagues · 29 DEC 1968 · Budapest, Hungary",
+    "Candidate dissertation on measuring anxiety using the Achilles tendon reflex, Diss. 4428 · 1969 · Budapest, Hungary",
+    "Scheduled date for the public defence of the dissertation · 12 NOV 1970",
+    "Awarded the degree of Candidate of Medical Sciences, reported for December 1970 and January 1971 · BET DEC 1970 AND JAN 1971",
     "Chief physician at Lipótmező · 1973",
+    "Published a study of reflex timing with Ilona Kelen and Zsuzsa Major · MAR 1975",
     "Death · 7 OCT 1986 · Budapest, Hungary",
     "Neurologist and psychiatrist"
    ],
@@ -652,7 +725,14 @@ window.familyArchive = {
     "Csapody identifies Dr. Fejér as the inspiration for Benedek István Gábor’s 2010 novel Artúr. Artúr Fábián is the fictional character and is excluded from the doctor's names.",
     "The military archive reference in Csapody’s note 281 is HM HIM HL VII. 205. Pgy-Jug. 57. He reports the recorded interview as lost in note 271.",
     "The 1939–40 almanac includes a medical student named Fejér György. The year agrees with his final certificate. The short form lacks the other given names and may refer to a different student.",
-    "The archive assigns 76/369 to the second examination and 117/163 to the fourth. Volume 111 records the third examination and clinical placements. The student at 111/440 lacks the given name György."
+    "The archive assigns 76/369 to the second examination and 117/163 to the fourth. Volume 111 records the third examination and clinical placements. The student at 111/440 lacks the given name György.",
+    "The institute history supplies the 1950 and 1953 dates. The ward name appears in print in 1962. The 1967 heading shows he was chief by that date. It gives no appointment date.",
+    "His dissertation bibliography on p. 273 links the initials A.Gy. with his 1964 and 1965 papers with Miklós Kun. Its cover says Artur, the title page Arthur.",
+    "The committee’s letter of 19 October 1970 sets a date for the defence. The committee later confirmed the medical sciences degree in Magyar Tudomány. Its report covers two months and gives no individual award date.",
+    "The 1955 supplement pairs Artúr Fejér with Edit Mártfay. The byline lacks an institutional address, so the attribution is tentative.",
+    "The editors of Orvosi Hetilap thank a Dr. Artur Fejér for reviewing manuscripts. This is likely the same doctor, but the list gives no affiliation or dates of service.",
+    "A 1973 index lists Artúr Fejér on antigen testing in a psychiatric institute. A 1982 index names an Artúr Fejér with Miklós Kárpáti and Klára Majerszky. The latter identification needs confirmation.",
+    "The visible January 1987 memorial abstract is for Ferenc Mérei. István Pataky’s separate memorial for Fejér is listed in the annual index as appearing on p. 47 of issue 1."
    ],
    "refs": [
     "S9",
@@ -667,14 +747,35 @@ window.familyArchive = {
     "S52",
     "S47",
     "S110",
+    "S496",
+    "S499",
+    "S502",
+    "S504",
+    "S506",
+    "S507",
+    "S509",
     "S53",
     "S67",
     "S97",
     "S109",
+    "S497",
+    "S498",
+    "S505",
+    "S510",
+    "S511",
     "S108",
     "S107",
     "S457",
     "S454",
+    "S494",
+    "S500",
+    "S501",
+    "S508",
+    "S514",
+    "S503",
+    "S495",
+    "S512",
+    "S513",
     "S14",
     "S372",
     "S15",
@@ -708,6 +809,11 @@ window.familyArchive = {
     "Fejér A.Gy.",
     "Fejer A",
     "Fejér Gy. Artur",
+    "Fejér Artúr György",
+    "Fejér Artur",
+    "Fejér A. Gy.",
+    "Fejér A",
+    "Fejér A.G.",
     "Fejér György Artur",
     "Feier Artur",
     "Fejer Tivodor"
@@ -720,7 +826,20 @@ window.familyArchive = {
     28,
     39,
     40,
-    238
+    238,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275
    ],
    "section": "gyorgy",
    "war": "Survived the Shoah · physician in forced labour at Bor, 1944"
@@ -35323,6 +35442,162 @@ window.familyArchive = {
     "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=366",
     "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=367"
    ]
+  ],
+  "S494": [
+   "Lipótmező, institutional history reproduced by OPMI, paragraph on the arrivals in 1950",
+   [
+    "http://www.opmi.hu/PHP-3/Elemzesek/lipot_mezo_tortenet/lipotmezo_tortenet.htm"
+   ]
+  ],
+  "S495": [
+   "Mártfay Edit and Fejér Artúr, Fájdalom, Ideggyógyászati Szemle supplement (1955), p. 290. Possible early contribution",
+   [
+    "https://real-j.mtak.hu/22720/1/ideggyogyaszati_szemle_1955_melleklet.pdf#page=100",
+    "https://real-j.mtak.hu/22720/1/ideggyogyaszati_szemle_1955_melleklet.pdf#page=1"
+   ]
+  ],
+  "S496": [
+   "Fejér Arthur and Tariska István, Ideggyógyászati Szemle 9 (June 1956), p. 65. Institute byline",
+   [
+    "https://real-j.mtak.hu/22181/1/Ideggyogyaszati_Szemle_1956_3.pdf#page=3",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1956/3",
+    "https://pubmed.ncbi.nlm.nih.gov/13345409/"
+   ]
+  ],
+  "S497": [
+   "Orvosi Hetilap, November 1957, programme for the institute’s scientific meeting on 15 November",
+   [
+    "https://real-j.mtak.hu/11215/11/650.1957.11.03.pdf#page=32"
+   ]
+  ],
+  "S498": [
+   "Ideggyógyászati Szemle, December 1960, news, p. 384. Institute course on headaches",
+   [
+    "https://real-j.mtak.hu/22333/12/Ideggyogyaszati_szemle_1960_12.pdf#page=34"
+   ]
+  ],
+  "S499": [
+   "Ideggyógyászati Szemle, June 1962, p. 190, abstract 21 and Debrecen conference heading, December 1961",
+   [
+    "https://real-j.mtak.hu/22343/6/Ideggyogyaszati_szemle_1962_06.pdf#page=32",
+    "https://real-j.mtak.hu/22343/6/Ideggyogyaszati_szemle_1962_06.pdf#page=28"
+   ]
+  ],
+  "S500": [
+   "Ideggyógyászati Szemle, September 1962, Budapest congress programme, entries 52, 126 and 144",
+   [
+    "https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=27",
+    "https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=30",
+    "https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=31",
+    "https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=24"
+   ]
+  ],
+  "S501": [
+   "Fejér Artur, Szabó Magda and Dallos Veronika, Ideggyógyászati Szemle 15 (October 1962), p. 296. Elme-belosztály",
+   [
+    "https://real-j.mtak.hu/22343/10/Ideggyogyaszati_szemle_1962_10.pdf#page=10",
+    "https://pubmed.ncbi.nlm.nih.gov/13962763/"
+   ]
+  ],
+  "S502": [
+   "Fejér Arthur, Vascularis fejfájás Hirepin kezelése, Orvosi Hetilap 103 (28 October 1962), pp. 2031–33",
+   [
+    "https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=159",
+    "https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=145",
+    "https://pubmed.ncbi.nlm.nih.gov/13962764/"
+   ]
+  ],
+  "S503": [
+   "A.G. Fejér, Adrenergic Receptors, The Lancet 288 (1 October 1966), pp. 750–51. Compare Diss. 4428, reference 130",
+   [
+    "https://doi.org/10.1016/S0140-6736(66)93014-5",
+    "https://openalex.org/W3022625880",
+    "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294"
+   ]
+  ],
+  "S504": [
+   "Fejér Arthur, Szorongás hatása az Achilles-ínreflex félrelaxatiós idejére, Ideggyógyászati Szemle (September 1967), p. 385",
+   [
+    "https://real-j.mtak.hu/22354/3/Ideggyogyaszati_szemle_1967_tartalomjegyzek.pdf#page=3",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1967/09",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/szorongas-hatasa-az-achilles-inreflex-felrelaxatios-idejere"
+   ]
+  ],
+  "S505": [
+   "Fejér Artúr and Hun Nándor, Orvosi Hetilap 108 (17 September 1967), pp. 1789–92. Department chiefs and reference 10",
+   [
+    "https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=117",
+    "https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=119",
+    "https://pubmed.ncbi.nlm.nih.gov/6082686/"
+   ]
+  ],
+  "S506": [
+   "Fejér Arthur and colleagues, Orvosi Hetilap 109 (29 December 1968), p. 2885. Institute byline and the editors’ list of reviewers",
+   [
+    "https://real-j.mtak.hu/11229/11/650.1968.12.01.pdf#page=257",
+    "https://real-j.mtak.hu/11229/11/650.1968.12.01.pdf#page=279",
+    "https://pubmed.ncbi.nlm.nih.gov/5718854/",
+    "https://europepmc.org/article/MED/5718854"
+   ]
+  ],
+  "S507": [
+   "Dr. Fejér Arthur, A szorongás mérése az Achilles-ínreflex félrelaxatios idejének regisztrálása útján, Budapest, 1969. Diss. 4428, title, references 130–136 and cover",
+   [
+    "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=2",
+    "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294",
+    "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=1",
+    "https://real-d.mtak.hu/1905/"
+   ]
+  ],
+  "S508": [
+   "Hungarian Academy of Sciences Library, catalogue of candidate dissertations, 1968–70 (1972), Fejér Artur, Diss. 4428",
+   [
+    "https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=77",
+    "https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=7"
+   ]
+  ],
+  "S509": [
+   "Tudományos Minősítő Bizottság to the Academy Library, 19 October 1970, scheduling the public discussion of Dr. Fejér Arthur’s dissertation",
+   [
+    "https://real-d.mtak.hu/1905/1/D_4428_meghivo.pdf#page=1"
+   ]
+  ],
+  "S510": [
+   "Ideggyógyászati Szemle, 1973 annual index, Fejér Artúr, p. 524. Antigen testing in a psychiatric institute",
+   [
+    "https://real-j.mtak.hu/22395/4/Ideggyogyaszati_szemle_1973_tartalomjegyzek.pdf#page=3"
+   ]
+  ],
+  "S511": [
+   "Fejér Artúr, Kelen Ilona and Major Zsuzsa, Ideggyógyászati Szemle, March 1975, p. 115. Reflex timing and autogenic training",
+   [
+    "https://real-j.mtak.hu/22452/1/Ideggyogyaszati_szemle_1975_tartalomjegyzek.pdf#page=4",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1975/03",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/az-autogen-traininggel-kapcsolatos-izommukodes-valtozasok-vizsgalata-az-achilles-in-reflex-felrelaxatios-idejenek-meresevel"
+   ]
+  ],
+  "S512": [
+   "Ideggyógyászati Szemle, 1982 annual index, Kárpáti Miklós, Fejér Artúr and Majerszky Klára, p. 97. Identification provisional",
+   [
+    "https://real-j.mtak.hu/22459/5/Ideggyogyaszati_szemle_1982_tartalomjegyzek.pdf#page=3"
+   ]
+  ],
+  "S513": [
+   "Ideggyógyászati Szemle, January 1987, public issue contents. Ferenc Szakács commemorates Ferenc Mérei",
+   [
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1987/01",
+    "https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/in-memoriam-2"
+   ]
+  ],
+  "S514": [
+   "Tudományos Minősítő Bizottság, Új doktorok és kandidátusok, Magyar Tudomány 78 (April 1971), pp. 266–70, section II. Fejér Artur on p. 268",
+   [
+    "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292",
+    "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=290",
+    "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=291",
+    "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=294",
+    "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=232"
+   ]
   ]
  },
  "album": [
@@ -39335,6 +39610,175 @@ window.familyArchive = {
    ],
    "credit": "Jolana Olejárová and Alena Kandrová · State Archives in Prešov · PDF p. 181",
    "url": "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=181",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-tariska.jpg",
+   "title": "The institute’s name above the byline",
+   "date": "Jun 1956",
+   "caption": "The heading on p. 65 names the National Institute of Neurology and Psychiatry. Arthur Fejér and István Tariska wrote the article together.",
+   "ids": [
+    5
+   ],
+   "credit": "Ideggyógyászati Szemle · Library of the Hungarian Academy of Sciences · PDF p. 3",
+   "url": "https://real-j.mtak.hu/22181/1/Ideggyogyaszati_Szemle_1956_3.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-lecturer.jpg",
+   "title": "Teaching at Lipótmező",
+   "date": "Oct–Nov 1960",
+   "caption": "The institute’s course report lists Dr. Artúr Fejér as lecturer on headaches associated with diseases of the internal organs.",
+   "ids": [
+    5
+   ],
+   "credit": "Ideggyógyászati Szemle · Library of the Hungarian Academy of Sciences · PDF p. 34",
+   "url": "https://real-j.mtak.hu/22333/12/Ideggyogyaszati_szemle_1960_12.pdf#page=34",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-debrecen.jpg",
+   "title": "A joint abstract from the Debrecen meeting",
+   "date": "Jun 1962",
+   "caption": "The journal credits Tibor Nagy, Arthur Fejér and Magda Szabó in abstract 21. The conference took place in December 1961.",
+   "ids": [
+    5
+   ],
+   "credit": "Ideggyógyászati Szemle · Library of the Hungarian Academy of Sciences · PDF p. 32",
+   "url": "https://real-j.mtak.hu/22343/6/Ideggyogyaszati_szemle_1962_06.pdf#page=32",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-ward.jpg",
+   "title": "The combined ward in print",
+   "date": "Oct 1962",
+   "caption": "The heading names the institute’s Elme-belosztály. The byline reads Fejér Artur, Szabó Magda and Dallos Veronika.",
+   "ids": [
+    5
+   ],
+   "credit": "Ideggyógyászati Szemle · Library of the Hungarian Academy of Sciences · PDF p. 10",
+   "url": "https://real-j.mtak.hu/22343/10/Ideggyogyaszati_szemle_1962_10.pdf#page=10",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-headache.jpg",
+   "title": "Arthur Fejér in Orvosi Hetilap",
+   "date": "28 Oct 1962",
+   "caption": "The byline on p. 2031 identifies Dr. Arthur Fejér of the institute’s medical ward. A 1967 reference to this article abbreviates his name to A. Gy. Fejér.",
+   "ids": [
+    5
+   ],
+   "credit": "Orvosi Hetilap · Library of the Hungarian Academy of Sciences · PDF p. 159",
+   "url": "https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=159",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-chief.jpg",
+   "title": "Chief physician of internal medicine",
+   "date": "17 Sep 1967",
+   "caption": "This heading names Artur Fejér as chief of internal medicine. The byline below spells his name Artúr. His coauthor Nándor Hun headed the infectious diseases ward.",
+   "ids": [
+    5
+   ],
+   "credit": "Orvosi Hetilap · Library of the Hungarian Academy of Sciences · PDF p. 117",
+   "url": "https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=117",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-banky.jpg",
+   "title": "Two institutes, five authors",
+   "date": "29 Dec 1968",
+   "caption": "The article names Dr. Arthur Fejér first, followed by György Bánky, Géza Vámos, Katalin Majtényi and László Fónyad.",
+   "ids": [
+    5
+   ],
+   "credit": "Orvosi Hetilap · Library of the Hungarian Academy of Sciences · PDF p. 257",
+   "url": "https://real-j.mtak.hu/11229/11/650.1968.12.01.pdf#page=257",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-thesis.jpg",
+   "title": "The title page of the candidate dissertation",
+   "date": "1969",
+   "caption": "Dr. Fejér Arthur dated the dissertation in Budapest. It investigated whether the relaxation time of the Achilles tendon reflex could be used to measure anxiety.",
+   "ids": [
+    5
+   ],
+   "credit": "Dr. Arthur Fejér · Library of the Hungarian Academy of Sciences · PDF p. 2",
+   "url": "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-bibliography.jpg",
+   "title": "His papers with Miklós Kun",
+   "date": "1969",
+   "caption": "References 134 and 135 on p. 273 list the 1964 Lancet paper and the 1965 Hungarian article under Fejér, A.Gy. and Kun, M.",
+   "ids": [
+    5
+   ],
+   "credit": "Dr. Arthur Fejér · Library of the Hungarian Academy of Sciences · PDF p. 294",
+   "url": "https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-catalogue.jpg",
+   "title": "The Academy’s entry for Diss. 4428",
+   "date": "1972",
+   "caption": "The catalogue files the 1969 work under Fejér Artur. The three named reviewers are Pál Juhász, Ferenc Obál and Elemér Endrőczi.",
+   "ids": [
+    5
+   ],
+   "credit": "Catalogue of candidate dissertations · Library of the Hungarian Academy of Sciences · PDF p. 77",
+   "url": "https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=77",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-defence.jpg",
+   "title": "Notice of the public defence",
+   "date": "19 Oct 1970",
+   "caption": "The committee set 12 November 1970 for the public discussion of Dr. Arthur Fejér’s dissertation. The letter records the plan and gives no result.",
+   "ids": [
+    5
+   ],
+   "credit": "Tudományos Minősítő Bizottság · Library of the Hungarian Academy of Sciences · PDF p. 1",
+   "url": "https://real-d.mtak.hu/1905/1/D_4428_meghivo.pdf#page=1",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-award-period.jpg",
+   "title": "The committee’s reporting period",
+   "date": "Apr 1971",
+   "caption": "The heading on p. 266 of Magyar Tudomány covers new doctoral and candidate degrees for December 1970 and January 1971. Fejér appears in section II on p. 268.",
+   "ids": [
+    5
+   ],
+   "credit": "Magyar Tudomány, Scientific Qualifications Committee · Library of the Hungarian Academy of Sciences · PDF p. 290",
+   "url": "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=290",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejer-award.jpg",
+   "title": "Candidate of Medical Sciences",
+   "date": "Apr 1971",
+   "caption": "On p. 268 the committee names Artur Fejér and the dissertation on anxiety and the Achilles tendon reflex. It confirms the degree but gives no individual award date.",
+   "ids": [
+    5
+   ],
+   "credit": "Magyar Tudomány, Scientific Qualifications Committee · Library of the Hungarian Academy of Sciences · PDF p. 292",
+   "url": "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292",
    "license": "Historical record excerpt"
   }
  ],

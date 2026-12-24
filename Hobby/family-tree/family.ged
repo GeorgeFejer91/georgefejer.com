@@ -325,6 +325,13 @@
 2 NOTE Form used by the signatories at Bor and in the March 1965 article with Miklós Kun.
 2 SOUR @S47@
 2 SOUR @S110@
+2 SOUR @S496@
+2 SOUR @S499@
+2 SOUR @S502@
+2 SOUR @S504@
+2 SOUR @S506@
+2 SOUR @S507@
+2 SOUR @S509@
 1 NOTE The 2017 family transcription gives Artur Elemér Tivadar György. The initial register column lacks Elemér. The annotation may add Kornél.
 1 SOUR @S52@
 1 SOUR @S46@
@@ -346,10 +353,16 @@
 2 NOTE Form in the 1964 meeting report and a 1986 death index. The day and city agree with the Bor register.
 2 SOUR @S97@
 2 SOUR @S109@
+2 SOUR @S497@
+2 SOUR @S498@
+2 SOUR @S505@
+2 SOUR @S510@
+2 SOUR @S511@
 1 NAME A.Gy. /Fejér/
 2 NOTE Initials in the Lancet publication metadata. Rihmer identifies the doctor's Lancet work and the Hungarian reports match his coauthor and topic.
 2 SOUR @S108@
 2 SOUR @S26@
+2 SOUR @S507@
 1 NAME A /Fejer/
 2 NOTE Unaccented index form in PubMed. The printed byline reads Fejér Arthur dr.
 2 SOUR @S110@
@@ -377,6 +390,131 @@
 1 SOUR @S457@
 1 NOTE The archive assigns 76/369 to the second examination and 117/163 to the fourth. Volume 111 records the third examination and clinical placements. The student at 111/440 lacks the given name György.
 1 SOUR @S454@
+1 NAME Artúr György /Fejér/
+2 NOTE Given names in the Lipótmező history, in the reverse order to the memoir by his colleague.
+2 SOUR @S494@
+1 NAME Artur /Fejér/
+2 NOTE The department heading spells it Artur and the byline Artúr on the same page. Artur also appears on the dissertation cover and in the Academy catalogue.
+2 SOUR @S505@
+2 SOUR @S500@
+2 SOUR @S501@
+2 SOUR @S507@
+2 SOUR @S508@
+2 SOUR @S511@
+2 SOUR @S514@
+1 NAME A. Gy. /Fejér/
+2 NOTE Initials in reference 10 of the 1967 paper, pointing to his 1962 paper on vascular headache.
+2 SOUR @S505@
+2 SOUR @S502@
+1 NAME A /Fejér/
+2 NOTE Fejér A in the MEDLINE entry for the 1968 paper. The printed article gives Arthur.
+2 SOUR @S506@
+1 NAME A.G. /Fejér/
+2 NOTE The Lancet metadata for Adrenergic Receptors. His bibliography gives A.Gy. for the same title and date.
+2 SOUR @S503@
+2 SOUR @S507@
+1 EVEN
+2 TYPE Joined the institute at Lipótmező, according to its history
+2 DATE 1950
+2 PLAC Lipótmező, Budapest, Hungary
+2 SOUR @S494@
+1 EVEN
+2 TYPE Credited with founding the combined psychiatry and internal medicine ward
+2 DATE 1953
+2 PLAC Lipótmező, Budapest, Hungary
+2 SOUR @S494@
+1 EVEN
+2 TYPE Published with István Tariska at the National Institute of Neurology and Psychiatry
+2 DATE JUN 1956
+2 PLAC Budapest, Hungary
+2 SOUR @S496@
+1 EVEN
+2 TYPE Listed in the programme of the institute’s scientific meeting
+2 DATE 15 NOV 1957
+2 PLAC Budapest, Hungary
+2 SOUR @S497@
+1 EVEN
+2 TYPE Lecturer on headaches in a continuing education course
+2 DATE FROM 31 OCT 1960 TO 12 NOV 1960
+2 PLAC Budapest, Hungary
+2 SOUR @S498@
+1 EVEN
+2 TYPE Conference abstract with Tibor Nagy and Magda Szabó
+2 DATE FROM 18 DEC 1961 TO 19 DEC 1961
+2 PLAC Debrecen, Hungary
+2 SOUR @S499@
+1 EVEN
+2 TYPE Published with Magda Szabó and Veronika Dallos from the combined ward
+2 DATE OCT 1962
+2 PLAC Budapest, Hungary
+2 SOUR @S501@
+1 EVEN
+2 TYPE Listed for three contributions to the neurology and psychiatry congress
+2 DATE FROM 18 OCT 1962 TO 20 OCT 1962
+2 PLAC Budapest, Hungary
+2 SOUR @S500@
+1 EVEN
+2 TYPE Published on vascular headache under the name Arthur Fejér
+2 DATE 28 OCT 1962
+2 PLAC Budapest, Hungary
+2 SOUR @S502@
+1 EVEN
+2 TYPE Published Adrenergic Receptors in The Lancet
+2 DATE 1 OCT 1966
+2 SOUR @S503@
+2 SOUR @S507@
+1 EVEN
+2 TYPE Published a study of anxiety and the Achilles tendon reflex
+2 DATE SEP 1967
+2 SOUR @S504@
+2 SOUR @S507@
+1 EVEN
+2 TYPE Named as chief physician of internal medicine in Orvosi Hetilap
+2 DATE 17 SEP 1967
+2 PLAC Lipótmező, Budapest, Hungary
+2 SOUR @S505@
+1 EVEN
+2 TYPE Published with György Bánky and colleagues
+2 DATE 29 DEC 1968
+2 PLAC Budapest, Hungary
+2 SOUR @S506@
+1 EVEN
+2 TYPE Candidate dissertation on measuring anxiety using the Achilles tendon reflex, Diss. 4428
+2 DATE 1969
+2 PLAC Budapest, Hungary
+2 SOUR @S507@
+2 SOUR @S508@
+1 EVEN
+2 TYPE Scheduled date for the public defence of the dissertation
+2 DATE 12 NOV 1970
+2 SOUR @S509@
+1 EVEN
+2 TYPE Awarded the degree of Candidate of Medical Sciences, reported for December 1970 and January 1971
+2 DATE BET DEC 1970 AND JAN 1971
+2 SOUR @S514@
+1 EVEN
+2 TYPE Published a study of reflex timing with Ilona Kelen and Zsuzsa Major
+2 DATE MAR 1975
+2 SOUR @S511@
+1 NOTE The institute history supplies the 1950 and 1953 dates. The ward name appears in print in 1962. The 1967 heading shows he was chief by that date. It gives no appointment date.
+1 SOUR @S494@
+1 SOUR @S501@
+1 SOUR @S505@
+1 NOTE His dissertation bibliography on p. 273 links the initials A.Gy. with his 1964 and 1965 papers with Miklós Kun. Its cover says Artur, the title page Arthur.
+1 SOUR @S507@
+1 NOTE The committee’s letter of 19 October 1970 sets a date for the defence. The committee later confirmed the medical sciences degree in Magyar Tudomány. Its report covers two months and gives no individual award date.
+1 SOUR @S509@
+1 SOUR @S514@
+1 NOTE The 1955 supplement pairs Artúr Fejér with Edit Mártfay. The byline lacks an institutional address, so the attribution is tentative.
+1 SOUR @S495@
+1 NOTE The editors of Orvosi Hetilap thank a Dr. Artur Fejér for reviewing manuscripts. This is likely the same doctor, but the list gives no affiliation or dates of service.
+1 SOUR @S506@
+1 NOTE A 1973 index lists Artúr Fejér on antigen testing in a psychiatric institute. A 1982 index names an Artúr Fejér with Miklós Kárpáti and Klára Majerszky. The latter identification needs confirmation.
+1 SOUR @S510@
+1 SOUR @S512@
+1 NOTE The visible January 1987 memorial abstract is for Ferenc Mérei. István Pataky’s separate memorial for Fejér is listed in the annual index as appearing on p. 47 of issue 1.
+1 SOUR @S513@
+1 SOUR @S28@
 0 @I6@ INDI
 1 NAME Andor /Fejér/
 1 NAME Andor /Fried/
@@ -13169,4 +13307,97 @@
 1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=348
 1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=366
 1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=367
+0 @S494@ SOUR
+1 TITL Lipótmező, institutional history reproduced by OPMI, paragraph on the arrivals in 1950
+1 NOTE http://www.opmi.hu/PHP-3/Elemzesek/lipot_mezo_tortenet/lipotmezo_tortenet.htm
+0 @S495@ SOUR
+1 TITL Mártfay Edit and Fejér Artúr, Fájdalom, Ideggyógyászati Szemle supplement (1955), p. 290. Possible early contribution
+1 NOTE https://real-j.mtak.hu/22720/1/ideggyogyaszati_szemle_1955_melleklet.pdf#page=100
+1 NOTE https://real-j.mtak.hu/22720/1/ideggyogyaszati_szemle_1955_melleklet.pdf#page=1
+0 @S496@ SOUR
+1 TITL Fejér Arthur and Tariska István, Ideggyógyászati Szemle 9 (June 1956), p. 65. Institute byline
+1 NOTE https://real-j.mtak.hu/22181/1/Ideggyogyaszati_Szemle_1956_3.pdf#page=3
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1956/3
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/13345409/
+0 @S497@ SOUR
+1 TITL Orvosi Hetilap, November 1957, programme for the institute’s scientific meeting on 15 November
+1 NOTE https://real-j.mtak.hu/11215/11/650.1957.11.03.pdf#page=32
+0 @S498@ SOUR
+1 TITL Ideggyógyászati Szemle, December 1960, news, p. 384. Institute course on headaches
+1 NOTE https://real-j.mtak.hu/22333/12/Ideggyogyaszati_szemle_1960_12.pdf#page=34
+0 @S499@ SOUR
+1 TITL Ideggyógyászati Szemle, June 1962, p. 190, abstract 21 and Debrecen conference heading, December 1961
+1 NOTE https://real-j.mtak.hu/22343/6/Ideggyogyaszati_szemle_1962_06.pdf#page=32
+1 NOTE https://real-j.mtak.hu/22343/6/Ideggyogyaszati_szemle_1962_06.pdf#page=28
+0 @S500@ SOUR
+1 TITL Ideggyógyászati Szemle, September 1962, Budapest congress programme, entries 52, 126 and 144
+1 NOTE https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=27
+1 NOTE https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=30
+1 NOTE https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=31
+1 NOTE https://real-j.mtak.hu/22343/9/Ideggyogyaszati_szemle_1962_09.pdf#page=24
+0 @S501@ SOUR
+1 TITL Fejér Artur, Szabó Magda and Dallos Veronika, Ideggyógyászati Szemle 15 (October 1962), p. 296. Elme-belosztály
+1 NOTE https://real-j.mtak.hu/22343/10/Ideggyogyaszati_szemle_1962_10.pdf#page=10
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/13962763/
+0 @S502@ SOUR
+1 TITL Fejér Arthur, Vascularis fejfájás Hirepin kezelése, Orvosi Hetilap 103 (28 October 1962), pp. 2031–33
+1 NOTE https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=159
+1 NOTE https://real-j.mtak.hu/11220/10/650.1962.10.07.pdf#page=145
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/13962764/
+0 @S503@ SOUR
+1 TITL A.G. Fejér, Adrenergic Receptors, The Lancet 288 (1 October 1966), pp. 750–51. Compare Diss. 4428, reference 130
+1 NOTE https://doi.org/10.1016/S0140-6736(66)93014-5
+1 NOTE https://openalex.org/W3022625880
+1 NOTE https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294
+0 @S504@ SOUR
+1 TITL Fejér Arthur, Szorongás hatása az Achilles-ínreflex félrelaxatiós idejére, Ideggyógyászati Szemle (September 1967), p. 385
+1 NOTE https://real-j.mtak.hu/22354/3/Ideggyogyaszati_szemle_1967_tartalomjegyzek.pdf#page=3
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1967/09
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/szorongas-hatasa-az-achilles-inreflex-felrelaxatios-idejere
+0 @S505@ SOUR
+1 TITL Fejér Artúr and Hun Nándor, Orvosi Hetilap 108 (17 September 1967), pp. 1789–92. Department chiefs and reference 10
+1 NOTE https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=117
+1 NOTE https://real-j.mtak.hu/11228/8/650.1967.09.03.pdf#page=119
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/6082686/
+0 @S506@ SOUR
+1 TITL Fejér Arthur and colleagues, Orvosi Hetilap 109 (29 December 1968), p. 2885. Institute byline and the editors’ list of reviewers
+1 NOTE https://real-j.mtak.hu/11229/11/650.1968.12.01.pdf#page=257
+1 NOTE https://real-j.mtak.hu/11229/11/650.1968.12.01.pdf#page=279
+1 NOTE https://pubmed.ncbi.nlm.nih.gov/5718854/
+1 NOTE https://europepmc.org/article/MED/5718854
+0 @S507@ SOUR
+1 TITL Dr. Fejér Arthur, A szorongás mérése az Achilles-ínreflex félrelaxatios idejének regisztrálása útján, Budapest, 1969. Diss. 4428, title, references 130–136 and cover
+1 NOTE https://real-d.mtak.hu/1905/2/D_4428.pdf#page=2
+1 NOTE https://real-d.mtak.hu/1905/2/D_4428.pdf#page=294
+1 NOTE https://real-d.mtak.hu/1905/2/D_4428.pdf#page=1
+1 NOTE https://real-d.mtak.hu/1905/
+0 @S508@ SOUR
+1 TITL Hungarian Academy of Sciences Library, catalogue of candidate dissertations, 1968–70 (1972), Fejér Artur, Diss. 4428
+1 NOTE https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=77
+1 NOTE https://real-eod.mtak.hu/66/1/KANDI_1968-1970.pdf#page=7
+0 @S509@ SOUR
+1 TITL Tudományos Minősítő Bizottság to the Academy Library, 19 October 1970, scheduling the public discussion of Dr. Fejér Arthur’s dissertation
+1 NOTE https://real-d.mtak.hu/1905/1/D_4428_meghivo.pdf#page=1
+0 @S510@ SOUR
+1 TITL Ideggyógyászati Szemle, 1973 annual index, Fejér Artúr, p. 524. Antigen testing in a psychiatric institute
+1 NOTE https://real-j.mtak.hu/22395/4/Ideggyogyaszati_szemle_1973_tartalomjegyzek.pdf#page=3
+0 @S511@ SOUR
+1 TITL Fejér Artúr, Kelen Ilona and Major Zsuzsa, Ideggyógyászati Szemle, March 1975, p. 115. Reflex timing and autogenic training
+1 NOTE https://real-j.mtak.hu/22452/1/Ideggyogyaszati_szemle_1975_tartalomjegyzek.pdf#page=4
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1975/03
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/az-autogen-traininggel-kapcsolatos-izommukodes-valtozasok-vizsgalata-az-achilles-in-reflex-felrelaxatios-idejenek-meresevel
+0 @S512@ SOUR
+1 TITL Ideggyógyászati Szemle, 1982 annual index, Kárpáti Miklós, Fejér Artúr and Majerszky Klára, p. 97. Identification provisional
+1 NOTE https://real-j.mtak.hu/22459/5/Ideggyogyaszati_szemle_1982_tartalomjegyzek.pdf#page=3
+0 @S513@ SOUR
+1 TITL Ideggyógyászati Szemle, January 1987, public issue contents. Ferenc Szakács commemorates Ferenc Mérei
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/1987/01
+1 NOTE https://elitmed.hu/kiadvanyaink/ideggyogyaszati-szemle/in-memoriam-2
+0 @S514@ SOUR
+1 TITL Tudományos Minősítő Bizottság, Új doktorok és kandidátusok, Magyar Tudomány 78 (April 1971), pp. 266–70, section II. Fejér Artur on p. 268
+1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292
+1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=290
+1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=291
+1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=294
+1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=232
 0 TRLR
