@@ -39,6 +39,7 @@
 2 NOTE Original surname. The cemetery spells his later name Fehér in error.
 2 SOUR @S45@
 2 SOUR @S1@
+2 SOUR @S573@
 1 SEX M
 1 BIRT
 2 DATE 10 AUG 1883
@@ -117,6 +118,50 @@
 1 NOTE A Fejér Elemér described as a district official in Homonna in 1917 is kept separate from the bank accountant.
 1 SOUR @S398@
 1 SOUR @S555@
+1 SOUR @S571@
+1 SOUR @S573@
+1 SOUR @S574@
+1 SOUR @S585@
+1 SOUR @S572@
+1 SOUR @S580@
+1 SOUR @S581@
+1 SOUR @S583@
+1 SOUR @S584@
+1 OCCU Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. under the name Fried
+2 DATE 6 JUN 1913
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S573@
+1 OCCU Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. under the name Fejér
+2 DATE 10 APR 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S585@
+1 OCCU Authorized signatory and chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank
+2 DATE 31 DEC 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S4@
+1 OCCU Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. under the name Fejér
+2 DATE 7 JUN 1915
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S574@
+2 SOUR @S592@
+1 NOTE The vineyard board gave the same hours and bank in 1913, 1914 and 1915. Its secretary appears as Fried Elemér in 1913 and Fejér Elemér in 1914 and 1915. The 1913 notice does not specify his job at the bank.
+
+1 NOTE In the 1912 accounts he was at Hitelbank Rt. while József Pletkovich was chief accountant at the county bank. In the 1913 accounts Gyula Gönczi was at Hitelbank Rt. and Elemér at the county bank. The transfer date is unknown.
+
+1 NOTE The Nagymihály official already used Fejér in February 1913. He chaired the election of a district doctor. A report in May 1915 places an acting district chief of this name at Homonna. Neither office is assigned here.
+
+1 SOUR @S586@
+1 SOUR @S587@
+1 SOUR @S588@
+1 SOUR @S591@
+1 SOUR @S592@
+1 SOUR @S593@
+1 NOTE Dr. Berthold Havas handled the vineyard reports in January 1911 and January 1912. The 1913 notice is the earliest one found so far for Elemér in that position. No appointment date is known.
+
+1 NOTE The 29 March 1913 roll call includes Arthur and a Fejér Elemér. The official in Nagymihály already used that name while the vineyard secretary was still Fried. The vote is not attributed to the accountant.
+
+1 SOUR @S594@
+1 SOUR @S595@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
 1 NAME Artur /Szőllősi/
@@ -141,6 +186,7 @@
 2 NOTE Spelling in the 1886 notice.
 2 SOUR @S16@
 2 SOUR @S515@
+2 SOUR @S579@
 1 NAME Arthur /Weinberger/
 2 NOTE Earlier surname
 2 SOUR @S32@
@@ -157,6 +203,8 @@
 2 NOTE Spelling in his mother-in-law’s death notice.
 2 SOUR @S159@
 2 SOUR @S516@
+2 SOUR @S571@
+2 SOUR @S590@
 1 NAME Arthur /Szöllősy/
 2 NOTE Variant in the second printing of the notice.
 2 SOUR @S160@
@@ -171,6 +219,7 @@
 2 NOTE Single l in two attendance lists. Both reports also print Szőllősy for the same speaker.
 2 SOUR @S362@
 2 SOUR @S363@
+2 SOUR @S591@
 1 NOTE The city council report puts Arthur and József Halász together in requesting a finance committee proposal on staffing. The hotel debate lists Arthur among the speakers against the offer.
 1 SOUR @S362@
 1 SOUR @S363@
@@ -249,6 +298,68 @@
 1 NOTE He signed the offer after a buyer fell behind on payment. The wine had not yet been delivered. The notice gives no result of the auction.
 1 SOUR @S559@
 1 SOUR @S565@
+1 SOUR @S571@
+1 SOUR @S4@
+1 SOUR @S578@
+1 SOUR @S579@
+1 SOUR @S584@
+1 NAME Arthur /Szőllössy/
+2 NOTE Spelling in the account of the June 1913 council debate. The next intervention uses Szőllősy.
+2 SOUR @S578@
+1 EVEN
+2 TYPE Named on the board of the county commercial bank alongside chief accountant József Pletkovich
+2 DATE 31 DEC 1912
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S571@
+1 EVEN
+2 TYPE Supported letting the mayor choose a temporary accountant and report the decision to the council
+2 DATE 3 JUN 1913
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S578@
+2 SOUR @S590@
+1 EVEN
+2 TYPE Reported opposing a rule allowing retirement or dismissal of officials whose pay had been attached for a year
+2 DATE 19 JUL 1913
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S579@
+1 OCCU Managing director of the county commercial bank on the same accounts as his son-in-law Elemér
+2 DATE 31 DEC 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S4@
+1 NOTE He argued that some employees might need to pledge their pay to put their finances in order. The date given is the newspaper date.
+
+1 SOUR @S588@
+1 SOUR @S589@
+1 SOUR @S590@
+1 SOUR @S591@
+1 SOUR @S593@
+1 NOTE The board’s report of 20 February 1915 names Arthur and Dezső Hönsch as the two directors due to rotate out. The same issue lists Arthur as managing director at the end of 1914. No retirement date is inferred.
+
+1 NAME Dr. Arthur /Szőllősy/
+2 NOTE Councillor named with a title during the sewer debate in February 1912.
+2 SOUR @S589@
+1 NAME Dr. Arthur /Szőllőssy/
+2 NOTE The same report uses a second s and places dr. after his name during the school debate.
+2 SOUR @S589@
+1 EVEN
+2 TYPE Named on the county commercial bank board with Dr. Berthold Havas as chief accountant
+2 DATE 31 DEC 1911
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S588@
+1 EVEN
+2 TYPE Reported calling for regular pay for teachers and a budget at the commercial school
+2 DATE 17 FEB 1912
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S589@
+1 NOTE On sewer charges he argued that owners in undeveloped districts should accept the same financial obligations as other owners if service was extended to them.
+
+1 SOUR @S594@
+1 SOUR @S596@
+1 EVEN
+2 TYPE Reported asking about chimney repairs at the Diana boiler house during a council meeting
+2 DATE 25 MAY 1912
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S596@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -306,6 +417,15 @@
 
 1 NOTE The inventory lists Sephardic, Orthodox and Status Quo birth records around 1890–91. Use all three without assuming a congregation. Check the original entry for her mother’s name.
 1 SOUR @S563@
+1 SOUR @S575@
+1 SOUR @S576@
+1 SOUR @S577@
+1 NOTE A Children’s Day report names Szőlősi Ilona among collection volunteers on 6 May 1913. There is no address or parent’s name. This could be Ilona before marriage. The spelling is a search lead only.
+
+1 NOTE The Jewish women’s association listed Fejér Elemérné next to Szőllősy Arthurné on 11 January 1915 and thanked her among four collectors. Their birth names and relationship are not given.
+
+1 NOTE A second local list on 25 January 1915 includes a donor named Fejér Elemérné to the soup kitchen. This may be the same woman. The married name was also in use by another household.
+
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -888,6 +1008,8 @@
 1 SOUR @S561@
 1 SOUR @S563@
 1 NOTE The January 1890 notice lists Róza, her husband Artur and their children together. None of the children is named. This does not identify Ilona’s mother.
+1 SOUR @S575@
+1 NOTE The January 1915 collection places Szőllősy Arthurné immediately before Fejér Elemérné. The February 1917 list reverses their order. Neither states the relationship between the women.
 
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
@@ -1564,7 +1686,6 @@
 1 NOTE His family named twelve children and reported his death at 3.45 pm in the 58th year of his life and 37th of marriage. The paper’s introduction instead says 48th year. The funeral was set for 3 pm on 16 January at the Jewish cemetery.
 
 1 NOTE The archive lists Derecske death registers on A3413 and A3414. Check January 1890 for the age, parents and spouse in the original entry.
-
 0 @I29@ INDI
 1 NAME Amália /Nagy/
 1 SEX F
@@ -1598,7 +1719,6 @@
 1 SOUR @S539@
 1 SOUR @S540@
 1 NOTE Her announcement as Jakab’s widow names twelve children. The same twelve recur in her own notice in 1904. The list includes both a daughter named Vilma and Márton’s wife Vilma.
-
 0 @I30@ INDI
 1 NAME Ábrahám /Mandel/
 1 SEX M
@@ -1883,7 +2003,6 @@
 2 SOUR @S36@
 1 SOUR @S539@
 1 NOTE In January 1890 the family still used Albert Goldhammer for Anna’s husband, the same year as the decree changing his surname to Gerő.
-
 0 @I46@ INDI
 1 NAME Dezső /Mandel/
 1 SEX M
@@ -2766,6 +2885,8 @@
 1 SOUR @S346@
 1 NOTE If born in Pest, Károly may appear in the 1836–1887 Neolog birth index. Also check MOL X 5522 and X 5523. The inventory establishes coverage only.
 1 SOUR @S347@
+1 NOTE On 9 November 1912 the trade paper referred back to its earlier report on Schnitzer és Weisz. It records an offer of 50 per cent by the firm. It gives no outcome or information on the partners’ personal debts.
+1 SOUR @S582@
 0 @I91@ INDI
 1 NAME Imre /Békés/
 2 SOUR @S59@
@@ -4454,7 +4575,6 @@
 1 NOTE A Sátoraljaújhely savings bank lawyer named Dr. Jakab Bettelheim was engaged to Ilonka Speiser of Homonna. Two newspapers announce their wedding for 11 January 1914 in Miskolc, spelling her name Speizer.
 
 1 NOTE The engagement does not give the senior designation, unlike a donation list three days later and the Főutca notice. Check the Miskolc marriage entry for the groom’s parents. The bride remains unassigned.
-
 0 @I215@ INDI
 1 NAME Béla /Gerenday/
 2 SOUR @S134@
@@ -14481,4 +14601,83 @@
 0 @S570@ SOUR
 1 TITL Semmelweis University, Faculty of Dentistry, 50th anniversary volume, p. 216. Béla Berényi, portrait, dates and forced labour in 1941–42
 1 NOTE https://semmelweis.hu/fok/files/2025/05/50-eves_csokkentett.pdf#page=218
+0 @S571@ SOUR
+1 TITL Zemplén, 25 January 1913, no. 8, p. 8. The 1912 county commercial bank accounts list József Pletkovich and Arthur Szőllőssy
+1 NOTE https://epa.oszk.hu/04700/04772/02438/pdf/EPA04772_zemplen_1913_008.pdf#page=8
+0 @S572@ SOUR
+1 TITL Zemplén, 17 January 1914, no. 5, p. 8. Hitelbank Rt. accounts for 1913, dated 7 January 1914, naming Gyula Gönczi
+1 NOTE https://epa.oszk.hu/04700/04772/02538/pdf/EPA04772_zemplen_1914_005.pdf#page=8
+0 @S573@ SOUR
+1 TITL Zemplén, 7 June 1913, no. 45, p. 5. Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. notice of 6 June, signed by the board. Elemér Fried, secretary
+1 NOTE https://epa.oszk.hu/04700/04772/02475/pdf/EPA04772_zemplen_1913_045.pdf#page=5
+0 @S574@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 11 June 1915, no. 47, p. 4. Meeting notice of 7 June. Elemér Fejér, secretary of the Bodrogszerdahely vineyard company
+1 NOTE https://epa.oszk.hu/03500/03581/01648/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_047.pdf#page=4
+0 @S575@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 11 January 1915, no. 4, p. 2. Jewish women’s association collection. Read columns one and two. Fejér Elemérné is listed twice
+1 NOTE https://epa.oszk.hu/03500/03581/01605/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_004.pdf#page=2
+0 @S576@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 25 January 1915, no. 10, p. 2. List of donors to the Sátoraljaújhely soup kitchen
+1 NOTE https://epa.oszk.hu/03500/03581/01611/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_010.pdf#page=2
+0 @S577@ SOUR
+1 TITL Zemplén, 24 May 1913, no. 41, p. 4. Children’s Day collection of 6 May. The list includes Ilona Szőlősi, identity unconfirmed
+1 NOTE https://epa.oszk.hu/04700/04772/02471/pdf/EPA04772_zemplen_1913_041.pdf#page=4
+0 @S578@ SOUR
+1 TITL Zemplén, 4 June 1913, no. 44, p. 1. Arthur’s comments at the city assembly on temporary accounting staff
+1 NOTE https://epa.oszk.hu/04700/04772/02474/pdf/EPA04772_zemplen_1913_044.pdf#page=1
+0 @S579@ SOUR
+1 TITL Zemplén, 19 July 1913, no. 57, p. 2. The city assembly debates debt among officials. Arthur opposes the proposed rule
+1 NOTE https://epa.oszk.hu/04700/04772/02487/pdf/EPA04772_zemplen_1913_057.pdf#page=2
+0 @S580@ SOUR
+1 TITL Zemplén, 12 February 1913, no. 13, p. 2. The other Elemér Fejér chairs the election of the district doctor in Nagymihály
+1 NOTE https://epa.oszk.hu/04700/04772/02443/pdf/EPA04772_zemplen_1913_013.pdf#page=2
+0 @S581@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 14 May 1915, no. 40, p. 2. Temporary assignment of the district official named Elemér Fejér to Homonna
+1 NOTE https://epa.oszk.hu/03500/03581/01641/pdf/EPA03581_felsomagyarorszagi_hirlap_1915_040.pdf#page=2
+0 @S582@ SOUR
+1 TITL Magyar Kereskedők Lapja, 9 November 1912, no. 45, p. 14. Schnitzer és Weisz, continued from issue 44
+1 NOTE https://epa.oszk.hu/05800/05875/01604/pdf/EPA05875_magyar_kereskedok_lapja_1912_045.pdf#page=14
+0 @S583@ SOUR
+1 TITL Zemplén, 13 February 1915, no. 15, printed p. 4, PDF p. 5. Hitelbank Rt. accounts for 1914, Lajos Grósz, bookkeeper
+1 NOTE https://epa.oszk.hu/04700/04772/02641/pdf/EPA04772_zemplen_1915_015.pdf#page=5
+0 @S584@ SOUR
+1 TITL Zemplén, 20 February 1915, no. 17, printed p. 4, PDF p. 5. The county commercial bank calls its 45th annual meeting
+1 NOTE https://epa.oszk.hu/04700/04772/02643/pdf/EPA04772_zemplen_1915_017.pdf#page=5
+0 @S585@ SOUR
+1 TITL Zemplén, 11 April 1914, no. 29, printed p. 10, PDF p. 11. The vineyard board names Elemér Fejér on 10 April
+1 NOTE https://epa.oszk.hu/04700/04772/02562/pdf/EPA04772_zemplen_1914_029.pdf#page=11
+0 @S586@ SOUR
+1 TITL Zemplén, 28 January 1911, no. 8, p. 8. Vineyard company notice dated 27 January naming Dr. Berthold Havas as secretary
+1 NOTE https://epa.oszk.hu/04700/04772/02234/pdf/EPA04772_zemplen_1911_008.pdf#page=8
+0 @S587@ SOUR
+1 TITL Zemplén, 20 January 1912, no. 6, p. 7. Dr. Berthold Havas, secretary in the vineyard company notice of 17 January
+1 NOTE https://epa.oszk.hu/04700/04772/02334/pdf/EPA04772_zemplen_1912_006.pdf#page=7
+0 @S588@ SOUR
+1 TITL Zemplén, 24 January 1912, no. 7, p. 6. The county commercial bank’s 1911 accounts. Dr. Berthold Havas and Arthur Szőllősy
+1 NOTE https://epa.oszk.hu/04700/04772/02335/pdf/EPA04772_zemplen_1912_007.pdf#page=6
+0 @S589@ SOUR
+1 TITL Zemplén, 17 February 1912, no. 14, p. 2. Dr. Arthur Szőllősy on sewer charges and the commercial school budget
+1 NOTE https://epa.oszk.hu/04700/04772/02342/pdf/EPA04772_zemplen_1912_014.pdf#page=2
+0 @S590@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 4 June 1913, no. 44, p. 2. The assembly accepts the motion after three speakers, including Arthur
+1 NOTE https://epa.oszk.hu/03500/03581/01416/pdf/EPA03581_felsomagyarorszagi_hirlap_1913_044.pdf#page=2
+0 @S591@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 29 March 1913, no. 25, p. 4. A vote list includes both Szőlősy Arthur and a Fejér Elemér. The latter is not identified as the bank accountant
+1 NOTE https://epa.oszk.hu/03500/03581/01397/pdf/EPA03581_felsomagyarorszagi_hirlap_1913_025.pdf#page=4
+0 @S592@ SOUR
+1 TITL Zemplén, 12 June 1915, no. 49, p. 4. Second printing of the vineyard company notice dated 7 June
+1 NOTE https://epa.oszk.hu/04700/04772/02675/pdf/EPA04772_zemplen_1915_049.pdf#page=4
+0 @S593@ SOUR
+1 TITL Zemplén, 13 March 1915, no. 23, pp. 3–4. Board report of 20 February and year-end accounts dated 31 December 1914
+1 NOTE https://epa.oszk.hu/04700/04772/02649/pdf/EPA04772_zemplen_1915_023.pdf#page=3
+1 NOTE https://epa.oszk.hu/04700/04772/02649/pdf/EPA04772_zemplen_1915_023.pdf#page=4
+0 @S594@ SOUR
+1 TITL Zemplén, 27 April 1912, no. 34, p. 2. Dr. Berthold Havas elected managing director of Dévai Hitelbank
+1 NOTE https://epa.oszk.hu/04700/04772/02362/pdf/EPA04772_zemplen_1912_034.pdf#page=2
+0 @S595@ SOUR
+1 TITL Zemplén, 6 April 1912, no. 28, p. 5. Donor Fejér Elemér of Nagymihály. Separate identity
+1 NOTE https://epa.oszk.hu/04700/04772/02356/pdf/EPA04772_zemplen_1912_028.pdf#page=5
+0 @S596@ SOUR
+1 TITL Zemplén, 25 May 1912, no. 42, p. 3. Arthur Szőllősy asks the chief engineer about repairs
+1 NOTE https://epa.oszk.hu/04700/04772/02370/pdf/EPA04772_zemplen_1912_042.pdf#page=3
 0 TRLR
