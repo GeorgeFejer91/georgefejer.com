@@ -1848,5 +1848,119 @@
     "credit": "Amherst College · Biographical Record · pp. 770–771 · Internet Archive",
     "url": "https://archive.org/details/biographicalreco00unse/page/n831/mode/1up",
     "license": "Two short biographical excerpts"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-flushing-1920.png",
+    "title": "Two sons at 489 Sanford Avenue",
+    "date": "Jan 1920",
+    "caption": "Cornell Emery, a widower, heads household 13. Arthur and Theodore are each marked Son. Frank and Helen Bracamonte are household 14 in the same dwelling. Any relationship to Leonor is unknown.",
+    "ids": [
+      321,
+      323,
+      325,
+      322
+    ],
+    "credit": "US census · Queens · ED 236 · sheet 1B · lines 57–61",
+    "url": "https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up",
+    "license": "US federal census excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-origin-1920.png",
+    "title": "Where the Emery family came from",
+    "date": "Jan 1920",
+    "caption": "The right side of the same rows gives Hungary for Cornell and his parents. The boys were born in New York. The enumerator wrote Washington for their mother. The final two rows belong to the Bracamontes.",
+    "ids": [
+      321,
+      323,
+      325,
+      322
+    ],
+    "credit": "US census · Queens · ED 236 · sheet 1B · lines 57–61",
+    "url": "https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up",
+    "license": "US federal census excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-pannonia-1904.png",
+    "title": "Kornel Szollosy and a possible uncle",
+    "date": "28 Jul 1904",
+    "caption": "The passenger was 22. The place ends in Ujhely. The New York contact appears to read “uncle Bela Mandel”. The name fits Róza’s brother, but both identities need confirmation.",
+    "ids": [
+      14,
+      52
+    ],
+    "credit": "Pannonia · line 15 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=JNMV-V25",
+    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-olympic-1920.png",
+    "title": "Cornell returns to Flushing",
+    "date": "28 Jul 1920",
+    "caption": "The widower was 38. His entry gives 1911 for naturalization. The street is misspelled, but 489 and Flushing match the Budapest records.",
+    "ids": [
+      321
+    ],
+    "credit": "Olympic · line 18 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=J66S-52F",
+    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-lapland-1922.png",
+    "title": "Cornell and Arthur aboard the Lapland",
+    "date": "23 Sep 1922",
+    "caption": "Both give 320 Central Park West as home. Arthur’s birth year here is 1912. His college record gives 1911, which fits both censuses.",
+    "ids": [
+      321,
+      323
+    ],
+    "credit": "Lapland · lines 16–17 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=JNVB-2NR",
+    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-olympic-1924.png",
+    "title": "Cornell at 320 Central Park West",
+    "date": "19 Aug 1924",
+    "caption": "Cornell, 42, is still a widower. The naturalization column gives July 1911. Two later manifests give June.",
+    "ids": [
+      321
+    ],
+    "credit": "Olympic · line 22 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=JN4L-H3P",
+    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-olympic-1925.png",
+    "title": "Jean and Cornell cross from Cherbourg",
+    "date": "15 Sep 1925",
+    "caption": "These entries follow the couple’s spring marriage. The passenger list gives Jean’s birth as 21 May 1900 in New York City.",
+    "ids": [
+      321,
+      324
+    ],
+    "credit": "Olympic · lines 7–8 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=KX94-MJ7",
+    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-orizaba-1928.png",
+    "title": "Home to Larchmont from Havana",
+    "date": "3 Apr 1928",
+    "caption": "Line 15 identifies Jean’s husband on line 14. They give 34 Larchmont Avenue. Jean’s reported birth date agrees with the 1925 list, though the age column is a year ahead.",
+    "ids": [
+      321,
+      324
+    ],
+    "credit": "Orizaba · lines 14–15 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=246G-8HK",
+    "license": "US manifest excerpts stacked in column order"
   }
 ]

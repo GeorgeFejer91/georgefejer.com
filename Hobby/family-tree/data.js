@@ -1136,6 +1136,13 @@ window.familyArchive = {
       "S150",
       "S151"
      ]
+    ],
+    [
+     "Kornel Szollosy",
+     "Index spelling for a possible 1904 arrival. The passenger was 22 and came from a place ending in Ujhely.",
+     [
+      "S232"
+     ]
     ]
    ],
    "events": [],
@@ -1143,7 +1150,8 @@ window.familyArchive = {
     "The Bracamonte marriage and the Amherst record connect a New York groom indexed as Szolloy with the Emery family. The trust list and Budapest deeds make this a probable match. Cornell’s parents remain unknown.",
     "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
     "A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.",
-    "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s."
+    "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s.",
+    "The Pannonia list appears to name uncle Bela Mandel in New York. Róza had a brother of that name. Neither the uncle’s identity nor the link to Cornell Emery is settled."
    ],
    "refs": [
     "S16",
@@ -1164,6 +1172,10 @@ window.familyArchive = {
     "S220",
     "S221",
     "S222",
+    "S232",
+    "S19",
+    "S160",
+    "S230",
     "S18",
     "S13"
    ],
@@ -1186,7 +1198,8 @@ window.familyArchive = {
    ],
    "queries": [
     "Szőllősi Kornél",
-    "Szőllősy Kornél"
+    "Szőllősy Kornél",
+    "Szollosy Kornel"
    ],
    "media": [
     1,
@@ -1194,7 +1207,8 @@ window.familyArchive = {
     6,
     15,
     24,
-    109
+    109,
+    117
    ],
    "section": "kornel"
   },
@@ -3408,11 +3422,14 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York."
+   ],
    "refs": [
     "S19",
-    "S159",
-    "S160"
+    "S232",
+    "S160",
+    "S159"
    ],
    "parents": [
     29
@@ -3442,7 +3459,8 @@ window.familyArchive = {
     7,
     17,
     55,
-    56
+    56,
+    117
    ],
    "section": "mandel"
   },
@@ -15947,11 +15965,15 @@ window.familyArchive = {
     ]
    ],
    "events": [
+    "Birth · ABT 1882 · Hungary · Age 37 at the 1920 census, then 38, 40 and 42 on voyages in 1920, 1922 and 1924.",
     "Death · 27 SEP 1929 · Larchmont, Westchester, New York, USA",
-    "Ship equipment, Emery Cornell Co."
+    "Ship equipment, Emery Cornell Co.",
+    "Shipbuilder · 1920 · Flushing, Queens, New York, USA"
    ],
    "notes": [
-    "Probable match to Kornél Szőllősi. No parentage is assigned here. US passport 411655, the 1911 marriage certificate and the 1929 death certificate may identify the parents."
+    "Probable match to Kornél Szőllősi. No parentage is assigned here. US passport 411655, the 1911 marriage certificate and the 1929 death certificate may identify the parents.",
+    "The Budapest index gives the same address as the widower and his sons Arthur and Theodore in the US census, 489 Sanford Avenue, Flushing. The census gives Hungary for Cornell and both his parents.",
+    "The census reports immigration in 1902 and naturalization in 1909. The 1920 and 1922 lists give 1911. Later manifests differ between July and June 1911 and in the court name. The petition is still needed."
    ],
    "refs": [
     "S157",
@@ -15967,8 +15989,15 @@ window.familyArchive = {
     "S223",
     "S225",
     "S228",
+    "S230",
+    "S233",
+    "S234",
+    "S235",
     "S220",
-    "S222"
+    "S222",
+    "S231",
+    "S236",
+    "S237"
    ],
    "parents": [],
    "partners": [
@@ -15976,17 +16005,14 @@ window.familyArchive = {
     324
    ],
    "children": [
-    323
+    323,
+    325
    ],
    "siblings": [],
    "other": [
     [
      14,
      "Probable match"
-    ],
-    [
-     325,
-     "Probable son"
     ],
     [
      326,
@@ -16004,7 +16030,14 @@ window.familyArchive = {
     110,
     111,
     112,
-    114
+    114,
+    115,
+    116,
+    118,
+    119,
+    120,
+    121,
+    122
    ],
    "section": "kornel"
   },
@@ -16037,12 +16070,15 @@ window.familyArchive = {
    "events": [],
    "notes": [
     "The 1911 marriage index and Arthur’s college entry agree on the couple once the husband’s surname variation is taken into account.",
-    "A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date."
+    "A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date.",
+    "In 1920 Frank and Helen Bracamonte occupied a separate household in the same dwelling as Cornell and his sons. The census does not identify a relationship to Leonor. Both boys’ mother is listed as born in Washington."
    ],
    "refs": [
     "S221",
     "S220",
-    "S224"
+    "S224",
+    "S230",
+    "S226"
    ],
    "parents": [],
    "partners": [
@@ -16064,7 +16100,9 @@ window.familyArchive = {
     "Emery Leonor M."
    ],
    "media": [
-    114
+    114,
+    115,
+    116
    ],
    "section": "kornel"
   },
@@ -16099,12 +16137,15 @@ window.familyArchive = {
     "Birth · 2 DEC 1911 · New York City, New York, USA"
    ],
    "notes": [
-    "Amherst names both parents and places Arthur at 34 Larchmont Avenue. He attended from 1929 to 1931. In 1930 he was Jean’s stepson."
+    "Amherst names both parents and places Arthur at 34 Larchmont Avenue. He attended from 1929 to 1931. In 1930 he was Jean’s stepson.",
+    "The Lapland list gives 2 December 1912 and age nine. Amherst gives 2 December 1911, consistent with age eight in 1920 and eighteen in 1930. The tree uses the Amherst date."
    ],
    "refs": [
     "S221",
     "S226",
     "S227",
+    "S234",
+    "S230",
     "S220"
    ],
    "parents": [
@@ -16113,7 +16154,9 @@ window.familyArchive = {
    ],
    "partners": [],
    "children": [],
-   "siblings": [],
+   "siblings": [
+    325
+   ],
    "other": [],
    "queries": [
     "Emery Arthur Bernard",
@@ -16122,7 +16165,10 @@ window.familyArchive = {
    ],
    "media": [
     113,
-    114
+    114,
+    115,
+    116,
+    119
    ],
    "section": "kornel"
   },
@@ -16154,15 +16200,20 @@ window.familyArchive = {
      ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · 21 MAY 1900 · New York City, New York, USA · Both passenger lists give this date. In April 1928 the age column gives 28, one year too high. A birth record is still needed."
+   ],
    "notes": [
-    "The 1930 census describes Arthur and Theodore as her stepsons and Leonore as her daughter. Jean is marked M for married although the Larchmont death index places Cornell’s death in 1929."
+    "The 1930 census describes Arthur and Theodore as her stepsons and Leonore as her daughter. Jean is marked M for married although the Larchmont death index places Cornell’s death in 1929.",
+    "Jean crossed with Cornell in 1925 and 1928. The Orizaba manifest explicitly identifies him as her husband and gives their Larchmont address."
    ],
    "refs": [
     "S225",
     "S226",
     "S227",
-    "S228"
+    "S228",
+    "S236",
+    "S237"
    ],
    "parents": [],
    "partners": [
@@ -16180,7 +16231,9 @@ window.familyArchive = {
    ],
    "media": [
     111,
-    113
+    113,
+    121,
+    122
    ],
    "section": "kornel"
   },
@@ -16193,36 +16246,50 @@ window.familyArchive = {
      [
       "S226"
      ]
+    ],
+    [
+     "Theodore Emery",
+     "Recorded without a middle initial in the 1920 census.",
+     [
+      "S230"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Birth · ABT 1917 · New York, USA · The census gives two years and four months in January 1920 and twelve years in 1930."
+   ],
    "notes": [
-    "Age 12 in 1930. The entry gives Jean as his stepmother. His parents’ birthplaces match those of Arthur’s parents. The household suggests the same parents, whose names need independent confirmation."
+    "The 1920 census calls Theodore a son of Cornell Emery. Both censuses agree on the birthplace of the boys’ mother. Only Arthur’s mother is named by Amherst.",
+    "Cornell married Jean Weill in Manhattan in 1925. The 1930 census describes both boys as Jean’s stepsons."
    ],
    "refs": [
     "S226",
-    "S225",
-    "S221"
+    "S221",
+    "S230",
+    "S225"
    ],
-   "parents": [],
+   "parents": [
+    321
+   ],
    "partners": [],
    "children": [],
-   "siblings": [],
+   "siblings": [
+    323
+   ],
    "other": [
-    [
-     321,
-     "Probable father"
-    ],
     [
      322,
      "Probable mother"
     ]
    ],
    "queries": [
-    "Emery Theodore E."
+    "Emery Theodore E.",
+    "Emery Theodore"
    ],
    "media": [
-    113
+    113,
+    115,
+    116
    ],
    "section": "kornel"
   },
@@ -17722,6 +17789,56 @@ window.familyArchive = {
    [
     "https://en.wikipedia.org/wiki/Lin_Emery",
     "https://cdn.craft.cloud/97cd51c5-b816-4a93-aea9-fd7e2c5e47da/assets/pdfs/2023-Winter-Quarterly-Archive-lo-res.pdf.pdf#page=19"
+   ]
+  ],
+  "S230": [
+   "US census, 1920, Flushing, Queens, New York. T625 roll 1233, ED 236, sheet 1B, lines 57–61. Dwelling 11, families 13 and 14",
+   [
+    "https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up"
+   ]
+  ],
+  "S231": [
+   "Budapest City Archives, HU BFL VII.203, 1920/0685–0687. Shipbuilder Kornél Emery at 489 Sanford Avenue, Flushing",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83667/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83668/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83669/"
+   ]
+  ],
+  "S232": [
+   "New York passenger manifest, T715-0480-241. Pannonia, 28 July 1904, line 15. Kornel Szollosy, possible match. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=JNMV-V25"
+   ]
+  ],
+  "S233": [
+   "New York passenger manifest, T715-2805-54. Olympic, 28 July 1920, line 18. Cornell Emery, Flushing. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=J66S-52F"
+   ]
+  ],
+  "S234": [
+   "New York passenger manifest, T715-3185-379. Lapland, 23 September 1922, lines 16–17. Cornell and Arthur Emery. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=JNVB-2NR"
+   ]
+  ],
+  "S235": [
+   "New York passenger manifest, T715-3525-462. Olympic, 19 August 1924, line 22. Cornell Emery, 320 Central Park West. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=JN4L-H3P"
+   ]
+  ],
+  "S236": [
+   "New York passenger manifest, T715-3721-40. Olympic, 15 September 1925, lines 7–8. Cornell and Jean Emery. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=KX94-MJ7"
+   ]
+  ],
+  "S237": [
+   "New York passenger manifest, T715-4239-525. Orizaba, 3 April 1928, lines 14–15. Cornell and Jean Emery, Larchmont. Statue of Liberty–Ellis Island Foundation",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=246G-8HK"
    ]
   ]
  },
@@ -19575,6 +19692,120 @@ window.familyArchive = {
    "credit": "Amherst College · Biographical Record · pp. 770–771 · Internet Archive",
    "url": "https://archive.org/details/biographicalreco00unse/page/n831/mode/1up",
    "license": "Two short biographical excerpts"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-flushing-1920.png",
+   "title": "Two sons at 489 Sanford Avenue",
+   "date": "Jan 1920",
+   "caption": "Cornell Emery, a widower, heads household 13. Arthur and Theodore are each marked Son. Frank and Helen Bracamonte are household 14 in the same dwelling. Any relationship to Leonor is unknown.",
+   "ids": [
+    321,
+    323,
+    325,
+    322
+   ],
+   "credit": "US census · Queens · ED 236 · sheet 1B · lines 57–61",
+   "url": "https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up",
+   "license": "US federal census excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-origin-1920.png",
+   "title": "Where the Emery family came from",
+   "date": "Jan 1920",
+   "caption": "The right side of the same rows gives Hungary for Cornell and his parents. The boys were born in New York. The enumerator wrote Washington for their mother. The final two rows belong to the Bracamontes.",
+   "ids": [
+    321,
+    323,
+    325,
+    322
+   ],
+   "credit": "US census · Queens · ED 236 · sheet 1B · lines 57–61",
+   "url": "https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up",
+   "license": "US federal census excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-pannonia-1904.png",
+   "title": "Kornel Szollosy and a possible uncle",
+   "date": "28 Jul 1904",
+   "caption": "The passenger was 22. The place ends in Ujhely. The New York contact appears to read “uncle Bela Mandel”. The name fits Róza’s brother, but both identities need confirmation.",
+   "ids": [
+    14,
+    52
+   ],
+   "credit": "Pannonia · line 15 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=JNMV-V25",
+   "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-olympic-1920.png",
+   "title": "Cornell returns to Flushing",
+   "date": "28 Jul 1920",
+   "caption": "The widower was 38. His entry gives 1911 for naturalization. The street is misspelled, but 489 and Flushing match the Budapest records.",
+   "ids": [
+    321
+   ],
+   "credit": "Olympic · line 18 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=J66S-52F",
+   "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-lapland-1922.png",
+   "title": "Cornell and Arthur aboard the Lapland",
+   "date": "23 Sep 1922",
+   "caption": "Both give 320 Central Park West as home. Arthur’s birth year here is 1912. His college record gives 1911, which fits both censuses.",
+   "ids": [
+    321,
+    323
+   ],
+   "credit": "Lapland · lines 16–17 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=JNVB-2NR",
+   "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-olympic-1924.png",
+   "title": "Cornell at 320 Central Park West",
+   "date": "19 Aug 1924",
+   "caption": "Cornell, 42, is still a widower. The naturalization column gives July 1911. Two later manifests give June.",
+   "ids": [
+    321
+   ],
+   "credit": "Olympic · line 22 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=JN4L-H3P",
+   "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-olympic-1925.png",
+   "title": "Jean and Cornell cross from Cherbourg",
+   "date": "15 Sep 1925",
+   "caption": "These entries follow the couple’s spring marriage. The passenger list gives Jean’s birth as 21 May 1900 in New York City.",
+   "ids": [
+    321,
+    324
+   ],
+   "credit": "Olympic · lines 7–8 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=KX94-MJ7",
+   "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-orizaba-1928.png",
+   "title": "Home to Larchmont from Havana",
+   "date": "3 Apr 1928",
+   "caption": "Line 15 identifies Jean’s husband on line 14. They give 34 Larchmont Avenue. Jean’s reported birth date agrees with the 1925 list, though the age column is a year ahead.",
+   "ids": [
+    321,
+    324
+   ],
+   "credit": "Orizaba · lines 14–15 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=246G-8HK",
+   "license": "US manifest excerpts stacked in column order"
   }
  ],
  "timeline": [
@@ -20875,6 +21106,36 @@ window.familyArchive = {
   },
   {
    "ids": [
+    322,
+    321,
+    324
+   ],
+   "unions": [
+    {
+     "ids": [
+      321,
+      322
+     ],
+     "union": "Married 6 February 1911 · Manhattan",
+     "place": "Manhattan, New York, USA",
+     "date": "6 February 1911",
+     "family": 130
+    },
+    {
+     "ids": [
+      321,
+      324
+     ],
+     "union": "Married 1925 · day disputed · Manhattan",
+     "place": "Manhattan, New York, USA",
+     "date": "1925",
+     "family": 131
+    }
+   ],
+   "family": 130
+  },
+  {
+   "ids": [
     151
    ]
   },
@@ -20952,36 +21213,6 @@ window.familyArchive = {
    "place": "",
    "date": "11 July 1911",
    "family": 4
-  },
-  {
-   "ids": [
-    322,
-    321,
-    324
-   ],
-   "unions": [
-    {
-     "ids": [
-      321,
-      322
-     ],
-     "union": "Married 6 February 1911 · Manhattan",
-     "place": "Manhattan, New York, USA",
-     "date": "6 February 1911",
-     "family": 130
-    },
-    {
-     "ids": [
-      321,
-      324
-     ],
-     "union": "Married 1925 · day disputed · Manhattan",
-     "place": "Manhattan, New York, USA",
-     "date": "1925",
-     "family": 131
-    }
-   ],
-   "family": 130
   },
   {
    "ids": [
@@ -21125,6 +21356,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    326
+   ]
+  },
+  {
+   "ids": [
     108,
     319
    ],
@@ -21196,11 +21432,6 @@ window.familyArchive = {
   {
    "ids": [
     325
-   ]
-  },
-  {
-   "ids": [
-    326
    ]
   },
   {
@@ -23380,6 +23611,20 @@ window.familyArchive = {
   {
    "key": [
     1882,
+    0,
+    0
+   ],
+   "date": "c. 1882",
+   "kind": "Birth",
+   "ids": [
+    321
+   ],
+   "place": "Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1882,
     5,
     25
    ],
@@ -23928,6 +24173,20 @@ window.familyArchive = {
   {
    "key": [
     1900,
+    5,
+    21
+   ],
+   "date": "21 May 1900",
+   "kind": "Birth",
+   "ids": [
+    324
+   ],
+   "place": "New York City, New York, USA",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
     6,
     1
    ],
@@ -24438,6 +24697,20 @@ window.familyArchive = {
     164
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1917,
+    0,
+    0
+   ],
+   "date": "c. 1917",
+   "kind": "Birth",
+   "ids": [
+    325
+   ],
+   "place": "New York, USA",
    "group": null
   },
   {

@@ -437,6 +437,14 @@
 1 SOUR @S220@
 1 SOUR @S221@
 1 SOUR @S222@
+1 NAME Kornel /Szollosy/
+2 NOTE Index spelling for a possible 1904 arrival. The passenger was 22 and came from a place ending in Ujhely.
+2 SOUR @S232@
+1 NOTE The Pannonia list appears to name uncle Bela Mandel in New York. Róza had a brother of that name. Neither the uncle’s identity nor the link to Cornell Emery is settled.
+1 SOUR @S232@
+1 SOUR @S19@
+1 SOUR @S160@
+1 SOUR @S230@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -1046,6 +1054,9 @@
 1 FAMC @F15@
 1 SOUR @S19@
 1 FAMS @F116@
+1 NOTE A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York.
+1 SOUR @S232@
+1 SOUR @S160@
 0 @I53@ INDI
 1 NAME Pál /Mandel/
 1 SEX M
@@ -4505,6 +4516,14 @@
 2 SOUR @S225@
 2 SOUR @S228@
 1 SEX M
+1 BIRT
+2 DATE ABT 1882
+2 PLAC Hungary
+2 SOUR @S230@
+2 SOUR @S233@
+2 SOUR @S234@
+2 SOUR @S235@
+2 NOTE Age 37 at the 1920 census, then 38, 40 and 42 on voyages in 1920, 1922 and 1924.
 1 DEAT
 2 DATE 27 SEP 1929
 2 PLAC Larchmont, Westchester, New York, USA
@@ -4529,6 +4548,21 @@
 2 SOUR @S223@
 1 FAMS @F130@
 1 FAMS @F131@
+1 OCCU Shipbuilder
+2 DATE 1920
+2 PLAC Flushing, Queens, New York, USA
+2 SOUR @S231@
+1 NOTE The Budapest index gives the same address as the widower and his sons Arthur and Theodore in the US census, 489 Sanford Avenue, Flushing. The census gives Hungary for Cornell and both his parents.
+1 SOUR @S230@
+1 SOUR @S231@
+1 NOTE The census reports immigration in 1902 and naturalization in 1909. The 1920 and 1922 lists give 1911. Later manifests differ between July and June 1911 and in the court name. The petition is still needed.
+1 SOUR @S230@
+1 SOUR @S233@
+1 SOUR @S234@
+1 SOUR @S235@
+1 SOUR @S236@
+1 SOUR @S237@
+1 FAMS @F133@
 0 @I322@ INDI
 1 NAME Leonor Mary /Bracamonte/
 2 SOUR @S221@
@@ -4544,6 +4578,9 @@
 1 NOTE A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date.
 1 SOUR @S224@
 1 FAMS @F130@
+1 NOTE In 1920 Frank and Helen Bracamonte occupied a separate household in the same dwelling as Cornell and his sons. The census does not identify a relationship to Leonor. Both boys’ mother is listed as born in Washington.
+1 SOUR @S230@
+1 SOUR @S226@
 0 @I323@ INDI
 1 NAME Arthur Bernard /Emery/
 2 SOUR @S221@
@@ -4562,6 +4599,9 @@
 2 NOTE Listed as Mr. Arthur Emery in the 1930 Blue Book.
 2 SOUR @S227@
 1 FAMC @F130@
+1 NOTE The Lapland list gives 2 December 1912 and age nine. Amherst gives 2 December 1911, consistent with age eight in 1920 and eighteen in 1930. The tree uses the Amherst date.
+1 SOUR @S234@
+1 SOUR @S230@
 0 @I324@ INDI
 1 NAME Jean /Weill/
 2 SOUR @S225@
@@ -4578,19 +4618,37 @@
 2 SOUR @S227@
 1 FAMS @F131@
 1 FAMS @F132@
+1 BIRT
+2 DATE 21 MAY 1900
+2 PLAC New York City, New York, USA
+2 SOUR @S236@
+2 SOUR @S237@
+2 NOTE Both passenger lists give this date. In April 1928 the age column gives 28, one year too high. A birth record is still needed.
+1 NOTE Jean crossed with Cornell in 1925 and 1928. The Orizaba manifest explicitly identifies him as her husband and gives their Larchmont address.
+1 SOUR @S237@
 0 @I325@ INDI
 1 NAME Theodore E. /Emery/
 2 SOUR @S226@
 1 SEX M
-1 NOTE Age 12 in 1930. The entry gives Jean as his stepmother. His parents’ birthplaces match those of Arthur’s parents. The household suggests the same parents, whose names need independent confirmation.
-1 ASSO @I321@
-2 RELA Probable father
-2 SOUR @S226@
-2 SOUR @S225@
+1 NOTE The 1920 census calls Theodore a son of Cornell Emery. Both censuses agree on the birthplace of the boys’ mother. Only Arthur’s mother is named by Amherst.
 1 ASSO @I322@
 2 RELA Probable mother
 2 SOUR @S226@
 2 SOUR @S221@
+2 SOUR @S230@
+1 NAME Theodore /Emery/
+2 NOTE Recorded without a middle initial in the 1920 census.
+2 SOUR @S230@
+1 BIRT
+2 DATE ABT 1917
+2 PLAC New York, USA
+2 SOUR @S230@
+2 SOUR @S226@
+2 NOTE The census gives two years and four months in January 1920 and twelve years in 1930.
+1 NOTE Cornell married Jean Weill in Manhattan in 1925. The 1930 census describes both boys as Jean’s stepsons.
+1 SOUR @S225@
+1 SOUR @S226@
+1 FAMC @F133@
 0 @I326@ INDI
 1 NAME Leonore /Emery/
 2 SOUR @S226@
@@ -5516,11 +5574,18 @@
 1 SOUR @S225@
 1 SOUR @S228@
 1 NOTE The same couple appears under Manhattan 11603 on 18 April and 11490 on 27 April 1925. The license index gives a separate February date. Only the year is assigned.
+1 SOUR @S236@
+1 SOUR @S237@
 0 @F132@ FAM
 1 WIFE @I324@
 1 CHIL @I326@
 1 SOUR @S226@
 1 NOTE The census identifies Jean as Leonore’s mother. It omits the father’s name.
+0 @F133@ FAM
+1 HUSB @I321@
+1 CHIL @I325@
+1 SOUR @S230@
+1 NOTE The 1920 census identifies Cornell as Theodore’s father. The record gives his mother’s birthplace only.
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -6294,4 +6359,30 @@
 1 TITL Possible identification only. Lin Emery, biographical sketch and The Historic New Orleans Collection, Quarterly, Winter 2023, p. 19, Lin Emery Papers, 2022.0005
 1 NOTE https://en.wikipedia.org/wiki/Lin_Emery
 1 NOTE https://cdn.craft.cloud/97cd51c5-b816-4a93-aea9-fd7e2c5e47da/assets/pdfs/2023-Winter-Quarterly-Archive-lo-res.pdf.pdf#page=19
+0 @S230@ SOUR
+1 TITL US census, 1920, Flushing, Queens, New York. T625 roll 1233, ED 236, sheet 1B, lines 57–61. Dwelling 11, families 13 and 14
+1 NOTE https://archive.org/details/14thcensusofpopu1233unit/page/n296/mode/1up
+0 @S231@ SOUR
+1 TITL Budapest City Archives, HU BFL VII.203, 1920/0685–0687. Shipbuilder Kornél Emery at 489 Sanford Avenue, Flushing
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83667/
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83668/
+1 NOTE https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/83669/
+0 @S232@ SOUR
+1 TITL New York passenger manifest, T715-0480-241. Pannonia, 28 July 1904, line 15. Kornel Szollosy, possible match. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=JNMV-V25
+0 @S233@ SOUR
+1 TITL New York passenger manifest, T715-2805-54. Olympic, 28 July 1920, line 18. Cornell Emery, Flushing. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=J66S-52F
+0 @S234@ SOUR
+1 TITL New York passenger manifest, T715-3185-379. Lapland, 23 September 1922, lines 16–17. Cornell and Arthur Emery. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=JNVB-2NR
+0 @S235@ SOUR
+1 TITL New York passenger manifest, T715-3525-462. Olympic, 19 August 1924, line 22. Cornell Emery, 320 Central Park West. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=JN4L-H3P
+0 @S236@ SOUR
+1 TITL New York passenger manifest, T715-3721-40. Olympic, 15 September 1925, lines 7–8. Cornell and Jean Emery. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=KX94-MJ7
+0 @S237@ SOUR
+1 TITL New York passenger manifest, T715-4239-525. Orizaba, 3 April 1928, lines 14–15. Cornell and Jean Emery, Larchmont. Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=246G-8HK
 0 TRLR
