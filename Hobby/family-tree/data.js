@@ -5778,12 +5778,20 @@ window.familyArchive = {
      [
       "S296"
      ]
+    ],
+    [
+     "Weisz Károlyné szül. Fried Kornélia",
+     "Married name in Hungarian order.",
+     [
+      "S148"
+     ]
     ]
    ],
    "events": [
     "Engagement to Mihály Ráhmer reported · 8 MAY 1902 · Szabadság names her father, József Fried of Nyírbalkány. Debreczeni Ujság spells her fiancé’s name Mihály Rahmer. Both name the same employer. No marriage to him has been established.",
     "Death · 8 JAN 1958",
-    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32."
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32.",
+    "Notarized signature · 27 NOV 1911 · Budapest, Hungary · Béla Gászner certified the signatures of the couple, Lajos Weisz and Ede Hochsinger. The catalogue lists both spouses at Vörösmarty utca 69."
    ],
    "notes": [
     "The 1907 wedding announcements identify her father as József Fried of Balkány. They do not name her mother.",
@@ -5807,6 +5815,7 @@ window.familyArchive = {
     "S296",
     "S297",
     "S326",
+    "S345",
     "S145",
     "S146",
     "S147"
@@ -5829,6 +5838,7 @@ window.familyArchive = {
     "Weiss Károlyné",
     "Weisz Károlyné Fried Kornélia",
     "Fried Kornelia",
+    "Weisz Károlyné szül. Fried Kornélia",
     "Johanna Gutman",
     "Gutman Johanna",
     "Bodrogszerdahely",
@@ -5881,12 +5891,18 @@ window.familyArchive = {
     "Merchant and partner in Schnitzer és Weisz · Budapest, Hungary",
     "Birth · ABT 1875",
     "Death · 25 FEB 1945",
-    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32."
+    "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 38/C, row 14, grave 32.",
+    "Notarized signature · 27 NOV 1911 · Budapest, Hungary · Béla Gászner certified the signatures of the couple, Lajos Weisz and Ede Hochsinger. The catalogue lists both spouses at Vörösmarty utca 69.",
+    "Partnership change reported · 30 DEC 1905 · Budapest, Hungary · The trade paper reported that Károly Weisz joined the register of partners in Schnitzer és Weisz and Jakab Schnitzer left it."
    ],
    "notes": [
     "The Schnitzer notice lists Károly Weisz and wife in the grandchildren’s generation. His parents remain unverified.",
     "Kozma gives his age as 70. There is no cause of death in this entry. The date alone cannot establish a Shoah death.",
-    "Róza Schnitzer shares a grave with Lajos Weisz. The Schnitzer notice and the 1911 deed give reasons to check this couple. No parentage is established."
+    "Róza Schnitzer shares a grave with Lajos Weisz. The Schnitzer notice and the 1911 deed give reasons to check this couple. No parentage is established.",
+    "The 1899 and 1908 notarial catalogues link Lajos Weisz to the firm. In 1911 he signed alongside Károly and Kornélia. The firm’s address in June 1912 matches the catalogue. A November report gives a different number.",
+    "The 1908 notice calls Lajos Weisz a son-in-law. Jakab Schnitzer in the cemetery index may be the founder it mourns. The name Huszár Manóné Weisz Paula also appears in the index. The relationships to Károly need civil records.",
+    "The five Yad Vashem records reviewed for this name include a glazier at Gunskirchen and a merchant who survived. None identifies this man through Kornélia or the firm.",
+    "If born in Pest, Károly may appear in the 1836–1887 Neolog birth index. Also check MOL X 5522 and X 5523. The inventory establishes coverage only."
    ],
    "refs": [
     "S142",
@@ -5898,6 +5914,15 @@ window.familyArchive = {
     "S296",
     "S295",
     "S305",
+    "S345",
+    "S339",
+    "S340",
+    "S343",
+    "S344",
+    "S341",
+    "S342",
+    "S346",
+    "S347",
     "S144",
     "S146",
     "S147"
@@ -5916,7 +5941,10 @@ window.familyArchive = {
    ],
    "media": [
     51,
-    147
+    147,
+    174,
+    175,
+    176
    ],
    "section": "kornelia"
   },
@@ -25561,6 +25589,69 @@ window.familyArchive = {
    [
     "https://mek.oszk.hu/02100/02185/html/1203.html"
    ]
+  ],
+  "S339": [
+   "Magyar Kereskedők Lapja, 30 December 1905, no. 52, p. 10. Partnership changes at Schnitzer és Weisz",
+   [
+    "https://epa.oszk.hu/05800/05875/01259/pdf/EPA05875_magyar_kereskedok_lapja_1905_052.pdf#page=10"
+   ]
+  ],
+  "S340": [
+   "Budapest City Archives, Lajos Weisz for Schnitzer és Weisz. HU BFL VII.186.a 1899/0049, 0718, 0719 and VII.176.a 1908/1483. Catalogue entries",
+   [
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/193448/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/364313/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/319865/",
+    "https://archives.hungaricana.hu/hu/lear/Kozjegyzoi/67065/"
+   ]
+  ],
+  "S341": [
+   "Kozma Street Jewish Cemetery, Budapest. Schnitzer Jakab, 1908. Record 5756. Possible match to the 1908 notice",
+   [
+    "archive/kozma-5756.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S342": [
+   "Kozma Street Jewish Cemetery, Budapest. Huszár Manóné Weisz Paula, 1962. Record 277119. Possible match to the 1908 notice",
+   [
+    "archive/kozma-277119.json",
+    "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S343": [
+   "Magyar Kereskedők Lapja, 29 June 1912, no. 26, p. 18. Schnitzer és Weisz in the reply to N. T.",
+   [
+    "https://epa.oszk.hu/05800/05875/01585/pdf/EPA05875_magyar_kereskedok_lapja_1912_026.pdf#page=18"
+   ]
+  ],
+  "S344": [
+   "Magyar Kereskedők Lapja, 1 November 1912, no. 44, p. 13. Schnitzer és Weisz, business address and founding year",
+   [
+    "https://epa.oszk.hu/05800/05875/01603/pdf/EPA05875_magyar_kereskedok_lapja_1912_044.pdf#page=13"
+   ]
+  ],
+  "S345": [
+   "Budapest City Archives, guide to civil registration duplicates, XXXIII.1.a, 1895–1980",
+   [
+    "https://bparchiv.hu/kutatoknak/"
+   ]
+  ],
+  "S346": [
+   "Yad Vashem, Shoah Names Database. Five records for Karoly or Károly Weisz, each unassigned to Kornélia’s husband",
+   [
+    "https://collections.yadvashem.org/en/names/9438359",
+    "https://collections.yadvashem.org/en/names/7786400",
+    "https://collections.yadvashem.org/en/names/11113348",
+    "https://collections.yadvashem.org/en/names/11113059",
+    "https://collections.yadvashem.org/en/names/12830255"
+   ]
+  ],
+  "S347": [
+   "Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entry 74, Budapest-Pest, pp. 136–137. Indexes and microfilm references",
+   [
+    "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=138"
+   ]
   ]
  },
  "album": [
@@ -28341,6 +28432,45 @@ window.familyArchive = {
    ],
    "credit": "Irodalomtörténet · nos. 5–6, p. 186 · OSZK EPA",
    "url": "https://www.epa.hu/02500/02518/00094/pdf/EPA02518_irodalomtortenet_1936_05-06.pdf#page=48",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/weisz-schnitzer-1905.jpg",
+   "title": "Károly Weisz joins the partnership register",
+   "date": "30 Dec 1905",
+   "caption": "The Budapest company column names both the incoming partner, Weisz Károly, and the outgoing partner, Schnitzer Jakab. The notice gives the firm’s address as Csengeri-utcza 53.",
+   "ids": [
+    90
+   ],
+   "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/05800/05875/01259/pdf/EPA05875_magyar_kereskedok_lapja_1905_052.pdf#page=10",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/weisz-schnitzer-june-1912.jpg",
+   "title": "The address in the 1911 deed appears in print",
+   "date": "29 Jun 1912",
+   "caption": "The trade paper lists Schnitzer és Weisz at Vörösmarty utca 69–71. In November 1911 the notarial catalogue gave this address for Lajos and number 69 for Károly and Kornélia.",
+   "ids": [
+    90
+   ],
+   "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/05800/05875/01585/pdf/EPA05875_magyar_kereskedok_lapja_1912_026.pdf#page=18",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/weisz-schnitzer-november-1912.jpg",
+   "title": "A second street number in the same newspaper",
+   "date": "1 Nov 1912",
+   "caption": "The report describes a Budapest maker of liqueurs, rum and pálinka in business since 1876. It gives Vörösmarty utca 59–61. Whether the address changed or the paper misprinted it remains open.",
+   "ids": [
+    90
+   ],
+   "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/05800/05875/01603/pdf/EPA05875_magyar_kereskedok_lapja_1912_044.pdf#page=13",
    "license": "Historical record excerpt"
   }
  ],

@@ -1,0 +1,34 @@
+{
+  "mainresult": {
+    "id": "5756",
+    "id_old": "",
+    "ev": "1908",
+    "modh": "N",
+    "parcella": "5",
+    "sor": "18",
+    "sir": "5",
+    "prefix": "",
+    "nev": "Schnitzer Jakab",
+    "hd": "1908-10-21",
+    "kor": "80",
+    "szul": "1828",
+    "nev_s": "Schnitzer Jakab"
+  },
+  "others": [
+    {
+      "id": "5756",
+      "id_old": "",
+      "ev": "1908",
+      "modh": "N",
+      "parcella": "5",
+      "sor": "18",
+      "sir": "5",
+      "prefix": "",
+      "nev": "Schnitzer Jakab",
+      "hd": "1908-10-21",
+      "kor": "80",
+      "szul": "1828",
+      "nev_s": "Schnitzer Jakab"
+    }
+  ]
+}

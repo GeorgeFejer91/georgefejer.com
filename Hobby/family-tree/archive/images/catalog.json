@@ -2777,5 +2777,44 @@
     "credit": "Irodalomtörténet · nos. 5–6, p. 186 · OSZK EPA",
     "url": "https://www.epa.hu/02500/02518/00094/pdf/EPA02518_irodalomtortenet_1936_05-06.pdf#page=48",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/weisz-schnitzer-1905.jpg",
+    "title": "Károly Weisz joins the partnership register",
+    "date": "30 Dec 1905",
+    "caption": "The Budapest company column names both the incoming partner, Weisz Károly, and the outgoing partner, Schnitzer Jakab. The notice gives the firm’s address as Csengeri-utcza 53.",
+    "ids": [
+      90
+    ],
+    "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/05800/05875/01259/pdf/EPA05875_magyar_kereskedok_lapja_1905_052.pdf#page=10",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/weisz-schnitzer-june-1912.jpg",
+    "title": "The address in the 1911 deed appears in print",
+    "date": "29 Jun 1912",
+    "caption": "The trade paper lists Schnitzer és Weisz at Vörösmarty utca 69–71. In November 1911 the notarial catalogue gave this address for Lajos and number 69 for Károly and Kornélia.",
+    "ids": [
+      90
+    ],
+    "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/05800/05875/01585/pdf/EPA05875_magyar_kereskedok_lapja_1912_026.pdf#page=18",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/weisz-schnitzer-november-1912.jpg",
+    "title": "A second street number in the same newspaper",
+    "date": "1 Nov 1912",
+    "caption": "The report describes a Budapest maker of liqueurs, rum and pálinka in business since 1876. It gives Vörösmarty utca 59–61. Whether the address changed or the paper misprinted it remains open.",
+    "ids": [
+      90
+    ],
+    "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/05800/05875/01603/pdf/EPA05875_magyar_kereskedok_lapja_1912_044.pdf#page=13",
+    "license": "Historical record excerpt"
   }
 ]

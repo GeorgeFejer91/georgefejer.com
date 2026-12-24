@@ -1,0 +1,49 @@
+{
+  "mainresult": {
+    "id": "277119",
+    "id_old": "463",
+    "ev": "1962",
+    "modh": "N",
+    "parcella": "5/D",
+    "sor": "80",
+    "sir": "3",
+    "prefix": "",
+    "nev": "Huszár Manóné Weisz Paula",
+    "hd": "1962-04-09",
+    "kor": "85",
+    "szul": "1877",
+    "nev_s": "Huszar Manone Weisz Paula"
+  },
+  "others": [
+    {
+      "id": "277119",
+      "id_old": "463",
+      "ev": "1962",
+      "modh": "N",
+      "parcella": "5/D",
+      "sor": "80",
+      "sir": "3",
+      "prefix": "",
+      "nev": "Huszár Manóné Weisz Paula",
+      "hd": "1962-04-09",
+      "kor": "85",
+      "szul": "1877",
+      "nev_s": "Huszar Manone Weisz Paula"
+    },
+    {
+      "id": "277120",
+      "id_old": "520/A",
+      "ev": "1988",
+      "modh": "U",
+      "parcella": "5/D",
+      "sor": "80",
+      "sir": "3",
+      "prefix": "Dr.",
+      "nev": "Fenyves Györgyné Huszár Edit",
+      "hd": "1988-12-05",
+      "kor": "74",
+      "szul": "1914",
+      "nev_s": "Fenyves Gyorgyne Huszar Edit"
+    }
+  ]
+}
