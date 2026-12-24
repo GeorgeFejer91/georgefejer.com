@@ -3810,5 +3810,204 @@
     "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history, p. 72 · Hungarian Electronic Library",
     "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=72",
     "license": "Historical portrait · original photographer and date unknown"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/elemer-schulek.jpg",
+    "title": "Dr. Elemér Schulek",
+    "date": "Date unknown",
+    "caption": "The chemist from Késmárk, son of Béla Schulek and Ilona Schwarz. He taught analytical chemistry in Budapest.",
+    "ids": [
+      580
+    ],
+    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 66",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=66",
+    "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/jozsef-techy.jpg",
+    "title": "Dr. József Téchy",
+    "date": "Date unknown",
+    "caption": "The physician of Kunszentmiklós, father of Bella Téchy. The photograph is printed above the grave he shares with Berta Buday.",
+    "ids": [
+      589
+    ],
+    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 69",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=69",
+    "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/obuda-schulek.jpg",
+    "title": "The family memorial in Óbuda",
+    "date": "Date unknown",
+    "caption": "The memorial names Kálmán’s wife as Kalchbrenner Elma. Tildus, Gizus and Piri are the familiar names of Matild, Gizella and Irén. The stone gives 1896 for Andor Gerelyes and 1886 for István Krén.",
+    "ids": [
+      557,
+      558,
+      566,
+      573,
+      562,
+      570,
+      567,
+      568,
+      569
+    ],
+    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 65",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=65",
+    "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/elemer-plaque.jpg",
+    "title": "Memorial to Elemér Schulek",
+    "date": "Date unknown",
+    "caption": "The plaque on Bartók Béla út in Budapest commemorates his life and work. Sipos places its dedication on the 110th anniversary of his birth.",
+    "ids": [
+      580
+    ],
+    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 67",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=67",
+    "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/techy-buday.jpg",
+    "title": "The Téchy and Buday memorial",
+    "date": "Date unknown",
+    "caption": "The accompanying transcription names the doctor and his widow, pethendi Buday Berta, who commissioned the stone.",
+    "ids": [
+      589,
+      590
+    ],
+    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 69",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=69",
+    "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/lajos-schulek-1908.jpg",
+    "title": "The household of Lajos Schulek",
+    "date": "13 November 1908",
+    "caption": "The published transcription in note 151 identifies his widow as Posevicz Julia. It lists Emma, Kálmán, Béla and Gyula with their spouses.",
+    "ids": [
+      552,
+      553,
+      555,
+      556,
+      557,
+      558,
+      574,
+      575,
+      587,
+      588
+    ],
+    "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 64",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=64",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schulek-bela-1954.jpg",
+    "title": "Two brothers announce Béla’s death",
+    "date": "2 July 1954",
+    "caption": "Sipos transcribes the announcement by Dr. Schulek Elemér and Selmeczi Lajos. The second surname also appears as Selmeci in the family.",
+    "ids": [
+      578,
+      580,
+      582
+    ],
+    "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 66",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=66",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/zomba-steib.jpg",
+    "title": "The Steib family of Zomba",
+    "date": "1931 and 1934",
+    "caption": "The two transcribed notices name Anna Farkas, her daughter Ida Schulek, son-in-law Mihály Steib and grandchildren Ida and Ottó.",
+    "ids": [
+      593,
+      594,
+      595,
+      596,
+      597,
+      598
+    ],
+    "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 70",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=70",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kalman-curia.jpg",
+    "title": "Kálmán at the Royal Curia",
+    "date": "1909",
+    "caption": "The historical society lists Dr. Schulek Kálmán as a judge in Budapest. The membership columns record 1904 and 1908.",
+    "ids": [
+      557
+    ],
+    "credit": "Szepes County Historical Society · Library of the Hungarian Academy of Sciences · PDF p. 140",
+    "url": "https://real-j.mtak.hu/10449/1/MTA_SzepesmegyeiTortTarsEvkonyve_1909.pdf#page=140",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/elemer-childhood.jpg",
+    "title": "From Ólubló to Késmárk",
+    "date": "September 1973",
+    "caption": "Antal Végh describes the father’s pharmacy in Ólubló and the birth of Elemér in the home of his maternal grandfather in Késmárk in 1893.",
+    "ids": [
+      574,
+      580
+    ],
+    "credit": "Antal Végh · Gyógyszerészet · Hungarian Society for the History of Pharmacy · PDF p. 1",
+    "url": "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Megeml%C3%A9kez%C3%A9s-Schulek-Elem%C3%A9r-akad%C3%A9mikusr%C3%B3l.pdf#page=1",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/sandor-thesis.jpg",
+    "title": "Sándor’s dissertation on mineral waters",
+    "date": "1842",
+    "caption": "Győry lists the title and year under Schulek Sándor. The dissertation title page uses Alexander Schulek.",
+    "ids": [
+      508
+    ],
+    "credit": "Tibor Győry · Library of the Hungarian Academy of Sciences · PDF p. 59",
+    "url": "https://real-eod.mtak.hu/1249/1/05409.pdf#page=59",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/schulek-ordination.jpg",
+    "title": "Index of Lutheran ordinations",
+    "date": "1793",
+    "caption": "The line for András points to T 202. The date agrees with his ministry in Kuková. The index alone does not distinguish every pastor of this name.",
+    "ids": [
+      491
+    ],
+    "credit": "Hungarian Lutheran National Archives · MEDiT · PDF p. 149",
+    "url": "https://medit.lutheran.hu/files/eol_ordinacio_nevmutato_cedulakat.pdf#page=149",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kukova-register.jpg",
+    "title": "The register of Kuková",
+    "date": "1793–1852",
+    "caption": "The State Archives in Prešov describe an account of the election of Andrej Šulek on the opening page of volume 501, followed by births, marriages and deaths. This is the catalogue description.",
+    "ids": [
+      491,
+      492,
+      493,
+      495,
+      453
+    ],
+    "credit": "Jolana Olejárová and Alena Kandrová · State Archives in Prešov · PDF p. 181",
+    "url": "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=181",
+    "license": "Historical record excerpt"
   }
 ]

@@ -52,7 +52,13 @@
     491:'pastor in Kuková',523:'husband of Zsófia Marcsek',502:'tailor',504:'pastor in Abos',
     521:'husband of Zsófia Kirek',503:'wife of the tailor',532:'daughter of Ádám',
     507:'pastor in Korompa',511:'furrier',519:'town judge in 1628',527:'mason and zither player',
-    509:'blacksmith',515:'clerk and mason'
+    509:'blacksmith',515:'clerk and mason',
+    544:'regimental doctor',550:'notary in Szepesolaszi',552:'born 1831',562:'husband of Elma',564:'father of István',
+    574:'pharmacist in Pozsony',578:'pharmacist in Budapest',587:'pharmacist in Edelény',591:'born 1902',622:'born 1904',
+    593:'postmaster in Zomba',599:'bookseller',603:'tailor in Hőgyész',612:'railway worker',
+    617:'wife of József Ságvári',626:'mother of Ilona Kovács',631:'died at one',632:'younger sister',
+    635:'first of two in the genealogy',637:'second of two in the genealogy',597:'daughter of Mihály',
+    453:'law lecturer',449:'mining official',595:'wife of Mihály'
   };
   const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');

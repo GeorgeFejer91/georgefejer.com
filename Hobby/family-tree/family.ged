@@ -7328,7 +7328,19 @@
 2 SOUR @S465@
 1 NOTE The college memorial identifies his father as András, the pastor of Kükemező, and names his older brother Frigyes. It records his marriage to Sarolta and notes three surviving children.
 1 SOUR @S464@
-1 FAMC @F196@
+1 NAME Gustavus /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S480@
+1 EVEN
+2 TYPE Lutheran college student
+2 DATE FROM 1835 TO 1837
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S480@
+1 NOTE Mother uncertain. The Eperjes roll agrees on his birthday, village and father. It names Anna Zoblik. Sipos places him with Borbála Fábry. The birth register still needs checking.
+1 SOUR @S480@
+1 SOUR @S470@
+1 SOUR @S476@
+1 FAMC @F222@
 0 @I454@ INDI
 1 NAME Sarolta /Balla/
 2 SOUR @S317@
@@ -7822,20 +7834,44 @@
 1 SOUR @S470@
 1 FAMS @F196@
 1 FAMC @F199@
+1 NAME Andreas /Schullek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S473@
+1 NAME Andreas /Mischull/
+2 NOTE Additional surname in the Eperjes register index. No formal change has been found.
+2 SOUR @S473@
+1 NAME Andrej /Šulek/ ml.
+2 NOTE Slovak form, in the catalogue description of his election.
+2 SOUR @S476@
+1 EVEN
+2 TYPE Entered the Lutheran college
+2 DATE 1787
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S473@
+1 NOTE The Eperjes entry names Joannes, a tailor, as his father and mentions the Kuková pastorate in 1792. Age 16 in 1787 suggests about 1771. Sipos gives 1767, retained pending baptismal evidence.
+1 SOUR @S473@
+1 NOTE The Lutheran index lists an András in 1793, T 202. The Kuková register, volume 501, opens with an account of the election. Its first page and the marriage entry need direct inspection.
+1 SOUR @S476@
+1 SOUR @S477@
+1 FAMS @F222@
 0 @I492@ INDI
 1 NAME Borbála /Fábry/
 2 SOUR @S470@
 1 SEX F
 1 FAMS @F196@
+1 NOTE Sipos assigns all eight children to this couple. Gusztáv’s school record names Anna Zoblik as his mother. Imre’s ages may put his birth before the wedding. Both sons are linked only to András pending verification.
+1 SOUR @S480@
+1 SOUR @S479@
+1 SOUR @S476@
 0 @I493@ INDI
 1 NAME Frigyes /Schulek/
 2 SOUR @S470@
 2 SOUR @S464@
 1 SEX M
 1 BIRT
-2 DATE 1809
+2 DATE ABT 1802
 2 PLAC Kükemező (Kuková), now Slovakia
-2 SOUR @S470@
+2 SOUR @S478@
 1 DEAT
 2 DATE 1850
 2 PLAC Eperjes (Prešov), now Slovakia
@@ -7847,6 +7883,31 @@
 2 SOUR @S464@
 1 FAMC @F196@
 1 FAMS @F197@
+1 SOUR @S470@
+1 NAME Fridericus /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S478@
+1 NAME Fridericus /Schuleck/
+2 NOTE Name as recorded in this source.
+2 SOUR @S478@
+1 NOTE Ages 17 in 1819, 22 in 1824 and 26 in 1828 point to about 1802. Greifswald names both earlier schools. The Sárospatak denomination differs. Sipos gives 1809.
+1 SOUR @S478@
+1 EVEN
+2 TYPE Studied theology
+2 DATE 1819
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S478@
+1 EVEN
+2 TYPE Enrolled at Sárospatak
+2 DATE 13 SEP 1824
+2 PLAC Sárospatak, Hungary
+2 SOUR @S478@
+1 EVEN
+2 TYPE Theology student at Greifswald
+2 DATE FROM 10 OCT 1828 TO 1831
+2 PLAC Greifswald, Germany
+2 SOUR @S478@
+1 SOUR @S476@
 0 @I494@ INDI
 1 NAME Karolina Johanna /Dietz/
 2 SOUR @S470@
@@ -7857,18 +7918,44 @@
 2 SOUR @S470@
 1 SEX M
 1 BIRT
-2 DATE 1809
+2 DATE ABT 1797
 2 PLAC Kükemező (Kuková), now Slovakia
-2 SOUR @S470@
-1 NOTE Sipos gives 1809 for both Imre and Frigyes. Their exact birth dates and any twin relationship remain unverified.
-1 FAMC @F196@
+2 SOUR @S479@
+1 NOTE Ages 18 in 1815, 22 in 1818 and 22 in 1819 point to about 1796–97. Each entry names Andreas, a minister. Sipos gives 1809 for both brothers. The school records do not support twinship.
 1 FAMS @F198@
+1 SOUR @S470@
+1 NAME Emericus /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S479@
+1 NOTE His estimated birth is close to or before the reported July 1797 wedding of András and Borbála Fábry. Maternal attribution awaits the Kuková register. The other Emericus in the index was from Ószombat.
+1 SOUR @S479@
+1 EVEN
+2 TYPE Recorded at the Lutheran college
+2 DATE 1815
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S479@
+1 EVEN
+2 TYPE Studied philosophy
+2 DATE 1818
+2 PLAC Mezőberény, Hungary
+2 SOUR @S479@
+1 EVEN
+2 TYPE Theology student, then entered the army
+2 DATE 1819
+2 PLAC Pozsony (Bratislava), now Slovakia
+2 SOUR @S479@
+1 SOUR @S476@
+1 FAMC @F222@
+1 NOTE Sipos reports eight daughters and seven sons. Teréz may be a separate daughter or a second name for the younger Amália. The 1882 notice names a widowed Fülöpné and Lotti. Their identities remain open.
+1 SOUR @S488@
 0 @I496@ INDI
 1 NAME Sarolta /Schreck/
 2 SOUR @S470@
 1 SEX F
 1 FAMS @F198@
 1 FAMC @F217@
+1 NOTE Her children are listed on pp. 70–71. The two sons named József and the two daughters named Amália are kept separate.
+1 SOUR @S488@
 0 @I497@ INDI
 1 NAME Karolin /Schulek/
 2 SOUR @S470@
@@ -7913,12 +8000,17 @@
 2 SOUR @S472@
 1 FAMS @F199@
 1 FAMC @F202@
+1 NOTE The Eperjes entries for Andreas and Georgius each name Joannes and give his occupation as sartor, tailor.
+1 SOUR @S473@
 0 @I503@ INDI
 1 NAME Zsuzsanna /Schulek/
 2 SOUR @S470@
 1 SEX F
 1 NOTE Sipos gives Schulek for both spouses. Her own parents are unidentified.
 1 FAMS @F199@
+1 NAME Susanna /Missul/
+2 NOTE The Eger entry for Georgius names his mother this way. Sipos gives Schulek and also associates Missul with her husband. Her birth surname is unsettled.
+2 SOUR @S474@
 0 @I504@ INDI
 1 NAME János /Schulek/
 2 SOUR @S470@
@@ -7937,25 +8029,65 @@
 2 SOUR @S470@
 1 FAMC @F199@
 1 FAMS @F200@
+1 FAMS @F223@
 0 @I505@ INDI
 1 NAME Zsuzsanna /Saltzer/
 2 SOUR @S470@
 1 SEX F
 1 FAMS @F200@
+1 NOTE The possible entry for Lajos names Maria Saltzer as his mother. Her relationship to Zsuzsanna is unknown.
+1 SOUR @S484@
 0 @I506@ INDI
 1 NAME György /Schulek/
 2 SOUR @S470@
 1 SEX M
 1 BIRT
-2 DATE ABT 1769
+2 DATE 12 JAN 1773
 2 PLAC Árvanagyfalu (Nagyfalu, Veličná), now Slovakia
-2 SOUR @S470@
+2 SOUR @S474@
 1 DEAT
-2 DATE 1833
-2 PLAC Kurima, now Slovakia
+2 DATE BET 1831 AND 1833
+2 SOUR @S475@
 2 SOUR @S470@
-1 NOTE Parish priest in Kurima. The approximate year follows Sipos.
+1 NOTE The Eger register index and the Slovak clergy directory give 12 January 1773 at Veličná. Sipos instead estimates 1769 and gives death at Kurima in 1833.
 1 FAMC @F199@
+1 NAME Georgius /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S474@
+1 NAME Georgius /Schullek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S474@
+1 NAME Georgius /Schulek/, ab Mischell
+2 NOTE Name as recorded in this source.
+2 SOUR @S473@
+1 NAME Juraj /Schullek/
+2 NOTE Slovak form in the clergy directory.
+2 SOUR @S475@
+1 SOUR @S470@
+1 NOTE The directory estimates death around 1831 and gives no place. An administrator served at Kurima in 1831–33. The date range reflects two accounts. No burial has yet been verified.
+1 SOUR @S475@
+1 NOTE Check Kurima volume 507, film 117, deaths section pp. 1–167 for 1806–51.
+1 SOUR @S476@
+1 EVEN
+2 TYPE Student at the Lutheran college
+2 DATE 1790
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S473@
+1 EVEN
+2 TYPE Became a Catholic and studied theology
+2 DATE 1794
+2 PLAC Eger, Hungary
+2 SOUR @S475@
+2 SOUR @S474@
+1 EVEN
+2 TYPE Ordained priest
+2 DATE 1797
+2 SOUR @S475@
+1 EVEN
+2 TYPE Parish priest
+2 DATE FROM 1800 TO 1831
+2 PLAC Kurima, now Slovakia
+2 SOUR @S475@
 0 @I507@ INDI
 1 NAME Mihály /Schulek/
 2 SOUR @S470@
@@ -7976,15 +8108,39 @@
 2 SOUR @S470@
 1 SEX M
 1 BIRT
-2 DATE ABT 1800
+2 DATE ABT 1809
 2 PLAC Gölnicbánya (Gelnica), now Slovakia
-2 SOUR @S470@
+2 SOUR @S481@
 1 NOTE Sipos reports his death in Dayton, Ohio before 1877. Neither an exact date nor his American name has been verified.
 1 EVEN
 2 TYPE Reported migration to the United States
 2 DATE 1846
 2 SOUR @S470@
 1 FAMC @F201@
+1 NAME Alexander /Schulek/
+2 NOTE Latin name on the 1842 medical dissertation from Buda.
+2 SOUR @S482@
+1 NAME Sándor /Schulek/
+2 NOTE Hungarian name in the medical bibliography.
+2 SOUR @S483@
+1 SOUR @S470@
+1 EVEN
+2 TYPE Studied medicine
+2 DATE FROM 1835 TO 1839
+2 PLAC Pest, Hungary
+2 SOUR @S481@
+1 EVEN
+2 TYPE Medical doctorate
+2 DATE 20 SEP 1842
+2 PLAC Pest, Hungary
+2 SOUR @S481@
+1 EVEN
+2 TYPE Dissertation on the analysis of mineral waters
+2 DATE 1842
+2 PLAC Buda, Hungary
+2 SOUR @S482@
+1 NOTE The medical student from Gölnitz was 26 in 1835, suggesting about 1809. His guardian is Andreas Patruely. The thesis and Hungarian bibliography agree on the work. Sipos estimates 1800. His parentage still rests on Sipos.
+1 SOUR @S481@
 0 @I509@ INDI
 1 NAME Mátyás /Schulek/
 2 SOUR @S472@
@@ -8249,6 +8405,1175 @@
 2 SOUR @S463@
 1 SEX M
 1 FAMS @F221@
+0 @I544@ INDI
+1 NAME János Sámuel /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1796
+2 PLAC Abos (Obišovce), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 PLAC Treviso, Italy
+2 SOUR @S485@
+1 NOTE Regimental doctor according to Sipos. The Eperjes index identifies his father Joannes as the minister of Abos.
+1 NAME Joannes Samuel /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S484@
+1 NAME Joannes Samuel /Schuleck/
+2 NOTE Name as recorded in this source.
+2 SOUR @S484@
+1 EVEN
+2 TYPE Studied theology
+2 DATE 1813
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S484@
+1 FAMC @F200@
+0 @I545@ INDI
+1 NAME Károly Lajos /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1798
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 FAMC @F200@
+0 @I546@ INDI
+1 NAME Pál /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1799
+2 PLAC Abos (Obišovce), now Slovakia
+2 SOUR @S485@
+1 FAMC @F200@
+0 @I547@ INDI
+1 NAME Julianna /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 FAMC @F200@
+0 @I548@ INDI
+1 NAME Anna /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 FAMC @F200@
+0 @I549@ INDI
+1 NAME Karolina /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 FAMC @F200@
+0 @I550@ INDI
+1 NAME Lajos /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1805
+2 PLAC Abos (Obišovce), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 DATE 1831
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 NOTE Lawyer and notary. Sipos places him with the Abos pastor and Zsuzsanna Saltzer. The likely school entry names Maria Saltzer. The two women have not been equated.
+1 NAME Ludovicus /Schulek/
+2 NOTE Probable school record. Abos, age 17 in 1822, with a connection to Szepesolaszi.
+2 SOUR @S484@
+1 FAMC @F223@
+1 FAMS @F224@
+0 @I551@ INDI
+1 NAME Zsuzsanna /Stavinczky Told/
+2 SOUR @S485@
+1 SEX F
+1 FAMS @F224@
+0 @I552@ INDI
+1 NAME Lajos Tivadar /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 20 JUN 1831
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 DATE 13 NOV 1908
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 NOTE The family notice calls him Lajos. The college gives 21 June 1831, one day after the date in Sipos. A birth or baptism entry is needed to explain the difference.
+1 FAMC @F224@
+1 NAME Lajos /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 NAME Ludovicus /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S484@
+1 EVEN
+2 TYPE Enrolled at the Lutheran college
+2 DATE 1847
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S484@
+1 FAMS @F245@
+0 @I553@ INDI
+1 NAME Julianna /Posewitz/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 15 JUN 1838
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 DATE 23 FEB 1918
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NAME Julia /Posevicz/
+2 NOTE Form in the 1908 death notice as transcribed in note 151.
+2 SOUR @S485@
+1 NAME /Schulek/ Lajosné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S485@
+1 NAME özvegy /Schulek/ Lajosné szül. Posevicz Julia
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 FAMC @F225@
+1 FAMS @F245@
+0 @I554@ INDI
+1 NAME János /Posewitz/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1795
+2 SOUR @S485@
+1 DEAT
+2 DATE 1852
+2 SOUR @S485@
+1 FAMS @F225@
+0 @I555@ INDI
+1 NAME Emma /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1859
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S485@
+1 FAMS @F226@
+1 FAMC @F245@
+0 @I556@ INDI
+1 NAME Frigyes /Szutorisz/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1854
+2 PLAC Eperjes (Prešov), now Slovakia
+2 SOUR @S485@
+1 NOTE Teacher at Eperjes.
+1 NAME Frigyes /Sutoris/
+2 NOTE Name in the 1908 notice, note 151.
+2 SOUR @S485@
+1 FAMS @F226@
+0 @I557@ INDI
+1 NAME Dr. Kálmán /Schulek/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1862
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 DATE 30 SEP 1929
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NAME Kálmán /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 EVEN
+2 TYPE Judge at the Royal Curia
+2 DATE 1909
+2 PLAC Budapest, Hungary
+2 SOUR @S491@
+1 NOTE The 1883–84 university roll includes a law student Kálmán Schulek. It does not give parents.
+1 SOUR @S493@
+1 FAMS @F235@
+1 FAMC @F245@
+0 @I558@ INDI
+1 NAME Elma /Kalchbrenner/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1869
+2 PLAC Helpa (Heľpa), now Slovakia
+2 SOUR @S485@
+1 DEAT
+2 DATE 1932
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE The memorial itself reads Elma, as do the family notices. The genealogy and its transcription of the stone also use Emma.
+1 NAME Emma /Kalchbrenner/
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 NAME Dr. /Schulek/ Kálmánné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S485@
+1 NAME Dr. /Schulek/ Kálmánné Kalchbrenner Elma
+2 NOTE Inscription on the memorial in Óbuda.
+2 SOUR @S485@
+1 FAMC @F228@
+1 NOTE Hugó’s death notice explicitly calls Elma his daughter. The pedigree text instead calls Hugó and Matild her grandparents. The notice supports the paternal link. Her mother remains unresolved.
+1 SOUR @S485@
+1 FAMS @F235@
+0 @I559@ INDI
+1 NAME Dr. Hugó /Kalchbrenner/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1838
+2 SOUR @S485@
+1 DEAT
+2 DATE 5 APR 1905
+2 PLAC Polonka (Polomka), now Slovakia
+2 SOUR @S485@
+1 NOTE Physician at the Coburg ironworks. His death notice names his daughters Elma and Irén, son Hugó and sister Jozefin.
+1 NAME Dr. Húgó /Kalchbrenner/
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 FAMS @F227@
+1 FAMS @F228@
+0 @I560@ INDI
+1 NAME Matild /Stavinczky/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1849
+2 SOUR @S485@
+1 DEAT
+2 DATE 18 JUN 1899
+2 PLAC Helpa (Heľpa), now Slovakia
+2 SOUR @S485@
+1 FAMS @F227@
+0 @I561@ INDI
+1 NAME Elma /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1892
+2 PLAC Pancsova (Pančevo), now Serbia
+2 SOUR @S485@
+1 DEAT
+2 DATE 1950
+2 PLAC Orosháza, Hungary
+2 SOUR @S485@
+1 NOTE Singing teacher.
+1 FAMS @F229@
+1 FAMS @F230@
+1 FAMC @F235@
+0 @I562@ INDI
+1 NAME István /Krén/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1886
+2 SOUR @S485@
+1 DEAT
+2 DATE 3 JAN 1927
+2 PLAC Pálmatér
+2 SOUR @S485@
+1 NOTE The Óbuda memorial shows 1886. The text gives 1887.
+1 FAMS @F229@
+1 FAMC @F231@
+0 @I563@ INDI
+1 NAME István /Sterbetz/
+2 SOUR @S485@
+1 SEX M
+1 FAMS @F230@
+0 @I564@ INDI
+1 NAME István /Krén/
+2 SOUR @S485@
+1 SEX M
+1 FAMS @F231@
+0 @I565@ INDI
+1 NAME Teréz /Hászmann/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1863
+2 SOUR @S485@
+1 DEAT
+2 DATE 30 JAN 1931
+2 SOUR @S485@
+1 NOTE The entry mentions Cegléd and Budapest. The place of death is unclear.
+1 FAMS @F231@
+0 @I566@ INDI
+1 NAME Matild /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1893
+2 PLAC Pancsova (Pančevo), now Serbia
+2 SOUR @S485@
+1 DEAT
+2 DATE 17 DEC 1919
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE Postal employee.
+1 NAME Tildus /Schulek/
+2 NOTE Name on the Óbuda memorial.
+2 SOUR @S485@
+1 NAME Mathild /Schulek/
+2 NOTE Spelling in the account of the 1905 family notice.
+2 SOUR @S485@
+1 FAMC @F235@
+0 @I567@ INDI
+1 NAME Irén /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1896
+2 PLAC Nagykikinda (Kikinda), now Serbia
+2 SOUR @S485@
+1 DEAT
+2 DATE 30 OCT 1963
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NAME Piri /Schulek/
+2 NOTE Familiar name on the Óbuda memorial.
+2 SOUR @S485@
+1 NAME /Gerelyes/ Andorné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S485@
+1 FAMS @F232@
+1 FAMC @F235@
+0 @I568@ INDI
+1 NAME Andor /Gerelyes/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1896
+2 SOUR @S485@
+1 DEAT
+2 DATE 8 MAR 1974
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE Railway engineer. The stone reads 1896. The text gives 1897.
+1 FAMS @F232@
+0 @I569@ INDI
+1 NAME Viktória /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1899
+2 PLAC Nagykikinda (Kikinda), now Serbia
+2 SOUR @S485@
+1 DEAT
+2 DATE 18 MAR 1984
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE Pharmacist.
+1 NAME Viki /Schulek/
+2 NOTE Familiar name in the 1905 family notice.
+2 SOUR @S485@
+1 NAME Dr. /Göttche/ Ervinné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S485@
+1 NAME Dr. /Göttche/ Ervinné Schulek Viktória
+2 NOTE Óbuda memorial.
+2 SOUR @S485@
+1 FAMS @F233@
+1 FAMC @F235@
+0 @I570@ INDI
+1 NAME Dr. Ervin /Göttche/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1896
+2 PLAC Kula, now Serbia
+2 SOUR @S485@
+1 DEAT
+2 DATE 11 MAY 1961
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE Lawyer.
+1 FAMS @F233@
+1 FAMC @F234@
+0 @I571@ INDI
+1 NAME Károly /Göttche/
+2 SOUR @S485@
+1 SEX M
+1 BIRT
+2 DATE 1864
+2 SOUR @S485@
+1 DEAT
+2 DATE 20 MAY 1935
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 FAMS @F234@
+0 @I572@ INDI
+1 NAME Anna /Ritter/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1874
+2 SOUR @S485@
+1 DEAT
+2 DATE 29 DEC 1973
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 FAMS @F234@
+0 @I573@ INDI
+1 NAME Gizella /Schulek/
+2 SOUR @S485@
+1 SEX F
+1 BIRT
+2 DATE 1906
+2 PLAC Szeged, Hungary
+2 SOUR @S485@
+1 DEAT
+2 DATE 1930
+2 PLAC Budapest, Hungary
+2 SOUR @S485@
+1 NOTE Medical student.
+1 NAME Gizus /Schulek/
+2 NOTE Familiar name on the Óbuda memorial.
+2 SOUR @S485@
+1 FAMC @F235@
+0 @I574@ INDI
+1 NAME Béla /Schulek/
+2 SOUR @S486@
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1863
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S486@
+1 DEAT
+2 DATE 16 APR 1932
+2 PLAC Pozsony (Bratislava), now Slovakia
+2 SOUR @S486@
+1 NOTE Pharmacist and father of the chemist Elemér Schulek. A Béla Schulek studied pharmacy in Budapest in 1882–84. The rolls alone do not identify his family.
+1 EVEN
+2 TYPE Received a pharmacy licence in Poroszka
+2 DATE 1903
+2 PLAC Poroszka (Pruské), now Slovakia
+2 SOUR @S489@
+1 SOUR @S493@
+1 FAMS @F241@
+1 FAMC @F245@
+0 @I575@ INDI
+1 NAME Ilona /Schwarz/
+2 SOUR @S486@
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1870
+2 PLAC Késmárk (Kežmarok), now Slovakia
+2 SOUR @S486@
+1 DEAT
+2 DATE 16 DEC 1942
+2 SOUR @S486@
+1 NOTE The notice describes a ceremony at Farkasrét and burial in the family vault at the Lutheran cemetery in Pozsony. The town of death is unclear.
+1 NAME Ilona /Schwarcz/
+2 NOTE Spelling in the 1908 notice, note 151.
+2 SOUR @S485@
+1 NAME /Schulek/ Béláné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S486@
+1 NAME özvegy /Schulek/ Béláné
+2 NOTE Widowed name in the 1942 notice.
+2 SOUR @S486@
+1 BURI
+2 PLAC Pozsony (Bratislava), now Slovakia
+2 SOUR @S486@
+1 FAMC @F236@
+1 FAMS @F241@
+0 @I576@ INDI
+1 NAME Dr. János /Schwarz/
+2 SOUR @S486@
+1 SEX M
+1 FAMS @F236@
+0 @I577@ INDI
+1 NAME Ilona /Fűhrer/
+2 SOUR @S486@
+1 SEX F
+1 BIRT
+2 DATE 1833
+2 SOUR @S486@
+1 DEAT
+2 DATE 22 JUN 1899
+2 PLAC Késmárk (Kežmarok), now Slovakia
+2 SOUR @S486@
+1 FAMS @F236@
+0 @I578@ INDI
+1 NAME Dr. Béla /Schulek/
+2 SOUR @S486@
+1 SEX M
+1 BIRT
+2 DATE 1 MAY 1890
+2 PLAC Ólubló (Stará Ľubovňa), now Slovakia
+2 SOUR @S486@
+1 DEAT
+2 DATE 2 JUL 1954
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 NOTE Pharmacist in Budapest. His brothers Elemér and Lajos announced his death.
+1 NAME Béla /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 FAMC @F241@
+0 @I579@ INDI
+1 NAME Ilona /Schulek/
+2 SOUR @S486@
+1 SEX F
+1 BIRT
+2 DATE 1892
+2 SOUR @S486@
+1 DEAT
+2 DATE 20 JAN 1914
+2 PLAC Pozsony (Bratislava), now Slovakia
+2 SOUR @S486@
+1 NAME Ilonka /Schulek/
+2 NOTE Name in her death notice.
+2 SOUR @S486@
+1 FAMC @F241@
+0 @I580@ INDI
+1 NAME Dr. Elemér /Schulek/
+2 SOUR @S486@
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1893
+2 PLAC Késmárk (Kežmarok), now Slovakia
+2 SOUR @S486@
+1 DEAT
+2 DATE 14 OCT 1964
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 NOTE Pharmacist and professor of analytical chemistry. Antal Végh says he was born in his maternal grandfather’s home. His father Béla was a pharmacist. His wife Ilona taught physics and chemistry.
+1 NAME Elemér /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S489@
+1 EVEN
+2 TYPE Qualified as a lecturer in quantitative methods of chemical analysis
+2 DATE 22 JUL 1932
+2 PLAC Budapest, Hungary
+2 SOUR @S492@
+1 BURI
+2 PLAC Farkasrét Cemetery, Budapest, Hungary
+2 SOUR @S490@
+1 FAMS @F237@
+1 FAMC @F241@
+0 @I581@ INDI
+1 NAME Ilona /Bernáth/
+2 SOUR @S486@
+1 SEX F
+1 BIRT
+2 DATE 22 FEB 1900
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 DEAT
+2 DATE 29 FEB 1988
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 NOTE The genealogy gives Bernáth. The family notices spell it Bernát.
+1 NAME Ilona /Bernát/
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 NAME Ilonka /Bernát/
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 NAME Dr. /Schulek/ Elemérné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S486@
+1 NAME Dr. /Schulek/ Elemérné sz. Bernát Ilonka
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 NAME Özvegy Dr. /Schulek/ Elemérné sz. Bernát Ilona
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 FAMS @F237@
+0 @I582@ INDI
+1 NAME Lajos Kálmán /Selmeci/
+2 SOUR @S486@
+1 SEX M
+1 BIRT
+2 DATE 17 AUG 1899
+2 PLAC Kunszentmiklós, Hungary
+2 SOUR @S486@
+1 DEAT
+2 DATE 18 APR 1974
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 NOTE Note 164 gives Selmeci from 1935. His mother’s 1942 notice uses Selmeci and his brother’s 1954 notice uses Selmeczi. The decree has not been located.
+1 NAME Lajos Kálmán /Schulek/
+2 NOTE Original surname in the genealogy.
+2 SOUR @S486@
+1 NAME Lajos /Selmeci/
+2 NOTE Name in the 1942 notice.
+2 SOUR @S486@
+1 NAME Lajos /Selmeczi/
+2 NOTE Spelling in the 1954 notice.
+2 SOUR @S486@
+1 EVEN
+2 TYPE Surname change from Schulek to Selmeci
+2 DATE 1935
+2 SOUR @S486@
+1 FAMS @F238@
+1 FAMS @F239@
+1 FAMC @F241@
+0 @I583@ INDI
+1 NAME Katalin /Tallatschek/
+2 SOUR @S486@
+1 SEX F
+1 FAMS @F238@
+1 FAMC @F240@
+0 @I584@ INDI
+1 NAME Klára /Gyene/
+2 SOUR @S486@
+1 SEX F
+1 NAME etyektyukodi /Gyene/ Klára
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 NAME Klárika /Gyene/
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 NAME /Selmeci/ Lajosné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S486@
+1 NAME /Selmeci/ Lajosné sz. Gyene Klárika
+2 NOTE Name as recorded in this source.
+2 SOUR @S486@
+1 FAMS @F239@
+0 @I585@ INDI
+1 NAME Ferenc /Tallatschek/
+2 SOUR @S486@
+1 SEX M
+1 FAMS @F240@
+0 @I586@ INDI
+1 NAME Katalin /Sárffy/
+2 SOUR @S486@
+1 SEX F
+1 FAMS @F240@
+0 @I587@ INDI
+1 NAME Gyula Ede /Schulek/
+2 SOUR @S487@
+1 SEX M
+1 BIRT
+2 DATE 23 MAY 1873
+2 PLAC Szepesolaszi (Spišské Vlachy), now Slovakia
+2 SOUR @S487@
+1 DEAT
+2 DATE 4 AUG 1925
+2 PLAC Edelény, Hungary
+2 SOUR @S487@
+1 NOTE Pharmacist in Edelény.
+1 NAME Gyula /Schulek/
+2 NOTE Name as recorded in this source.
+2 SOUR @S485@
+1 FAMS @F244@
+1 FAMC @F245@
+0 @I588@ INDI
+1 NAME Bella Erzsébet /Téchy/
+2 SOUR @S487@
+1 SEX F
+1 BIRT
+2 DATE 9 JUN 1875
+2 PLAC Kunszentmiklós, Hungary
+2 SOUR @S487@
+1 DEAT
+2 DATE 23 MAY 1952
+2 PLAC Edelény, Hungary
+2 SOUR @S487@
+1 NAME Bella /Téchy/
+2 NOTE Name as recorded in this source.
+2 SOUR @S487@
+1 NAME Erzsébet /Téchy/
+2 NOTE Name as recorded in this source.
+2 SOUR @S487@
+1 NAME Izabella /Téchy/
+2 NOTE Name in the 1908 notice.
+2 SOUR @S485@
+1 NAME özvegy /Schulek/ Gyuláné
+2 NOTE Widowed form in the 1942 notice for her sister-in-law.
+2 SOUR @S486@
+1 FAMC @F242@
+1 FAMS @F244@
+0 @I589@ INDI
+1 NAME Dr. József /Téchy/
+2 SOUR @S487@
+1 SEX M
+1 BIRT
+2 DATE ABT 1830
+2 PLAC Nagykőrös, Hungary
+2 SOUR @S487@
+1 DEAT
+2 DATE 1 FEB 1908
+2 PLAC Kunszentmiklós, Hungary
+2 SOUR @S487@
+1 NOTE Physician and veteran of the Hungarian National Guard of 1848–49. The reported year 1830 is approximate. His memorial gives an age of 77.
+1 NAME vernikai és técsői Dr. /Téchy/ József
+2 NOTE Name as recorded in this source.
+2 SOUR @S487@
+1 FAMS @F242@
+0 @I590@ INDI
+1 NAME Berta /Buday/
+2 SOUR @S487@
+1 SEX F
+1 BIRT
+2 DATE 1 MAY 1842
+2 SOUR @S487@
+1 DEAT
+2 DATE 7 SEP 1923
+2 SOUR @S487@
+1 NAME pethendi /Buday/ Berta
+2 NOTE Name as recorded in this source.
+2 SOUR @S487@
+1 NAME Dr. /Téchy/ Józsefné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S487@
+1 NAME Dr. /Téchy/ Józsefné szül. pethendi Buday Berta
+2 NOTE Name as recorded in this source.
+2 SOUR @S487@
+1 FAMS @F242@
+0 @I591@ INDI
+1 NAME Gyula /Schulek/
+2 SOUR @S487@
+1 SEX M
+1 BIRT
+2 DATE 28 APR 1902
+2 PLAC Edelény, Hungary
+2 SOUR @S487@
+1 DEAT
+2 DATE 1980
+2 PLAC Rudabánya, Hungary
+2 SOUR @S487@
+1 NOTE Pharmacist.
+1 FAMS @F243@
+1 FAMC @F244@
+0 @I592@ INDI
+1 NAME Ilona /Vadászy/
+2 SOUR @S487@
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1912
+2 PLAC Edelény, Hungary
+2 SOUR @S487@
+1 DEAT
+2 DATE 1991
+2 PLAC Rudabánya, Hungary
+2 SOUR @S487@
+1 NOTE Pharmacy assistant.
+1 FAMS @F243@
+0 @I593@ INDI
+1 NAME Ottó /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1839
+2 SOUR @S488@
+1 DEAT
+2 DATE 9 JAN 1886
+2 PLAC Zomba, Hungary
+2 SOUR @S488@
+1 NOTE Postmaster at Zomba. Other notices call him chief clerk.
+1 FAMS @F246@
+1 FAMC @F198@
+0 @I594@ INDI
+1 NAME Anna /Farkas/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 1848
+2 SOUR @S488@
+1 DEAT
+2 DATE 4 DEC 1934
+2 PLAC Pécs, Hungary
+2 SOUR @S488@
+1 NAME /Schulek/ Ottóné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S488@
+1 NAME özvegy /Schulek/ Ottóné szül. Farkas Anna
+2 NOTE Name as recorded in this source.
+2 SOUR @S488@
+1 FAMS @F246@
+0 @I595@ INDI
+1 NAME Ida /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 NAME /Steib/ Mihályné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S488@
+1 NAME özvegy /Steib/ Mihályné
+2 NOTE Name as recorded in this source.
+2 SOUR @S488@
+1 NAME /Steib/ Mihályné szül. Schulek Ida
+2 NOTE Name as recorded in this source.
+2 SOUR @S488@
+1 FAMC @F246@
+1 FAMS @F247@
+0 @I596@ INDI
+1 NAME Mihály /Steib/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 1873
+2 SOUR @S488@
+1 DEAT
+2 DATE 22 JUN 1931
+2 PLAC Pécs, Hungary
+2 SOUR @S488@
+1 NOTE Chief clerk of Zomba. His death notice names his wife, children and mother-in-law.
+1 FAMS @F247@
+0 @I597@ INDI
+1 NAME Ida /Steib/
+2 SOUR @S488@
+1 SEX F
+1 FAMC @F247@
+0 @I598@ INDI
+1 NAME Ottó /Steib/
+2 SOUR @S488@
+1 SEX M
+1 FAMC @F247@
+0 @I599@ INDI
+1 NAME Gusztáv /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 13 SEP 1840
+2 SOUR @S488@
+1 DEAT
+2 DATE 3 FEB 1882
+2 PLAC Szekszárd, Hungary
+2 SOUR @S488@
+1 NOTE Bookseller. His namesake, the law lecturer in Eperjes, was his father’s brother.
+1 FAMS @F248@
+1 FAMC @F198@
+0 @I600@ INDI
+1 NAME Janka /Simon/
+2 SOUR @S488@
+1 SEX F
+1 NAME /Schulek/ Gusztávné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S488@
+1 NAME özvegy /Schulek/ Gusztávné szül. Simon Janka
+2 NOTE Name as recorded in this source.
+2 SOUR @S488@
+1 FAMS @F248@
+1 FAMC @F249@
+0 @I601@ INDI
+1 NAME Ferenc /Simon/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F249@
+0 @I602@ INDI
+1 NAME Erzsébet /Hann/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F249@
+0 @I603@ INDI
+1 NAME János /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 26 DEC 1846
+2 PLAC Lengyel, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 1905
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 NOTE Tailor in Hőgyész.
+1 FAMS @F250@
+1 FAMC @F198@
+0 @I604@ INDI
+1 NAME Margit /Tiegelmann/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 1850
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 FAMS @F250@
+0 @I605@ INDI
+1 NAME Károly /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 1872
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 4 MAR 1944
+2 PLAC Rákosszentmihály, Hungary
+2 SOUR @S488@
+1 NOTE Director of the agriculture ministry archives.
+1 FAMC @F250@
+1 FAMS @F251@
+0 @I606@ INDI
+1 NAME Amália /Kováts/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F251@
+0 @I607@ INDI
+1 NAME Ödön /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1881
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 NOTE Merchant.
+1 FAMC @F250@
+0 @I608@ INDI
+1 NAME István /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1881
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 NOTE Innkeeper at Kalocsa.
+1 FAMC @F250@
+1 FAMS @F252@
+0 @I609@ INDI
+1 NAME Mária /Dudás/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F252@
+1 FAMC @F253@
+0 @I610@ INDI
+1 NAME Károly /Dudás/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F253@
+0 @I611@ INDI
+1 NAME Mária /Greif/
+2 SOUR @S488@
+1 SEX F
+1 DEAT
+2 DATE 16 MAR 1944
+2 PLAC Kalocsa, Hungary
+2 SOUR @S488@
+1 NOTE The genealogy prints 1687 as her birth year. It is incompatible with the household and the death date. No replacement date is assumed.
+1 FAMS @F253@
+0 @I612@ INDI
+1 NAME Jenő /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 1848
+2 PLAC Pálfa, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 1895
+2 PLAC Budapest, Hungary
+2 SOUR @S488@
+1 NOTE Railway worker. He is distinct from Jenő, the mining official at Petrozsény.
+1 FAMS @F254@
+1 FAMC @F198@
+0 @I613@ INDI
+1 NAME Julianna /Rummel/
+2 SOUR @S488@
+1 SEX F
+1 NAME Julia /Rumel/
+2 NOTE Name in the 1882 notice for Gusztáv, note 173.
+2 SOUR @S488@
+1 FAMS @F254@
+1 FAMC @F255@
+0 @I614@ INDI
+1 NAME József /Rummel/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F255@
+0 @I615@ INDI
+1 NAME József /Ságvári/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 19 MAR 1880
+2 PLAC Zomba, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 25 NOV 1952
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 NOTE The genealogy gives the surname change in note 174. The ministerial decree has not been located.
+1 NAME József /Schulek/
+2 NOTE Original surname, before 1935.
+2 SOUR @S488@
+1 EVEN
+2 TYPE Surname change from Schulek to Ságvári
+2 DATE 1935
+2 SOUR @S488@
+1 FAMC @F254@
+1 FAMS @F256@
+1 FAMS @F257@
+0 @I616@ INDI
+1 NAME Anna /Harka/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 21 APR 1880
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 1908
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 FAMS @F256@
+1 FAMC @F258@
+0 @I617@ INDI
+1 NAME Ilona /Nagy/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 24 DEC 1891
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 11 AUG 1968
+2 PLAC Budapest, Hungary
+2 SOUR @S488@
+1 FAMS @F257@
+1 FAMC @F259@
+0 @I618@ INDI
+1 NAME József /Harka/
+2 SOUR @S488@
+1 SEX M
+1 NOTE Blacksmith.
+1 FAMS @F258@
+0 @I619@ INDI
+1 NAME Mária /Zólyomi/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F258@
+0 @I620@ INDI
+1 NAME Lajos /Nagy/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F259@
+0 @I621@ INDI
+1 NAME Ágnes /Borbély/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F259@
+0 @I622@ INDI
+1 NAME Gyula /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 BIRT
+2 DATE 9 SEP 1904
+2 PLAC Zomba, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 1973
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 NOTE Accountant and postal supervisor. His father’s change of name in 1935 is not assigned to Gyula.
+1 FAMC @F256@
+1 FAMS @F260@
+1 FAMS @F261@
+1 FAMS @F264@
+0 @I623@ INDI
+1 NAME Anna /Sallay/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F260@
+0 @I624@ INDI
+1 NAME Ilona /Kovács/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 22 MAY 1920
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 16 DEC 1966
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 FAMS @F261@
+1 FAMC @F262@
+0 @I625@ INDI
+1 NAME János /Kovács/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F262@
+0 @I626@ INDI
+1 NAME Ilona /Nagy/
+2 SOUR @S488@
+1 SEX F
+1 NOTE Mother of Ilona Kovács. The source does not identify her with the second wife of József Ságvári.
+1 FAMS @F262@
+0 @I627@ INDI
+1 NAME Mária /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 FAMS @F263@
+1 FAMC @F198@
+0 @I628@ INDI
+1 NAME Achil /Hadzsi/
+2 SOUR @S488@
+1 SEX M
+1 FAMS @F263@
+0 @I629@ INDI
+1 NAME Adél /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 FAMC @F198@
+0 @I630@ INDI
+1 NAME Franciska /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 FAMC @F198@
+0 @I631@ INDI
+1 NAME Amália /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 NOTE The first daughter of this name died at age one. A younger sister received the same name.
+1 FAMC @F198@
+0 @I632@ INDI
+1 NAME Amália /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 NOTE The second child called Amália in Sipos. The punctuation leaves open whether Teréz was a separate daughter.
+1 FAMC @F198@
+0 @I633@ INDI
+1 NAME Hermina /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 FAMC @F198@
+0 @I634@ INDI
+1 NAME Sarolta /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 NOTE An 1882 notice names Lotti, a possible familiar form of Sarolta. The connection is uncertain.
+1 FAMC @F198@
+0 @I635@ INDI
+1 NAME József /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 NOTE Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified.
+1 FAMC @F198@
+0 @I636@ INDI
+1 NAME Hugó /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 NOTE Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified.
+1 FAMC @F198@
+0 @I637@ INDI
+1 NAME József /Schulek/
+2 SOUR @S488@
+1 SEX M
+1 NOTE Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified.
+1 FAMC @F198@
+0 @I638@ INDI
+1 NAME Klára /Schulek/
+2 SOUR @S488@
+1 SEX F
+1 BIRT
+2 DATE 10 AUG 1946
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 DEAT
+2 DATE 1999
+2 PLAC Budapest, Hungary
+2 SOUR @S488@
+1 NOTE The genealogy places Klára under Gyula without naming her mother separately.
+1 FAMC @F264@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -9647,9 +10972,7 @@
 0 @F196@ FAM
 1 HUSB @I491@
 1 WIFE @I492@
-1 CHIL @I495@
 1 CHIL @I493@
-1 CHIL @I453@
 1 CHIL @I497@
 1 CHIL @I498@
 1 CHIL @I499@
@@ -9661,6 +10984,7 @@
 2 SOUR @S470@
 1 SOUR @S470@
 1 SOUR @S464@
+1 NOTE The maternal attribution follows Sipos. For Imre and Gusztáv see the separate father-only record.
 0 @F197@ FAM
 1 HUSB @I493@
 1 WIFE @I494@
@@ -9668,11 +10992,26 @@
 0 @F198@ FAM
 1 HUSB @I495@
 1 WIFE @I496@
+1 CHIL @I593@
+1 CHIL @I599@
+1 CHIL @I603@
+1 CHIL @I612@
+1 CHIL @I627@
+1 CHIL @I629@
+1 CHIL @I630@
+1 CHIL @I631@
+1 CHIL @I632@
+1 CHIL @I633@
+1 CHIL @I634@
+1 CHIL @I635@
+1 CHIL @I636@
+1 CHIL @I637@
 1 MARR
 2 DATE 1829
 2 PLAC Zára (Zadar), now Croatia
 2 SOUR @S470@
 1 SOUR @S470@
+1 SOUR @S488@
 0 @F199@ FAM
 1 HUSB @I502@
 1 WIFE @I503@
@@ -9685,7 +11024,15 @@
 0 @F200@ FAM
 1 HUSB @I504@
 1 WIFE @I505@
+1 CHIL @I544@
+1 CHIL @I545@
+1 CHIL @I546@
+1 CHIL @I547@
+1 CHIL @I548@
+1 CHIL @I549@
 1 SOUR @S470@
+1 SOUR @S485@
+1 SOUR @S484@
 0 @F201@ FAM
 1 HUSB @I507@
 1 CHIL @I508@
@@ -9785,6 +11132,267 @@
 1 HUSB @I543@
 1 WIFE @I541@
 1 SOUR @S463@
+0 @F222@ FAM
+1 HUSB @I491@
+1 CHIL @I495@
+1 CHIL @I453@
+1 SOUR @S464@
+1 SOUR @S470@
+1 SOUR @S479@
+1 SOUR @S480@
+1 NOTE Each son is linked to his documented father. Their mothers are unresolved for different reasons.
+0 @F223@ FAM
+1 HUSB @I504@
+1 CHIL @I550@
+1 SOUR @S485@
+1 SOUR @S484@
+0 @F224@ FAM
+1 HUSB @I550@
+1 WIFE @I551@
+1 CHIL @I552@
+1 SOUR @S485@
+1 SOUR @S484@
+0 @F225@ FAM
+1 HUSB @I554@
+1 CHIL @I553@
+1 SOUR @S485@
+0 @F226@ FAM
+1 HUSB @I556@
+1 WIFE @I555@
+1 SOUR @S485@
+0 @F227@ FAM
+1 HUSB @I559@
+1 WIFE @I560@
+1 MARR
+2 DATE 1869
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F228@ FAM
+1 HUSB @I559@
+1 CHIL @I558@
+1 SOUR @S485@
+0 @F229@ FAM
+1 HUSB @I562@
+1 WIFE @I561@
+1 MARR
+2 DATE 1921
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F230@ FAM
+1 HUSB @I563@
+1 WIFE @I561@
+1 SOUR @S485@
+0 @F231@ FAM
+1 HUSB @I564@
+1 WIFE @I565@
+1 CHIL @I562@
+1 SOUR @S485@
+0 @F232@ FAM
+1 HUSB @I568@
+1 WIFE @I567@
+1 MARR
+2 DATE 1925
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F233@ FAM
+1 HUSB @I570@
+1 WIFE @I569@
+1 MARR
+2 DATE 1927
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F234@ FAM
+1 HUSB @I571@
+1 WIFE @I572@
+1 CHIL @I570@
+1 MARR
+2 DATE 1895
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F235@ FAM
+1 HUSB @I557@
+1 WIFE @I558@
+1 CHIL @I561@
+1 CHIL @I566@
+1 CHIL @I567@
+1 CHIL @I569@
+1 CHIL @I573@
+1 MARR
+2 DATE 1891
+2 PLAC Helpa (Heľpa), now Slovakia
+2 SOUR @S485@
+1 SOUR @S485@
+0 @F236@ FAM
+1 HUSB @I576@
+1 WIFE @I577@
+1 CHIL @I575@
+1 SOUR @S486@
+0 @F237@ FAM
+1 HUSB @I580@
+1 WIFE @I581@
+1 MARR
+2 DATE 26 JUN 1927
+2 PLAC Budapest, Hungary
+2 SOUR @S486@
+1 SOUR @S486@
+0 @F238@ FAM
+1 HUSB @I582@
+1 WIFE @I583@
+1 SOUR @S486@
+0 @F239@ FAM
+1 HUSB @I582@
+1 WIFE @I584@
+1 SOUR @S486@
+0 @F240@ FAM
+1 HUSB @I585@
+1 WIFE @I586@
+1 CHIL @I583@
+1 SOUR @S486@
+0 @F241@ FAM
+1 HUSB @I574@
+1 WIFE @I575@
+1 CHIL @I578@
+1 CHIL @I579@
+1 CHIL @I580@
+1 CHIL @I582@
+1 SOUR @S486@
+1 SOUR @S489@
+0 @F242@ FAM
+1 HUSB @I589@
+1 WIFE @I590@
+1 CHIL @I588@
+1 MARR
+2 DATE 1861
+2 SOUR @S487@
+1 SOUR @S487@
+0 @F243@ FAM
+1 HUSB @I591@
+1 WIFE @I592@
+1 MARR
+2 DATE 23 AUG 1930
+2 PLAC Edelény, Hungary
+2 SOUR @S487@
+1 SOUR @S487@
+0 @F244@ FAM
+1 HUSB @I587@
+1 WIFE @I588@
+1 CHIL @I591@
+1 SOUR @S487@
+0 @F245@ FAM
+1 HUSB @I552@
+1 WIFE @I553@
+1 CHIL @I555@
+1 CHIL @I557@
+1 CHIL @I574@
+1 CHIL @I587@
+1 SOUR @S485@
+0 @F246@ FAM
+1 HUSB @I593@
+1 WIFE @I594@
+1 CHIL @I595@
+1 SOUR @S488@
+0 @F247@ FAM
+1 HUSB @I596@
+1 WIFE @I595@
+1 CHIL @I597@
+1 CHIL @I598@
+1 MARR
+2 DATE 1905
+2 SOUR @S488@
+1 SOUR @S488@
+0 @F248@ FAM
+1 HUSB @I599@
+1 WIFE @I600@
+1 SOUR @S488@
+0 @F249@ FAM
+1 HUSB @I601@
+1 WIFE @I602@
+1 CHIL @I600@
+1 SOUR @S488@
+0 @F250@ FAM
+1 HUSB @I603@
+1 WIFE @I604@
+1 CHIL @I605@
+1 CHIL @I607@
+1 CHIL @I608@
+1 SOUR @S488@
+0 @F251@ FAM
+1 HUSB @I605@
+1 WIFE @I606@
+1 SOUR @S488@
+0 @F252@ FAM
+1 HUSB @I608@
+1 WIFE @I609@
+1 SOUR @S488@
+0 @F253@ FAM
+1 HUSB @I610@
+1 WIFE @I611@
+1 CHIL @I609@
+1 SOUR @S488@
+0 @F254@ FAM
+1 HUSB @I612@
+1 WIFE @I613@
+1 CHIL @I615@
+1 MARR
+2 DATE 7 OCT 1873
+2 PLAC Zomba, Hungary
+2 SOUR @S488@
+1 SOUR @S488@
+0 @F255@ FAM
+1 HUSB @I614@
+1 CHIL @I613@
+1 SOUR @S488@
+0 @F256@ FAM
+1 HUSB @I615@
+1 WIFE @I616@
+1 CHIL @I622@
+1 MARR
+2 DATE 1903
+2 PLAC Hőgyész, Hungary
+2 SOUR @S488@
+1 SOUR @S488@
+0 @F257@ FAM
+1 HUSB @I615@
+1 WIFE @I617@
+1 MARR
+2 DATE 13 AUG 1932
+2 PLAC Sopron, Hungary
+2 SOUR @S488@
+1 SOUR @S488@
+0 @F258@ FAM
+1 HUSB @I618@
+1 WIFE @I619@
+1 CHIL @I616@
+1 SOUR @S488@
+0 @F259@ FAM
+1 HUSB @I620@
+1 WIFE @I621@
+1 CHIL @I617@
+1 SOUR @S488@
+0 @F260@ FAM
+1 HUSB @I622@
+1 WIFE @I623@
+1 SOUR @S488@
+0 @F261@ FAM
+1 HUSB @I622@
+1 WIFE @I624@
+1 MARR
+2 DATE AUG 1945
+2 SOUR @S488@
+1 SOUR @S488@
+0 @F262@ FAM
+1 HUSB @I625@
+1 WIFE @I626@
+1 CHIL @I624@
+1 SOUR @S488@
+0 @F263@ FAM
+1 HUSB @I628@
+1 WIFE @I627@
+1 SOUR @S488@
+0 @F264@ FAM
+1 HUSB @I622@
+1 CHIL @I638@
+1 SOUR @S488@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -11482,4 +13090,83 @@
 1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=74
 1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=6
 1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=4
+0 @S473@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae, domestic institutions. Search Schulek. Eperjes, Andreas 5, 1787, entry 241 113, and Georgius ab Mischell, 1790, entry 241 122
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S474@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Georgius, Eger, 1794, KB 126. Birth date, parents and studies
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S475@ SOUR
+1 TITL Dominican Book Institute, Slovakia. Juraj Schullek, biographical entry and parish succession at Kurima, 1800–31
+1 NOTE https://www.knihydominikani.sk/hlavna_schemhladat_3?kpcmeno=schullekjuraj
+1 NOTE https://knihydominikani.sk/hlavna_nemethy_22?fpcmeno=kurima
+0 @S476@ SOUR
+1 TITL State Archives in Prešov, Zbierka cirkevných matrík, 2026, pp. 180–183. Kuková 501 on film 115 and Kurima 507 on film 117. Catalogue descriptions
+1 NOTE https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=181
+1 NOTE https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=180
+1 NOTE https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=182
+1 NOTE https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=183
+0 @S477@ SOUR
+1 TITL Hungarian Lutheran National Archives, ordination card index, p. 149. András Schulek, 1793, T 202. Several ministers share this name
+1 NOTE https://medit.lutheran.hu/files/eol_ordinacio_nevmutato_cedulakat.pdf#page=149
+0 @S478@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Fridericus at Eperjes, 1819, 241 187, and Sárospatak, 1824, ST 103. Greifswald, 10 October 1828, MUGr 50
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+1 NOTE https://rahprojekt.elte.hu/databases3.php
+0 @S479@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Emericus of Kükemező, Eperjes 241 173, Mezőberény J 1818 1, Pozsony 1819-I-13
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S480@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Gustavus of Kükemező, 21 April 1820. Eperjes, 241 232 and 249 14. Parent fields
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S481@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Alexander from Gölnitz, medical studies in Pest, 1835–39, doctorate in 1842. SE 1/d 28, 1/f 1 342-1045
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S482@ SOUR
+1 TITL Austrian National Library, +Z156437409. Alexander Schulek, Analysis aquarum mineralium, Buda, 1842. Title page via Kulturpool
+1 NOTE https://kulturpool.at/en/objects/dabc9e7d-c240-457d-bafb-48614366b60b
+1 NOTE https://data.onb.ac.at/ABO/%2BZ156437409
+0 @S483@ SOUR
+1 TITL Tibor Győry, Magyarország orvosi bibliographiája. The 1842 dissertation indexed under the Hungarian name Schulek Sándor
+1 NOTE https://real-eod.mtak.hu/1249/1/05409.pdf#page=59
+0 @S484@ SOUR
+1 TITL ELTE, Repertorium Academicum Hungariae. Search Schulek. Eperjes students Joannes Samuel, 1813, 241 166, Ludovicus 1, 1822, CONS 1824-3, and Ludovicus 2, 1847, INF 1848-I-8
+1 NOTE https://rahprojekt.elte.hu/databases1.php
+0 @S485@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 64–65, notes 151 and 153. Abos and Szepesolaszi, the 1908 notice for Lajos and the Óbuda memorial
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=64
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=65
+0 @S486@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 66–68, notes 157–164. Béla, Ilona Schwarz, their children and the Selmeci name
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=66
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=68
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=67
+0 @S487@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 68–69. Gyula Ede Schulek, the Téchy and Buday memorial and the Edelény pharmacy
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=68
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=69
+0 @S488@ SOUR
+1 TITL Béla Sipos, Schulek genealogy, pp. 70–71, notes 171–174. Imre, the families of Zomba, Szekszárd and Hőgyész and the Ságvári name
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=70
+1 NOTE https://mek.oszk.hu/22700/22769/22769.pdf#page=71
+0 @S489@ SOUR
+1 TITL Antal Végh, remembrance of Elemér Schulek, Gyógyszerészet, September 1973, p. 321. His father Béla and the family pharmacies
+1 NOTE https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Megeml%C3%A9kez%C3%A9s-Schulek-Elem%C3%A9r-akad%C3%A9mikusr%C3%B3l.pdf#page=1
+0 @S490@ SOUR
+1 TITL Gyógyszerészet, August 1966, pp. 310–311. The unveiling of Elemér Schulek’s grave marker at Farkasrét
+1 NOTE https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Schulek-Elem%C3%A9r-s%C3%ADrk%C3%B6v%C3%A9nek-avat%C3%A1sa.pdf#page=1
+1 NOTE https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Schulek-Elem%C3%A9r-s%C3%ADrk%C3%B6v%C3%A9nek-avat%C3%A1sa.pdf#page=2
+0 @S491@ SOUR
+1 TITL Yearbook of the Szepes County Historical Society, 1909. Dr. Kálmán Schulek, Curia judge in Budapest
+1 NOTE https://real-j.mtak.hu/10449/1/MTA_SzepesmegyeiTortTarsEvkonyve_1909.pdf#page=140
+0 @S492@ SOUR
+1 TITL Budapest University, 1939–40 almanac, p. 79. Elemér Schulek, lecturer in quantitative methods of chemical analysis
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201939-40_.pdf#page=81
+0 @S493@ SOUR
+1 TITL Budapest Royal Hungarian University, pharmacy rolls for 1882–84 and law roll for 1883–84. Béla and Kálmán Schulek. Probable matches
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=231
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=232
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=348
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=366
+1 NOTE https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=367
 0 TRLR

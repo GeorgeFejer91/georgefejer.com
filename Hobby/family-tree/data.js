@@ -23773,17 +23773,26 @@ window.familyArchive = {
      [
       "S317"
      ]
+    ],
+    [
+     "Gustavus Schulek",
+     "Name as recorded in this source.",
+     [
+      "S480"
+     ]
     ]
    ],
    "events": [
     "Birth · 21 APR 1820 · Kükemező",
+    "Lutheran college student · FROM 1835 TO 1837 · Eperjes (Prešov), now Slovakia",
     "Elected to teach law at the Lutheran college · 1851 · Eperjes (Prešov), now Slovakia",
     "Dean of the law academy · FROM 1880 TO 1881 · Eperjes (Prešov), now Slovakia",
     "Dean of the law academy · FROM 1883 TO 1884 · Eperjes (Prešov), now Slovakia",
     "Death · 17 DEC 1905 · Eperjes (Prešov), now Slovakia"
    ],
    "notes": [
-    "The college memorial identifies his father as András, the pastor of Kükemező, and names his older brother Frigyes. It records his marriage to Sarolta and notes three surviving children."
+    "The college memorial identifies his father as András, the pastor of Kükemező, and names his older brother Frigyes. It records his marriage to Sarolta and notes three surviving children.",
+    "Mother uncertain. The Eperjes roll agrees on his birthday, village and father. It names Anna Zoblik. Sipos places him with Borbála Fábry. The birth register still needs checking."
    ],
    "refs": [
     "S317",
@@ -23791,12 +23800,14 @@ window.familyArchive = {
     "S468",
     "S465",
     "S464",
+    "S480",
+    "S470",
+    "S476",
     "S463",
-    "S470"
+    "S479"
    ],
    "parents": [
-    491,
-    492
+    491
    ],
    "partners": [
     454
@@ -23807,22 +23818,24 @@ window.familyArchive = {
     485
    ],
    "siblings": [
-    495,
     493,
     497,
     498,
     499,
     500,
-    501
+    501,
+    495
    ],
    "other": [],
    "queries": [
-    "Schulek Gusztáv"
+    "Schulek Gusztáv",
+    "Schulek Gustavus"
    ],
    "media": [
     239,
     240,
-    241
+    241,
+    262
    ],
    "section": "kun"
   },
@@ -25447,21 +25460,50 @@ window.familyArchive = {
      [
       "S470"
      ]
+    ],
+    [
+     "Andreas Schullek",
+     "Name as recorded in this source.",
+     [
+      "S473"
+     ]
+    ],
+    [
+     "Andreas Mischull",
+     "Additional surname in the Eperjes register index. No formal change has been found.",
+     [
+      "S473"
+     ]
+    ],
+    [
+     "Andrej Šulek ml.",
+     "Slovak form, in the catalogue description of his election.",
+     [
+      "S476"
+     ]
     ]
    ],
    "events": [
     "Birth · 1767 · Árvanagyfalu (Nagyfalu, Veličná), now Slovakia",
+    "Entered the Lutheran college · 1787 · Eperjes (Prešov), now Slovakia",
     "Lutheran pastor · FROM 1793 TO 1836 · Kükemező (Kuková), now Slovakia",
     "Death · 21 APR 1836 · Kükemező (Kuková), now Slovakia"
    ],
    "notes": [
-    "The congregation confirms his ministry. The college identifies his sons Gusztáv and Frigyes. His parents and his place in the earlier family of Nagyfalu follow Sipos, G2."
+    "The congregation confirms his ministry. The college identifies his sons Gusztáv and Frigyes. His parents and his place in the earlier family of Nagyfalu follow Sipos, G2.",
+    "The Eperjes entry names Joannes, a tailor, as his father and mentions the Kuková pastorate in 1792. Age 16 in 1787 suggests about 1771. Sipos gives 1767, retained pending baptismal evidence.",
+    "The Lutheran index lists an András in 1793, T 202. The Kuková register, volume 501, opens with an account of the election. Its first page and the marriage entry need direct inspection."
    ],
    "refs": [
     "S470",
     "S464",
     "S471",
-    "S472"
+    "S473",
+    "S476",
+    "S477",
+    "S472",
+    "S479",
+    "S480"
    ],
    "parents": [
     502,
@@ -25471,14 +25513,14 @@ window.familyArchive = {
     492
    ],
    "children": [
-    495,
     493,
-    453,
     497,
     498,
     499,
     500,
-    501
+    501,
+    495,
+    453
    ],
    "siblings": [
     504,
@@ -25490,13 +25532,18 @@ window.familyArchive = {
     "Schulek András",
     "Šulek Ondrej",
     "Schulek Andreas",
+    "Schullek Andreas",
+    "Mischull Andreas",
+    "Šulek Andrej ml.",
     "Sulek András",
     "Szulek András",
     "Šulek András",
     "Sülek András"
    ],
    "media": [
-    239
+    239,
+    261,
+    262
    ],
    "section": "kun"
   },
@@ -25512,9 +25559,14 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Sipos assigns all eight children to this couple. Gusztáv’s school record names Anna Zoblik as his mother. Imre’s ages may put his birth before the wedding. Both sons are linked only to András pending verification."
+   ],
    "refs": [
     "S470",
+    "S480",
+    "S479",
+    "S476",
     "S464"
    ],
    "parents": [],
@@ -25522,9 +25574,7 @@ window.familyArchive = {
     491
    ],
    "children": [
-    495,
     493,
-    453,
     497,
     498,
     499,
@@ -25537,7 +25587,9 @@ window.familyArchive = {
     "Fábry Borbála",
     "Schulek Andrásné"
    ],
-   "media": [],
+   "media": [
+    262
+   ],
    "section": "kun"
   },
   "493": {
@@ -25550,17 +25602,38 @@ window.familyArchive = {
       "S470",
       "S464"
      ]
+    ],
+    [
+     "Fridericus Schulek",
+     "Name as recorded in this source.",
+     [
+      "S478"
+     ]
+    ],
+    [
+     "Fridericus Schuleck",
+     "Name as recorded in this source.",
+     [
+      "S478"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1809 · Kükemező (Kuková), now Slovakia",
+    "Birth · ABT 1802 · Kükemező (Kuková), now Slovakia",
+    "Studied theology · 1819 · Eperjes (Prešov), now Slovakia",
+    "Enrolled at Sárospatak · 13 SEP 1824 · Sárospatak, Hungary",
+    "Theology student at Greifswald · FROM 10 OCT 1828 TO 1831 · Greifswald, Germany",
     "Teacher at the Lutheran college · FROM 1832 TO 1850 · Eperjes (Prešov), now Slovakia",
     "Death · 1850 · Eperjes (Prešov), now Slovakia"
    ],
-   "notes": [],
+   "notes": [
+    "Ages 17 in 1819, 22 in 1824 and 26 in 1828 point to about 1802. Greifswald names both earlier schools. The Sárospatak denomination differs. Sipos gives 1809."
+   ],
    "refs": [
     "S470",
-    "S464"
+    "S464",
+    "S478",
+    "S476"
    ],
    "parents": [
     491,
@@ -25571,20 +25644,23 @@ window.familyArchive = {
    ],
    "children": [],
    "siblings": [
-    495,
-    453,
     497,
     498,
     499,
     500,
-    501
+    501,
+    495,
+    453
    ],
    "other": [],
    "queries": [
-    "Schulek Frigyes"
+    "Schulek Frigyes",
+    "Schulek Fridericus",
+    "Schuleck Fridericus"
    ],
    "media": [
-    239
+    239,
+    262
    ],
    "section": "kun"
   },
@@ -25627,40 +25703,73 @@ window.familyArchive = {
      [
       "S470"
      ]
+    ],
+    [
+     "Emericus Schulek",
+     "Name as recorded in this source.",
+     [
+      "S479"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1809 · Kükemező (Kuková), now Slovakia"
+    "Birth · ABT 1797 · Kükemező (Kuková), now Slovakia",
+    "Recorded at the Lutheran college · 1815 · Eperjes (Prešov), now Slovakia",
+    "Studied philosophy · 1818 · Mezőberény, Hungary",
+    "Theology student, then entered the army · 1819 · Pozsony (Bratislava), now Slovakia"
    ],
    "notes": [
-    "Sipos gives 1809 for both Imre and Frigyes. Their exact birth dates and any twin relationship remain unverified."
+    "Ages 18 in 1815, 22 in 1818 and 22 in 1819 point to about 1796–97. Each entry names Andreas, a minister. Sipos gives 1809 for both brothers. The school records do not support twinship.",
+    "His estimated birth is close to or before the reported July 1797 wedding of András and Borbála Fábry. Maternal attribution awaits the Kuková register. The other Emericus in the index was from Ószombat.",
+    "Sipos reports eight daughters and seven sons. Teréz may be a separate daughter or a second name for the younger Amália. The 1882 notice names a widowed Fülöpné and Lotti. Their identities remain open."
    ],
    "refs": [
     "S470",
-    "S464"
+    "S479",
+    "S476",
+    "S488",
+    "S464",
+    "S480"
    ],
    "parents": [
-    491,
-    492
+    491
    ],
    "partners": [
     496
    ],
-   "children": [],
+   "children": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
    "siblings": [
     493,
-    453,
     497,
     498,
     499,
     500,
-    501
+    501,
+    453
    ],
    "other": [],
    "queries": [
-    "Schulek Imre"
+    "Schulek Imre",
+    "Schulek Emericus"
    ],
-   "media": [],
+   "media": [
+    262
+   ],
    "section": "kun"
   },
   "496": {
@@ -25675,9 +25784,12 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "Her children are listed on pp. 70–71. The two sons named József and the two daughters named Amália are kept separate."
+   ],
    "refs": [
-    "S470"
+    "S470",
+    "S488"
    ],
    "parents": [
     535,
@@ -25686,7 +25798,22 @@ window.familyArchive = {
    "partners": [
     495
    ],
-   "children": [],
+   "children": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
    "siblings": [],
    "other": [],
    "queries": [
@@ -25722,13 +25849,13 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    495,
     493,
-    453,
     498,
     499,
     500,
-    501
+    501,
+    495,
+    453
    ],
    "other": [],
    "queries": [
@@ -25763,13 +25890,13 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    495,
     493,
-    453,
     497,
     499,
     500,
-    501
+    501,
+    495,
+    453
    ],
    "other": [],
    "queries": [
@@ -25804,13 +25931,13 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    495,
     493,
-    453,
     497,
     498,
     500,
-    501
+    501,
+    495,
+    453
    ],
    "other": [],
    "queries": [
@@ -25845,13 +25972,13 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    495,
     493,
-    453,
     497,
     498,
     499,
-    501
+    501,
+    495,
+    453
    ],
    "other": [],
    "queries": [
@@ -25886,13 +26013,13 @@ window.familyArchive = {
    "partners": [],
    "children": [],
    "siblings": [
-    495,
     493,
-    453,
     497,
     498,
     499,
-    500
+    500,
+    495,
+    453
    ],
    "other": [],
    "queries": [
@@ -25924,11 +26051,13 @@ window.familyArchive = {
     "Death · 19 AUG 1780"
    ],
    "notes": [
-    "Tailor in the F3 entry. Sipos gives the additional name Missul in note 145. This branch before András follows the compiled pedigree and needs register confirmation."
+    "Tailor in the F3 entry. Sipos gives the additional name Missul in note 145. This branch before András follows the compiled pedigree and needs register confirmation.",
+    "The Eperjes entries for Andreas and Georgius each name Joannes and give his occupation as sartor, tailor."
    ],
    "refs": [
     "S470",
-    "S472"
+    "S472",
+    "S473"
    ],
    "parents": [
     509,
@@ -25969,6 +26098,13 @@ window.familyArchive = {
      [
       "S470"
      ]
+    ],
+    [
+     "Susanna Missul",
+     "The Eger entry for Georgius names his mother this way. Sipos gives Schulek and also associates Missul with her husband. Her birth surname is unsettled.",
+     [
+      "S474"
+     ]
     ]
    ],
    "events": [],
@@ -25977,6 +26113,7 @@ window.familyArchive = {
    ],
    "refs": [
     "S470",
+    "S474",
     "S472"
    ],
    "parents": [],
@@ -25993,6 +26130,7 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Schulek Zsuzsanna",
+    "Missul Susanna",
     "Schulek Jánosné",
     "Sulek Zsuzsanna",
     "Szulek Zsuzsanna",
@@ -26029,7 +26167,9 @@ window.familyArchive = {
    ],
    "refs": [
     "S470",
-    "S472"
+    "S472",
+    "S485",
+    "S484"
    ],
    "parents": [
     502,
@@ -26038,7 +26178,15 @@ window.familyArchive = {
    "partners": [
     505
    ],
-   "children": [],
+   "children": [
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550
+   ],
    "siblings": [
     491,
     506,
@@ -26068,15 +26216,26 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "The possible entry for Lajos names Maria Saltzer as his mother. Her relationship to Zsuzsanna is unknown."
+   ],
    "refs": [
-    "S470"
+    "S470",
+    "S484",
+    "S485"
    ],
    "parents": [],
    "partners": [
     504
    ],
-   "children": [],
+   "children": [
+    544,
+    545,
+    546,
+    547,
+    548,
+    549
+   ],
    "siblings": [],
    "other": [],
    "queries": [
@@ -26095,17 +26254,55 @@ window.familyArchive = {
      [
       "S470"
      ]
+    ],
+    [
+     "Georgius Schulek",
+     "Name as recorded in this source.",
+     [
+      "S474"
+     ]
+    ],
+    [
+     "Georgius Schullek",
+     "Name as recorded in this source.",
+     [
+      "S474"
+     ]
+    ],
+    [
+     "Georgius Schulek, ab Mischell",
+     "Name as recorded in this source.",
+     [
+      "S473"
+     ]
+    ],
+    [
+     "Juraj Schullek",
+     "Slovak form in the clergy directory.",
+     [
+      "S475"
+     ]
     ]
    ],
    "events": [
-    "Birth · ABT 1769 · Árvanagyfalu (Nagyfalu, Veličná), now Slovakia",
-    "Death · 1833 · Kurima, now Slovakia"
+    "Birth · 12 JAN 1773 · Árvanagyfalu (Nagyfalu, Veličná), now Slovakia",
+    "Student at the Lutheran college · 1790 · Eperjes (Prešov), now Slovakia",
+    "Became a Catholic and studied theology · 1794 · Eger, Hungary",
+    "Ordained priest · 1797",
+    "Parish priest · FROM 1800 TO 1831 · Kurima, now Slovakia",
+    "Death · BET 1831 AND 1833"
    ],
    "notes": [
-    "Parish priest in Kurima. The approximate year follows Sipos."
+    "The Eger register index and the Slovak clergy directory give 12 January 1773 at Veličná. Sipos instead estimates 1769 and gives death at Kurima in 1833.",
+    "The directory estimates death around 1831 and gives no place. An administrator served at Kurima in 1831–33. The date range reflects two accounts. No burial has yet been verified.",
+    "Check Kurima volume 507, film 117, deaths section pp. 1–167 for 1806–51."
    ],
    "refs": [
     "S470",
+    "S474",
+    "S475",
+    "S473",
+    "S476",
     "S472"
    ],
    "parents": [
@@ -26122,6 +26319,10 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Schulek György",
+    "Schulek Georgius",
+    "Schullek Georgius",
+    "Schulek Georgius , ab Mischell",
+    "Schullek Juraj",
     "Sulek György",
     "Szulek György",
     "Šulek György",
@@ -26185,17 +26386,38 @@ window.familyArchive = {
      [
       "S470"
      ]
+    ],
+    [
+     "Alexander Schulek",
+     "Latin name on the 1842 medical dissertation from Buda.",
+     [
+      "S482"
+     ]
+    ],
+    [
+     "Sándor Schulek",
+     "Hungarian name in the medical bibliography.",
+     [
+      "S483"
+     ]
     ]
    ],
    "events": [
-    "Birth · ABT 1800 · Gölnicbánya (Gelnica), now Slovakia",
+    "Birth · ABT 1809 · Gölnicbánya (Gelnica), now Slovakia",
+    "Studied medicine · FROM 1835 TO 1839 · Pest, Hungary",
+    "Dissertation on the analysis of mineral waters · 1842 · Buda, Hungary",
+    "Medical doctorate · 20 SEP 1842 · Pest, Hungary",
     "Reported migration to the United States · 1846"
    ],
    "notes": [
-    "Sipos reports his death in Dayton, Ohio before 1877. Neither an exact date nor his American name has been verified."
+    "Sipos reports his death in Dayton, Ohio before 1877. Neither an exact date nor his American name has been verified.",
+    "The medical student from Gölnitz was 26 in 1835, suggesting about 1809. His guardian is Andreas Patruely. The thesis and Hungarian bibliography agree on the work. Sipos estimates 1800. His parentage still rests on Sipos."
    ],
    "refs": [
-    "S470"
+    "S470",
+    "S481",
+    "S482",
+    "S483"
    ],
    "parents": [
     507
@@ -26206,13 +26428,16 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Schulek Dr. Sándor",
+    "Schulek Alexander",
     "Schulek Sándor",
     "Sulek Dr. Sándor",
     "Szulek Dr. Sándor",
     "Šulek Dr. Sándor",
     "Sülek Dr. Sándor"
    ],
-   "media": [],
+   "media": [
+    260
+   ],
    "section": "kun"
   },
   "509": {
@@ -27497,6 +27722,4354 @@ window.familyArchive = {
    "queries": [
     "Nagy Dr. Lajos",
     "Nagy Lajos"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "544": {
+   "sex": "M",
+   "names": [
+    [
+     "János Sámuel Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Joannes Samuel Schulek",
+     "Name as recorded in this source.",
+     [
+      "S484"
+     ]
+    ],
+    [
+     "Joannes Samuel Schuleck",
+     "Name as recorded in this source.",
+     [
+      "S484"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 MAR 1796 · Abos (Obišovce), now Slovakia",
+    "Studied theology · 1813 · Eperjes (Prešov), now Slovakia",
+    "Death · Treviso, Italy"
+   ],
+   "notes": [
+    "Regimental doctor according to Sipos. The Eperjes index identifies his father Joannes as the minister of Abos."
+   ],
+   "refs": [
+    "S485",
+    "S484",
+    "S470"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    545,
+    546,
+    547,
+    548,
+    549,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek János Sámuel",
+    "Schulek Joannes Samuel",
+    "Schuleck Joannes Samuel",
+    "Sulek János Sámuel",
+    "Szulek János Sámuel",
+    "Šulek János Sámuel",
+    "Sülek János Sámuel"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "545": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Lajos Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 AUG 1798 · Szepesolaszi (Spišské Vlachy), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S470",
+    "S484"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    544,
+    546,
+    547,
+    548,
+    549,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Károly Lajos",
+    "Sulek Károly Lajos",
+    "Szulek Károly Lajos",
+    "Šulek Károly Lajos",
+    "Sülek Károly Lajos"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "546": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 20 NOV 1799 · Abos (Obišovce), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S470",
+    "S484"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    544,
+    545,
+    547,
+    548,
+    549,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Pál",
+    "Sulek Pál",
+    "Szulek Pál",
+    "Šulek Pál",
+    "Sülek Pál"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "547": {
+   "sex": "F",
+   "names": [
+    [
+     "Julianna Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S470",
+    "S484"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    544,
+    545,
+    546,
+    548,
+    549,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Julianna",
+    "Sulek Julianna",
+    "Szulek Julianna",
+    "Šulek Julianna",
+    "Sülek Julianna"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "548": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S470",
+    "S484"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    544,
+    545,
+    546,
+    547,
+    549,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Anna",
+    "Sulek Anna",
+    "Szulek Anna",
+    "Šulek Anna",
+    "Sülek Anna"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "549": {
+   "sex": "F",
+   "names": [
+    [
+     "Karolina Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S470",
+    "S484"
+   ],
+   "parents": [
+    504,
+    505
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    544,
+    545,
+    546,
+    547,
+    548,
+    550
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Karolina",
+    "Sulek Karolina",
+    "Szulek Karolina",
+    "Šulek Karolina",
+    "Sülek Karolina"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "550": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Ludovicus Schulek",
+     "Probable school record. Abos, age 17 in 1822, with a connection to Szepesolaszi.",
+     [
+      "S484"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1805 · Abos (Obišovce), now Slovakia",
+    "Death · 1831 · Szepesolaszi (Spišské Vlachy), now Slovakia"
+   ],
+   "notes": [
+    "Lawyer and notary. Sipos places him with the Abos pastor and Zsuzsanna Saltzer. The likely school entry names Maria Saltzer. The two women have not been equated."
+   ],
+   "refs": [
+    "S485",
+    "S484"
+   ],
+   "parents": [
+    504
+   ],
+   "partners": [
+    551
+   ],
+   "children": [
+    552
+   ],
+   "siblings": [
+    544,
+    545,
+    546,
+    547,
+    548,
+    549
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Lajos",
+    "Schulek Ludovicus",
+    "Sulek Lajos",
+    "Szulek Lajos",
+    "Šulek Lajos",
+    "Sülek Lajos"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "551": {
+   "sex": "F",
+   "names": [
+    [
+     "Zsuzsanna Stavinczky Told",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485",
+    "S484"
+   ],
+   "parents": [],
+   "partners": [
+    550
+   ],
+   "children": [
+    552
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Stavinczky Told Zsuzsanna",
+    "Schulek Lajosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "552": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Tivadar Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Lajos Schulek",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Ludovicus Schulek",
+     "Name as recorded in this source.",
+     [
+      "S484"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 20 JUN 1831 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Enrolled at the Lutheran college · 1847 · Eperjes (Prešov), now Slovakia",
+    "Death · 13 NOV 1908 · Szepesolaszi (Spišské Vlachy), now Slovakia"
+   ],
+   "notes": [
+    "The family notice calls him Lajos. The college gives 21 June 1831, one day after the date in Sipos. A birth or baptism entry is needed to explain the difference."
+   ],
+   "refs": [
+    "S485",
+    "S484"
+   ],
+   "parents": [
+    550,
+    551
+   ],
+   "partners": [
+    553
+   ],
+   "children": [
+    555,
+    557,
+    574,
+    587
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Lajos Tivadar",
+    "Schulek Lajos",
+    "Schulek Ludovicus",
+    "Sulek Lajos Tivadar",
+    "Szulek Lajos Tivadar",
+    "Šulek Lajos Tivadar",
+    "Sülek Lajos Tivadar"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "553": {
+   "sex": "F",
+   "names": [
+    [
+     "Julianna Posewitz",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Julia Posevicz",
+     "Form in the 1908 death notice as transcribed in note 151.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Schulek Lajosné",
+     "Married name in Hungarian order.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "özvegy Schulek Lajosné szül. Posevicz Julia",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 15 JUN 1838 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Death · 23 FEB 1918 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    554
+   ],
+   "partners": [
+    552
+   ],
+   "children": [
+    555,
+    557,
+    574,
+    587
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Posewitz Julianna",
+    "Posevicz Julia",
+    "Schulek Lajosné",
+    "Schulek özvegy Lajosné szül. Posevicz Julia",
+    "Schulek Lajos Tivadarné"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "554": {
+   "sex": "M",
+   "names": [
+    [
+     "János Posewitz",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1795",
+    "Death · 1852"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    553
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Posewitz János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "555": {
+   "sex": "F",
+   "names": [
+    [
+     "Emma Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1859 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Death · Eperjes (Prešov), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    552,
+    553
+   ],
+   "partners": [
+    556
+   ],
+   "children": [],
+   "siblings": [
+    557,
+    574,
+    587
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Emma",
+    "Szutorisz Frigyesné",
+    "Sulek Emma",
+    "Szulek Emma",
+    "Šulek Emma",
+    "Sülek Emma"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "556": {
+   "sex": "M",
+   "names": [
+    [
+     "Frigyes Szutorisz",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Frigyes Sutoris",
+     "Name in the 1908 notice, note 151.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1854 · Eperjes (Prešov), now Slovakia"
+   ],
+   "notes": [
+    "Teacher at Eperjes."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    555
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Szutorisz Frigyes",
+    "Sutoris Frigyes"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "557": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Kálmán Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Kálmán Schulek",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 17 MAR 1862 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Judge at the Royal Curia · 1909 · Budapest, Hungary",
+    "Death · 30 SEP 1929 · Budapest, Hungary"
+   ],
+   "notes": [
+    "The 1883–84 university roll includes a law student Kálmán Schulek. It does not give parents."
+   ],
+   "refs": [
+    "S485",
+    "S491",
+    "S493"
+   ],
+   "parents": [
+    552,
+    553
+   ],
+   "partners": [
+    558
+   ],
+   "children": [
+    561,
+    566,
+    567,
+    569,
+    573
+   ],
+   "siblings": [
+    555,
+    574,
+    587
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Dr. Kálmán",
+    "Schulek Kálmán",
+    "Sulek Dr. Kálmán",
+    "Szulek Dr. Kálmán",
+    "Šulek Dr. Kálmán",
+    "Sülek Dr. Kálmán"
+   ],
+   "media": [
+    252,
+    255,
+    258
+   ],
+   "section": "kun"
+  },
+  "558": {
+   "sex": "F",
+   "names": [
+    [
+     "Elma Kalchbrenner",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Emma Kalchbrenner",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Dr. Schulek Kálmánné",
+     "Married name in Hungarian order.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Dr. Schulek Kálmánné Kalchbrenner Elma",
+     "Inscription on the memorial in Óbuda.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1869 · Helpa (Heľpa), now Slovakia",
+    "Death · 1932 · Budapest, Hungary"
+   ],
+   "notes": [
+    "The memorial itself reads Elma, as do the family notices. The genealogy and its transcription of the stone also use Emma.",
+    "Hugó’s death notice explicitly calls Elma his daughter. The pedigree text instead calls Hugó and Matild her grandparents. The notice supports the paternal link. Her mother remains unresolved."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    559
+   ],
+   "partners": [
+    557
+   ],
+   "children": [
+    561,
+    566,
+    567,
+    569,
+    573
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kalchbrenner Elma",
+    "Kalchbrenner Emma",
+    "Schulek Dr. Kálmánné",
+    "Schulek Dr. Kálmánné Kalchbrenner Elma",
+    "Schulek Kálmánné",
+    "Schulek Kálmánné Kalchbrenner Elma"
+   ],
+   "media": [
+    252,
+    255
+   ],
+   "section": "kun"
+  },
+  "559": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Hugó Kalchbrenner",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Dr. Húgó Kalchbrenner",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1838",
+    "Death · 5 APR 1905 · Polonka (Polomka), now Slovakia"
+   ],
+   "notes": [
+    "Physician at the Coburg ironworks. His death notice names his daughters Elma and Irén, son Hugó and sister Jozefin."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    560
+   ],
+   "children": [
+    558
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kalchbrenner Dr. Hugó",
+    "Kalchbrenner Dr. Húgó",
+    "Kalchbrenner Hugó",
+    "Kalchbrenner Húgó"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "560": {
+   "sex": "F",
+   "names": [
+    [
+     "Matild Stavinczky",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1849",
+    "Death · 18 JUN 1899 · Helpa (Heľpa), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    559
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Stavinczky Matild",
+    "Kalchbrenner Dr. Hugóné",
+    "Kalchbrenner Hugóné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "561": {
+   "sex": "F",
+   "names": [
+    [
+     "Elma Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1892 · Pancsova (Pančevo), now Serbia",
+    "Death · 1950 · Orosháza, Hungary"
+   ],
+   "notes": [
+    "Singing teacher."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    557,
+    558
+   ],
+   "partners": [
+    562,
+    563
+   ],
+   "children": [],
+   "siblings": [
+    566,
+    567,
+    569,
+    573
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Elma",
+    "Krén Istvánné",
+    "Sterbetz Istvánné",
+    "Sulek Elma",
+    "Szulek Elma",
+    "Šulek Elma",
+    "Sülek Elma"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "562": {
+   "sex": "M",
+   "names": [
+    [
+     "István Krén",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1886",
+    "Death · 3 JAN 1927 · Pálmatér"
+   ],
+   "notes": [
+    "The Óbuda memorial shows 1886. The text gives 1887."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    564,
+    565
+   ],
+   "partners": [
+    561
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Krén István"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "563": {
+   "sex": "M",
+   "names": [
+    [
+     "István Sterbetz",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    561
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sterbetz István"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "564": {
+   "sex": "M",
+   "names": [
+    [
+     "István Krén",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    565
+   ],
+   "children": [
+    562
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Krén István"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "565": {
+   "sex": "F",
+   "names": [
+    [
+     "Teréz Hászmann",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1863",
+    "Death · 30 JAN 1931"
+   ],
+   "notes": [
+    "The entry mentions Cegléd and Budapest. The place of death is unclear."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    564
+   ],
+   "children": [
+    562
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hászmann Teréz",
+    "Krén Istvánné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "566": {
+   "sex": "F",
+   "names": [
+    [
+     "Matild Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Tildus Schulek",
+     "Name on the Óbuda memorial.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Mathild Schulek",
+     "Spelling in the account of the 1905 family notice.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1893 · Pancsova (Pančevo), now Serbia",
+    "Death · 17 DEC 1919 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Postal employee."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    557,
+    558
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    561,
+    567,
+    569,
+    573
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Matild",
+    "Schulek Tildus",
+    "Schulek Mathild",
+    "Sulek Matild",
+    "Szulek Matild",
+    "Šulek Matild",
+    "Sülek Matild"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "567": {
+   "sex": "F",
+   "names": [
+    [
+     "Irén Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Piri Schulek",
+     "Familiar name on the Óbuda memorial.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Gerelyes Andorné",
+     "Married name in Hungarian order.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1896 · Nagykikinda (Kikinda), now Serbia",
+    "Death · 30 OCT 1963 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    557,
+    558
+   ],
+   "partners": [
+    568
+   ],
+   "children": [],
+   "siblings": [
+    561,
+    566,
+    569,
+    573
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Irén",
+    "Schulek Piri",
+    "Gerelyes Andorné",
+    "Sulek Irén",
+    "Szulek Irén",
+    "Šulek Irén",
+    "Sülek Irén"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "568": {
+   "sex": "M",
+   "names": [
+    [
+     "Andor Gerelyes",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1896",
+    "Death · 8 MAR 1974 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Railway engineer. The stone reads 1896. The text gives 1897."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    567
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gerelyes Andor"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "569": {
+   "sex": "F",
+   "names": [
+    [
+     "Viktória Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Viki Schulek",
+     "Familiar name in the 1905 family notice.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Dr. Göttche Ervinné",
+     "Married name in Hungarian order.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Dr. Göttche Ervinné Schulek Viktória",
+     "Óbuda memorial.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1899 · Nagykikinda (Kikinda), now Serbia",
+    "Death · 18 MAR 1984 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Pharmacist."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    557,
+    558
+   ],
+   "partners": [
+    570
+   ],
+   "children": [],
+   "siblings": [
+    561,
+    566,
+    567,
+    573
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Viktória",
+    "Schulek Viki",
+    "Göttche Dr. Ervinné",
+    "Göttche Dr. Ervinné Schulek Viktória",
+    "Göttche Ervinné",
+    "Göttche Ervinné Schulek Viktória",
+    "Sulek Viktória",
+    "Szulek Viktória",
+    "Šulek Viktória",
+    "Sülek Viktória"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "570": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Ervin Göttche",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1896 · Kula, now Serbia",
+    "Death · 11 MAY 1961 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Lawyer."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    571,
+    572
+   ],
+   "partners": [
+    569
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Göttche Dr. Ervin",
+    "Göttche Ervin"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "571": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Göttche",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1864",
+    "Death · 20 MAY 1935 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    572
+   ],
+   "children": [
+    570
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Göttche Károly"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "572": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Ritter",
+     "",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1874",
+    "Death · 29 DEC 1973 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S485"
+   ],
+   "parents": [],
+   "partners": [
+    571
+   ],
+   "children": [
+    570
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Ritter Anna",
+    "Göttche Károlyné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "573": {
+   "sex": "F",
+   "names": [
+    [
+     "Gizella Schulek",
+     "",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Gizus Schulek",
+     "Familiar name on the Óbuda memorial.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1906 · Szeged, Hungary",
+    "Death · 1930 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Medical student."
+   ],
+   "refs": [
+    "S485"
+   ],
+   "parents": [
+    557,
+    558
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    561,
+    566,
+    567,
+    569
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Gizella",
+    "Schulek Gizus",
+    "Sulek Gizella",
+    "Szulek Gizella",
+    "Šulek Gizella",
+    "Sülek Gizella"
+   ],
+   "media": [
+    252
+   ],
+   "section": "kun"
+  },
+  "574": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Schulek",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 2 MAY 1863 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Received a pharmacy licence in Poroszka · 1903 · Poroszka (Pruské), now Slovakia",
+    "Death · 16 APR 1932 · Pozsony (Bratislava), now Slovakia"
+   ],
+   "notes": [
+    "Pharmacist and father of the chemist Elemér Schulek. A Béla Schulek studied pharmacy in Budapest in 1882–84. The rolls alone do not identify his family."
+   ],
+   "refs": [
+    "S486",
+    "S489",
+    "S493",
+    "S485"
+   ],
+   "parents": [
+    552,
+    553
+   ],
+   "partners": [
+    575
+   ],
+   "children": [
+    578,
+    579,
+    580,
+    582
+   ],
+   "siblings": [
+    555,
+    557,
+    587
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Béla",
+    "Sulek Béla",
+    "Szulek Béla",
+    "Šulek Béla",
+    "Sülek Béla"
+   ],
+   "media": [
+    255,
+    259
+   ],
+   "section": "kun"
+  },
+  "575": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Schwarz",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Ilona Schwarcz",
+     "Spelling in the 1908 notice, note 151.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "Schulek Béláné",
+     "Married name in Hungarian order.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "özvegy Schulek Béláné",
+     "Widowed name in the 1942 notice.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 7 JUN 1870 · Késmárk (Kežmarok), now Slovakia",
+    "Death · 16 DEC 1942",
+    "Burial · Pozsony (Bratislava), now Slovakia"
+   ],
+   "notes": [
+    "The notice describes a ceremony at Farkasrét and burial in the family vault at the Lutheran cemetery in Pozsony. The town of death is unclear."
+   ],
+   "refs": [
+    "S486",
+    "S485",
+    "S489"
+   ],
+   "parents": [
+    576,
+    577
+   ],
+   "partners": [
+    574
+   ],
+   "children": [
+    578,
+    579,
+    580,
+    582
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schwarz Ilona",
+    "Schwarcz Ilona",
+    "Schulek Béláné",
+    "Schulek özvegy Béláné",
+    "Schulek Bélané"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "576": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. János Schwarz",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    577
+   ],
+   "children": [
+    575
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schwarz Dr. János",
+    "Schwarz János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "577": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Fűhrer",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1833",
+    "Death · 22 JUN 1899 · Késmárk (Kežmarok), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    576
+   ],
+   "children": [
+    575
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Fűhrer Ilona",
+    "Schwarz Dr. Jánosné",
+    "Schwarz Jánosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "578": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Béla Schulek",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Béla Schulek",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 MAY 1890 · Ólubló (Stará Ľubovňa), now Slovakia",
+    "Death · 2 JUL 1954 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Pharmacist in Budapest. His brothers Elemér and Lajos announced his death."
+   ],
+   "refs": [
+    "S486",
+    "S489"
+   ],
+   "parents": [
+    574,
+    575
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    579,
+    580,
+    582
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Dr. Béla",
+    "Schulek Béla",
+    "Sulek Dr. Béla",
+    "Szulek Dr. Béla",
+    "Šulek Dr. Béla",
+    "Sülek Dr. Béla"
+   ],
+   "media": [
+    256
+   ],
+   "section": "kun"
+  },
+  "579": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Schulek",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Ilonka Schulek",
+     "Name in her death notice.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1892",
+    "Death · 20 JAN 1914 · Pozsony (Bratislava), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S486",
+    "S489"
+   ],
+   "parents": [
+    574,
+    575
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    578,
+    580,
+    582
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Ilona",
+    "Schulek Ilonka",
+    "Sulek Ilona",
+    "Szulek Ilona",
+    "Šulek Ilona",
+    "Sülek Ilona"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "580": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Elemér Schulek",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Elemér Schulek",
+     "Name as recorded in this source.",
+     [
+      "S489"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 3 SEP 1893 · Késmárk (Kežmarok), now Slovakia",
+    "Qualified as a lecturer in quantitative methods of chemical analysis · 22 JUL 1932 · Budapest, Hungary",
+    "Death · 14 OCT 1964 · Budapest, Hungary",
+    "Burial · Farkasrét Cemetery, Budapest, Hungary"
+   ],
+   "notes": [
+    "Pharmacist and professor of analytical chemistry. Antal Végh says he was born in his maternal grandfather’s home. His father Béla was a pharmacist. His wife Ilona taught physics and chemistry."
+   ],
+   "refs": [
+    "S486",
+    "S489",
+    "S492",
+    "S490"
+   ],
+   "parents": [
+    574,
+    575
+   ],
+   "partners": [
+    581
+   ],
+   "children": [],
+   "siblings": [
+    578,
+    579,
+    582
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Dr. Elemér",
+    "Schulek Elemér",
+    "Sulek Dr. Elemér",
+    "Szulek Dr. Elemér",
+    "Šulek Dr. Elemér",
+    "Sülek Dr. Elemér"
+   ],
+   "media": [
+    250,
+    253,
+    256,
+    259
+   ],
+   "section": "kun"
+  },
+  "581": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Bernáth",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Ilona Bernát",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Ilonka Bernát",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Dr. Schulek Elemérné",
+     "Married name in Hungarian order.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Dr. Schulek Elemérné sz. Bernát Ilonka",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Özvegy Dr. Schulek Elemérné sz. Bernát Ilona",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 22 FEB 1900 · Budapest, Hungary",
+    "Death · 29 FEB 1988 · Budapest, Hungary"
+   ],
+   "notes": [
+    "The genealogy gives Bernáth. The family notices spell it Bernát."
+   ],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    580
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bernáth Ilona",
+    "Bernát Ilona",
+    "Bernát Ilonka",
+    "Schulek Dr. Elemérné",
+    "Schulek Dr. Elemérné sz. Bernát Ilonka",
+    "Schulek Özvegy Dr. Elemérné sz. Bernát Ilona",
+    "Schulek Elemérné",
+    "Schulek Elemérné sz. Bernát Ilonka",
+    "Schulek Özvegy Elemérné sz. Bernát Ilona"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "582": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Kálmán Selmeci",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Lajos Kálmán Schulek",
+     "Original surname in the genealogy.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Lajos Selmeci",
+     "Name in the 1942 notice.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Lajos Selmeczi",
+     "Spelling in the 1954 notice.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 17 AUG 1899 · Kunszentmiklós, Hungary",
+    "Surname change from Schulek to Selmeci · 1935",
+    "Death · 18 APR 1974 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Note 164 gives Selmeci from 1935. His mother’s 1942 notice uses Selmeci and his brother’s 1954 notice uses Selmeczi. The decree has not been located."
+   ],
+   "refs": [
+    "S486",
+    "S489"
+   ],
+   "parents": [
+    574,
+    575
+   ],
+   "partners": [
+    583,
+    584
+   ],
+   "children": [],
+   "siblings": [
+    578,
+    579,
+    580
+   ],
+   "other": [],
+   "queries": [
+    "Selmeci Lajos Kálmán",
+    "Schulek Lajos Kálmán",
+    "Selmeci Lajos",
+    "Selmeczi Lajos"
+   ],
+   "media": [
+    256
+   ],
+   "section": "kun"
+  },
+  "583": {
+   "sex": "F",
+   "names": [
+    [
+     "Katalin Tallatschek",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [
+    585,
+    586
+   ],
+   "partners": [
+    582
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Tallatschek Katalin",
+    "Selmeci Lajos Kálmánné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "584": {
+   "sex": "F",
+   "names": [
+    [
+     "Klára Gyene",
+     "",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "etyektyukodi Gyene Klára",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Klárika Gyene",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Selmeci Lajosné",
+     "Married name in Hungarian order.",
+     [
+      "S486"
+     ]
+    ],
+    [
+     "Selmeci Lajosné sz. Gyene Klárika",
+     "Name as recorded in this source.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    582
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Gyene Klára",
+    "Gyene etyektyukodi Klára",
+    "Gyene Klárika",
+    "Selmeci Lajosné",
+    "Selmeci Lajosné sz. Gyene Klárika",
+    "Selmeci Lajos Kálmánné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "585": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Tallatschek",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    586
+   ],
+   "children": [
+    583
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Tallatschek Ferenc"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "586": {
+   "sex": "F",
+   "names": [
+    [
+     "Katalin Sárffy",
+     "",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S486"
+   ],
+   "parents": [],
+   "partners": [
+    585
+   ],
+   "children": [
+    583
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sárffy Katalin",
+    "Tallatschek Ferencné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "587": {
+   "sex": "M",
+   "names": [
+    [
+     "Gyula Ede Schulek",
+     "",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Gyula Schulek",
+     "Name as recorded in this source.",
+     [
+      "S485"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 23 MAY 1873 · Szepesolaszi (Spišské Vlachy), now Slovakia",
+    "Death · 4 AUG 1925 · Edelény, Hungary"
+   ],
+   "notes": [
+    "Pharmacist in Edelény."
+   ],
+   "refs": [
+    "S487",
+    "S485"
+   ],
+   "parents": [
+    552,
+    553
+   ],
+   "partners": [
+    588
+   ],
+   "children": [
+    591
+   ],
+   "siblings": [
+    555,
+    557,
+    574
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Gyula Ede",
+    "Schulek Gyula",
+    "Sulek Gyula Ede",
+    "Szulek Gyula Ede",
+    "Šulek Gyula Ede",
+    "Sülek Gyula Ede"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "588": {
+   "sex": "F",
+   "names": [
+    [
+     "Bella Erzsébet Téchy",
+     "",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Bella Téchy",
+     "Name as recorded in this source.",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Erzsébet Téchy",
+     "Name as recorded in this source.",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Izabella Téchy",
+     "Name in the 1908 notice.",
+     [
+      "S485"
+     ]
+    ],
+    [
+     "özvegy Schulek Gyuláné",
+     "Widowed form in the 1942 notice for her sister-in-law.",
+     [
+      "S486"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 9 JUN 1875 · Kunszentmiklós, Hungary",
+    "Death · 23 MAY 1952 · Edelény, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S487",
+    "S485",
+    "S486"
+   ],
+   "parents": [
+    589,
+    590
+   ],
+   "partners": [
+    587
+   ],
+   "children": [
+    591
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Téchy Bella Erzsébet",
+    "Téchy Bella",
+    "Téchy Erzsébet",
+    "Téchy Izabella",
+    "Schulek özvegy Gyuláné",
+    "Schulek Gyula Edené"
+   ],
+   "media": [
+    255
+   ],
+   "section": "kun"
+  },
+  "589": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. József Téchy",
+     "",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "vernikai és técsői Dr. Téchy József",
+     "Name as recorded in this source.",
+     [
+      "S487"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1830 · Nagykőrös, Hungary",
+    "Death · 1 FEB 1908 · Kunszentmiklós, Hungary"
+   ],
+   "notes": [
+    "Physician and veteran of the Hungarian National Guard of 1848–49. The reported year 1830 is approximate. His memorial gives an age of 77."
+   ],
+   "refs": [
+    "S487"
+   ],
+   "parents": [],
+   "partners": [
+    590
+   ],
+   "children": [
+    588
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Téchy Dr. József",
+    "Téchy vernikai és técsői Dr. József",
+    "Téchy József",
+    "Téchy vernikai és técsői József"
+   ],
+   "media": [
+    251,
+    254
+   ],
+   "section": "kun"
+  },
+  "590": {
+   "sex": "F",
+   "names": [
+    [
+     "Berta Buday",
+     "",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "pethendi Buday Berta",
+     "Name as recorded in this source.",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Dr. Téchy Józsefné",
+     "Married name in Hungarian order.",
+     [
+      "S487"
+     ]
+    ],
+    [
+     "Dr. Téchy Józsefné szül. pethendi Buday Berta",
+     "Name as recorded in this source.",
+     [
+      "S487"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 MAY 1842",
+    "Death · 7 SEP 1923"
+   ],
+   "notes": [],
+   "refs": [
+    "S487"
+   ],
+   "parents": [],
+   "partners": [
+    589
+   ],
+   "children": [
+    588
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Buday Berta",
+    "Buday pethendi Berta",
+    "Téchy Dr. Józsefné",
+    "Téchy Dr. Józsefné szül. pethendi Buday Berta",
+    "Téchy Józsefné",
+    "Téchy Józsefné szül. pethendi Buday Berta"
+   ],
+   "media": [
+    254
+   ],
+   "section": "kun"
+  },
+  "591": {
+   "sex": "M",
+   "names": [
+    [
+     "Gyula Schulek",
+     "",
+     [
+      "S487"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 28 APR 1902 · Edelény, Hungary",
+    "Death · 1980 · Rudabánya, Hungary"
+   ],
+   "notes": [
+    "Pharmacist."
+   ],
+   "refs": [
+    "S487"
+   ],
+   "parents": [
+    587,
+    588
+   ],
+   "partners": [
+    592
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Gyula",
+    "Sulek Gyula",
+    "Szulek Gyula",
+    "Šulek Gyula",
+    "Sülek Gyula"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "592": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Vadászy",
+     "",
+     [
+      "S487"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1 JUN 1912 · Edelény, Hungary",
+    "Death · 1991 · Rudabánya, Hungary"
+   ],
+   "notes": [
+    "Pharmacy assistant."
+   ],
+   "refs": [
+    "S487"
+   ],
+   "parents": [],
+   "partners": [
+    591
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Vadászy Ilona",
+    "Schulek Gyulané"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "593": {
+   "sex": "M",
+   "names": [
+    [
+     "Ottó Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 10 MAR 1839",
+    "Death · 9 JAN 1886 · Zomba, Hungary"
+   ],
+   "notes": [
+    "Postmaster at Zomba. Other notices call him chief clerk."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [
+    594
+   ],
+   "children": [
+    595
+   ],
+   "siblings": [
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Ottó",
+    "Sulek Ottó",
+    "Szulek Ottó",
+    "Šulek Ottó",
+    "Sülek Ottó"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "594": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Farkas",
+     "",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "Schulek Ottóné",
+     "Married name in Hungarian order.",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "özvegy Schulek Ottóné szül. Farkas Anna",
+     "Name as recorded in this source.",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1848",
+    "Death · 4 DEC 1934 · Pécs, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    593
+   ],
+   "children": [
+    595
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Farkas Anna",
+    "Schulek Ottóné",
+    "Schulek özvegy Ottóné szül. Farkas Anna"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "595": {
+   "sex": "F",
+   "names": [
+    [
+     "Ida Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "Steib Mihályné",
+     "Married name in Hungarian order.",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "özvegy Steib Mihályné",
+     "Name as recorded in this source.",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "Steib Mihályné szül. Schulek Ida",
+     "Name as recorded in this source.",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    593,
+    594
+   ],
+   "partners": [
+    596
+   ],
+   "children": [
+    597,
+    598
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Ida",
+    "Steib Mihályné",
+    "Steib özvegy Mihályné",
+    "Steib Mihályné szül. Schulek Ida",
+    "Sulek Ida",
+    "Szulek Ida",
+    "Šulek Ida",
+    "Sülek Ida"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "596": {
+   "sex": "M",
+   "names": [
+    [
+     "Mihály Steib",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1873",
+    "Death · 22 JUN 1931 · Pécs, Hungary"
+   ],
+   "notes": [
+    "Chief clerk of Zomba. His death notice names his wife, children and mother-in-law."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    595
+   ],
+   "children": [
+    597,
+    598
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Steib Mihály"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "597": {
+   "sex": "F",
+   "names": [
+    [
+     "Ida Steib",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    596,
+    595
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    598
+   ],
+   "other": [],
+   "queries": [
+    "Steib Ida"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "598": {
+   "sex": "M",
+   "names": [
+    [
+     "Ottó Steib",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    596,
+    595
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    597
+   ],
+   "other": [],
+   "queries": [
+    "Steib Ottó"
+   ],
+   "media": [
+    257
+   ],
+   "section": "kun"
+  },
+  "599": {
+   "sex": "M",
+   "names": [
+    [
+     "Gusztáv Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 13 SEP 1840",
+    "Death · 3 FEB 1882 · Szekszárd, Hungary"
+   ],
+   "notes": [
+    "Bookseller. His namesake, the law lecturer in Eperjes, was his father’s brother."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [
+    600
+   ],
+   "children": [],
+   "siblings": [
+    593,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Gusztáv",
+    "Sulek Gusztáv",
+    "Szulek Gusztáv",
+    "Šulek Gusztáv",
+    "Sülek Gusztáv"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "600": {
+   "sex": "F",
+   "names": [
+    [
+     "Janka Simon",
+     "",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "Schulek Gusztávné",
+     "Married name in Hungarian order.",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "özvegy Schulek Gusztávné szül. Simon Janka",
+     "Name as recorded in this source.",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    601,
+    602
+   ],
+   "partners": [
+    599
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Simon Janka",
+    "Schulek Gusztávné",
+    "Schulek özvegy Gusztávné szül. Simon Janka"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "601": {
+   "sex": "M",
+   "names": [
+    [
+     "Ferenc Simon",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    602
+   ],
+   "children": [
+    600
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Simon Ferenc"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "602": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Hann",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    601
+   ],
+   "children": [
+    600
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hann Erzsébet",
+    "Simon Ferencné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "603": {
+   "sex": "M",
+   "names": [
+    [
+     "János Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 26 DEC 1846 · Lengyel, Hungary",
+    "Death · 1905 · Hőgyész, Hungary"
+   ],
+   "notes": [
+    "Tailor in Hőgyész."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [
+    604
+   ],
+   "children": [
+    605,
+    607,
+    608
+   ],
+   "siblings": [
+    593,
+    599,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek János",
+    "Sulek János",
+    "Szulek János",
+    "Šulek János",
+    "Sülek János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "604": {
+   "sex": "F",
+   "names": [
+    [
+     "Margit Tiegelmann",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1850 · Hőgyész, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    603
+   ],
+   "children": [
+    605,
+    607,
+    608
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Tiegelmann Margit",
+    "Schulek Jánosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "605": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1872 · Hőgyész, Hungary",
+    "Death · 4 MAR 1944 · Rákosszentmihály, Hungary"
+   ],
+   "notes": [
+    "Director of the agriculture ministry archives."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    603,
+    604
+   ],
+   "partners": [
+    606
+   ],
+   "children": [],
+   "siblings": [
+    607,
+    608
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Károly",
+    "Sulek Károly",
+    "Szulek Károly",
+    "Šulek Károly",
+    "Sülek Károly"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "606": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Kováts",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    605
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kováts Amália",
+    "Schulek Károlyné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "607": {
+   "sex": "M",
+   "names": [
+    [
+     "Ödön Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 FEB 1881 · Hőgyész, Hungary"
+   ],
+   "notes": [
+    "Merchant."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    603,
+    604
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    605,
+    608
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Ödön",
+    "Sulek Ödön",
+    "Szulek Ödön",
+    "Šulek Ödön",
+    "Sülek Ödön"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "608": {
+   "sex": "M",
+   "names": [
+    [
+     "István Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 FEB 1881 · Hőgyész, Hungary"
+   ],
+   "notes": [
+    "Innkeeper at Kalocsa."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    603,
+    604
+   ],
+   "partners": [
+    609
+   ],
+   "children": [],
+   "siblings": [
+    605,
+    607
+   ],
+   "other": [],
+   "queries": [
+    "Schulek István",
+    "Sulek István",
+    "Szulek István",
+    "Šulek István",
+    "Sülek István"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "609": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Dudás",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    610,
+    611
+   ],
+   "partners": [
+    608
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Dudás Mária",
+    "Schulek Istvánné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "610": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Dudás",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    611
+   ],
+   "children": [
+    609
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Dudás Károly"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "611": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Greif",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 16 MAR 1944 · Kalocsa, Hungary"
+   ],
+   "notes": [
+    "The genealogy prints 1687 as her birth year. It is incompatible with the household and the death date. No replacement date is assumed."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    610
+   ],
+   "children": [
+    609
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Greif Mária",
+    "Dudás Károlyné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "612": {
+   "sex": "M",
+   "names": [
+    [
+     "Jenő Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1848 · Pálfa, Hungary",
+    "Death · 1895 · Budapest, Hungary"
+   ],
+   "notes": [
+    "Railway worker. He is distinct from Jenő, the mining official at Petrozsény."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [
+    613
+   ],
+   "children": [
+    615
+   ],
+   "siblings": [
+    593,
+    599,
+    603,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Jenő",
+    "Sulek Jenő",
+    "Szulek Jenő",
+    "Šulek Jenő",
+    "Sülek Jenő"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "613": {
+   "sex": "F",
+   "names": [
+    [
+     "Julianna Rummel",
+     "",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "Julia Rumel",
+     "Name in the 1882 notice for Gusztáv, note 173.",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    614
+   ],
+   "partners": [
+    612
+   ],
+   "children": [
+    615
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Rummel Julianna",
+    "Rumel Julia",
+    "Schulek Jenőné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "614": {
+   "sex": "M",
+   "names": [
+    [
+     "József Rummel",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    613
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Rummel József"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "615": {
+   "sex": "M",
+   "names": [
+    [
+     "József Ságvári",
+     "",
+     [
+      "S488"
+     ]
+    ],
+    [
+     "József Schulek",
+     "Original surname, before 1935.",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 19 MAR 1880 · Zomba, Hungary",
+    "Surname change from Schulek to Ságvári · 1935",
+    "Death · 25 NOV 1952 · Sopron, Hungary"
+   ],
+   "notes": [
+    "The genealogy gives the surname change in note 174. The ministerial decree has not been located."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    612,
+    613
+   ],
+   "partners": [
+    616,
+    617
+   ],
+   "children": [
+    622
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Ságvári József",
+    "Schulek József"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "616": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Harka",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 APR 1880 · Hőgyész, Hungary",
+    "Death · 1908 · Sopron, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    618,
+    619
+   ],
+   "partners": [
+    615
+   ],
+   "children": [
+    622
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Harka Anna",
+    "Ságvári Józsefné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "617": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Nagy",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 24 DEC 1891 · Sopron, Hungary",
+    "Death · 11 AUG 1968 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    620,
+    621
+   ],
+   "partners": [
+    615
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nagy Ilona",
+    "Ságvári Józsefné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "618": {
+   "sex": "M",
+   "names": [
+    [
+     "József Harka",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Blacksmith."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    619
+   ],
+   "children": [
+    616
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Harka József"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "619": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Zólyomi",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    618
+   ],
+   "children": [
+    616
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Zólyomi Mária",
+    "Harka Józsefné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "620": {
+   "sex": "M",
+   "names": [
+    [
+     "Lajos Nagy",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    621
+   ],
+   "children": [
+    617
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nagy Lajos"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "621": {
+   "sex": "F",
+   "names": [
+    [
+     "Ágnes Borbély",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    620
+   ],
+   "children": [
+    617
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Borbély Ágnes",
+    "Nagy Lajosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "622": {
+   "sex": "M",
+   "names": [
+    [
+     "Gyula Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 9 SEP 1904 · Zomba, Hungary",
+    "Death · 1973 · Sopron, Hungary"
+   ],
+   "notes": [
+    "Accountant and postal supervisor. His father’s change of name in 1935 is not assigned to Gyula."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    615,
+    616
+   ],
+   "partners": [
+    623,
+    624
+   ],
+   "children": [
+    638
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Gyula",
+    "Sulek Gyula",
+    "Szulek Gyula",
+    "Šulek Gyula",
+    "Sülek Gyula"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "623": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Sallay",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    622
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sallay Anna",
+    "Schulek Gyulané"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "624": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Kovács",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 22 MAY 1920 · Sopron, Hungary",
+    "Death · 16 DEC 1966 · Sopron, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    625,
+    626
+   ],
+   "partners": [
+    622
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kovács Ilona",
+    "Schulek Gyulané"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "625": {
+   "sex": "M",
+   "names": [
+    [
+     "János Kovács",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    626
+   ],
+   "children": [
+    624
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kovács János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "626": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Nagy",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Mother of Ilona Kovács. The source does not identify her with the second wife of József Ságvári."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    625
+   ],
+   "children": [
+    624
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nagy Ilona",
+    "Kovács Jánosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "627": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [
+    628
+   ],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Mária",
+    "Hadzsi Achilné",
+    "Sulek Mária",
+    "Szulek Mária",
+    "Šulek Mária",
+    "Sülek Mária"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "628": {
+   "sex": "M",
+   "names": [
+    [
+     "Achil Hadzsi",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488"
+   ],
+   "parents": [],
+   "partners": [
+    627
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Hadzsi Achil"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "629": {
+   "sex": "F",
+   "names": [
+    [
+     "Adél Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Adél",
+    "Sulek Adél",
+    "Szulek Adél",
+    "Šulek Adél",
+    "Sülek Adél"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "630": {
+   "sex": "F",
+   "names": [
+    [
+     "Franciska Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Franciska",
+    "Sulek Franciska",
+    "Szulek Franciska",
+    "Šulek Franciska",
+    "Sülek Franciska"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "631": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The first daughter of this name died at age one. A younger sister received the same name."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Amália",
+    "Sulek Amália",
+    "Szulek Amália",
+    "Šulek Amália",
+    "Sülek Amália"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "632": {
+   "sex": "F",
+   "names": [
+    [
+     "Amália Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The second child called Amália in Sipos. The punctuation leaves open whether Teréz was a separate daughter."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    633,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Amália",
+    "Sulek Amália",
+    "Szulek Amália",
+    "Šulek Amália",
+    "Sülek Amália"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "633": {
+   "sex": "F",
+   "names": [
+    [
+     "Hermina Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    634,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Hermina",
+    "Sulek Hermina",
+    "Szulek Hermina",
+    "Šulek Hermina",
+    "Sülek Hermina"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "634": {
+   "sex": "F",
+   "names": [
+    [
+     "Sarolta Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "An 1882 notice names Lotti, a possible familiar form of Sarolta. The connection is uncertain."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    635,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Sarolta",
+    "Sulek Sarolta",
+    "Szulek Sarolta",
+    "Šulek Sarolta",
+    "Sülek Sarolta"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "635": {
+   "sex": "M",
+   "names": [
+    [
+     "József Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    636,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek József",
+    "Sulek József",
+    "Szulek József",
+    "Šulek József",
+    "Sülek József"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "636": {
+   "sex": "M",
+   "names": [
+    [
+     "Hugó Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    637
+   ],
+   "other": [],
+   "queries": [
+    "Schulek Hugó",
+    "Sulek Hugó",
+    "Szulek Hugó",
+    "Šulek Hugó",
+    "Sülek Hugó"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "637": {
+   "sex": "M",
+   "names": [
+    [
+     "József Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Sipos says he died before adulthood. The genealogy lists two sons named József. Their birth order and dates have not been verified."
+   ],
+   "refs": [
+    "S488",
+    "S470"
+   ],
+   "parents": [
+    495,
+    496
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    593,
+    599,
+    603,
+    612,
+    627,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636
+   ],
+   "other": [],
+   "queries": [
+    "Schulek József",
+    "Sulek József",
+    "Szulek József",
+    "Šulek József",
+    "Sülek József"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "638": {
+   "sex": "F",
+   "names": [
+    [
+     "Klára Schulek",
+     "",
+     [
+      "S488"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 10 AUG 1946 · Sopron, Hungary",
+    "Death · 1999 · Budapest, Hungary"
+   ],
+   "notes": [
+    "The genealogy places Klára under Gyula without naming her mother separately."
+   ],
+   "refs": [
+    "S488"
+   ],
+   "parents": [
+    622
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Klára",
+    "Sulek Klára",
+    "Szulek Klára",
+    "Šulek Klára",
+    "Sülek Klára"
    ],
    "media": [],
    "section": "kun"
@@ -30607,6 +35180,148 @@ window.familyArchive = {
     "https://mek.oszk.hu/22700/22769/22769.pdf#page=74",
     "https://mek.oszk.hu/22700/22769/22769.pdf#page=6",
     "https://mek.oszk.hu/22700/22769/22769.pdf#page=4"
+   ]
+  ],
+  "S473": [
+   "ELTE, Repertorium Academicum Hungariae, domestic institutions. Search Schulek. Eperjes, Andreas 5, 1787, entry 241 113, and Georgius ab Mischell, 1790, entry 241 122",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S474": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Georgius, Eger, 1794, KB 126. Birth date, parents and studies",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S475": [
+   "Dominican Book Institute, Slovakia. Juraj Schullek, biographical entry and parish succession at Kurima, 1800–31",
+   [
+    "https://www.knihydominikani.sk/hlavna_schemhladat_3?kpcmeno=schullekjuraj",
+    "https://knihydominikani.sk/hlavna_nemethy_22?fpcmeno=kurima"
+   ]
+  ],
+  "S476": [
+   "State Archives in Prešov, Zbierka cirkevných matrík, 2026, pp. 180–183. Kuková 501 on film 115 and Kurima 507 on film 117. Catalogue descriptions",
+   [
+    "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=181",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=180",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=182",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=183"
+   ]
+  ],
+  "S477": [
+   "Hungarian Lutheran National Archives, ordination card index, p. 149. András Schulek, 1793, T 202. Several ministers share this name",
+   [
+    "https://medit.lutheran.hu/files/eol_ordinacio_nevmutato_cedulakat.pdf#page=149"
+   ]
+  ],
+  "S478": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Fridericus at Eperjes, 1819, 241 187, and Sárospatak, 1824, ST 103. Greifswald, 10 October 1828, MUGr 50",
+   [
+    "https://rahprojekt.elte.hu/databases1.php",
+    "https://rahprojekt.elte.hu/databases3.php"
+   ]
+  ],
+  "S479": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Emericus of Kükemező, Eperjes 241 173, Mezőberény J 1818 1, Pozsony 1819-I-13",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S480": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Gustavus of Kükemező, 21 April 1820. Eperjes, 241 232 and 249 14. Parent fields",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S481": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Alexander from Gölnitz, medical studies in Pest, 1835–39, doctorate in 1842. SE 1/d 28, 1/f 1 342-1045",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S482": [
+   "Austrian National Library, +Z156437409. Alexander Schulek, Analysis aquarum mineralium, Buda, 1842. Title page via Kulturpool",
+   [
+    "https://kulturpool.at/en/objects/dabc9e7d-c240-457d-bafb-48614366b60b",
+    "https://data.onb.ac.at/ABO/%2BZ156437409"
+   ]
+  ],
+  "S483": [
+   "Tibor Győry, Magyarország orvosi bibliographiája. The 1842 dissertation indexed under the Hungarian name Schulek Sándor",
+   [
+    "https://real-eod.mtak.hu/1249/1/05409.pdf#page=59"
+   ]
+  ],
+  "S484": [
+   "ELTE, Repertorium Academicum Hungariae. Search Schulek. Eperjes students Joannes Samuel, 1813, 241 166, Ludovicus 1, 1822, CONS 1824-3, and Ludovicus 2, 1847, INF 1848-I-8",
+   [
+    "https://rahprojekt.elte.hu/databases1.php"
+   ]
+  ],
+  "S485": [
+   "Béla Sipos, Schulek genealogy, pp. 64–65, notes 151 and 153. Abos and Szepesolaszi, the 1908 notice for Lajos and the Óbuda memorial",
+   [
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=64",
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=65"
+   ]
+  ],
+  "S486": [
+   "Béla Sipos, Schulek genealogy, pp. 66–68, notes 157–164. Béla, Ilona Schwarz, their children and the Selmeci name",
+   [
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=66",
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=68",
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=67"
+   ]
+  ],
+  "S487": [
+   "Béla Sipos, Schulek genealogy, pp. 68–69. Gyula Ede Schulek, the Téchy and Buday memorial and the Edelény pharmacy",
+   [
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=68",
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=69"
+   ]
+  ],
+  "S488": [
+   "Béla Sipos, Schulek genealogy, pp. 70–71, notes 171–174. Imre, the families of Zomba, Szekszárd and Hőgyész and the Ságvári name",
+   [
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=70",
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=71"
+   ]
+  ],
+  "S489": [
+   "Antal Végh, remembrance of Elemér Schulek, Gyógyszerészet, September 1973, p. 321. His father Béla and the family pharmacies",
+   [
+    "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Megeml%C3%A9kez%C3%A9s-Schulek-Elem%C3%A9r-akad%C3%A9mikusr%C3%B3l.pdf#page=1"
+   ]
+  ],
+  "S490": [
+   "Gyógyszerészet, August 1966, pp. 310–311. The unveiling of Elemér Schulek’s grave marker at Farkasrét",
+   [
+    "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Schulek-Elem%C3%A9r-s%C3%ADrk%C3%B6v%C3%A9nek-avat%C3%A1sa.pdf#page=1",
+    "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Schulek-Elem%C3%A9r-s%C3%ADrk%C3%B6v%C3%A9nek-avat%C3%A1sa.pdf#page=2"
+   ]
+  ],
+  "S491": [
+   "Yearbook of the Szepes County Historical Society, 1909. Dr. Kálmán Schulek, Curia judge in Budapest",
+   [
+    "https://real-j.mtak.hu/10449/1/MTA_SzepesmegyeiTortTarsEvkonyve_1909.pdf#page=140"
+   ]
+  ],
+  "S492": [
+   "Budapest University, 1939–40 almanac, p. 79. Elemér Schulek, lecturer in quantitative methods of chemical analysis",
+   [
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201939-40_.pdf#page=81"
+   ]
+  ],
+  "S493": [
+   "Budapest Royal Hungarian University, pharmacy rolls for 1882–84 and law roll for 1883–84. Béla and Kálmán Schulek. Probable matches",
+   [
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=231",
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=232",
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=348",
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=366",
+    "https://lib.semmelweis.hu/files/evkonyvek/Almanach/Almanach%201880-81%201882-83%201883-84%201884-85%201885-86_.pdf#page=367"
    ]
   ]
  },
@@ -34422,6 +39137,205 @@ window.familyArchive = {
    "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history, p. 72 · Hungarian Electronic Library",
    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=72",
    "license": "Historical portrait · original photographer and date unknown"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/elemer-schulek.jpg",
+   "title": "Dr. Elemér Schulek",
+   "date": "Date unknown",
+   "caption": "The chemist from Késmárk, son of Béla Schulek and Ilona Schwarz. He taught analytical chemistry in Budapest.",
+   "ids": [
+    580
+   ],
+   "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 66",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=66",
+   "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/jozsef-techy.jpg",
+   "title": "Dr. József Téchy",
+   "date": "Date unknown",
+   "caption": "The physician of Kunszentmiklós, father of Bella Téchy. The photograph is printed above the grave he shares with Berta Buday.",
+   "ids": [
+    589
+   ],
+   "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 69",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=69",
+   "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/obuda-schulek.jpg",
+   "title": "The family memorial in Óbuda",
+   "date": "Date unknown",
+   "caption": "The memorial names Kálmán’s wife as Kalchbrenner Elma. Tildus, Gizus and Piri are the familiar names of Matild, Gizella and Irén. The stone gives 1896 for Andor Gerelyes and 1886 for István Krén.",
+   "ids": [
+    557,
+    558,
+    566,
+    573,
+    562,
+    570,
+    567,
+    568,
+    569
+   ],
+   "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 65",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=65",
+   "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/elemer-plaque.jpg",
+   "title": "Memorial to Elemér Schulek",
+   "date": "Date unknown",
+   "caption": "The plaque on Bartók Béla út in Budapest commemorates his life and work. Sipos places its dedication on the 110th anniversary of his birth.",
+   "ids": [
+    580
+   ],
+   "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 67",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=67",
+   "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/techy-buday.jpg",
+   "title": "The Téchy and Buday memorial",
+   "date": "Date unknown",
+   "caption": "The accompanying transcription names the doctor and his widow, pethendi Buday Berta, who commissioned the stone.",
+   "ids": [
+    589,
+    590
+   ],
+   "credit": "Photographer unidentified · Reproduced by Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 69",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=69",
+   "license": "Historical photograph · original photographer and date unknown"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/lajos-schulek-1908.jpg",
+   "title": "The household of Lajos Schulek",
+   "date": "13 November 1908",
+   "caption": "The published transcription in note 151 identifies his widow as Posevicz Julia. It lists Emma, Kálmán, Béla and Gyula with their spouses.",
+   "ids": [
+    552,
+    553,
+    555,
+    556,
+    557,
+    558,
+    574,
+    575,
+    587,
+    588
+   ],
+   "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 64",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=64",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schulek-bela-1954.jpg",
+   "title": "Two brothers announce Béla’s death",
+   "date": "2 July 1954",
+   "caption": "Sipos transcribes the announcement by Dr. Schulek Elemér and Selmeczi Lajos. The second surname also appears as Selmeci in the family.",
+   "ids": [
+    578,
+    580,
+    582
+   ],
+   "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 66",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=66",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/zomba-steib.jpg",
+   "title": "The Steib family of Zomba",
+   "date": "1931 and 1934",
+   "caption": "The two transcribed notices name Anna Farkas, her daughter Ida Schulek, son-in-law Mihály Steib and grandchildren Ida and Ottó.",
+   "ids": [
+    593,
+    594,
+    595,
+    596,
+    597,
+    598
+   ],
+   "credit": "Béla Sipos, Schulek family history · Hungarian Electronic Library · PDF p. 70",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=70",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kalman-curia.jpg",
+   "title": "Kálmán at the Royal Curia",
+   "date": "1909",
+   "caption": "The historical society lists Dr. Schulek Kálmán as a judge in Budapest. The membership columns record 1904 and 1908.",
+   "ids": [
+    557
+   ],
+   "credit": "Szepes County Historical Society · Library of the Hungarian Academy of Sciences · PDF p. 140",
+   "url": "https://real-j.mtak.hu/10449/1/MTA_SzepesmegyeiTortTarsEvkonyve_1909.pdf#page=140",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/elemer-childhood.jpg",
+   "title": "From Ólubló to Késmárk",
+   "date": "September 1973",
+   "caption": "Antal Végh describes the father’s pharmacy in Ólubló and the birth of Elemér in the home of his maternal grandfather in Késmárk in 1893.",
+   "ids": [
+    574,
+    580
+   ],
+   "credit": "Antal Végh · Gyógyszerészet · Hungarian Society for the History of Pharmacy · PDF p. 1",
+   "url": "https://www.gyogyszeresztortenet.hu/wp-content/uploads/2013/09/Megeml%C3%A9kez%C3%A9s-Schulek-Elem%C3%A9r-akad%C3%A9mikusr%C3%B3l.pdf#page=1",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/sandor-thesis.jpg",
+   "title": "Sándor’s dissertation on mineral waters",
+   "date": "1842",
+   "caption": "Győry lists the title and year under Schulek Sándor. The dissertation title page uses Alexander Schulek.",
+   "ids": [
+    508
+   ],
+   "credit": "Tibor Győry · Library of the Hungarian Academy of Sciences · PDF p. 59",
+   "url": "https://real-eod.mtak.hu/1249/1/05409.pdf#page=59",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/schulek-ordination.jpg",
+   "title": "Index of Lutheran ordinations",
+   "date": "1793",
+   "caption": "The line for András points to T 202. The date agrees with his ministry in Kuková. The index alone does not distinguish every pastor of this name.",
+   "ids": [
+    491
+   ],
+   "credit": "Hungarian Lutheran National Archives · MEDiT · PDF p. 149",
+   "url": "https://medit.lutheran.hu/files/eol_ordinacio_nevmutato_cedulakat.pdf#page=149",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kukova-register.jpg",
+   "title": "The register of Kuková",
+   "date": "1793–1852",
+   "caption": "The State Archives in Prešov describe an account of the election of Andrej Šulek on the opening page of volume 501, followed by births, marriages and deaths. This is the catalogue description.",
+   "ids": [
+    491,
+    492,
+    493,
+    495,
+    453
+   ],
+   "credit": "Jolana Olejárová and Alena Kandrová · State Archives in Prešov · PDF p. 181",
+   "url": "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/ap/Cirkevne%20matriky%202026.pdf#page=181",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -34817,11 +39731,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    506
-   ]
-  },
-  {
-   "ids": [
     244,
     252
    ],
@@ -34839,6 +39748,21 @@ window.familyArchive = {
    "place": "",
    "date": "27 October 1802",
    "family": 106
+  },
+  {
+   "ids": [
+    535,
+    536
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 217
+  },
+  {
+   "ids": [
+    506
+   ]
   },
   {
    "ids": [
@@ -34932,16 +39856,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    535,
-    536
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 217
-  },
-  {
-   "ids": [
     250
    ]
   },
@@ -34977,53 +39891,23 @@ window.familyArchive = {
   },
   {
    "ids": [
+    554
+   ]
+  },
+  {
+   "ids": [
     455
+   ]
+  },
+  {
+   "ids": [
+    544
    ]
   },
   {
    "ids": [
     270
    ]
-  },
-  {
-   "ids": [
-    508
-   ]
-  },
-  {
-   "ids": [
-    237,
-    236
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 101
-  },
-  {
-   "ids": [
-    30,
-    31
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 12
-  },
-  {
-   "ids": [
-    287
-   ]
-  },
-  {
-   "ids": [
-    493,
-    494
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 197
   },
   {
    "ids": [
@@ -35037,8 +39921,38 @@ window.familyArchive = {
   },
   {
    "ids": [
-    226
+    545
    ]
+  },
+  {
+   "ids": [
+    546
+   ]
+  },
+  {
+   "ids": [
+    547
+   ]
+  },
+  {
+   "ids": [
+    548
+   ]
+  },
+  {
+   "ids": [
+    549
+   ]
+  },
+  {
+   "ids": [
+    493,
+    494
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 197
   },
   {
    "ids": [
@@ -35063,6 +39977,51 @@ window.familyArchive = {
   {
    "ids": [
     501
+   ]
+  },
+  {
+   "ids": [
+    237,
+    236
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 101
+  },
+  {
+   "ids": [
+    550,
+    551
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 224
+  },
+  {
+   "ids": [
+    30,
+    31
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 12
+  },
+  {
+   "ids": [
+    287
+   ]
+  },
+  {
+   "ids": [
+    508
+   ]
+  },
+  {
+   "ids": [
+    226
    ]
   },
   {
@@ -35139,6 +40098,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 99
+  },
+  {
+   "ids": [
+    601,
+    602
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 249
   },
   {
    "ids": [
@@ -35247,6 +40216,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    614
+   ]
+  },
+  {
+   "ids": [
     538
    ]
   },
@@ -35272,6 +40246,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    589,
+    590
+   ],
+   "union": "Married 1861",
+   "place": "",
+   "date": "1861",
+   "family": 242
+  },
+  {
+   "ids": [
     451,
     452
    ],
@@ -35282,6 +40266,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    552,
+    553
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 245
+  },
+  {
+   "ids": [
     28,
     29
    ],
@@ -35289,6 +40283,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 11
+  },
+  {
+   "ids": [
+    577,
+    576
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 236
   },
   {
    "ids": [
@@ -35357,6 +40361,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    559,
+    560
+   ],
+   "union": "Married 1869",
+   "place": "",
+   "date": "1869",
+   "family": 227
+  },
+  {
+   "ids": [
     32,
     33
    ],
@@ -35364,6 +40378,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 13
+  },
+  {
+   "ids": [
+    593,
+    594
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 246
   },
   {
    "ids": [
@@ -35417,6 +40441,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    599,
+    600
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 248
+  },
+  {
+   "ids": [
     18,
     19
    ],
@@ -35439,6 +40473,16 @@ window.familyArchive = {
    "place": "Kürtös, Hungary",
    "date": "22 October 1871",
    "family": 56
+  },
+  {
+   "ids": [
+    603,
+    604
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 250
   },
   {
    "ids": [
@@ -35502,6 +40546,61 @@ window.familyArchive = {
   },
   {
    "ids": [
+    628,
+    627
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 263
+  },
+  {
+   "ids": [
+    629
+   ]
+  },
+  {
+   "ids": [
+    630
+   ]
+  },
+  {
+   "ids": [
+    631
+   ]
+  },
+  {
+   "ids": [
+    632
+   ]
+  },
+  {
+   "ids": [
+    633
+   ]
+  },
+  {
+   "ids": [
+    634
+   ]
+  },
+  {
+   "ids": [
+    635
+   ]
+  },
+  {
+   "ids": [
+    636
+   ]
+  },
+  {
+   "ids": [
+    637
+   ]
+  },
+  {
+   "ids": [
     437,
     438
    ],
@@ -35534,6 +40633,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 8
+  },
+  {
+   "ids": [
+    612,
+    613
+   ],
+   "union": "Married 7 October 1873 · Zomba",
+   "place": "Zomba, Hungary",
+   "date": "7 October 1873",
+   "family": 254
   },
   {
    "ids": [
@@ -35764,6 +40873,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    556,
+    555
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 226
+  },
+  {
+   "ids": [
     88
    ]
   },
@@ -35827,6 +40946,36 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 187
+  },
+  {
+   "ids": [
+    618,
+    619
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 258
+  },
+  {
+   "ids": [
+    620,
+    621
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 259
+  },
+  {
+   "ids": [
+    610,
+    611
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 253
   },
   {
    "ids": [
@@ -36038,6 +41187,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    557,
+    558
+   ],
+   "union": "Married 1891 · Helpa (Heľpa)",
+   "place": "Helpa (Heľpa), now Slovakia",
+   "date": "1891",
+   "family": 235
+  },
+  {
+   "ids": [
     215,
     25
    ],
@@ -36048,6 +41207,26 @@ window.familyArchive = {
   },
   {
    "ids": [
+    565,
+    564
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 231
+  },
+  {
+   "ids": [
+    574,
+    575
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 241
+  },
+  {
+   "ids": [
     24,
     431
    ],
@@ -36055,6 +41234,16 @@ window.familyArchive = {
    "place": "",
    "date": "1895",
    "family": 171
+  },
+  {
+   "ids": [
+    571,
+    572
+   ],
+   "union": "Married 1895",
+   "place": "",
+   "date": "1895",
+   "family": 234
   },
   {
    "ids": [
@@ -36235,6 +41424,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    605,
+    606
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 251
+  },
+  {
+   "ids": [
     124,
     123
    ],
@@ -36257,6 +41456,26 @@ window.familyArchive = {
    "place": "",
    "date": "7 January 1902",
    "family": 57
+  },
+  {
+   "ids": [
+    596,
+    595
+   ],
+   "union": "Married 1905",
+   "place": "",
+   "date": "1905",
+   "family": 247
+  },
+  {
+   "ids": [
+    587,
+    588
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 244
   },
   {
    "ids": [
@@ -36317,6 +41536,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 221
+  },
+  {
+   "ids": [
+    585,
+    586
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 240
   },
   {
    "ids": [
@@ -36430,6 +41659,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    625,
+    626
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 262
+  },
+  {
+   "ids": [
     214
    ]
   },
@@ -36442,6 +41681,51 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 139
+  },
+  {
+   "ids": [
+    616,
+    615,
+    617
+   ],
+   "unions": [
+    {
+     "ids": [
+      615,
+      616
+     ],
+     "union": "First marriage · 1903 · Hőgyész",
+     "place": "Hőgyész, Hungary",
+     "date": "1903",
+     "family": 256
+    },
+    {
+     "ids": [
+      615,
+      617
+     ],
+     "union": "Second marriage · 13 August 1932 · Sopron",
+     "place": "Sopron, Hungary",
+     "date": "13 August 1932",
+     "family": 257
+    }
+   ],
+   "family": 256
+  },
+  {
+   "ids": [
+    607
+   ]
+  },
+  {
+   "ids": [
+    608,
+    609
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 252
   },
   {
    "ids": [
@@ -36640,6 +41924,36 @@ window.familyArchive = {
   },
   {
    "ids": [
+    562,
+    561,
+    563
+   ],
+   "unions": [
+    {
+     "ids": [
+      562,
+      561
+     ],
+     "union": "First marriage · 1921",
+     "place": "",
+     "date": "1921",
+     "family": 229
+    },
+    {
+     "ids": [
+      561,
+      563
+     ],
+     "union": "Second marriage · date unknown",
+     "place": "",
+     "date": "",
+     "family": 230
+    }
+   ],
+   "family": 229
+  },
+  {
+   "ids": [
     440
    ]
   },
@@ -36795,6 +42109,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    578
+   ]
+  },
+  {
+   "ids": [
     327
    ]
   },
@@ -36835,6 +42154,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    579
+   ]
+  },
+  {
+   "ids": [
     434,
     430
    ],
@@ -36860,6 +42184,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    566
+   ]
+  },
+  {
+   "ids": [
     467,
     475
    ],
@@ -36872,6 +42201,16 @@ window.familyArchive = {
    "ids": [
     377
    ]
+  },
+  {
+   "ids": [
+    580,
+    581
+   ],
+   "union": "Married 26 June 1927 · Budapest",
+   "place": "Budapest, Hungary",
+   "date": "26 June 1927",
+   "family": 237
   },
   {
    "ids": [
@@ -36945,6 +42284,26 @@ window.familyArchive = {
   },
   {
    "ids": [
+    568,
+    567
+   ],
+   "union": "Married 1925",
+   "place": "",
+   "date": "1925",
+   "family": 232
+  },
+  {
+   "ids": [
+    570,
+    569
+   ],
+   "union": "Married 1927",
+   "place": "",
+   "date": "1927",
+   "family": 233
+  },
+  {
+   "ids": [
     469
    ]
   },
@@ -36957,6 +42316,46 @@ window.familyArchive = {
    "ids": [
     290
    ]
+  },
+  {
+   "ids": [
+    597
+   ]
+  },
+  {
+   "ids": [
+    598
+   ]
+  },
+  {
+   "ids": [
+    583,
+    582,
+    584
+   ],
+   "unions": [
+    {
+     "ids": [
+      582,
+      583
+     ],
+     "union": "First marriage · date unknown",
+     "place": "",
+     "date": "",
+     "family": 238
+    },
+    {
+     "ids": [
+      582,
+      584
+     ],
+     "union": "Second marriage · date unknown",
+     "place": "",
+     "date": "",
+     "family": 239
+    }
+   ],
+   "family": 238
   },
   {
    "ids": [
@@ -37010,6 +42409,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    591,
+    592
+   ],
+   "union": "Married 23 August 1930 · Edelény",
+   "place": "Edelény, Hungary",
+   "date": "23 August 1930",
+   "family": 243
+  },
+  {
+   "ids": [
     158
    ]
   },
@@ -37021,6 +42430,41 @@ window.familyArchive = {
   {
    "ids": [
     77
+   ]
+  },
+  {
+   "ids": [
+    623,
+    622,
+    624
+   ],
+   "unions": [
+    {
+     "ids": [
+      622,
+      623
+     ],
+     "union": "First marriage · date unknown",
+     "place": "",
+     "date": "",
+     "family": 260
+    },
+    {
+     "ids": [
+      622,
+      624
+     ],
+     "union": "Second marriage · August 1945",
+     "place": "",
+     "date": "August 1945",
+     "family": 261
+    }
+   ],
+   "family": 260
+  },
+  {
+   "ids": [
+    573
    ]
   },
   {
@@ -37206,6 +42650,11 @@ window.familyArchive = {
   {
    "ids": [
     320
+   ]
+  },
+  {
+   "ids": [
+    638
    ]
   },
   {
@@ -37771,20 +43220,6 @@ window.familyArchive = {
   {
    "key": [
     1769,
-    0,
-    0
-   ],
-   "date": "c. 1769",
-   "kind": "Birth",
-   "ids": [
-    506
-   ],
-   "place": "Árvanagyfalu (Nagyfalu, Veličná), now Slovakia",
-   "group": null
-  },
-  {
-   "key": [
-    1769,
     8,
     14
    ],
@@ -37823,6 +43258,20 @@ window.familyArchive = {
     245
    ],
    "place": "Csákvár",
+   "group": null
+  },
+  {
+   "key": [
+    1773,
+    1,
+    12
+   ],
+   "date": "12 January 1773",
+   "kind": "Birth",
+   "ids": [
+    506
+   ],
+   "place": "Árvanagyfalu (Nagyfalu, Veličná), now Slovakia",
    "group": null
   },
   {
@@ -38135,6 +43584,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1795,
+    0,
+    0
+   ],
+   "date": "1795",
+   "kind": "Birth",
+   "ids": [
+    554
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1796,
+    3,
+    1
+   ],
+   "date": "1 March 1796",
+   "kind": "Birth",
+   "ids": [
+    544
+   ],
+   "place": "Abos (Obišovce), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1796,
     9,
     14
@@ -38145,6 +43622,20 @@ window.familyArchive = {
     270
    ],
    "place": "Kunhegyes",
+   "group": null
+  },
+  {
+   "key": [
+    1797,
+    0,
+    0
+   ],
+   "date": "c. 1797",
+   "kind": "Birth",
+   "ids": [
+    495
+   ],
+   "place": "Kükemező (Kuková), now Slovakia",
    "group": null
   },
   {
@@ -38178,6 +43669,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1798,
+    8,
+    1
+   ],
+   "date": "1 August 1798",
+   "kind": "Birth",
+   "ids": [
+    545
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1799,
     0,
     0
@@ -38192,16 +43697,30 @@ window.familyArchive = {
   },
   {
    "key": [
-    1800,
+    1799,
+    11,
+    20
+   ],
+   "date": "20 November 1799",
+   "kind": "Birth",
+   "ids": [
+    546
+   ],
+   "place": "Abos (Obišovce), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1802,
     0,
     0
    ],
-   "date": "c. 1800",
+   "date": "c. 1802",
    "kind": "Birth",
    "ids": [
-    508
+    493
    ],
-   "place": "Gölnicbánya (Gelnica), now Slovakia",
+   "place": "Kükemező (Kuková), now Slovakia",
    "group": null
   },
   {
@@ -38277,6 +43796,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1805,
+    0,
+    0
+   ],
+   "date": "1805",
+   "kind": "Birth",
+   "ids": [
+    550
+   ],
+   "place": "Abos (Obišovce), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1807,
     0,
     0
@@ -38296,26 +43829,12 @@ window.familyArchive = {
     0,
     0
    ],
-   "date": "1809",
+   "date": "c. 1809",
    "kind": "Birth",
    "ids": [
-    493
+    508
    ],
-   "place": "Kükemező (Kuková), now Slovakia",
-   "group": null
-  },
-  {
-   "key": [
-    1809,
-    0,
-    0
-   ],
-   "date": "1809",
-   "kind": "Birth",
-   "ids": [
-    495
-   ],
-   "place": "Kükemező (Kuková), now Slovakia",
+   "place": "Gölnicbánya (Gelnica), now Slovakia",
    "group": null
   },
   {
@@ -38643,6 +44162,48 @@ window.familyArchive = {
   },
   {
    "key": [
+    1830,
+    0,
+    0
+   ],
+   "date": "c. 1830",
+   "kind": "Birth",
+   "ids": [
+    589
+   ],
+   "place": "Nagykőrös, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1831,
+    0,
+    0
+   ],
+   "date": "1831",
+   "kind": "Death",
+   "ids": [
+    550
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1831,
+    6,
+    20
+   ],
+   "date": "20 June 1831",
+   "kind": "Birth",
+   "ids": [
+    552
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1832,
     0,
     0
@@ -38676,11 +44237,11 @@ window.familyArchive = {
     0
    ],
    "date": "1833",
-   "kind": "Death",
+   "kind": "Birth",
    "ids": [
-    506
+    577
    ],
-   "place": "Kurima, now Slovakia",
+   "place": "",
    "group": null
   },
   {
@@ -38798,6 +44359,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1838,
+    0,
+    0
+   ],
+   "date": "1838",
+   "kind": "Birth",
+   "ids": [
+    559
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1838,
+    6,
+    15
+   ],
+   "date": "15 June 1838",
+   "kind": "Birth",
+   "ids": [
+    553
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1839,
     1,
     6
@@ -38808,6 +44397,34 @@ window.familyArchive = {
     32
    ],
    "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1839,
+    3,
+    10
+   ],
+   "date": "10 March 1839",
+   "kind": "Birth",
+   "ids": [
+    593
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1840,
+    9,
+    13
+   ],
+   "date": "13 September 1840",
+   "kind": "Birth",
+   "ids": [
+    599
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -38834,6 +44451,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     142
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1842,
+    5,
+    1
+   ],
+   "date": "1 May 1842",
+   "kind": "Birth",
+   "ids": [
+    590
    ],
    "place": "",
    "group": null
@@ -38910,6 +44541,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1846,
+    12,
+    26
+   ],
+   "date": "26 December 1846",
+   "kind": "Birth",
+   "ids": [
+    603
+   ],
+   "place": "Lengyel, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1847,
     1,
     16
@@ -38939,6 +44584,34 @@ window.familyArchive = {
   {
    "key": [
     1848,
+    0,
+    0
+   ],
+   "date": "1848",
+   "kind": "Birth",
+   "ids": [
+    594
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1848,
+    0,
+    0
+   ],
+   "date": "1848",
+   "kind": "Birth",
+   "ids": [
+    612
+   ],
+   "place": "Pálfa, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1848,
     9,
     25
    ],
@@ -38960,6 +44633,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     486
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1849,
+    0,
+    0
+   ],
+   "date": "1849",
+   "kind": "Birth",
+   "ids": [
+    560
    ],
    "place": "",
    "group": null
@@ -39023,6 +44710,20 @@ window.familyArchive = {
   {
    "key": [
     1850,
+    0,
+    0
+   ],
+   "date": "1850",
+   "kind": "Birth",
+   "ids": [
+    604
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1850,
     1,
     16
    ],
@@ -39058,6 +44759,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     534
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1852,
+    0,
+    0
+   ],
+   "date": "1852",
+   "kind": "Death",
+   "ids": [
+    554
    ],
    "place": "",
    "group": null
@@ -39145,6 +44860,20 @@ window.familyArchive = {
     254
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1854,
+    0,
+    0
+   ],
+   "date": "1854",
+   "kind": "Birth",
+   "ids": [
+    556
+   ],
+   "place": "Eperjes (Prešov), now Slovakia",
    "group": null
   },
   {
@@ -39282,6 +45011,20 @@ window.familyArchive = {
     0
    ],
    "date": "1859",
+   "kind": "Birth",
+   "ids": [
+    555
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1859,
+    0,
+    0
+   ],
+   "date": "1859",
    "kind": "Marriage",
    "ids": [
     35,
@@ -39377,6 +45120,21 @@ window.familyArchive = {
   {
    "key": [
     1861,
+    0,
+    0
+   ],
+   "date": "1861",
+   "kind": "Marriage",
+   "ids": [
+    589,
+    590
+   ],
+   "place": "",
+   "group": 242
+  },
+  {
+   "key": [
+    1861,
     4,
     24
    ],
@@ -39461,6 +45219,20 @@ window.familyArchive = {
   {
    "key": [
     1862,
+    3,
+    17
+   ],
+   "date": "17 March 1862",
+   "kind": "Birth",
+   "ids": [
+    557
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1862,
     4,
     8
    ],
@@ -39493,6 +45265,20 @@ window.familyArchive = {
     0
    ],
    "date": "1863",
+   "kind": "Birth",
+   "ids": [
+    565
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1863,
+    0,
+    0
+   ],
+   "date": "1863",
    "kind": "Marriage",
    "ids": [
     489,
@@ -39500,6 +45286,20 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 195
+  },
+  {
+   "key": [
+    1863,
+    5,
+    2
+   ],
+   "date": "2 May 1863",
+   "kind": "Birth",
+   "ids": [
+    574
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
   },
   {
    "key": [
@@ -39539,6 +45339,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     236
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1864,
+    0,
+    0
+   ],
+   "date": "1864",
+   "kind": "Birth",
+   "ids": [
+    571
    ],
    "place": "",
    "group": null
@@ -39700,6 +45514,35 @@ window.familyArchive = {
   {
    "key": [
     1869,
+    0,
+    0
+   ],
+   "date": "1869",
+   "kind": "Birth",
+   "ids": [
+    558
+   ],
+   "place": "Helpa (Heľpa), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1869,
+    0,
+    0
+   ],
+   "date": "1869",
+   "kind": "Marriage",
+   "ids": [
+    559,
+    560
+   ],
+   "place": "",
+   "group": 227
+  },
+  {
+   "key": [
+    1869,
     2,
     1
    ],
@@ -39709,6 +45552,20 @@ window.familyArchive = {
     479
    ],
    "place": "Miskolc, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1870,
+    6,
+    7
+   ],
+   "date": "7 June 1870",
+   "kind": "Birth",
+   "ids": [
+    575
+   ],
+   "place": "Késmárk (Kežmarok), now Slovakia",
    "group": null
   },
   {
@@ -39799,6 +45656,20 @@ window.familyArchive = {
   {
    "key": [
     1872,
+    0,
+    0
+   ],
+   "date": "1872",
+   "kind": "Birth",
+   "ids": [
+    605
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1872,
     10,
     13
    ],
@@ -39855,6 +45726,34 @@ window.familyArchive = {
   {
    "key": [
     1873,
+    0,
+    0
+   ],
+   "date": "1873",
+   "kind": "Birth",
+   "ids": [
+    596
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1873,
+    5,
+    23
+   ],
+   "date": "23 May 1873",
+   "kind": "Birth",
+   "ids": [
+    587
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1873,
     7,
     13
    ],
@@ -39869,6 +45768,21 @@ window.familyArchive = {
   },
   {
    "key": [
+    1873,
+    10,
+    7
+   ],
+   "date": "7 October 1873",
+   "kind": "Marriage",
+   "ids": [
+    612,
+    613
+   ],
+   "place": "Zomba, Hungary",
+   "group": 254
+  },
+  {
+   "key": [
     1874,
     0,
     0
@@ -39877,6 +45791,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     443
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1874,
+    0,
+    0
+   ],
+   "date": "1874",
+   "kind": "Birth",
+   "ids": [
+    572
    ],
    "place": "",
    "group": null
@@ -39935,6 +45863,20 @@ window.familyArchive = {
     90
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1875,
+    6,
+    9
+   ],
+   "date": "9 June 1875",
+   "kind": "Birth",
+   "ids": [
+    588
+   ],
+   "place": "Kunszentmiklós, Hungary",
    "group": null
   },
   {
@@ -40108,6 +46050,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1880,
+    3,
+    19
+   ],
+   "date": "19 March 1880",
+   "kind": "Birth",
+   "ids": [
+    615
+   ],
+   "place": "Zomba, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1880,
+    4,
+    21
+   ],
+   "date": "21 April 1880",
+   "kind": "Birth",
+   "ids": [
+    616
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1881,
     0,
     0
@@ -40118,6 +46088,34 @@ window.familyArchive = {
     456
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1881,
+    2,
+    25
+   ],
+   "date": "25 February 1881",
+   "kind": "Birth",
+   "ids": [
+    607
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1881,
+    2,
+    25
+   ],
+   "date": "25 February 1881",
+   "kind": "Birth",
+   "ids": [
+    608
+   ],
+   "place": "Hőgyész, Hungary",
    "group": null
   },
   {
@@ -40174,6 +46172,20 @@ window.familyArchive = {
     484
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1882,
+    2,
+    3
+   ],
+   "date": "3 February 1882",
+   "kind": "Death",
+   "ids": [
+    599
+   ],
+   "place": "Szekszárd, Hungary",
    "group": null
   },
   {
@@ -40433,6 +46445,20 @@ window.familyArchive = {
   {
    "key": [
     1886,
+    0,
+    0
+   ],
+   "date": "1886",
+   "kind": "Birth",
+   "ids": [
+    562
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
     1,
     5
    ],
@@ -40442,6 +46468,20 @@ window.familyArchive = {
     537
    ],
    "place": "Kolozsvár (Cluj-Napoca), now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    1,
+    9
+   ],
+   "date": "9 January 1886",
+   "kind": "Death",
+   "ids": [
+    593
+   ],
+   "place": "Zomba, Hungary",
    "group": null
   },
   {
@@ -40842,6 +46882,20 @@ window.familyArchive = {
   {
    "key": [
     1890,
+    5,
+    1
+   ],
+   "date": "1 May 1890",
+   "kind": "Birth",
+   "ids": [
+    578
+   ],
+   "place": "Ólubló (Stará Ľubovňa), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
     9,
     26
    ],
@@ -40969,6 +47023,21 @@ window.familyArchive = {
   {
    "key": [
     1891,
+    0,
+    0
+   ],
+   "date": "1891",
+   "kind": "Marriage",
+   "ids": [
+    557,
+    558
+   ],
+   "place": "Helpa (Heľpa), now Slovakia",
+   "group": 235
+  },
+  {
+   "key": [
+    1891,
     7,
     22
    ],
@@ -41020,6 +47089,48 @@ window.familyArchive = {
     220
    ],
    "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1891,
+    12,
+    24
+   ],
+   "date": "24 December 1891",
+   "kind": "Birth",
+   "ids": [
+    617
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1892,
+    0,
+    0
+   ],
+   "date": "1892",
+   "kind": "Birth",
+   "ids": [
+    561
+   ],
+   "place": "Pancsova (Pančevo), now Serbia",
+   "group": null
+  },
+  {
+   "key": [
+    1892,
+    0,
+    0
+   ],
+   "date": "1892",
+   "kind": "Birth",
+   "ids": [
+    579
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -41095,6 +47206,20 @@ window.familyArchive = {
   {
    "key": [
     1893,
+    0,
+    0
+   ],
+   "date": "1893",
+   "kind": "Birth",
+   "ids": [
+    566
+   ],
+   "place": "Pancsova (Pančevo), now Serbia",
+   "group": null
+  },
+  {
+   "key": [
+    1893,
     1,
     31
    ],
@@ -41146,6 +47271,20 @@ window.familyArchive = {
     372
    ],
    "place": "Beregszász, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1893,
+    9,
+    3
+   ],
+   "date": "3 September 1893",
+   "kind": "Birth",
+   "ids": [
+    580
+   ],
+   "place": "Késmárk (Kežmarok), now Slovakia",
    "group": null
   },
   {
@@ -41239,6 +47378,20 @@ window.familyArchive = {
     0
    ],
    "date": "1895",
+   "kind": "Death",
+   "ids": [
+    612
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1895,
+    0,
+    0
+   ],
+   "date": "1895",
    "kind": "Marriage",
    "ids": [
     24,
@@ -41246,6 +47399,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 171
+  },
+  {
+   "key": [
+    1895,
+    0,
+    0
+   ],
+   "date": "1895",
+   "kind": "Marriage",
+   "ids": [
+    571,
+    572
+   ],
+   "place": "",
+   "group": 234
   },
   {
    "key": [
@@ -41259,6 +47427,48 @@ window.familyArchive = {
     432
    ],
    "place": "Miskolcz (Miskolc), Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1896,
+    0,
+    0
+   ],
+   "date": "1896",
+   "kind": "Birth",
+   "ids": [
+    567
+   ],
+   "place": "Nagykikinda (Kikinda), now Serbia",
+   "group": null
+  },
+  {
+   "key": [
+    1896,
+    0,
+    0
+   ],
+   "date": "1896",
+   "kind": "Birth",
+   "ids": [
+    568
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1896,
+    0,
+    0
+   ],
+   "date": "1896",
+   "kind": "Birth",
+   "ids": [
+    570
+   ],
+   "place": "Kula, now Serbia",
    "group": null
   },
   {
@@ -41349,6 +47559,20 @@ window.familyArchive = {
   {
    "key": [
     1899,
+    0,
+    0
+   ],
+   "date": "1899",
+   "kind": "Birth",
+   "ids": [
+    569
+   ],
+   "place": "Nagykikinda (Kikinda), now Serbia",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
     2,
     13
    ],
@@ -41372,6 +47596,48 @@ window.familyArchive = {
     306
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    6,
+    18
+   ],
+   "date": "18 June 1899",
+   "kind": "Death",
+   "ids": [
+    560
+   ],
+   "place": "Helpa (Heľpa), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    6,
+    22
+   ],
+   "date": "22 June 1899",
+   "kind": "Death",
+   "ids": [
+    577
+   ],
+   "place": "Késmárk (Kežmarok), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    8,
+    17
+   ],
+   "date": "17 August 1899",
+   "kind": "Birth",
+   "ids": [
+    582
+   ],
+   "place": "Kunszentmiklós, Hungary",
    "group": null
   },
   {
@@ -41440,6 +47706,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     430
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
+    2,
+    22
+   ],
+   "date": "22 February 1900",
+   "kind": "Birth",
+   "ids": [
+    581
    ],
    "place": "Budapest, Hungary",
    "group": null
@@ -41532,6 +47812,20 @@ window.familyArchive = {
   {
    "key": [
     1902,
+    4,
+    28
+   ],
+   "date": "28 April 1902",
+   "kind": "Birth",
+   "ids": [
+    591
+   ],
+   "place": "Edelény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1902,
     11,
     21
    ],
@@ -41556,6 +47850,21 @@ window.familyArchive = {
    ],
    "place": "Nyíregyháza, Hungary",
    "group": null
+  },
+  {
+   "key": [
+    1903,
+    0,
+    0
+   ],
+   "date": "1903",
+   "kind": "Marriage",
+   "ids": [
+    615,
+    616
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": 256
   },
   {
    "key": [
@@ -41630,6 +47939,63 @@ window.familyArchive = {
   },
   {
    "key": [
+    1904,
+    9,
+    9
+   ],
+   "date": "9 September 1904",
+   "kind": "Birth",
+   "ids": [
+    622
+   ],
+   "place": "Zomba, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1905,
+    0,
+    0
+   ],
+   "date": "1905",
+   "kind": "Death",
+   "ids": [
+    603
+   ],
+   "place": "Hőgyész, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1905,
+    0,
+    0
+   ],
+   "date": "1905",
+   "kind": "Marriage",
+   "ids": [
+    596,
+    595
+   ],
+   "place": "",
+   "group": 247
+  },
+  {
+   "key": [
+    1905,
+    4,
+    5
+   ],
+   "date": "5 April 1905",
+   "kind": "Death",
+   "ids": [
+    559
+   ],
+   "place": "Polonka (Polomka), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1905,
     12,
     17
@@ -41640,6 +48006,20 @@ window.familyArchive = {
     453
    ],
    "place": "Eperjes (Prešov), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1906,
+    0,
+    0
+   ],
+   "date": "1906",
+   "kind": "Birth",
+   "ids": [
+    573
+   ],
+   "place": "Szeged, Hungary",
    "group": null
   },
   {
@@ -41704,6 +48084,34 @@ window.familyArchive = {
   {
    "key": [
     1908,
+    0,
+    0
+   ],
+   "date": "1908",
+   "kind": "Death",
+   "ids": [
+    616
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1908,
+    2,
+    1
+   ],
+   "date": "1 February 1908",
+   "kind": "Death",
+   "ids": [
+    589
+   ],
+   "place": "Kunszentmiklós, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1908,
     2,
     7
    ],
@@ -41713,6 +48121,20 @@ window.familyArchive = {
     32
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1908,
+    11,
+    13
+   ],
+   "date": "13 November 1908",
+   "kind": "Death",
+   "ids": [
+    552
+   ],
+   "place": "Szepesolaszi (Spišské Vlachy), now Slovakia",
    "group": null
   },
   {
@@ -41903,6 +48325,20 @@ window.familyArchive = {
   {
    "key": [
     1912,
+    6,
+    1
+   ],
+   "date": "1 June 1912",
+   "kind": "Birth",
+   "ids": [
+    592
+   ],
+   "place": "Edelény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1912,
     10,
     11
    ],
@@ -42042,6 +48478,20 @@ window.familyArchive = {
     442
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1914,
+    1,
+    20
+   ],
+   "date": "20 January 1914",
+   "kind": "Death",
+   "ids": [
+    579
+   ],
+   "place": "Pozsony (Bratislava), now Slovakia",
    "group": null
   },
   {
@@ -42314,6 +48764,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1918,
+    2,
+    23
+   ],
+   "date": "23 February 1918",
+   "kind": "Death",
+   "ids": [
+    553
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1919,
     1,
     11
@@ -42338,6 +48802,20 @@ window.familyArchive = {
     449
    ],
    "place": "Petrozsény (Petroșani), now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1919,
+    12,
+    17
+   ],
+   "date": "17 December 1919",
+   "kind": "Death",
+   "ids": [
+    566
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -42382,6 +48860,20 @@ window.familyArchive = {
    ],
    "place": "",
    "group": 61
+  },
+  {
+   "key": [
+    1920,
+    5,
+    22
+   ],
+   "date": "22 May 1920",
+   "kind": "Birth",
+   "ids": [
+    624
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
   },
   {
    "key": [
@@ -42471,6 +48963,21 @@ window.familyArchive = {
   {
    "key": [
     1921,
+    0,
+    0
+   ],
+   "date": "1921",
+   "kind": "Marriage",
+   "ids": [
+    562,
+    561
+   ],
+   "place": "",
+   "group": 229
+  },
+  {
+   "key": [
+    1921,
     2,
     10
    ],
@@ -42520,6 +49027,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     221
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1923,
+    9,
+    7
+   ],
+   "date": "7 September 1923",
+   "kind": "Death",
+   "ids": [
+    590
    ],
    "place": "",
    "group": null
@@ -42597,6 +49118,35 @@ window.familyArchive = {
   },
   {
    "key": [
+    1925,
+    0,
+    0
+   ],
+   "date": "1925",
+   "kind": "Marriage",
+   "ids": [
+    568,
+    567
+   ],
+   "place": "",
+   "group": 232
+  },
+  {
+   "key": [
+    1925,
+    8,
+    4
+   ],
+   "date": "4 August 1925",
+   "kind": "Death",
+   "ids": [
+    587
+   ],
+   "place": "Edelény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1926,
     0,
     0
@@ -42608,6 +49158,50 @@ window.familyArchive = {
    ],
    "place": "",
    "group": null
+  },
+  {
+   "key": [
+    1927,
+    0,
+    0
+   ],
+   "date": "1927",
+   "kind": "Marriage",
+   "ids": [
+    570,
+    569
+   ],
+   "place": "",
+   "group": 233
+  },
+  {
+   "key": [
+    1927,
+    1,
+    3
+   ],
+   "date": "3 January 1927",
+   "kind": "Death",
+   "ids": [
+    562
+   ],
+   "place": "Pálmatér",
+   "group": null
+  },
+  {
+   "key": [
+    1927,
+    6,
+    26
+   ],
+   "date": "26 June 1927",
+   "kind": "Marriage",
+   "ids": [
+    580,
+    581
+   ],
+   "place": "Budapest, Hungary",
+   "group": 237
   },
   {
    "key": [
@@ -42667,6 +49261,49 @@ window.familyArchive = {
   },
   {
    "key": [
+    1929,
+    9,
+    30
+   ],
+   "date": "30 September 1929",
+   "kind": "Death",
+   "ids": [
+    557
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1930,
+    0,
+    0
+   ],
+   "date": "1930",
+   "kind": "Death",
+   "ids": [
+    573
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1930,
+    8,
+    23
+   ],
+   "date": "23 August 1930",
+   "kind": "Marriage",
+   "ids": [
+    591,
+    592
+   ],
+   "place": "Edelény, Hungary",
+   "group": 243
+  },
+  {
+   "key": [
     1930,
     11,
     2
@@ -42677,6 +49314,34 @@ window.familyArchive = {
     21
    ],
    "place": "Miskolc",
+   "group": null
+  },
+  {
+   "key": [
+    1931,
+    1,
+    30
+   ],
+   "date": "30 January 1931",
+   "kind": "Death",
+   "ids": [
+    565
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1931,
+    6,
+    22
+   ],
+   "date": "22 June 1931",
+   "kind": "Death",
+   "ids": [
+    596
+   ],
+   "place": "Pécs, Hungary",
    "group": null
   },
   {
@@ -42692,6 +49357,49 @@ window.familyArchive = {
    ],
    "place": "Miskolc",
    "group": null
+  },
+  {
+   "key": [
+    1932,
+    0,
+    0
+   ],
+   "date": "1932",
+   "kind": "Death",
+   "ids": [
+    558
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1932,
+    4,
+    16
+   ],
+   "date": "16 April 1932",
+   "kind": "Death",
+   "ids": [
+    574
+   ],
+   "place": "Pozsony (Bratislava), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1932,
+    8,
+    13
+   ],
+   "date": "13 August 1932",
+   "kind": "Marriage",
+   "ids": [
+    615,
+    617
+   ],
+   "place": "Sopron, Hungary",
+   "group": 257
   },
   {
    "key": [
@@ -42732,6 +49440,62 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     23
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1934,
+    12,
+    4
+   ],
+   "date": "4 December 1934",
+   "kind": "Death",
+   "ids": [
+    594
+   ],
+   "place": "Pécs, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1935,
+    0,
+    0
+   ],
+   "date": "1935",
+   "kind": "Surname change from Schulek to Selmeci",
+   "ids": [
+    582
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1935,
+    0,
+    0
+   ],
+   "date": "1935",
+   "kind": "Surname change from Schulek to Ságvári",
+   "ids": [
+    615
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1935,
+    5,
+    20
+   ],
+   "date": "20 May 1935",
+   "kind": "Death",
+   "ids": [
+    571
    ],
    "place": "Budapest, Hungary",
    "group": null
@@ -42832,6 +49596,20 @@ window.familyArchive = {
     117
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1942,
+    12,
+    16
+   ],
+   "date": "16 December 1942",
+   "kind": "Death",
+   "ids": [
+    575
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -43117,6 +49895,34 @@ window.familyArchive = {
   {
    "key": [
     1944,
+    3,
+    4
+   ],
+   "date": "4 March 1944",
+   "kind": "Death",
+   "ids": [
+    605
+   ],
+   "place": "Rákosszentmihály, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    3,
+    16
+   ],
+   "date": "16 March 1944",
+   "kind": "Death",
+   "ids": [
+    611
+   ],
+   "place": "Kalocsa, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
     4,
     30
    ],
@@ -43368,6 +50174,35 @@ window.familyArchive = {
   },
   {
    "key": [
+    1945,
+    8,
+    0
+   ],
+   "date": "August 1945",
+   "kind": "Marriage",
+   "ids": [
+    622,
+    624
+   ],
+   "place": "",
+   "group": 261
+  },
+  {
+   "key": [
+    1946,
+    8,
+    10
+   ],
+   "date": "10 August 1946",
+   "kind": "Birth",
+   "ids": [
+    638
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1947,
     0,
     0
@@ -43411,6 +50246,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1950,
+    0,
+    0
+   ],
+   "date": "1950",
+   "kind": "Death",
+   "ids": [
+    561
+   ],
+   "place": "Orosháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1952,
+    5,
+    23
+   ],
+   "date": "23 May 1952",
+   "kind": "Death",
+   "ids": [
+    588
+   ],
+   "place": "Edelény, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1952,
     7,
     2
@@ -43423,6 +50286,34 @@ window.familyArchive = {
    ],
    "place": "Nagybánya (Baia Mare), now Romania",
    "group": 191
+  },
+  {
+   "key": [
+    1952,
+    11,
+    25
+   ],
+   "date": "25 November 1952",
+   "kind": "Death",
+   "ids": [
+    615
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1954,
+    7,
+    2
+   ],
+   "date": "2 July 1954",
+   "kind": "Death",
+   "ids": [
+    578
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
   },
   {
    "key": [
@@ -43510,6 +50401,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1961,
+    5,
+    11
+   ],
+   "date": "11 May 1961",
+   "kind": "Death",
+   "ids": [
+    570
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1962,
     0,
     0
@@ -43552,6 +50457,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1963,
+    10,
+    30
+   ],
+   "date": "30 October 1963",
+   "kind": "Death",
+   "ids": [
+    567
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1964,
+    10,
+    14
+   ],
+   "date": "14 October 1964",
+   "kind": "Death",
+   "ids": [
+    580
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1966,
     5,
     11
@@ -43566,6 +50499,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1966,
+    12,
+    16
+   ],
+   "date": "16 December 1966",
+   "kind": "Death",
+   "ids": [
+    624
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1968,
     0,
     0
@@ -43576,6 +50523,20 @@ window.familyArchive = {
     462
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1968,
+    8,
+    11
+   ],
+   "date": "11 August 1968",
+   "kind": "Death",
+   "ids": [
+    617
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -43664,6 +50625,62 @@ window.familyArchive = {
   },
   {
    "key": [
+    1973,
+    0,
+    0
+   ],
+   "date": "1973",
+   "kind": "Death",
+   "ids": [
+    622
+   ],
+   "place": "Sopron, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1973,
+    12,
+    29
+   ],
+   "date": "29 December 1973",
+   "kind": "Death",
+   "ids": [
+    572
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1974,
+    3,
+    8
+   ],
+   "date": "8 March 1974",
+   "kind": "Death",
+   "ids": [
+    568
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1974,
+    4,
+    18
+   ],
+   "date": "18 April 1974",
+   "kind": "Death",
+   "ids": [
+    582
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1975,
     0,
     0
@@ -43706,6 +50723,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1980,
+    0,
+    0
+   ],
+   "date": "1980",
+   "kind": "Death",
+   "ids": [
+    591
+   ],
+   "place": "Rudabánya, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1983,
     0,
     0
@@ -43720,6 +50751,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1984,
+    3,
+    18
+   ],
+   "date": "18 March 1984",
+   "kind": "Death",
+   "ids": [
+    569
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1986,
     10,
     7
@@ -43730,6 +50775,34 @@ window.familyArchive = {
     5
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1988,
+    2,
+    29
+   ],
+   "date": "29 February 1988",
+   "kind": "Death",
+   "ids": [
+    581
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1991,
+    0,
+    0
+   ],
+   "date": "1991",
+   "kind": "Death",
+   "ids": [
+    592
+   ],
+   "place": "Rudabánya, Hungary",
    "group": null
   },
   {
@@ -43770,6 +50843,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     391
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1999,
+    0,
+    0
+   ],
+   "date": "1999",
+   "kind": "Death",
+   "ids": [
+    638
    ],
    "place": "Budapest, Hungary",
    "group": null
