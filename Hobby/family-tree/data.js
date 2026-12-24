@@ -208,7 +208,8 @@ window.familyArchive = {
     "City representative in Sátoraljaújhely"
    ],
    "notes": [
-    "The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year."
+    "The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year.",
+    "He and his brother Gyula appear together as liquidators in the Szegi steam mill accounts dated 12 June 1904."
    ],
    "refs": [
     "S25",
@@ -223,6 +224,7 @@ window.familyArchive = {
     "S160",
     "S167",
     "S187",
+    "S325",
     "S14",
     "S13"
    ],
@@ -274,7 +276,8 @@ window.familyArchive = {
     55,
     56,
     61,
-    78
+    78,
+    168
    ],
    "section": "weinberger"
   },
@@ -924,13 +927,15 @@ window.familyArchive = {
     "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
    ],
    "notes": [
-    "Died in his 76th year and the 51st year of marriage."
+    "Died in his 76th year and the 51st year of marriage.",
+    "A biography of his grandson Oszkár traces ancestors to Nagyvárad (Oradea) and mentions an unnamed banker grandfather. The account does not identify which ancestors moved."
    ],
    "refs": [
     "S16",
     "S32",
     "S33",
     "S187",
+    "S321",
     "S17"
    ],
    "parents": [],
@@ -1339,6 +1344,20 @@ window.familyArchive = {
      [
       "S32"
      ]
+    ],
+    [
+     "Ottilia Szőllőssy",
+     "Spelling in the cited record.",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "Ottilia Szöllössy",
+     "Spelling in the cited record.",
+     [
+      "S308"
+     ]
     ]
    ],
    "events": [
@@ -1350,7 +1369,11 @@ window.familyArchive = {
     "S32",
     "S33",
     "S187",
-    "S17"
+    "S308",
+    "S17",
+    "S310",
+    "S314",
+    "S316"
    ],
    "parents": [
     11,
@@ -1375,12 +1398,16 @@ window.familyArchive = {
     "Szőllősi Otília",
     "Kun Frigyesné",
     "Weinberger Ottilia",
-    "Szöllösi Ottilia"
+    "Szöllösi Ottilia",
+    "Szőllőssy Ottilia",
+    "Szöllössy Ottilia"
    ],
    "media": [
     15,
-    78
-   ]
+    78,
+    160
+   ],
+   "section": "kun"
   },
   "17": {
    "sex": "M",
@@ -1403,16 +1430,35 @@ window.familyArchive = {
      [
       "S34"
      ]
+    ],
+    [
+     "kozmai Kun Frigyes",
+     "Hungarian order with the territorial designation granted in 1899.",
+     [
+      "S309"
+     ]
     ]
    ],
    "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862.",
+    "Birth · 6 JUN 1834",
+    "Death · 27 JUN 1917 · Budapest, Hungary",
+    "Director of the Sátoraljaújhely Savings Bank"
    ],
-   "notes": [],
+   "notes": [
+    "He supported the local Jewish soup kitchen and clothing charity. The death notice reports 84, while the dates in the family chart give 83 completed years.",
+    "One account of the grant also lists a Pál. His identity and mother remain unresolved. The family chart names three sons."
+   ],
    "refs": [
     "S16",
     "S34",
-    "S187"
+    "S187",
+    "S308",
+    "S309",
+    "S311",
+    "S310",
+    "S314",
+    "S316"
    ],
    "parents": [],
    "partners": [
@@ -1428,12 +1474,18 @@ window.familyArchive = {
    "queries": [
     "Kun Frigyes",
     "Kohn Frigyes",
-    "Kún Frigyes"
+    "Kún Frigyes",
+    "Kun kozmai Frigyes"
    ],
    "media": [
     15,
-    77
-   ]
+    77,
+    160,
+    169,
+    170,
+    172
+   ],
+   "section": "kun"
   },
   "18": {
    "sex": "M",
@@ -1463,18 +1515,50 @@ window.familyArchive = {
      [
       "S112"
      ]
+    ],
+    [
+     "Gyula Szöllősy",
+     "Spelling in the cited record.",
+     [
+      "S321"
+     ]
+    ],
+    [
+     "Gyula Szőllősy",
+     "Spelling in the cited record.",
+     [
+      "S325"
+     ]
+    ],
+    [
+     "Gyula Szöllösy",
+     "Spelling in the cited record.",
+     [
+      "S324"
+     ]
     ]
    ],
    "events": [
-    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
+    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868.",
+    "Landowner in Zemplén County",
+    "Birth · 23 MAY 1842",
+    "Death · JUN 1904",
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary"
    ],
-   "notes": [],
+   "notes": [
+    "The memorial appears to give the 18th. The funeral report of 21 June names his son Oszkár and son-in-law Béla Gerenday.",
+    "He chaired the liquidators of the Szegi steam mill. Arthur was a fellow liquidator. Their account dated 12 June 1904 appeared after Gyula’s death."
+   ],
    "refs": [
     "S16",
     "S32",
     "S33",
     "S112",
     "S187",
+    "S321",
+    "S325",
+    "S324",
+    "S322",
     "S17"
    ],
    "parents": [
@@ -1500,13 +1584,20 @@ window.familyArchive = {
     "Szőllősi Gyula",
     "Weinberger Gyula",
     "Szöllösi Gyula",
-    "Szöllősi Gyula"
+    "Szöllősi Gyula",
+    "Szöllősy Gyula",
+    "Szőllősy Gyula",
+    "Szöllösy Gyula"
    ],
    "media": [
     15,
     43,
-    78
-   ]
+    78,
+    162,
+    167,
+    168
+   ],
+   "section": "gerenday"
   },
   "19": {
    "sex": "F",
@@ -1515,12 +1606,32 @@ window.familyArchive = {
      "Amália Barna",
      "",
      []
+    ],
+    [
+     "Szöllősy Gyuláné",
+     "Married name in Hungarian order.",
+     [
+      "S322"
+     ]
+    ],
+    [
+     "Amalia Barna",
+     "Spelling in the cited record.",
+     [
+      "S322"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Death · 27 OCT 1890"
+   ],
+   "notes": [
+    "The memorial gives both her married name and her birth name. The statue obscures part of the birth date."
+   ],
    "refs": [
-    "S16"
+    "S16",
+    "S322",
+    "S321"
    ],
    "parents": [],
    "partners": [
@@ -1535,11 +1646,15 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Barna Amália",
+    "Szöllősy Gyuláné",
+    "Barna Amalia",
     "Szőllősi Gyulané"
    ],
    "media": [
-    15
-   ]
+    15,
+    162
+   ],
+   "section": "gerenday"
   },
   "20": {
    "sex": "M",
@@ -1693,7 +1808,8 @@ window.familyArchive = {
     "Burial · 4 NOV 1930 · Miskolc, Hungary"
    ],
    "notes": [
-    "His obituary says he was in his 69th year. The family notice names nieces and nephews from the households of Gyula, Arthur and Sándor. The Gerenday papers identify him as Alice’s uncle."
+    "His obituary says he was in his 69th year. The family notice names nieces and nephews from the households of Gyula, Arthur and Sándor. The Gerenday papers identify him as Alice’s uncle.",
+    "The 1930 notice lists kozmai Kun Lacika as his godson. The boy’s parents are unidentified."
    ],
    "refs": [
     "S16",
@@ -1758,16 +1874,35 @@ window.familyArchive = {
      [
       "S34"
      ]
+    ],
+    [
+     "kozmai Kun Viktor",
+     "Hungarian order with the territorial designation granted in 1899.",
+     [
+      "S309"
+     ]
     ]
    ],
    "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862.",
+    "Birth · 27 JUL 1859 · Sátoraljaújhely, Hungary",
+    "Death · 2 FEB 1938 · Budapest, Hungary",
+    "Hungarian State Railways district director in Miskolc",
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary"
    ],
-   "notes": [],
+   "notes": [
+    "Zemplén calls him a son of Frigyes and reports age 79. The dates give 78 completed years."
+   ],
    "refs": [
     "S16",
     "S34",
-    "S187"
+    "S187",
+    "S308",
+    "S309",
+    "S315",
+    "S316",
+    "S310",
+    "S314"
    ],
    "parents": [
     17,
@@ -1783,12 +1918,17 @@ window.familyArchive = {
    "queries": [
     "Kun Viktor",
     "Kohn Viktor",
-    "Kún Viktor"
+    "Kún Viktor",
+    "Kun kozmai Viktor"
    ],
    "media": [
     15,
-    77
-   ]
+    77,
+    160,
+    171,
+    172
+   ],
+   "section": "kun"
   },
   "23": {
    "sex": "M",
@@ -1811,23 +1951,64 @@ window.familyArchive = {
      [
       "S34"
      ]
+    ],
+    [
+     "kozmai Kun Béla",
+     "Hungarian order with the territorial designation granted in 1899.",
+     [
+      "S309"
+     ]
+    ],
+    [
+     "Kozmai Dr. Kún Béla",
+     "Spelling in the cited record.",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "Kozmai Kun Béla dr.",
+     "Spelling in the cited record.",
+     [
+      "S314"
+     ]
     ]
    ],
    "events": [
-    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862."
+    "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862.",
+    "Birth · 24 APR 1861 · Sátoraljaújhely, Hungary",
+    "Death · 19 SEP 1934 · Budapest, Hungary",
+    "Honorary state secretary at the Ministry of Justice",
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary · Section 11, row 1, grave 21."
    ],
-   "notes": [],
+   "notes": [
+    "The portrait form gives the same birthplace and birthday as the family chart. The newspaper calls him a son of Frigyes and gives age 74. He had completed 73 years."
+   ],
    "refs": [
     "S16",
     "S34",
-    "S187"
+    "S187",
+    "S308",
+    "S309",
+    "S313",
+    "S310",
+    "S312",
+    "S317",
+    "S314",
+    "S316"
    ],
    "parents": [
     17,
     16
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    427
+   ],
+   "children": [
+    428,
+    429,
+    430
+   ],
    "siblings": [
     22,
     24
@@ -1836,12 +2017,26 @@ window.familyArchive = {
    "queries": [
     "Kun Béla",
     "Kohn Béla",
+    "Kún Béla",
+    "Kun kozmai Béla",
+    "Kún Kozmai Dr. Béla",
+    "Kun Kozmai Béla dr.",
+    "Kún Kozmai Béla",
+    "Kun Béla",
+    "Kohn Béla",
     "Kún Béla"
    ],
    "media": [
     15,
-    77
-   ]
+    77,
+    154,
+    155,
+    160,
+    161,
+    166,
+    170
+   ],
+   "section": "kun"
   },
   "24": {
    "sex": "M",
@@ -1850,30 +2045,54 @@ window.familyArchive = {
      "Géza Kun",
      "",
      []
+    ],
+    [
+     "kozmai Kun Géza",
+     "Hungarian order with the territorial designation granted in 1899.",
+     [
+      "S309"
+     ]
     ]
    ],
-   "events": [],
-   "notes": [],
+   "events": [
+    "Birth · 5 MAY 1863 · Sátoraljaújhely, Hungary"
+   ],
+   "notes": [
+    "The chart places his birth after the 1862 surname decree. He is absent from the entry for Frigyes, Viktor and Béla."
+   ],
    "refs": [
-    "S16"
+    "S16",
+    "S308",
+    "S309",
+    "S310",
+    "S314",
+    "S316"
    ],
    "parents": [
     17,
     16
    ],
-   "partners": [],
-   "children": [],
+   "partners": [
+    431
+   ],
+   "children": [
+    432,
+    433
+   ],
    "siblings": [
     22,
     23
    ],
    "other": [],
    "queries": [
-    "Kun Géza"
+    "Kun Géza",
+    "Kun kozmai Géza"
    ],
    "media": [
-    15
-   ]
+    15,
+    160
+   ],
+   "section": "kun"
   },
   "25": {
    "sex": "F",
@@ -1925,7 +2144,8 @@ window.familyArchive = {
     "S117",
     "S127",
     "S130",
-    "S128"
+    "S128",
+    "S321"
    ],
    "parents": [
     18,
@@ -1978,20 +2198,41 @@ window.familyArchive = {
      [
       "S127"
      ]
+    ],
+    [
+     "Oszkár Szőllősy",
+     "Spelling in the cited record.",
+     [
+      "S322"
+     ]
+    ],
+    [
+     "Dr. Oszkár Szöllösy",
+     "Spelling in the cited record.",
+     [
+      "S324"
+     ]
     ]
    ],
    "events": [
-    "Birth · 1874",
-    "Death · 1936"
+    "Birth · 24 FEB 1874 · Sátoraljaújhely, Hungary",
+    "Death · 2 JUN 1936 · Budapest, Hungary",
+    "Burial · 4 JUN 1936 · Fiumei Road Cemetery, Budapest, Hungary · Section 48/4, row 1, grave 27. Monument by the Gerenday firm."
    ],
    "notes": [
-    "Lawyer, Ministry of Justice counsellor and royal prosecutor."
+    "Lawyer, Ministry of Justice counsellor and royal prosecutor.",
+    "Irodalomtörténet reports his death on 2 June. The Prison Museum gives 4 June, the date Estók records for the burial.",
+    "Estók identifies Arthur as his uncle and Alice and Aurél as his siblings."
    ],
    "refs": [
     "S16",
     "S117",
     "S127",
-    "S130"
+    "S321",
+    "S323",
+    "S130",
+    "S322",
+    "S324"
    ],
    "parents": [
     18,
@@ -2008,10 +2249,18 @@ window.familyArchive = {
     "Szőllősi Oszkár",
     "Szőllőssy Dr. Oszkár",
     "Szöllősy Oszkár",
-    "Szőllőssy Oszkár"
+    "Szőllősy Oszkár",
+    "Szöllösy Dr. Oszkár",
+    "Szőllőssy Oszkár",
+    "Szöllösy Oszkár"
    ],
    "media": [
-    15
+    15,
+    156,
+    162,
+    163,
+    167,
+    173
    ],
    "section": "gerenday"
   },
@@ -2032,10 +2281,13 @@ window.familyArchive = {
     ]
    ],
    "events": [],
-   "notes": [],
+   "notes": [
+    "The 1930 family notice refers to Aurél and his child without naming the child."
+   ],
    "refs": [
     "S16",
-    "S117"
+    "S117",
+    "S321"
    ],
    "parents": [
     18,
@@ -5538,7 +5790,8 @@ window.familyArchive = {
     "In December 1902 the firm recalled Mihály Ráhmer from Debrecen to Budapest. The Budapest Commercial Academy lists a Mihály Rahmer with the same employer. Neither source mentions Kornélia.",
     "Kozma records her with her husband. Her reported age of 82 suggests a birth around 1876. The cemetery record supports survival beyond the Shoah.",
     "An indexed family tree agrees on her father, husband and exact death date. It names Johanna Gutman as her mother and gives 8 July 1881 in Bodrogszerdahely for her birth. Both claims need a register check.",
-    "The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents."
+    "The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents.",
+    "The Hajdú-Bihar finding aid locates the Debrecen marriage duplicates for 1907 in XXXIII.18.b. The register entry itself remains to be examined."
    ],
    "refs": [
     "S8",
@@ -5553,6 +5806,7 @@ window.familyArchive = {
     "S295",
     "S296",
     "S297",
+    "S326",
     "S145",
     "S146",
     "S147"
@@ -21367,6 +21621,1760 @@ window.familyArchive = {
    ],
    "media": [],
    "section": "miskolc-mandel"
+  },
+  "427": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Rhorer",
+     "",
+     [
+      "S308",
+      "S317"
+     ]
+    ],
+    [
+     "küllői Rhorer Anna",
+     "Form in Kempelen with territorial designation.",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "Küllei Rhorer Anna",
+     "Form in Sipos with territorial designation.",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "kozmai Kun Béláné",
+     "Married name in Hungarian order.",
+     [
+      "S313"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1872",
+    "Death · 1955"
+   ],
+   "notes": [
+    "The family memorial gives only her married name. The two pedigrees supply her birth name."
+   ],
+   "refs": [
+    "S308",
+    "S317",
+    "S313"
+   ],
+   "parents": [],
+   "partners": [
+    23
+   ],
+   "children": [
+    428,
+    429,
+    430
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Rhorer Anna",
+    "Rhorer küllői Anna",
+    "Rhorer Küllei Anna",
+    "Kun kozmai Béláné",
+    "Kun Bélané"
+   ],
+   "media": [
+    160,
+    161,
+    166
+   ],
+   "section": "kun"
+  },
+  "428": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Kun",
+     "",
+     [
+      "S318",
+      "S319"
+     ]
+    ],
+    [
+     "Annuska Kun",
+     "Name in the chart of Béla and Anna’s children.",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "kozmai Kun Anna",
+     "Spelling in the cited record.",
+     [
+      "S318"
+     ]
+    ],
+    [
+     "Mikszáth Albertné",
+     "Married name in Hungarian order.",
+     [
+      "S313"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 29 DEC 1892 · Budapest, Hungary",
+    "Death · 1996"
+   ],
+   "notes": [
+    "The married inscription gives 1892–1996. Her birth year and the 1913 marriage agree with this identification."
+   ],
+   "refs": [
+    "S318",
+    "S319",
+    "S308",
+    "S313",
+    "S317",
+    "S331"
+   ],
+   "parents": [
+    23,
+    427
+   ],
+   "partners": [
+    436
+   ],
+   "children": [
+    461
+   ],
+   "siblings": [
+    429,
+    430
+   ],
+   "other": [],
+   "queries": [
+    "Kun Anna",
+    "Kun Annuska",
+    "Kun kozmai Anna",
+    "Mikszáth Albertné"
+   ],
+   "media": [
+    158,
+    160,
+    161
+   ],
+   "section": "kun"
+  },
+  "429": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Kun Jr.",
+     "",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "Béla Kun",
+     "Spelling in the cited record.",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "ifj. kozmai Kun Béla",
+     "Younger Béla on the memorial shared with his father.",
+     [
+      "S313"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1894 · Budapest, Hungary",
+    "Death · 1918"
+   ],
+   "notes": [
+    "The memorial records a wartime death. The month and day need a clearer reading."
+   ],
+   "refs": [
+    "S308",
+    "S313",
+    "S317"
+   ],
+   "parents": [
+    23,
+    427
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    428,
+    430
+   ],
+   "other": [],
+   "queries": [
+    "Kun Béla Jr.",
+    "Kun Béla",
+    "Kun ifj. kozmai Béla"
+   ],
+   "media": [
+    160,
+    161
+   ],
+   "section": "kun"
+  },
+  "430": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Kun",
+     "",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "Ilonka Kun",
+     "Name in the chart of Béla and Anna’s children.",
+     [
+      "S308"
+     ]
+    ],
+    [
+     "Kozmai Kún Ilona",
+     "Spelling in the cited record.",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 12 JAN 1900 · Budapest, Hungary",
+    "Death · 11 MAY 1966 · Budapest, Hungary",
+    "Burial · Farkasréti Cemetery, Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S317",
+    "S308",
+    "S313"
+   ],
+   "parents": [
+    23,
+    427
+   ],
+   "partners": [
+    434
+   ],
+   "children": [
+    435
+   ],
+   "siblings": [
+    428,
+    429
+   ],
+   "other": [],
+   "queries": [
+    "Kun Ilona",
+    "Kun Ilonka",
+    "Kún Kozmai Ilona",
+    "Schulek Béla Jenőné"
+   ],
+   "media": [
+    160,
+    166
+   ],
+   "section": "kun"
+  },
+  "431": {
+   "sex": "F",
+   "names": [
+    [
+     "Róza Fejér",
+     "",
+     [
+      "S308"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Kempelen names her as the wife of Géza Kun. Her parents are unknown. No separate link to Elemér Fejér has been established."
+   ],
+   "refs": [
+    "S308"
+   ],
+   "parents": [],
+   "partners": [
+    24
+   ],
+   "children": [
+    432,
+    433
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Fejér Róza",
+    "Kun Gézané"
+   ],
+   "media": [
+    160
+   ],
+   "section": "kun"
+  },
+  "432": {
+   "sex": "M",
+   "names": [
+    [
+     "Géza Kun",
+     "",
+     [
+      "S308"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1896 · Miskolcz (Miskolc), Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S308"
+   ],
+   "parents": [
+    24,
+    431
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    433
+   ],
+   "other": [],
+   "queries": [
+    "Kun Géza"
+   ],
+   "media": [
+    160
+   ],
+   "section": "kun"
+  },
+  "433": {
+   "sex": "M",
+   "names": [
+    [
+     "Aladár Kun",
+     "",
+     [
+      "S308"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1900 · Miskolcz (Miskolc), Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S308"
+   ],
+   "parents": [
+    24,
+    431
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    432
+   ],
+   "other": [],
+   "queries": [
+    "Kun Aladár"
+   ],
+   "media": [
+    160
+   ],
+   "section": "kun"
+  },
+  "434": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Jenő Schulek",
+     "",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "Béla Sulyok",
+     "Surname adopted in 1945.",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "Béla Sulyok-Schulek",
+     "Form in the death notice quoted in note 182.",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 JAN 1892 · Orosháza, Hungary",
+    "Death · 26 NOV 1971 · Budapest, Hungary",
+    "Engineer",
+    "Surname change from Schulek to Sulyok · 1945",
+    "Burial · Farkasréti Cemetery, Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [
+    449,
+    450
+   ],
+   "partners": [
+    430
+   ],
+   "children": [
+    435
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Béla Jenő",
+    "Sulyok Béla",
+    "Sulyok-Schulek Béla",
+    "Schulek Béla",
+    "Sulyok-Schulek Béla"
+   ],
+   "media": [
+    166
+   ],
+   "section": "kun"
+  },
+  "435": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Sulyok",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 AUG 1924 · Budapest, Hungary",
+    "Death · 29 SEP 1996 · Budapest, Hungary",
+    "Electrical engineer"
+   ],
+   "notes": [
+    "Listed as Béla II. His birth preceded his father’s name change. His own registered birth name needs confirmation."
+   ],
+   "refs": [
+    "S317"
+   ],
+   "parents": [
+    434,
+    430
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Sulyok Béla"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "436": {
+   "sex": "M",
+   "names": [
+    [
+     "Albert Mikszáth",
+     "",
+     [
+      "S319",
+      "S330"
+     ]
+    ],
+    [
+     "Albert Andor Mikszáth",
+     "Spelling in the cited record.",
+     [
+      "S332"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1889",
+    "Death · 1921",
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S319",
+    "S330",
+    "S332",
+    "S331",
+    "S328",
+    "S329",
+    "S318"
+   ],
+   "parents": [
+    437,
+    438
+   ],
+   "partners": [
+    428
+   ],
+   "children": [
+    461
+   ],
+   "siblings": [
+    443,
+    439,
+    440
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Albert",
+    "Mikszáth Albert Andor"
+   ],
+   "media": [
+    158,
+    159
+   ],
+   "section": "kun"
+  },
+  "437": {
+   "sex": "M",
+   "names": [
+    [
+     "Kálmán Mikszáth",
+     "",
+     [
+      "S329",
+      "S330"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 16 JAN 1847 · Szklabonya (Sklabiná), Hungary, now Slovakia",
+    "Death · 28 MAY 1910 · Budapest, Hungary",
+    "Novelist and member of parliament"
+   ],
+   "notes": [],
+   "refs": [
+    "S329",
+    "S330",
+    "S328",
+    "S319",
+    "S332"
+   ],
+   "parents": [
+    444,
+    445
+   ],
+   "partners": [
+    438
+   ],
+   "children": [
+    443,
+    439,
+    440,
+    436
+   ],
+   "siblings": [
+    446,
+    447
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Kálmán"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "438": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Mauks",
+     "",
+     [
+      "S328"
+     ]
+    ],
+    [
+     "Mikszáth Kálmánné",
+     "Married name in Hungarian order.",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "farkasfalvi Mauks Ilona",
+     "Spelling in the cited record.",
+     [
+      "S331"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 18 AUG 1853",
+    "Death · 1926"
+   ],
+   "notes": [],
+   "refs": [
+    "S328",
+    "S331",
+    "S329",
+    "S330",
+    "S319",
+    "S332"
+   ],
+   "parents": [
+    448
+   ],
+   "partners": [
+    437
+   ],
+   "children": [
+    443,
+    439,
+    440,
+    436
+   ],
+   "siblings": [],
+   "other": [
+    [
+     463,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Mauks Ilona",
+    "Mikszáth Kálmánné",
+    "Mauks farkasfalvi Ilona"
+   ],
+   "media": [
+    158,
+    159,
+    164
+   ],
+   "section": "kun"
+  },
+  "439": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Kálmán László Mikszáth",
+     "",
+     [
+      "S331",
+      "S327"
+     ]
+    ],
+    [
+     "ifj. Mikszáth Kálmán",
+     "Spelling in the cited record.",
+     [
+      "S320"
+     ]
+    ],
+    [
+     "Dr. Mikszáth Kálmán",
+     "Spelling in the cited record.",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "Kálmán László Mikszáth",
+     "Spelling in the cited record.",
+     [
+      "S332"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1885",
+    "Death · 1950",
+    "Lord lieutenant of Miskolc"
+   ],
+   "notes": [
+    "The Horpács inscription and the compiled tree agree on 1885. The museum chronology says 1884."
+   ],
+   "refs": [
+    "S331",
+    "S327",
+    "S320",
+    "S332",
+    "S329",
+    "S328",
+    "S330",
+    "S319",
+    "S333"
+   ],
+   "parents": [
+    437,
+    438
+   ],
+   "partners": [
+    441
+   ],
+   "children": [
+    442
+   ],
+   "siblings": [
+    443,
+    440,
+    436
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Dr. Kálmán László",
+    "Mikszáth ifj. Kálmán",
+    "Mikszáth Dr. Kálmán",
+    "Mikszáth Kálmán László",
+    "Mikszáth Kálmán"
+   ],
+   "media": [
+    158,
+    159,
+    164
+   ],
+   "section": "kun"
+  },
+  "440": {
+   "sex": "M",
+   "names": [
+    [
+     "János Mikszáth",
+     "",
+     [
+      "S331",
+      "S330"
+     ]
+    ],
+    [
+     "János László Mikszáth",
+     "Spelling in the cited record.",
+     [
+      "S332"
+     ]
+    ],
+    [
+     "Jánoska Mikszáth",
+     "Diminutive in the family history.",
+     [
+      "S331"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 12 MAY 1886",
+    "Death · 22 APR 1890",
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary"
+   ],
+   "notes": [
+    "His original marker survives in Horpács. His remains were reinterred beside his father in Budapest."
+   ],
+   "refs": [
+    "S331",
+    "S330",
+    "S332",
+    "S328",
+    "S329",
+    "S319"
+   ],
+   "parents": [
+    437,
+    438
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    443,
+    439,
+    436
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth János",
+    "Mikszáth János László",
+    "Mikszáth Jánoska"
+   ],
+   "media": [
+    164
+   ],
+   "section": "kun"
+  },
+  "441": {
+   "sex": "F",
+   "names": [
+    [
+     "Lívia Földes",
+     "",
+     [
+      "S333",
+      "S320"
+     ]
+    ],
+    [
+     "Dr. Mikszáth Kálmánné",
+     "Married name in Hungarian order.",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "Livia Földes",
+     "Spelling in the cited record.",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "Livia Bernadine Clementine Földes",
+     "Spelling in the cited record.",
+     [
+      "S332"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 1970"
+   ],
+   "notes": [
+    "The Horpács memorial says 1886. FamilySearch gives 1882. A birth record is needed."
+   ],
+   "refs": [
+    "S333",
+    "S320",
+    "S331",
+    "S332",
+    "S319"
+   ],
+   "parents": [
+    456,
+    457
+   ],
+   "partners": [
+    439
+   ],
+   "children": [
+    442
+   ],
+   "siblings": [
+    458
+   ],
+   "other": [],
+   "queries": [
+    "Földes Lívia",
+    "Mikszáth Dr. Kálmánné",
+    "Földes Livia",
+    "Földes Livia Bernadine Clementine",
+    "Mikszáth Dr. Kálmán Lászlóné",
+    "Mikszáth Kálmánné",
+    "Mikszáth Kálmán Lászlóné"
+   ],
+   "media": [
+    158,
+    164
+   ],
+   "section": "kun"
+  },
+  "442": {
+   "sex": "M",
+   "names": [
+    [
+     "Antal Mikszáth",
+     "",
+     [
+      "S320",
+      "S331"
+     ]
+    ],
+    [
+     "Antal László Mikszáth",
+     "Spelling in the cited record.",
+     [
+      "S332"
+     ]
+    ],
+    [
+     "Dr. Mikszáth Antal",
+     "Spelling in the cited record.",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "Antalka Mikszáth",
+     "Childhood name.",
+     [
+      "S320"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1914",
+    "Death · 1975"
+   ],
+   "notes": [
+    "The Horpács memorial reads 1975. FamilySearch gives 1970. The photograph supports the inscription.",
+    "One retrospective calls his father childless. A family portrait, a descendant interview and the account of the Horpács graves identify Antal as his son."
+   ],
+   "refs": [
+    "S320",
+    "S331",
+    "S332",
+    "S334",
+    "S333",
+    "S319"
+   ],
+   "parents": [
+    439,
+    441
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mikszáth Antal",
+    "Mikszáth Antal László",
+    "Mikszáth Dr. Antal",
+    "Mikszáth Antalka"
+   ],
+   "media": [
+    158,
+    164,
+    165
+   ],
+   "section": "kun"
+  },
+  "443": {
+   "sex": "M",
+   "names": [
+    [
+     "Kálmán Péter Mikszáth",
+     "",
+     [
+      "S332"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1874"
+   ],
+   "notes": [
+    "The museum chronology records a first child who died after a few weeks. The given names come from a compiled tree and need confirmation."
+   ],
+   "refs": [
+    "S332",
+    "S329",
+    "S328",
+    "S330",
+    "S319"
+   ],
+   "parents": [
+    437,
+    438
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    439,
+    440,
+    436
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Kálmán Péter"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "444": {
+   "sex": "M",
+   "names": [
+    [
+     "János Mikszáth",
+     "",
+     [
+      "S329",
+      "S330"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S329",
+    "S330"
+   ],
+   "parents": [],
+   "partners": [
+    445
+   ],
+   "children": [
+    446,
+    437,
+    447
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mikszáth János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "445": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Veress",
+     "",
+     [
+      "S330"
+     ]
+    ],
+    [
+     "Mária Veres",
+     "Spelling in the cited record.",
+     [
+      "S329"
+     ]
+    ],
+    [
+     "farádi Veress Mária",
+     "Spelling in the cited record.",
+     [
+      "S330"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S330",
+    "S329"
+   ],
+   "parents": [],
+   "partners": [
+    444
+   ],
+   "children": [
+    446,
+    437,
+    447
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Veress Mária",
+    "Veres Mária",
+    "Veress farádi Mária",
+    "Mikszáth Jánosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "446": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Mikszáth",
+     "",
+     [
+      "S330"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Reported to have died of pneumonia aged 17."
+   ],
+   "refs": [
+    "S330",
+    "S329"
+   ],
+   "parents": [
+    444,
+    445
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    437,
+    447
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Mária"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "447": {
+   "sex": "M",
+   "names": [
+    [
+     "Gyula Mikszáth",
+     "",
+     [
+      "S330"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S330",
+    "S329"
+   ],
+   "parents": [
+    444,
+    445
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    446,
+    437
+   ],
+   "other": [],
+   "queries": [
+    "Mikszáth Gyula"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "448": {
+   "sex": "M",
+   "names": [
+    [
+     "Mátyás Mauks",
+     "",
+     [
+      "S328"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S328"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    438
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mauks Mátyás"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "449": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Jenő Schulek",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1855 · Eperjes (Prešov), now Slovakia",
+    "Death · 19 SEP 1919 · Petrozsény (Petroșani), now Romania",
+    "Chief medical officer in Petrozsény"
+   ],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [
+    453,
+    454
+   ],
+   "partners": [
+    450
+   ],
+   "children": [
+    434
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Dr. Jenő",
+    "Schulek Jenő"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "450": {
+   "sex": "F",
+   "names": [
+    [
+     "Ilona Waltherr",
+     "",
+     [
+      "S317"
+     ]
+    ],
+    [
+     "Dr. Schulek Jenőné",
+     "Married name in Hungarian order.",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1869",
+    "Death · JAN 1903 · Petrozsény (Petroșani), now Romania"
+   ],
+   "notes": [
+    "The genealogy gives 3 January. The death notice reproduced in footnote 181 of the same volume gives 7 January."
+   ],
+   "refs": [
+    "S317"
+   ],
+   "parents": [
+    451,
+    452
+   ],
+   "partners": [
+    449
+   ],
+   "children": [
+    434
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Waltherr Ilona",
+    "Schulek Dr. Jenőné",
+    "Schulek Jenőné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "451": {
+   "sex": "M",
+   "names": [
+    [
+     "Lóránd Waltherr",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [],
+   "partners": [
+    452
+   ],
+   "children": [
+    450
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Waltherr Lóránd"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "452": {
+   "sex": "F",
+   "names": [
+    [
+     "Berta Czagányi",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [],
+   "partners": [
+    451
+   ],
+   "children": [
+    450
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Czagányi Berta",
+    "Waltherr Lórándné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "453": {
+   "sex": "M",
+   "names": [
+    [
+     "Gusztáv Schulek",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 21 APR 1820 · Kükemező",
+    "Death · 17 DEC 1905 · Eperjes (Prešov), now Slovakia"
+   ],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [],
+   "partners": [
+    454
+   ],
+   "children": [
+    449
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Schulek Gusztáv"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "454": {
+   "sex": "F",
+   "names": [
+    [
+     "Sarolta Balla",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 4 SEP 1835 · Nyíregyháza, Hungary",
+    "Death · 16 DEC 1909 · Budapest, Hungary"
+   ],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [
+    455
+   ],
+   "partners": [
+    453
+   ],
+   "children": [
+    449
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Balla Sarolta",
+    "Schulek Gusztávné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "455": {
+   "sex": "M",
+   "names": [
+    [
+     "Sámuel Balla",
+     "",
+     [
+      "S317"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S317"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    454
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Balla Sámuel"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "456": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Földes",
+     "",
+     [
+      "S333"
+     ]
+    ],
+    [
+     "Béla Weisz",
+     "Birth name.",
+     [
+      "S333"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 25 SEP 1848 · Lugos (Lugoj), now Romania",
+    "Death · 18 JAN 1945 · Budapest, Hungary",
+    "Surname change from Weisz to Földes · 1881",
+    "Burial · Dohány Street Synagogue, Budapest, Hungary · Mass grave beside the synagogue.",
+    "Economist, statistician and member of the Hungarian Academy of Sciences"
+   ],
+   "notes": [
+    "Shoah victim. He died of starvation in the Budapest ghetto on the day of its liberation. His birth and death dates give age 96. One later account gives 93."
+   ],
+   "refs": [
+    "S333",
+    "S336",
+    "S335",
+    "S337",
+    "S338"
+   ],
+   "parents": [
+    459,
+    460
+   ],
+   "partners": [
+    457
+   ],
+   "children": [
+    441,
+    458
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Földes Béla",
+    "Weisz Béla",
+    "Weiss Bela"
+   ],
+   "media": [
+    157
+   ],
+   "section": "kun",
+   "war": "Shoah victim · died of starvation in the Budapest ghetto · 18 January 1945"
+  },
+  "457": {
+   "sex": "F",
+   "names": [
+    [
+     "Anna Holländer",
+     "",
+     [
+      "S333"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The Academy biography says that she outlived her husband by a short time."
+   ],
+   "refs": [
+    "S333"
+   ],
+   "parents": [],
+   "partners": [
+    456
+   ],
+   "children": [
+    441,
+    458
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Holländer Anna",
+    "Földes Bélané"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "458": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Dezső Földes",
+     "",
+     [
+      "S333"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The biography reports that he died young."
+   ],
+   "refs": [
+    "S333"
+   ],
+   "parents": [
+    456,
+    457
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    441
+   ],
+   "other": [],
+   "queries": [
+    "Földes Béla Dezső"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "459": {
+   "sex": "M",
+   "names": [
+    [
+     "J. János Weisz",
+     "",
+     [
+      "S333"
+     ]
+    ]
+   ],
+   "events": [
+    "Physician in Lugos"
+   ],
+   "notes": [],
+   "refs": [
+    "S333"
+   ],
+   "parents": [],
+   "partners": [
+    460
+   ],
+   "children": [
+    456
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Weisz J. János"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "460": {
+   "sex": "F",
+   "names": [
+    [
+     "Jozefa Nagel",
+     "",
+     [
+      "S333"
+     ]
+    ]
+   ],
+   "events": [
+    "Merchant"
+   ],
+   "notes": [],
+   "refs": [
+    "S333"
+   ],
+   "parents": [],
+   "partners": [
+    459
+   ],
+   "children": [
+    456
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Nagel Jozefa",
+    "Weisz J. Jánosné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "461": {
+   "sex": "F",
+   "names": [
+    [
+     "Edith Mikszáth",
+     "",
+     [
+      "S319",
+      "S331"
+     ]
+    ],
+    [
+     "Edit Mikszáth",
+     "Spelling in the cited record.",
+     [
+      "S320"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Only child of Albert and Anna according to the family interview. As a little girl she appeared in the surviving Horpács film."
+   ],
+   "refs": [
+    "S319",
+    "S331",
+    "S320",
+    "S318",
+    "S334"
+   ],
+   "parents": [
+    436,
+    428
+   ],
+   "partners": [
+    462
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mikszáth Edith",
+    "Mikszáth Edit",
+    "Cseney Ivánné"
+   ],
+   "media": [],
+   "section": "kun"
+  },
+  "462": {
+   "sex": "M",
+   "names": [
+    [
+     "Iván Cseney",
+     "",
+     [
+      "S319",
+      "S334"
+     ]
+    ],
+    [
+     "vitéz Cseney Iván",
+     "Spelling in the cited record.",
+     [
+      "S313"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1894",
+    "Death · 1968",
+    "Colonel"
+   ],
+   "notes": [
+    "The interview identifies the colonel and Edith as the parents of the speaker. His inscription appears beside that of his mother-in-law, Mrs Albert Mikszáth."
+   ],
+   "refs": [
+    "S319",
+    "S334",
+    "S313"
+   ],
+   "parents": [],
+   "partners": [
+    461
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Cseney Iván",
+    "Cseney vitéz Iván"
+   ],
+   "media": [
+    161
+   ],
+   "section": "kun"
+  },
+  "463": {
+   "sex": "F",
+   "names": [
+    [
+     "Kornélia Mauks",
+     "",
+     [
+      "S331"
+     ]
+    ],
+    [
+     "farkasfalvi Mauks Kornélia",
+     "Spelling in the cited record.",
+     [
+      "S331"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The Horpács inscription identifies her as Ilona’s older sister. Their father is recorded here only for Ilona."
+   ],
+   "refs": [
+    "S331"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     438,
+     "Sister"
+    ]
+   ],
+   "queries": [
+    "Mauks Kornélia",
+    "Mauks farkasfalvi Kornélia"
+   ],
+   "media": [
+    164
+   ],
+   "section": "kun"
   }
  },
  "sources": {
@@ -23366,6 +25374,192 @@ window.familyArchive = {
     "archive/kozma-28242.json",
     "archive/kozma-28243.json",
     "https://database.budapestjewishcemetery.com/"
+   ]
+  ],
+  "S308": [
+   "Béla Kempelen, Magyar nemes családok, Kun (kozmai), text and family chart",
+   [
+    "https://csaladkutatas.hu/kiadvanyok/genealogia-alapmuvek/Kempelen_Magyar-nemes-csaladok/k_kia-kzzxw.html#Heading9954"
+   ]
+  ],
+  "S309": [
+   "Nová šlechta, Kun de Kozma, grant of 9 February 1899",
+   [
+    "https://www.novanobilitas.eu/rod/kun-de-kozma"
+   ]
+  ],
+  "S310": [
+   "József Gerő, A magyar királyi belügyminiszter által igazolt nemesek 1867–1937, Kun (kozmai), 155871/1917",
+   [
+    "https://www.nobilitas.hu/wp-content/uploads/2024/06/Gero_Jozsef_A_magyar_kiralyi_belugyminiszter_altal_igazolt_nemesek_1867-1937.pdf#page=215"
+   ]
+  ],
+  "S311": [
+   "Felsőmagyarországi Hírlap, 3 July 1917, p. 2, Frigyes Kun",
+   [
+    "https://epa.oszk.hu/03500/03581/01855/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_50.pdf#page=2"
+   ]
+  ],
+  "S312": [
+   "National Széchényi Library, Fotótér, Kozmai Kun Béla képmása, portrait, reverse and biographical form",
+   [
+    "https://fototer.oszk.hu/torteneti-fenykepek/kozmai-kun-bela-kepmasa/"
+   ]
+  ],
+  "S313": [
+   "Necropolium, kozmai Kun Béla, biography and photograph of the family grave, Fiumei Road 11-1-21",
+   [
+    "https://necropolium.grgtth.com/szemelyek/kun-bela-kozmai"
+   ]
+  ],
+  "S314": [
+   "Felsőmagyarországi Hírlap, 22 September 1934, p. 2, Dr. Béla Kun, son of Frigyes",
+   [
+    "https://epa.oszk.hu/03500/03581/02211/pdf/EPA03581_felsomagyarorszagi_hirlap_1934_36.pdf#page=2"
+   ]
+  ],
+  "S315": [
+   "Felsőmagyarországi Hírlap, 5 February 1938, p. 2, Viktor Kun",
+   [
+    "https://epa.oszk.hu/03500/03581/02344/pdf/EPA03581_felsomagyarorszagi_hirlap_1938_06.pdf#page=2"
+   ]
+  ],
+  "S316": [
+   "Zemplén, 13 February 1938, p. 4, Viktor Kun, son of Frigyes",
+   [
+    "https://epa.oszk.hu/04700/04772/03835/pdf/EPA04772_zemplen_1938_07.pdf#page=4"
+   ]
+  ],
+  "S317": [
+   "Béla Sipos, A Schulek (felvidéki) család története és családfája, pp. 71–74, H3, I2, J2 and notes 181–182",
+   [
+    "https://mek.oszk.hu/22700/22769/22769.pdf#page=73"
+   ]
+  ],
+  "S318": [
+   "Margit Méreiné Juhász, Mikszáth Kálmán szellemi és tárgyi hagyatéka, 1963, p. 11, footnote on the wedding of Albert and Anna",
+   [
+    "https://real-eod.mtak.hu/152/1/KIADV_031.pdf#page=13"
+   ]
+  ],
+  "S319": [
+   "Szemeretelep, interview with a grandson of Albert Mikszáth and Anna Kun",
+   [
+    "https://szemeretelep.hu/beszelgetes-mikszath-cseney-kalmannal-az-iro-dedunokajaval/"
+   ]
+  ],
+  "S320": [
+   "Felvidék.ma, 1 March 2021, Mikszáth family photograph and account of the Horpács film",
+   [
+    "https://felvidek.ma/2021/03/01/digitalizaltak-a-mikszath-utodokrol-szolo-kisfilmet/"
+   ]
+  ],
+  "S321": [
+   "József Estók, Szöllősy Oszkár, Börtönügyi Szemle 2010/4, pp. 87–92, family, portrait and burial",
+   [
+    "https://bv.gov.hu/sites/default/files/B%C3%B6rt%C3%B6n%C3%BCgyi%20Szemle%202010_4.pdf#page=87"
+   ]
+  ],
+  "S322": [
+   "Hungarian Prison Service, Prison Museum, Oszkár Szőllősy and photograph of the family memorial",
+   [
+    "https://bv.gov.hu/hu/hirek/bortonmuzeum/7786"
+   ]
+  ],
+  "S323": [
+   "Irodalomtörténet 25, 1936, nos. 5–6, p. 186, Szöllősy Oszkár",
+   [
+    "https://www.epa.hu/02500/02518/00094/pdf/EPA02518_irodalomtortenet_1936_05-06.pdf#page=48"
+   ]
+  ],
+  "S324": [
+   "Budapesti Napló, 21 June 1904, p. 8, funeral of Gyula Szöllösy",
+   [
+    "https://epa.oszk.hu/04300/04337/01947/pdf/EPA04337_budapesti_naplo_1904_171.pdf#page=8"
+   ]
+  ],
+  "S325": [
+   "Zemplén, 21 June 1904, p. 4, Szegi steam mill, notice dated 12 June",
+   [
+    "https://epa.oszk.hu/04700/04772/01489/pdf/EPA04772_zemplen_1904_066.pdf#page=4"
+   ]
+  ],
+  "S326": [
+   "Hungarian National Archives, Hajdú-Bihar, p. 173, XXXIII.18.b, Debrecen civil marriage duplicates, 1895–1980",
+   [
+    "https://mnl.gov.hu/download/file/fid/608031#page=2"
+   ]
+  ],
+  "S327": [
+   "János Juhász Dósa, Mikszáth Kálmán elfeledett fiai és mások, Ma7",
+   [
+    "https://ma7.sk/irodalom/mikszath-kalman-elfeledett-fiai-es-masok"
+   ]
+  ],
+  "S328": [
+   "National Geographic Hungary, Mikszáth Kálmán különös házasságai, 18 August 2003",
+   [
+    "https://ng.24.hu/kultura/2003/08/18/mikszath_kalman_kulonos_hazassagai/"
+   ]
+  ],
+  "S329": [
+   "Mikszáth Kálmán Emlékház, Horpács, biographical chronology",
+   [
+    "https://mire.hu/en/node/161"
+   ]
+  ],
+  "S330": [
+   "Gödöllő City Library, Kálmán Mikszáth, family and career",
+   [
+    "https://www.gvkik.hu/wiki/index.php/Miksz%C3%A1th_K%C3%A1lm%C3%A1n"
+   ]
+  ],
+  "S331": [
+   "Károly Csáky, A Mikszáth-család horpácsi emlékei, 25 January 2017, photographs and transcriptions of the Horpács memorials",
+   [
+    "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/"
+   ]
+  ],
+  "S332": [
+   "FamilySearch K2MX-QT6, Kálmán László Mikszáth, compiled tree and civil registration references",
+   [
+    "https://ancestors.familysearch.org/en/K2MX-QT6/k%C3%A1lm%C3%A1n-l%C3%A1szl%C3%B3-miksz%C3%A1th-1885-1950"
+   ]
+  ],
+  "S333": [
+   "J. Zoltán Tóth, Emlékezés Földes Bélára (1848–1945), Hungarian Academy of Sciences repository",
+   [
+    "https://real.mtak.hu/215779/1/F%C3%B6ldes_B%C3%A9la_MTA_T%C3%B3th_J_Zolt%C3%A1n.pdf"
+   ]
+  ],
+  "S334": [
+   "Felvidék.ma, 16 January 2026, Szklabonya commemoration and the household of Edit Mikszáth",
+   [
+    "https://felvidek.ma/2026/01/16/a-legirobb-irora-mikszath-kalmanra-emlekeztek-szklabonyan/"
+   ]
+  ],
+  "S335": [
+   "I. Gábor Kovács, Jewish university professors in Hungary during the Holocaust, Múlt és Jövő, p. 94",
+   [
+    "https://multesjovo.hu/wp-content/uploads/aitfiles/f/i/file_43_21.pdf#page=4"
+   ]
+  ],
+  "S336": [
+   "Miklós Konrád, Sportélet, polgárosodás és antiszemitizmus Magyarországon, 1867–1914, Történelmi Szemle, 2023, p. 141",
+   [
+    "https://real-j.mtak.hu/25666/1/TSZ_2023-1_KONYV.pdf#page=141"
+   ]
+  ],
+  "S337": [
+   "Bíborka Horváth, Földes Béla, Bűnözésföldrajzi Közlemények, October 2024, pp. 28–29",
+   [
+    "https://real-j.mtak.hu/28387/2/BFK_2024_3-4.pdf#page=29"
+   ]
+  ],
+  "S338": [
+   "Magyarország a XX. században, economics 1900–1919, portrait of Béla Földes, Hungarian Electronic Library",
+   [
+    "https://mek.oszk.hu/02100/02185/html/1203.html"
    ]
   ]
  },
@@ -25852,6 +28046,302 @@ window.familyArchive = {
    "credit": "Debreczeni Független Ujság · National Széchényi Library",
    "url": "https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3",
    "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/kun-bela-portrait.jpg",
+   "title": "Dr. Béla Kun, born Béla Kohn",
+   "date": "1926–1927",
+   "caption": "The library dates the portrait to 1926–27. His accompanying form gives Sátoraljaújhely and 24 April 1861.",
+   "ids": [
+    23
+   ],
+   "credit": "OSZK Kézirattár · Strelisky branch, Budapest · no. 15283",
+   "url": "https://fototer.oszk.hu/torteneti-fenykepek/kozmai-kun-bela-kepmasa/",
+   "license": "Reuse with credit to OSZK Kézirattár"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-bela-verso.jpg",
+   "title": "The reverse of Béla Kun’s portrait",
+   "date": "Printed 1917",
+   "caption": "The studio card carries the number 15283. The printed year differs from the catalogue date of the portrait.",
+   "ids": [
+    23
+   ],
+   "credit": "OSZK Kézirattár · Strelisky branch, Budapest · no. 15283",
+   "url": "https://fototer.oszk.hu/torteneti-fenykepek/kozmai-kun-bela-kepmasa/",
+   "license": "Reuse with credit to OSZK Kézirattár"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/szollosy-oszkar.png",
+   "title": "Dr. Oszkár Szöllősy",
+   "date": "Undated",
+   "caption": "The author of Magyar börtönügy. His biographer names his parents Gyula and Amália, his siblings Alice and Aurél and his uncle Arthur.",
+   "ids": [
+    26
+   ],
+   "credit": "József Estók · Börtönügyi Szemle 2010/4, p. 87",
+   "url": "https://bv.gov.hu/sites/default/files/B%C3%B6rt%C3%B6n%C3%BCgyi%20Szemle%202010_4.pdf#page=87",
+   "license": "Historical portrait reproduced in the biographical study"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/foldes-bela.jpg",
+   "title": "Béla Földes, born Béla Weisz",
+   "date": "Undated",
+   "caption": "The economist used the surname Földes from 1881. His daughter Lívia married Kálmán Mikszáth Jr.",
+   "ids": [
+    456
+   ],
+   "credit": "Magyarország a XX. században · Hungarian Electronic Library",
+   "url": "https://mek.oszk.hu/02100/02185/html/1203.html",
+   "license": "Historical portrait reproduced in the encyclopedia"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/kun-anna-mikszath.jpg",
+   "title": "Anna Kun and Albert Mikszáth with the family",
+   "date": "Undated",
+   "caption": "The published caption identifies Anna Kun and Albert Mikszáth at left, Ilona Mauks in the middle and Kálmán Mikszáth Jr., Lívia Földes and their son Antal at right.",
+   "ids": [
+    428,
+    436,
+    438,
+    439,
+    441,
+    442
+   ],
+   "credit": "NOOL · reproduced by Felvidék.ma, 1 March 2021",
+   "url": "https://felvidek.ma/2021/03/01/digitalizaltak-a-mikszath-utodokrol-szolo-kisfilmet/",
+   "license": "Historical group photograph reproduced with source attribution"
+  },
+  {
+   "kind": "Portrait",
+   "file": "archive/images/mikszath-brothers.jpg",
+   "title": "Albert and Kálmán Mikszáth as boys",
+   "date": "Undated",
+   "caption": "The brothers appear beside a photograph of the bust of their mother Ilona Mauks at Horpács.",
+   "ids": [
+    436,
+    439,
+    438
+   ],
+   "credit": "Felvidék.ma · Károly Csáky, 25 January 2017 · original composite",
+   "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+   "license": "Historical photograph and sculpture view as published"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-kozmai.jpg",
+   "title": "Three generations of the Kun family",
+   "date": "Family chart",
+   "caption": "Kempelen gives the wedding of Frigyes and Ottilia, three sons and five grandchildren. The labels Annuska and Ilonka belong to Béla’s daughters.",
+   "ids": [
+    17,
+    16,
+    22,
+    23,
+    24,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433
+   ],
+   "credit": "Béla Kempelen · Magyar nemes családok · Kun (kozmai)",
+   "url": "https://csaladkutatas.hu/kiadvanyok/genealogia-alapmuvek/Kempelen_Magyar-nemes-csaladok/k_kia-kzzxw.html#Heading9954",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/kun-fiumei.jpg",
+   "title": "The Kun family memorial",
+   "date": "Undated",
+   "caption": "The stone at right names two generations of Béla Kun. The left names Mrs Béla Kun, Colonel Iván Cseney and Mrs Albert Mikszáth. The cemetery reference is 11-1-21.",
+   "ids": [
+    23,
+    427,
+    428,
+    429,
+    462
+   ],
+   "credit": "Necropolium · Fiumei Road Cemetery, Budapest",
+   "url": "https://necropolium.grgtth.com/szemelyek/kun-bela-kozmai",
+   "license": "Photograph credited to Necropolium"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/szollosy-fiumei.jpg",
+   "title": "Gyula Szöllősy, Amália Barna and Oszkár",
+   "date": "Undated",
+   "caption": "The Gerenday firm made the memorial. The inscription gives Amália’s birth and married names. A figure partly obscures her birth date.",
+   "ids": [
+    18,
+    19,
+    26
+   ],
+   "credit": "Hungarian Prison Service · Prison Museum",
+   "url": "https://bv.gov.hu/hu/hirek/bortonmuzeum/7786",
+   "license": "Photograph credited to the Prison Museum"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-bortonugy.jpg",
+   "title": "Oszkár’s book on the Hungarian prison system",
+   "date": "1929",
+   "caption": "Title page of A magyar börtönügy, published in Budapest.",
+   "ids": [
+    26
+   ],
+   "credit": "Hungarian Prison Service · Prison Museum",
+   "url": "https://bv.gov.hu/hu/hirek/bortonmuzeum/7786",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/mikszath-horpacs.jpg",
+   "title": "Mauks and Mikszáth memorials in Horpács",
+   "date": "Published 2017",
+   "caption": "The plaque identifies Ilona and her sister Kornélia. Below are Kálmán Jr. and Lívia. The original marker for little János was moved here after his reburial in Budapest.",
+   "ids": [
+    438,
+    463,
+    439,
+    441,
+    440,
+    442
+   ],
+   "credit": "Károly Csáky · Felvidék.ma, 25 January 2017",
+   "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+   "license": "Photographs credited to Károly Csáky"
+  },
+  {
+   "kind": "Place",
+   "file": "archive/images/mikszath-antal.jpg",
+   "title": "Dr. Antal Mikszáth at Horpács",
+   "date": "Published 2017",
+   "caption": "The marker gives the years 1914–1975 for the son of Kálmán Jr. and Lívia.",
+   "ids": [
+    442
+   ],
+   "credit": "Károly Csáky · Felvidék.ma, 25 January 2017",
+   "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+   "license": "Photograph credited to Károly Csáky"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-rhorer-schulek.jpg",
+   "title": "The Kun and Schulek marriages",
+   "date": "1891 and 1921",
+   "caption": "The genealogy names Ilona’s parents and records the change from Schulek to Sulyok in 1945.",
+   "ids": [
+    23,
+    427,
+    430,
+    434
+   ],
+   "credit": "Béla Sipos · A Schulek (felvidéki) család története és családfája, p. 73",
+   "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=73",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-gyula-1904.jpg",
+   "title": "Gyula’s funeral in Budapest",
+   "date": "21 June 1904",
+   "caption": "The report names Oszkár as his son and sculptor Béla Gerenday as his son-in-law.",
+   "ids": [
+    18,
+    26
+   ],
+   "credit": "Budapesti Napló · p. 8 · OSZK EPA",
+   "url": "https://epa.oszk.hu/04300/04337/01947/pdf/EPA04337_budapesti_naplo_1904_171.pdf#page=8",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szegi-1904.jpg",
+   "title": "Gyula and Arthur in the Szegi steam mill accounts",
+   "date": "21 June 1904",
+   "caption": "The brothers appear among the liquidators in accounts dated 12 June. The publication followed Gyula’s death.",
+   "ids": [
+    18,
+    3
+   ],
+   "credit": "Zemplén · p. 4 · OSZK EPA",
+   "url": "https://epa.oszk.hu/04700/04772/01489/pdf/EPA04772_zemplen_1904_066.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-frigyes-1917.jpg",
+   "title": "Frigyes Kun and the charities he led",
+   "date": "3 July 1917",
+   "caption": "The bank director died in Budapest on 27 June. The report remembers his work with a Jewish soup kitchen and clothing charity.",
+   "ids": [
+    17
+   ],
+   "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+   "url": "https://epa.oszk.hu/03500/03581/01855/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_50.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-bela-1934.jpg",
+   "title": "Dr. Béla Kun, son of Frigyes",
+   "date": "22 September 1934",
+   "caption": "The newspaper identifies the retired justice official as a native of Sátoraljaújhely and names his father.",
+   "ids": [
+    23,
+    17
+   ],
+   "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+   "url": "https://epa.oszk.hu/03500/03581/02211/pdf/EPA03581_felsomagyarorszagi_hirlap_1934_36.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-viktor-1938.jpg",
+   "title": "Viktor Kun’s railway career",
+   "date": "5 February 1938",
+   "caption": "The former director in Miskolc died in Budapest on 2 February. The notice mentions burial at Kerepesi Road.",
+   "ids": [
+    22
+   ],
+   "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+   "url": "https://epa.oszk.hu/03500/03581/02344/pdf/EPA03581_felsomagyarorszagi_hirlap_1938_06.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-viktor-frigyes.jpg",
+   "title": "Viktor Kun, son of Frigyes",
+   "date": "13 February 1938",
+   "caption": "Zemplén identifies the retired railway director as the son of the late Sátoraljaújhely bank director.",
+   "ids": [
+    22,
+    17
+   ],
+   "credit": "Zemplén · p. 4 · OSZK EPA",
+   "url": "https://epa.oszk.hu/04700/04772/03835/pdf/EPA04772_zemplen_1938_07.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-oszkar-1936.jpg",
+   "title": "The date of Oszkár’s death",
+   "date": "1936",
+   "caption": "The notice gives Budapest, 2 June 1936. The biography dates his burial to 4 June.",
+   "ids": [
+    26
+   ],
+   "credit": "Irodalomtörténet · nos. 5–6, p. 186 · OSZK EPA",
+   "url": "https://www.epa.hu/02500/02518/00094/pdf/EPA02518_irodalomtortenet_1936_05-06.pdf#page=48",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -26237,6 +28727,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    455
+   ]
+  },
+  {
+   "ids": [
     270
    ]
   },
@@ -26357,6 +28852,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    453,
+    454
+   ],
+   "union": "Married 1852",
+   "place": "",
+   "date": "1852",
+   "family": 179
+  },
+  {
+   "ids": [
     139,
     140
    ],
@@ -26417,6 +28922,31 @@ window.familyArchive = {
   },
   {
    "ids": [
+    444,
+    445
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 175
+  },
+  {
+   "ids": [
+    448
+   ]
+  },
+  {
+   "ids": [
+    459,
+    460
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 182
+  },
+  {
+   "ids": [
     113,
     112
    ],
@@ -26437,6 +28967,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    451,
+    452
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 178
+  },
+  {
+   "ids": [
     28,
     29
    ],
@@ -26444,6 +28984,16 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 11
+  },
+  {
+   "ids": [
+    17,
+    16
+   ],
+   "union": "Married 27 July 1858",
+   "place": "",
+   "date": "27 July 1858",
+   "family": 9
   },
   {
    "ids": [
@@ -26489,16 +29039,6 @@ window.familyArchive = {
    "ids": [
     36
    ]
-  },
-  {
-   "ids": [
-    18,
-    19
-   ],
-   "union": "Married · date unknown",
-   "place": "",
-   "date": "",
-   "family": 10
   },
   {
    "ids": [
@@ -26559,6 +29099,16 @@ window.familyArchive = {
    "ids": [
     318
    ]
+  },
+  {
+   "ids": [
+    18,
+    19
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 10
   },
   {
    "ids": [
@@ -26637,6 +29187,31 @@ window.familyArchive = {
   },
   {
    "ids": [
+    437,
+    438
+   ],
+   "union": "Married 13 July 1873 · Pest · remarried 31 December 1882 · Mohora",
+   "place": "Pest, Hungary",
+   "date": "13 July 1873",
+   "family": 173
+  },
+  {
+   "ids": [
+    446
+   ]
+  },
+  {
+   "ids": [
+    447
+   ]
+  },
+  {
+   "ids": [
+    463
+   ]
+  },
+  {
+   "ids": [
     3,
     13
    ],
@@ -26644,6 +29219,21 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 8
+  },
+  {
+   "ids": [
+    456,
+    457
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 181
+  },
+  {
+   "ids": [
+    21
+   ]
   },
   {
    "ids": [
@@ -26824,6 +29414,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    449,
+    450
+   ],
+   "union": "Married 22 February 1890",
+   "place": "",
+   "date": "22 February 1890",
+   "family": 177
+  },
+  {
+   "ids": [
     212,
     213
    ],
@@ -26868,6 +29468,11 @@ window.familyArchive = {
    "date": "",
    "family": 150,
    "parentsOnly": true
+  },
+  {
+   "ids": [
+    22
+   ]
   },
   {
    "ids": [
@@ -27002,6 +29607,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    23,
+    427
+   ],
+   "union": "Married 1891",
+   "place": "",
+   "date": "1891",
+   "family": 170
+  },
+  {
+   "ids": [
     9,
     75
    ],
@@ -27048,13 +29663,13 @@ window.familyArchive = {
   },
   {
    "ids": [
-    17,
-    16
+    24,
+    431
    ],
-   "union": "Married · date unknown",
+   "union": "Married 1895",
    "place": "",
-   "date": "",
-   "family": 9
+   "date": "1895",
+   "family": 171
   },
   {
    "ids": [
@@ -27065,11 +29680,6 @@ window.familyArchive = {
    "place": "Szolnok",
    "date": "10 November 1889",
    "family": 88
-  },
-  {
-   "ids": [
-    21
-   ]
   },
   {
    "ids": [
@@ -27252,6 +29862,11 @@ window.familyArchive = {
    "place": "",
    "date": "7 January 1902",
    "family": 57
+  },
+  {
+   "ids": [
+    443
+   ]
   },
   {
    "ids": [
@@ -27560,6 +30175,21 @@ window.familyArchive = {
   },
   {
    "ids": [
+    439,
+    441
+   ],
+   "union": "Married 1913",
+   "place": "",
+   "date": "1913",
+   "family": 174
+  },
+  {
+   "ids": [
+    458
+   ]
+  },
+  {
+   "ids": [
     379,
     380
    ],
@@ -27567,6 +30197,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 159
+  },
+  {
+   "ids": [
+    440
+   ]
   },
   {
    "ids": [
@@ -27605,18 +30240,13 @@ window.familyArchive = {
   },
   {
    "ids": [
-    22
-   ]
-  },
-  {
-   "ids": [
-    23
-   ]
-  },
-  {
-   "ids": [
-    24
-   ]
+    436,
+    428
+   ],
+   "union": "Married 28 April 1913",
+   "place": "",
+   "date": "28 April 1913",
+   "family": 183
   },
   {
    "ids": [
@@ -27745,6 +30375,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    434,
+    430
+   ],
+   "union": "Married 1921",
+   "place": "",
+   "date": "1921",
+   "family": 172
+  },
+  {
+   "ids": [
     128
    ]
   },
@@ -27755,7 +30395,27 @@ window.familyArchive = {
   },
   {
    "ids": [
+    429
+   ]
+  },
+  {
+   "ids": [
+    462,
+    461
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 184
+  },
+  {
+   "ids": [
     333
+   ]
+  },
+  {
+   "ids": [
+    432
    ]
   },
   {
@@ -27776,6 +30436,11 @@ window.familyArchive = {
   {
    "ids": [
     216
+   ]
+  },
+  {
+   "ids": [
+    433
    ]
   },
   {
@@ -27935,6 +30600,11 @@ window.familyArchive = {
   },
   {
    "ids": [
+    442
+   ]
+  },
+  {
+   "ids": [
     390,
     389,
     391
@@ -28001,6 +30671,11 @@ window.familyArchive = {
   {
    "ids": [
     166
+   ]
+  },
+  {
+   "ids": [
+    435
    ]
   },
   {
@@ -29148,6 +31823,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1820,
+    4,
+    21
+   ],
+   "date": "21 April 1820",
+   "kind": "Birth",
+   "ids": [
+    453
+   ],
+   "place": "Kükemező",
+   "group": null
+  },
+  {
+   "key": [
     1822,
     4,
     25
@@ -29274,6 +31963,34 @@ window.familyArchive = {
   },
   {
    "key": [
+    1834,
+    6,
+    6
+   ],
+   "date": "6 June 1834",
+   "kind": "Birth",
+   "ids": [
+    17
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1835,
+    9,
+    4
+   ],
+   "date": "4 September 1835",
+   "kind": "Birth",
+   "ids": [
+    454
+   ],
+   "place": "Nyíregyháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1835,
     12,
     16
@@ -29344,6 +32061,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1842,
+    5,
+    23
+   ],
+   "date": "23 May 1842",
+   "kind": "Birth",
+   "ids": [
+    18
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1846,
     0,
     0
@@ -29386,6 +32117,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1847,
+    1,
+    16
+   ],
+   "date": "16 January 1847",
+   "kind": "Birth",
+   "ids": [
+    437
+   ],
+   "place": "Szklabonya (Sklabiná), Hungary, now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
     1848,
     0,
     0
@@ -29396,6 +32141,20 @@ window.familyArchive = {
     3
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1848,
+    9,
+    25
+   ],
+   "date": "25 September 1848",
+   "kind": "Birth",
+   "ids": [
+    456
+   ],
+   "place": "Lugos (Lugoj), now Romania",
    "group": null
   },
   {
@@ -29471,6 +32230,21 @@ window.familyArchive = {
   {
    "key": [
     1852,
+    0,
+    0
+   ],
+   "date": "1852",
+   "kind": "Marriage",
+   "ids": [
+    453,
+    454
+   ],
+   "place": "",
+   "group": 179
+  },
+  {
+   "key": [
+    1852,
     6,
     2
    ],
@@ -29480,6 +32254,20 @@ window.familyArchive = {
     138
    ],
    "place": "Kürtös, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1853,
+    8,
+    18
+   ],
+   "date": "18 August 1853",
+   "kind": "Birth",
+   "ids": [
+    438
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -29545,6 +32333,20 @@ window.familyArchive = {
     0
    ],
    "date": "1855",
+   "kind": "Birth",
+   "ids": [
+    449
+   ],
+   "place": "Eperjes (Prešov), now Slovakia",
+   "group": null
+  },
+  {
+   "key": [
+    1855,
+    0,
+    0
+   ],
+   "date": "1855",
    "kind": "Marriage",
    "ids": [
     230,
@@ -29566,6 +32368,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": null
+  },
+  {
+   "key": [
+    1858,
+    7,
+    27
+   ],
+   "date": "27 July 1858",
+   "kind": "Marriage",
+   "ids": [
+    17,
+    16
+   ],
+   "place": "",
+   "group": 9
   },
   {
    "key": [
@@ -29595,6 +32412,20 @@ window.familyArchive = {
    ],
    "place": "Sátoraljaújhely, Hungary",
    "group": 48
+  },
+  {
+   "key": [
+    1859,
+    7,
+    27
+   ],
+   "date": "27 July 1859",
+   "kind": "Birth",
+   "ids": [
+    22
+   ],
+   "place": "Sátoraljaújhely, Hungary",
+   "group": null
   },
   {
    "key": [
@@ -29664,6 +32495,20 @@ window.familyArchive = {
     237
    ],
    "place": "Érsekcsanád",
+   "group": null
+  },
+  {
+   "key": [
+    1861,
+    4,
+    24
+   ],
+   "date": "24 April 1861",
+   "kind": "Birth",
+   "ids": [
+    23
+   ],
+   "place": "Sátoraljaújhely, Hungary",
    "group": null
   },
   {
@@ -29748,6 +32593,20 @@ window.familyArchive = {
     215
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1863,
+    5,
+    5
+   ],
+   "date": "5 May 1863",
+   "kind": "Birth",
+   "ids": [
+    24
+   ],
+   "place": "Sátoraljaújhely, Hungary",
    "group": null
   },
   {
@@ -29920,6 +32779,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1869,
+    0,
+    0
+   ],
+   "date": "1869",
+   "kind": "Birth",
+   "ids": [
+    450
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1871,
     0,
     0
@@ -29973,6 +32846,20 @@ window.familyArchive = {
     120
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1872,
+    0,
+    0
+   ],
+   "date": "1872",
+   "kind": "Birth",
+   "ids": [
+    427
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -30033,6 +32920,21 @@ window.familyArchive = {
   },
   {
    "key": [
+    1873,
+    7,
+    13
+   ],
+   "date": "13 July 1873",
+   "kind": "Marriage",
+   "ids": [
+    437,
+    438
+   ],
+   "place": "Pest, Hungary",
+   "group": 173
+  },
+  {
+   "key": [
     1874,
     0,
     0
@@ -30040,7 +32942,7 @@ window.familyArchive = {
    "date": "1874",
    "kind": "Birth",
    "ids": [
-    26
+    443
    ],
    "place": "",
    "group": null
@@ -30057,6 +32959,20 @@ window.familyArchive = {
     230
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1874,
+    2,
+    24
+   ],
+   "date": "24 February 1874",
+   "kind": "Birth",
+   "ids": [
+    26
+   ],
+   "place": "Sátoraljaújhely, Hungary",
    "group": null
   },
   {
@@ -30258,6 +33174,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1881,
+    0,
+    0
+   ],
+   "date": "1881",
+   "kind": "Surname change from Weisz to Földes",
+   "ids": [
+    456
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1882,
     0,
     0
@@ -30325,6 +33255,21 @@ window.familyArchive = {
    ],
    "place": "Bükkösd, Hungary",
    "group": null
+  },
+  {
+   "key": [
+    1882,
+    12,
+    31
+   ],
+   "date": "31 December 1882",
+   "kind": "Marriage",
+   "ids": [
+    437,
+    438
+   ],
+   "place": "Mohora, Hungary",
+   "group": 173
   },
   {
    "key": [
@@ -30496,6 +33441,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1885,
+    0,
+    0
+   ],
+   "date": "1885",
+   "kind": "Birth",
+   "ids": [
+    439
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1886,
     0,
     0
@@ -30520,6 +33479,20 @@ window.familyArchive = {
     31
    ],
    "place": "Nyírbátor, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1886,
+    5,
+    12
+   ],
+   "date": "12 May 1886",
+   "kind": "Birth",
+   "ids": [
+    440
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -30632,6 +33605,20 @@ window.familyArchive = {
     219
    ],
    "place": "Piszke",
+   "group": null
+  },
+  {
+   "key": [
+    1889,
+    0,
+    0
+   ],
+   "date": "1889",
+   "kind": "Birth",
+   "ids": [
+    436
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -30778,6 +33765,21 @@ window.familyArchive = {
   {
    "key": [
     1890,
+    2,
+    22
+   ],
+   "date": "22 February 1890",
+   "kind": "Marriage",
+   "ids": [
+    449,
+    450
+   ],
+   "place": "",
+   "group": 177
+  },
+  {
+   "key": [
+    1890,
     3,
     10
    ],
@@ -30785,6 +33787,20 @@ window.familyArchive = {
    "kind": "Birth",
    "ids": [
     361
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    4,
+    22
+   ],
+   "date": "22 April 1890",
+   "kind": "Death",
+   "ids": [
+    440
    ],
    "place": "",
    "group": null
@@ -30801,6 +33817,20 @@ window.familyArchive = {
     227
    ],
    "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
+    10,
+    27
+   ],
+   "date": "27 October 1890",
+   "kind": "Death",
+   "ids": [
+    19
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -30862,6 +33892,21 @@ window.familyArchive = {
   {
    "key": [
     1891,
+    0,
+    0
+   ],
+   "date": "1891",
+   "kind": "Marriage",
+   "ids": [
+    23,
+    427
+   ],
+   "place": "",
+   "group": 170
+  },
+  {
+   "key": [
+    1891,
     7,
     22
    ],
@@ -30918,6 +33963,20 @@ window.familyArchive = {
   {
    "key": [
     1892,
+    1,
+    21
+   ],
+   "date": "21 January 1892",
+   "kind": "Birth",
+   "ids": [
+    434
+   ],
+   "place": "Orosháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1892,
     10,
     29
    ],
@@ -30927,6 +33986,20 @@ window.familyArchive = {
     228
    ],
    "place": "Budapest",
+   "group": null
+  },
+  {
+   "key": [
+    1892,
+    12,
+    29
+   ],
+   "date": "29 December 1892",
+   "kind": "Birth",
+   "ids": [
+    428
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -30974,6 +34047,34 @@ window.familyArchive = {
   {
    "key": [
     1894,
+    0,
+    0
+   ],
+   "date": "1894",
+   "kind": "Birth",
+   "ids": [
+    429
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1894,
+    0,
+    0
+   ],
+   "date": "1894",
+   "kind": "Birth",
+   "ids": [
+    462
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1894,
     4,
     23
    ],
@@ -30997,6 +34098,35 @@ window.familyArchive = {
     333
    ],
    "place": "Szécskeresztúr, Zemplén, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1895,
+    0,
+    0
+   ],
+   "date": "1895",
+   "kind": "Marriage",
+   "ids": [
+    24,
+    431
+   ],
+   "place": "",
+   "group": 171
+  },
+  {
+   "key": [
+    1896,
+    0,
+    0
+   ],
+   "date": "1896",
+   "kind": "Birth",
+   "ids": [
+    432
+   ],
+   "place": "Miskolcz (Miskolc), Hungary",
    "group": null
   },
   {
@@ -31143,6 +34273,34 @@ window.familyArchive = {
   {
    "key": [
     1900,
+    0,
+    0
+   ],
+   "date": "1900",
+   "kind": "Birth",
+   "ids": [
+    433
+   ],
+   "place": "Miskolcz (Miskolc), Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
+    1,
+    12
+   ],
+   "date": "12 January 1900",
+   "kind": "Birth",
+   "ids": [
+    430
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1900,
     5,
     21
    ],
@@ -31256,6 +34414,20 @@ window.familyArchive = {
   {
    "key": [
     1903,
+    1,
+    0
+   ],
+   "date": "January 1903",
+   "kind": "Death",
+   "ids": [
+    450
+   ],
+   "place": "Petrozsény (Petroșani), now Romania",
+   "group": null
+  },
+  {
+   "key": [
+    1903,
     11,
     10
    ],
@@ -31280,6 +34452,34 @@ window.familyArchive = {
     29
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1904,
+    6,
+    0
+   ],
+   "date": "June 1904",
+   "kind": "Death",
+   "ids": [
+    18
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1905,
+    12,
+    17
+   ],
+   "date": "17 December 1905",
+   "kind": "Death",
+   "ids": [
+    453
+   ],
+   "place": "Eperjes (Prešov), now Slovakia",
    "group": null
   },
   {
@@ -31372,6 +34572,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1909,
+    12,
+    16
+   ],
+   "date": "16 December 1909",
+   "kind": "Death",
+   "ids": [
+    454
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1910,
     0,
     0
@@ -31410,6 +34624,20 @@ window.familyArchive = {
     138
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1910,
+    5,
+    28
+   ],
+   "date": "28 May 1910",
+   "kind": "Death",
+   "ids": [
+    437
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -31530,6 +34758,21 @@ window.familyArchive = {
   {
    "key": [
     1913,
+    0,
+    0
+   ],
+   "date": "1913",
+   "kind": "Marriage",
+   "ids": [
+    439,
+    441
+   ],
+   "place": "",
+   "group": 174
+  },
+  {
+   "key": [
+    1913,
     1,
     18
    ],
@@ -31559,6 +34802,21 @@ window.familyArchive = {
   {
    "key": [
     1913,
+    4,
+    28
+   ],
+   "date": "28 April 1913",
+   "kind": "Marriage",
+   "ids": [
+    436,
+    428
+   ],
+   "place": "",
+   "group": 183
+  },
+  {
+   "key": [
+    1913,
     6,
     22
    ],
@@ -31580,6 +34838,20 @@ window.familyArchive = {
    "kind": "Surname change from Fried to Fejér",
    "ids": [
     2
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1914,
+    0,
+    0
+   ],
+   "date": "1914",
+   "kind": "Birth",
+   "ids": [
+    442
    ],
    "place": "",
    "group": null
@@ -31757,6 +35029,20 @@ window.familyArchive = {
   {
    "key": [
     1917,
+    6,
+    27
+   ],
+   "date": "27 June 1917",
+   "kind": "Death",
+   "ids": [
+    17
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1917,
     10,
     19
    ],
@@ -31784,6 +35070,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1918,
+    0,
+    0
+   ],
+   "date": "1918",
+   "kind": "Death",
+   "ids": [
+    429
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1919,
     1,
     11
@@ -31794,6 +35094,20 @@ window.familyArchive = {
     124
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1919,
+    9,
+    19
+   ],
+   "date": "19 September 1919",
+   "kind": "Death",
+   "ids": [
+    449
+   ],
+   "place": "Petrozsény (Petroșani), now Romania",
    "group": null
   },
   {
@@ -31898,6 +35212,35 @@ window.familyArchive = {
   {
    "key": [
     1921,
+    0,
+    0
+   ],
+   "date": "1921",
+   "kind": "Death",
+   "ids": [
+    436
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1921,
+    0,
+    0
+   ],
+   "date": "1921",
+   "kind": "Marriage",
+   "ids": [
+    434,
+    430
+   ],
+   "place": "",
+   "group": 172
+  },
+  {
+   "key": [
+    1921,
     2,
     10
    ],
@@ -31995,6 +35338,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1924,
+    8,
+    21
+   ],
+   "date": "21 August 1924",
+   "kind": "Birth",
+   "ids": [
+    435
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1925,
     0,
     0
@@ -32007,6 +35364,20 @@ window.familyArchive = {
    ],
    "place": "Manhattan, New York, USA",
    "group": 131
+  },
+  {
+   "key": [
+    1926,
+    0,
+    0
+   ],
+   "date": "1926",
+   "kind": "Death",
+   "ids": [
+    438
+   ],
+   "place": "",
+   "group": null
   },
   {
    "key": [
@@ -32123,6 +35494,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1934,
+    9,
+    19
+   ],
+   "date": "19 September 1934",
+   "kind": "Death",
+   "ids": [
+    23
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1935,
     12,
     1
@@ -32138,15 +35523,15 @@ window.familyArchive = {
   {
    "key": [
     1936,
-    0,
-    0
+    6,
+    2
    ],
-   "date": "1936",
+   "date": "2 June 1936",
    "kind": "Death",
    "ids": [
     26
    ],
-   "place": "",
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -32175,6 +35560,20 @@ window.familyArchive = {
     336
    ],
    "place": "Nyíregyháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1938,
+    2,
+    2
+   ],
+   "date": "2 February 1938",
+   "kind": "Death",
+   "ids": [
+    22
+   ],
+   "place": "Budapest, Hungary",
    "group": null
   },
   {
@@ -32684,6 +36083,34 @@ window.familyArchive = {
   {
    "key": [
     1945,
+    0,
+    0
+   ],
+   "date": "1945",
+   "kind": "Surname change from Schulek to Sulyok",
+   "ids": [
+    434
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1945,
+    1,
+    18
+   ],
+   "date": "18 January 1945",
+   "kind": "Death",
+   "ids": [
+    456
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1945,
     2,
     25
    ],
@@ -32726,6 +36153,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1950,
+    0,
+    0
+   ],
+   "date": "1950",
+   "kind": "Death",
+   "ids": [
+    439
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1955,
     0,
     0
@@ -32734,6 +36175,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     156
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1955,
+    0,
+    0
+   ],
+   "date": "1955",
+   "kind": "Death",
+   "ids": [
+    427
    ],
    "place": "",
    "group": null
@@ -32782,6 +36237,48 @@ window.familyArchive = {
   },
   {
    "key": [
+    1966,
+    5,
+    11
+   ],
+   "date": "11 May 1966",
+   "kind": "Death",
+   "ids": [
+    430
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1968,
+    0,
+    0
+   ],
+   "date": "1968",
+   "kind": "Death",
+   "ids": [
+    462
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1970,
+    0,
+    0
+   ],
+   "date": "1970",
+   "kind": "Death",
+   "ids": [
+    441
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1971,
     0,
     0
@@ -32810,6 +36307,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1971,
+    11,
+    26
+   ],
+   "date": "26 November 1971",
+   "kind": "Death",
+   "ids": [
+    434
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1972,
     3,
     24
@@ -32832,6 +36343,20 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     217
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1975,
+    0,
+    0
+   ],
+   "date": "1975",
+   "kind": "Death",
+   "ids": [
+    442
    ],
    "place": "",
    "group": null
@@ -32888,6 +36413,34 @@ window.familyArchive = {
    "kind": "Death",
    "ids": [
     5
+   ],
+   "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1996,
+    0,
+    0
+   ],
+   "date": "1996",
+   "kind": "Death",
+   "ids": [
+    428
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1996,
+    9,
+    29
+   ],
+   "date": "29 September 1996",
+   "kind": "Death",
+   "ids": [
+    435
    ],
    "place": "Budapest, Hungary",
    "group": null

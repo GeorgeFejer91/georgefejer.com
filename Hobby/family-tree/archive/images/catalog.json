@@ -2481,5 +2481,301 @@
     "credit": "Debreczeni Független Ujság · National Széchényi Library",
     "url": "https://epa.oszk.hu/05500/05563/06367/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1924_104.pdf#page=3",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/kun-bela-portrait.jpg",
+    "title": "Dr. Béla Kun, born Béla Kohn",
+    "date": "1926–1927",
+    "caption": "The library dates the portrait to 1926–27. His accompanying form gives Sátoraljaújhely and 24 April 1861.",
+    "ids": [
+      23
+    ],
+    "credit": "OSZK Kézirattár · Strelisky branch, Budapest · no. 15283",
+    "url": "https://fototer.oszk.hu/torteneti-fenykepek/kozmai-kun-bela-kepmasa/",
+    "license": "Reuse with credit to OSZK Kézirattár"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-bela-verso.jpg",
+    "title": "The reverse of Béla Kun’s portrait",
+    "date": "Printed 1917",
+    "caption": "The studio card carries the number 15283. The printed year differs from the catalogue date of the portrait.",
+    "ids": [
+      23
+    ],
+    "credit": "OSZK Kézirattár · Strelisky branch, Budapest · no. 15283",
+    "url": "https://fototer.oszk.hu/torteneti-fenykepek/kozmai-kun-bela-kepmasa/",
+    "license": "Reuse with credit to OSZK Kézirattár"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/szollosy-oszkar.png",
+    "title": "Dr. Oszkár Szöllősy",
+    "date": "Undated",
+    "caption": "The author of Magyar börtönügy. His biographer names his parents Gyula and Amália, his siblings Alice and Aurél and his uncle Arthur.",
+    "ids": [
+      26
+    ],
+    "credit": "József Estók · Börtönügyi Szemle 2010/4, p. 87",
+    "url": "https://bv.gov.hu/sites/default/files/B%C3%B6rt%C3%B6n%C3%BCgyi%20Szemle%202010_4.pdf#page=87",
+    "license": "Historical portrait reproduced in the biographical study"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/foldes-bela.jpg",
+    "title": "Béla Földes, born Béla Weisz",
+    "date": "Undated",
+    "caption": "The economist used the surname Földes from 1881. His daughter Lívia married Kálmán Mikszáth Jr.",
+    "ids": [
+      456
+    ],
+    "credit": "Magyarország a XX. században · Hungarian Electronic Library",
+    "url": "https://mek.oszk.hu/02100/02185/html/1203.html",
+    "license": "Historical portrait reproduced in the encyclopedia"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/kun-anna-mikszath.jpg",
+    "title": "Anna Kun and Albert Mikszáth with the family",
+    "date": "Undated",
+    "caption": "The published caption identifies Anna Kun and Albert Mikszáth at left, Ilona Mauks in the middle and Kálmán Mikszáth Jr., Lívia Földes and their son Antal at right.",
+    "ids": [
+      428,
+      436,
+      438,
+      439,
+      441,
+      442
+    ],
+    "credit": "NOOL · reproduced by Felvidék.ma, 1 March 2021",
+    "url": "https://felvidek.ma/2021/03/01/digitalizaltak-a-mikszath-utodokrol-szolo-kisfilmet/",
+    "license": "Historical group photograph reproduced with source attribution"
+  },
+  {
+    "kind": "Portrait",
+    "file": "archive/images/mikszath-brothers.jpg",
+    "title": "Albert and Kálmán Mikszáth as boys",
+    "date": "Undated",
+    "caption": "The brothers appear beside a photograph of the bust of their mother Ilona Mauks at Horpács.",
+    "ids": [
+      436,
+      439,
+      438
+    ],
+    "credit": "Felvidék.ma · Károly Csáky, 25 January 2017 · original composite",
+    "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+    "license": "Historical photograph and sculpture view as published"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-kozmai.jpg",
+    "title": "Three generations of the Kun family",
+    "date": "Family chart",
+    "caption": "Kempelen gives the wedding of Frigyes and Ottilia, three sons and five grandchildren. The labels Annuska and Ilonka belong to Béla’s daughters.",
+    "ids": [
+      17,
+      16,
+      22,
+      23,
+      24,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433
+    ],
+    "credit": "Béla Kempelen · Magyar nemes családok · Kun (kozmai)",
+    "url": "https://csaladkutatas.hu/kiadvanyok/genealogia-alapmuvek/Kempelen_Magyar-nemes-csaladok/k_kia-kzzxw.html#Heading9954",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/kun-fiumei.jpg",
+    "title": "The Kun family memorial",
+    "date": "Undated",
+    "caption": "The stone at right names two generations of Béla Kun. The left names Mrs Béla Kun, Colonel Iván Cseney and Mrs Albert Mikszáth. The cemetery reference is 11-1-21.",
+    "ids": [
+      23,
+      427,
+      428,
+      429,
+      462
+    ],
+    "credit": "Necropolium · Fiumei Road Cemetery, Budapest",
+    "url": "https://necropolium.grgtth.com/szemelyek/kun-bela-kozmai",
+    "license": "Photograph credited to Necropolium"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/szollosy-fiumei.jpg",
+    "title": "Gyula Szöllősy, Amália Barna and Oszkár",
+    "date": "Undated",
+    "caption": "The Gerenday firm made the memorial. The inscription gives Amália’s birth and married names. A figure partly obscures her birth date.",
+    "ids": [
+      18,
+      19,
+      26
+    ],
+    "credit": "Hungarian Prison Service · Prison Museum",
+    "url": "https://bv.gov.hu/hu/hirek/bortonmuzeum/7786",
+    "license": "Photograph credited to the Prison Museum"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-bortonugy.jpg",
+    "title": "Oszkár’s book on the Hungarian prison system",
+    "date": "1929",
+    "caption": "Title page of A magyar börtönügy, published in Budapest.",
+    "ids": [
+      26
+    ],
+    "credit": "Hungarian Prison Service · Prison Museum",
+    "url": "https://bv.gov.hu/hu/hirek/bortonmuzeum/7786",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/mikszath-horpacs.jpg",
+    "title": "Mauks and Mikszáth memorials in Horpács",
+    "date": "Published 2017",
+    "caption": "The plaque identifies Ilona and her sister Kornélia. Below are Kálmán Jr. and Lívia. The original marker for little János was moved here after his reburial in Budapest.",
+    "ids": [
+      438,
+      463,
+      439,
+      441,
+      440,
+      442
+    ],
+    "credit": "Károly Csáky · Felvidék.ma, 25 January 2017",
+    "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+    "license": "Photographs credited to Károly Csáky"
+  },
+  {
+    "kind": "Place",
+    "file": "archive/images/mikszath-antal.jpg",
+    "title": "Dr. Antal Mikszáth at Horpács",
+    "date": "Published 2017",
+    "caption": "The marker gives the years 1914–1975 for the son of Kálmán Jr. and Lívia.",
+    "ids": [
+      442
+    ],
+    "credit": "Károly Csáky · Felvidék.ma, 25 January 2017",
+    "url": "https://felvidek.ma/2017/01/25/a-mikszath-csalad-horpacsi-emlekei/",
+    "license": "Photograph credited to Károly Csáky"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-rhorer-schulek.jpg",
+    "title": "The Kun and Schulek marriages",
+    "date": "1891 and 1921",
+    "caption": "The genealogy names Ilona’s parents and records the change from Schulek to Sulyok in 1945.",
+    "ids": [
+      23,
+      427,
+      430,
+      434
+    ],
+    "credit": "Béla Sipos · A Schulek (felvidéki) család története és családfája, p. 73",
+    "url": "https://mek.oszk.hu/22700/22769/22769.pdf#page=73",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-gyula-1904.jpg",
+    "title": "Gyula’s funeral in Budapest",
+    "date": "21 June 1904",
+    "caption": "The report names Oszkár as his son and sculptor Béla Gerenday as his son-in-law.",
+    "ids": [
+      18,
+      26
+    ],
+    "credit": "Budapesti Napló · p. 8 · OSZK EPA",
+    "url": "https://epa.oszk.hu/04300/04337/01947/pdf/EPA04337_budapesti_naplo_1904_171.pdf#page=8",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szegi-1904.jpg",
+    "title": "Gyula and Arthur in the Szegi steam mill accounts",
+    "date": "21 June 1904",
+    "caption": "The brothers appear among the liquidators in accounts dated 12 June. The publication followed Gyula’s death.",
+    "ids": [
+      18,
+      3
+    ],
+    "credit": "Zemplén · p. 4 · OSZK EPA",
+    "url": "https://epa.oszk.hu/04700/04772/01489/pdf/EPA04772_zemplen_1904_066.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-frigyes-1917.jpg",
+    "title": "Frigyes Kun and the charities he led",
+    "date": "3 July 1917",
+    "caption": "The bank director died in Budapest on 27 June. The report remembers his work with a Jewish soup kitchen and clothing charity.",
+    "ids": [
+      17
+    ],
+    "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+    "url": "https://epa.oszk.hu/03500/03581/01855/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_50.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-bela-1934.jpg",
+    "title": "Dr. Béla Kun, son of Frigyes",
+    "date": "22 September 1934",
+    "caption": "The newspaper identifies the retired justice official as a native of Sátoraljaújhely and names his father.",
+    "ids": [
+      23,
+      17
+    ],
+    "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+    "url": "https://epa.oszk.hu/03500/03581/02211/pdf/EPA03581_felsomagyarorszagi_hirlap_1934_36.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-viktor-1938.jpg",
+    "title": "Viktor Kun’s railway career",
+    "date": "5 February 1938",
+    "caption": "The former director in Miskolc died in Budapest on 2 February. The notice mentions burial at Kerepesi Road.",
+    "ids": [
+      22
+    ],
+    "credit": "Felsőmagyarországi Hírlap · p. 2 · OSZK EPA",
+    "url": "https://epa.oszk.hu/03500/03581/02344/pdf/EPA03581_felsomagyarorszagi_hirlap_1938_06.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-viktor-frigyes.jpg",
+    "title": "Viktor Kun, son of Frigyes",
+    "date": "13 February 1938",
+    "caption": "Zemplén identifies the retired railway director as the son of the late Sátoraljaújhely bank director.",
+    "ids": [
+      22,
+      17
+    ],
+    "credit": "Zemplén · p. 4 · OSZK EPA",
+    "url": "https://epa.oszk.hu/04700/04772/03835/pdf/EPA04772_zemplen_1938_07.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-oszkar-1936.jpg",
+    "title": "The date of Oszkár’s death",
+    "date": "1936",
+    "caption": "The notice gives Budapest, 2 June 1936. The biography dates his burial to 4 June.",
+    "ids": [
+      26
+    ],
+    "credit": "Irodalomtörténet · nos. 5–6, p. 186 · OSZK EPA",
+    "url": "https://www.epa.hu/02500/02518/00094/pdf/EPA02518_irodalomtortenet_1936_05-06.pdf#page=48",
+    "license": "Historical record excerpt"
   }
 ]

@@ -44,7 +44,9 @@
     248:'born 1782',250:'born 1787',256:'born 1710',258:'born before 1740',
     259:'born 1742',260:'born 1744',261:'born 1746',264:'born 1754',262:'born 1749',270:'born 1796',
     274:'notary in Császár',275:'minister in Dömsöd',279:'born 1792',
-    41:'husband of Sarolta Mandel',317:'brother of Berta Fuchs'
+    41:'husband of Sarolta Mandel',317:'brother of Berta Fuchs',
+    23:'born 1861',429:'born 1894',24:'born 1863',432:'born 1896',
+    440:'born 1886',444:'father of the novelist'
   };
   const title = i => branchLabels[i] ? people[i].names[0][0]+' · '+branchLabels[i] : ({36:'József Mandel · son of Ábrahám',130:'József Mandel · artist',46:'Dezső Mandel · husband of Laura',111:'Dezső Mandel · industrialist',32:'Dr. Pál Mandel',53:'Pál Mandel · younger generation',39:'Vilma Mandel · wife of Márton',50:'Vilma Mandel · wife of Miklós'}[i] || names(people[i])[0]);
   const related = i => button(title(i), () => open('person',i), 'relative');
@@ -292,7 +294,7 @@
     const card=button('',()=>open('person',i),'person');
     card.dataset.person=i;
     if(caption)card.append(el('span',caption,'kin'));
-    const photo=p.media.map(k=>album[k]).find(x=>x.kind==='Portrait');
+    const photo=p.media.map(k=>album[k]).find(x=>x.kind==='Portrait'&&x.ids.length===1);
     if(photo) {
       const img=el('img'); img.src=photo.file;img.alt='';img.loading='lazy';
       card.append(img);
@@ -587,6 +589,7 @@
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90,327,328,329].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326)||
+      branch==='Kun'&&([16,17,22,23,24].includes(b)||b>=427&&b<=463)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=426)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
