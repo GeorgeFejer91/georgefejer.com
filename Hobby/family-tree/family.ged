@@ -138,6 +138,7 @@
 1 NAME Arthur /Szőllősi/
 2 NOTE Spelling in the 1886 notice.
 2 SOUR @S16@
+2 SOUR @S515@
 1 NAME Arthur /Weinberger/
 2 NOTE Earlier surname
 2 SOUR @S32@
@@ -153,6 +154,7 @@
 1 NAME Arthur /Szőllőssy/
 2 NOTE Spelling in his mother-in-law’s death notice.
 2 SOUR @S159@
+2 SOUR @S516@
 1 NAME Arthur /Szöllősy/
 2 NOTE Variant in the second printing of the notice.
 2 SOUR @S160@
@@ -218,6 +220,20 @@
 2 SOUR @S432@
 1 SOUR @S443@
 1 SOUR @S447@
+1 NAME Artur /Szőlőssy/
+2 NOTE Spelling in the legal committee list. The finance committee list on the same page uses Szőllőssy Arthur.
+2 SOUR @S516@
+1 EVEN
+2 TYPE Elected to the legal and finance committees of the city council
+2 DATE 26 SEP 1905
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S515@
+2 SOUR @S516@
+1 EVEN
+2 TYPE Reported the carriage collision involving his wife and Paula to the local police
+2 DATE SEP 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S523@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -268,6 +284,8 @@
 1 SOUR @S442@
 1 NOTE In addition to 417/3 from frame 210, the archive lists mixed registers 417/11 and 417/20 for the period of Ilona’s likely birth. None of the three entries in the catalogue identifies her parents.
 1 SOUR @S446@
+1 NOTE The report on the 1906 carriage accident names Tivadar’s mother and sister Paula. It gives no evidence about Ilona’s mother.
+1 SOUR @S523@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -573,6 +591,9 @@
 1 NAME Tivadar /Szőllősi/
 2 NOTE Spelling in the cited record.
 2 SOUR @S114@
+2 SOUR @S520@
+2 SOUR @S522@
+2 SOUR @S527@
 1 SOUR @S138@
 1 NOTE Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.
 1 SOUR @S150@
@@ -598,6 +619,48 @@
 2 SOUR @S368@
 2 SOUR @S369@
 1 SOUR @S445@
+1 EVEN
+2 TYPE Advertised cellars and a cellar house for rent and sought a trainee
+2 DATE 21 NOV 1905
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S517@
+1 NAME Tivadar /Szőlősi/
+2 NOTE The council agenda uses a single l. The factory report on the same page uses Szőllősi.
+2 SOUR @S520@
+1 NAME Tivadar /Szőllőssy/
+2 NOTE One of two spellings for subscriber 53 in the local newspapers of 28 November 1906.
+2 SOUR @S526@
+2 SOUR @S527@
+1 NAME Tivadar /Szöllősi/
+2 NOTE A local writer transcribes this signature on the back of a view of Sátoraljaújhely. The identification is probable.
+2 SOUR @S530@
+1 NAME Tivadarka /Szöllősi/
+2 NOTE Diminutive used by György Madár when describing the pupil who received the picture.
+2 SOUR @S530@
+1 EVEN
+2 TYPE Showed visitors his new sparkling wine factory near the Piarist garden
+2 DATE 8 FEB 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S520@
+2 SOUR @S521@
+1 EVEN
+2 TYPE Council approved an electric lamp outside his factory on condition he pay half the lighting cost
+2 DATE 14 FEB 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S522@
+1 EVEN
+2 TYPE Engagement to Margit Beer reported in the local press
+2 DATE 13 OCT 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S525@
+1 NOTE The telephone lists distinguish the Szőllősy sparkling wine factory, no. 37 in October 1906, from Tivadar’s listing, no. 53 in November.
+1 SOUR @S524@
+1 SOUR @S526@
+1 SOUR @S527@
+1 NOTE A 2020 account quotes an inscription in which a Tivadar Szöllősi says his tutor Sándor Andorka gave him a picture painted in 1893. The town and school years fit. The inscription gives no parents.
+1 SOUR @S530@
+1 NOTE The report calls Mrs Arthur Szőllősy his mother and Paula his sister, using nővére. They were riding in his carriage. It does not say he was a passenger.
+1 SOUR @S523@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -746,6 +809,8 @@
 1 NAME /Szőllősy/ Arthurné
 2 NOTE Married name in Hungarian order
 2 SOUR @S50@
+2 SOUR @S519@
+2 SOUR @S523@
 1 NAME /Szőllősy/ Arturné
 2 NOTE Married name in Hungarian order · likely widow named in the property notice
 2 SOUR @S51@
@@ -785,6 +850,15 @@
 2 NOTE Likely spelling on a subscription list for the unveiling of a Rákóczi memorial plaque in 1882.
 2 SOUR @S428@
 1 SOUR @S447@
+1 NAME /Szőllősi/ Arthurné
+2 NOTE Probable married spelling at the January 1906 benefit. The other newspaper uses Szőllősy Arthurné.
+2 SOUR @S518@
+2 SOUR @S519@
+1 EVEN
+2 TYPE Injured with Paula on the carriage ride home from the vineyard
+2 DATE 25 SEP 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S523@
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
@@ -827,6 +901,8 @@
 1 SOUR @S352@
 1 SOUR @S356@
 1 SOUR @S445@
+1 NOTE Manhattan marriage certificate 23506 of 1905 indexes Kornel Szollosy with Irina Wilhelin. The index omits parents and birthplace. No marriage has been assigned on this evidence.
+1 SOUR @S531@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -835,6 +911,7 @@
 1 NAME Paula /Szőllősy/
 2 NOTE Spelling in the cited record.
 2 SOUR @S114@
+2 SOUR @S519@
 1 NAME Paula /Szőllőssy/
 2 NOTE Spelling in the cited record.
 2 SOUR @S117@
@@ -847,6 +924,27 @@
 1 SOUR @S137@
 1 SOUR @S141@
 1 SOUR @S445@
+1 EVEN
+2 TYPE Named among the masked dancers at the Jewish soup kitchen benefit
+2 DATE 10 JAN 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S519@
+2 SOUR @S518@
+1 EVEN
+2 TYPE Listed at the founding meeting of the local amateur arts society
+2 DATE 9 DEC 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S528@
+1 EVEN
+2 TYPE Injured with Tivadar’s mother on the carriage ride home from the vineyard
+2 DATE 25 SEP 1906
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S523@
+1 NOTE The 1906 report calls Paula Tivadar’s nővére, normally his older sister. No birth year has been assigned.
+1 SOUR @S523@
+1 NOTE The ball lists differ. Zemplén places Manci with Paula. The other newspaper names Olga and Paula. No identity or sibling relationship for Manci is inferred.
+1 SOUR @S518@
+1 SOUR @S519@
 0 @I16@ INDI
 1 NAME Otília /Szőllősi/
 1 SEX F
@@ -856,6 +954,8 @@
 1 NAME /Kun/ Frigyesné
 2 NOTE Married name in Hungarian order
 2 SOUR @S16@
+2 SOUR @S518@
+2 SOUR @S519@
 1 NAME Ottilia /Weinberger/
 2 NOTE Earlier surname
 2 SOUR @S32@
@@ -885,6 +985,8 @@
 1 SOUR @S426@
 1 SOUR @S425@
 1 SOUR @S447@
+1 NOTE Both reports of the January 1906 charity ball list Kun Frigyesné. The attribution to Otília is probable.
+1 SOUR @S519@
 0 @I17@ INDI
 1 NAME Frigyes /Kun/
 1 SEX M
@@ -908,6 +1010,7 @@
 1 NAME kozmai /Kun/ Frigyes
 2 NOTE Hungarian order with the territorial designation granted in 1899.
 2 SOUR @S309@
+2 SOUR @S529@
 1 DEAT
 2 DATE 27 JUN 1917
 2 PLAC Budapest, Hungary
@@ -938,6 +1041,11 @@
 1 NOTE The 1896 county report confirms his office. Its reference to fourteen years conflicts with the election published in February 1880. Knopfler supplies the exact day and cites an audit in 1882.
 1 SOUR @S424@
 1 SOUR @S447@
+1 EVEN
+2 TYPE Reported elected president of the Jewish soup kitchen association
+2 DATE NOV 1914
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S529@
 0 @I18@ INDI
 1 NAME Gyula /Szőllősi/
 1 SEX M
@@ -2521,6 +2629,9 @@
 1 SOUR @S345@
 1 NOTE Possible match only. An 1897 Balkány guest list places Fried Kornél among the girls and Fried Józsefné among the women. It gives no relationship. Neither name identifies Kornélia’s mother.
 1 SOUR @S378@
+1 NOTE Two papers list Fried Kornél among the girls at the January 1906 ball in Sátoraljaújhely. This is also the form at Balkány in 1897. The lists give no parent or town for this guest. The identification is open.
+1 SOUR @S518@
+1 SOUR @S519@
 0 @I90@ INDI
 1 NAME Károly /Weisz/
 2 SOUR @S142@
@@ -2699,6 +2810,7 @@
 2 SOUR @S203@
 1 NOTE The testimony gives age 60, Lőcse, parents Mor and Zhinet Kufler, husband Todor and residence in Budapest. The form calls her married. An earlier directory describes her as a widow.
 1 SOUR @S203@
+1 SOUR @S525@
 0 @I96@ INDI
 1 NAME Dr. Mór /Beer/
 2 SOUR @S74@
@@ -2720,6 +2832,7 @@
 1 NAME Moritz /Beer/
 2 NOTE Given name from the family testimony about Angela.
 2 SOUR @S204@
+1 SOUR @S525@
 0 @I97@ INDI
 1 NAME Jeanette /Kuffler/
 2 SOUR @S73@
@@ -4128,6 +4241,8 @@
 1 SOUR @S368@
 1 NOTE Possible appearance as Szőllősi Sándorné on a 1917 donor list, the same spelling as in 1908. Neither list gives her personal name.
 1 SOUR @S397@
+1 NOTE The 1906 report prints Szőlősi Sándorné beside Szőllősi Arthurné. This may refer to Margit Sipos. Neither married name supplies the woman’s own given name.
+1 SOUR @S518@
 0 @I210@ INDI
 1 NAME Olga /Szőllősy/
 2 SOUR @S115@
@@ -4147,6 +4262,8 @@
 1 SOUR @S377@
 1 NOTE A possible early spelling is Olga Szőllősi, listed at a charity evening in 1908. Neither parent is identified in that list.
 1 SOUR @S368@
+1 NOTE Olga Szőllősy appears two places before Paula in a January 1906 list. The account does not identify her parents.
+1 SOUR @S519@
 0 @I211@ INDI
 1 NAME Dr. Ignác /Balla/
 2 SOUR @S122@
@@ -4241,6 +4358,11 @@
 1 SOUR @S126@
 1 NOTE The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab.
 1 SOUR @S417@
+1 NAME Dr. Jakab /Bettelheim/
+2 NOTE The family announcement gives his professional title and name without the generational suffix.
+2 SOUR @S116@
+1 NOTE A November 1914 report names Dr. Jakab Bettelheim as secretary of the Jewish soup kitchen association. The identification is likely, pending an address or another identifier.
+1 SOUR @S529@
 0 @I215@ INDI
 1 NAME Béla /Gerenday/
 2 SOUR @S134@
@@ -5490,6 +5612,7 @@
 1 NAME Cornell E. /Szolloy/
 2 NOTE Earlier surname in the marriage index. The match rests on the Bracamonte name in the Amherst entry. Check the original spelling.
 2 SOUR @S220@
+2 SOUR @S533@
 1 NAME Cornell /Szollosy/
 2 NOTE Probable earlier surname in the 1917 New York directory. The date and legal basis of the switch to Emery are unknown.
 2 SOUR @S222@
@@ -5518,6 +5641,18 @@
 1 SOUR @S236@
 1 SOUR @S237@
 1 FAMS @F133@
+1 NOTE The 1905 marriage index and a 1909 birth indexed under Emery L Szolossy give no parental link to this household. The names alone do not identify a spouse or child.
+1 SOUR @S531@
+1 SOUR @S532@
+1 NAME Cornell E. /Szollosy/
+2 NOTE Probable earlier name in the 1912 and 1915 directories. Compare Cornell E Szolloy in the 1911 marriage index. The directories give no family relationships.
+2 SOUR @S536@
+2 SOUR @S537@
+2 SOUR @S533@
+1 SOUR @S534@
+1 SOUR @S538@
+1 NOTE The 1917 directory lists both a salesman named Cornell Szollosy and an importer named Cornell Emery. The entries have different addresses and no cross-reference. The change of surname and its date remain unproved.
+1 SOUR @S538@
 0 @I322@ INDI
 1 NAME Leonor Mary /Bracamonte/
 2 SOUR @S221@
@@ -5550,6 +5685,8 @@
 1 SOUR @S348@
 1 SOUR @S349@
 1 SOUR @S351@
+1 SOUR @S533@
+1 SOUR @S535@
 0 @I323@ INDI
 1 NAME Arthur Bernard /Emery/
 2 SOUR @S221@
@@ -5597,6 +5734,7 @@
 1 SOUR @S237@
 1 NOTE A widowed Jean Emery, probably this woman, returned in January 1933. The manifest gives 21 May 1902 in New York and a different house number on Larchmont Avenue. The two earlier lists give 1900, consistent with age 29 in April 1930.
 1 SOUR @S244@
+1 SOUR @S534@
 0 @I325@ INDI
 1 NAME Theodore E. /Emery/
 2 SOUR @S226@
@@ -9791,6 +9929,8 @@
 1 SOUR @S425@
 1 SOUR @S426@
 1 SOUR @S447@
+1 NOTE The 1906 accident report calls Mrs Arthur Szőllősy the mother of Tivadar and identifies Paula as his sister. It does not mention Ilona.
+1 SOUR @S523@
 0 @F9@ FAM
 1 HUSB @I17@
 1 WIFE @I16@
@@ -10027,6 +10167,7 @@
 1 SOUR @S73@
 1 SOUR @S114@
 1 SOUR @S183@
+1 SOUR @S525@
 0 @F41@ FAM
 1 HUSB @I96@
 1 WIFE @I97@
@@ -10652,6 +10793,7 @@
 1 SOUR @S220@
 1 SOUR @S221@
 1 NOTE The certificate index names Cornell E Szolloy and Lenor M Bracamonte. Amherst gives Arthur’s parents as Cornell and Leonor Mary Bracamonte under Emery.
+1 SOUR @S533@
 0 @F131@ FAM
 1 HUSB @I321@
 1 WIFE @I324@
@@ -10664,6 +10806,7 @@
 1 NOTE The same couple appears under Manhattan 11603 on 18 April and 11490 on 27 April 1925. The license index gives a separate February date. Only the year is assigned.
 1 SOUR @S236@
 1 SOUR @S237@
+1 SOUR @S534@
 0 @F132@ FAM
 1 WIFE @I324@
 1 CHIL @I326@
@@ -13400,4 +13543,80 @@
 1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=291
 1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=294
 1 NOTE https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=232
+0 @S515@ SOUR
+1 TITL Zemplén, 28 September 1905, no. 107, p. 2. City council elections on 26 September
+1 NOTE https://epa.oszk.hu/04700/04772/01672/pdf/EPA04772_zemplen_1905_107.pdf#page=2
+0 @S516@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 27 September 1905, no. 78, p. 3. Legal and finance committees
+1 NOTE https://epa.oszk.hu/03500/03581/00706/pdf/EPA03581_felsomagyarorszagi_hirlap_1905_078.pdf#page=3
+0 @S517@ SOUR
+1 TITL Zemplén, 21 November 1905, no. 129, pp. 4–5. Cellars for rent and a place for a trainee
+1 NOTE https://epa.oszk.hu/04700/04772/01694/pdf/EPA04772_zemplen_1905_129.pdf#page=4
+1 NOTE https://epa.oszk.hu/04700/04772/01694/pdf/EPA04772_zemplen_1905_129.pdf#page=5
+0 @S518@ SOUR
+1 TITL Zemplén, 13 January 1906, no. 4, p. 4. Kalikó-bál, report and guest lists for the charity ball on 10 January
+1 NOTE https://epa.oszk.hu/04700/04772/01713/pdf/EPA04772_zemplen_1906_004.pdf#page=4
+0 @S519@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 13 January 1906, no. 3, pp. 4–5. Masked dancers and guests at the soup kitchen benefit
+1 NOTE https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=5
+1 NOTE https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=4
+0 @S520@ SOUR
+1 TITL Zemplén, 10 February 1906, no. 12, p. 4. Az újhelyi pezsgőgyár bemutatása and the municipal agenda
+1 NOTE https://epa.oszk.hu/04700/04772/01721/pdf/EPA04772_zemplen_1906_012.pdf#page=4
+0 @S521@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 10 February 1906, no. 11, p. 4. Visit to Tivadar’s sparkling wine factory on 8 February
+1 NOTE https://epa.oszk.hu/03500/03581/00743/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_011.pdf#page=4
+0 @S522@ SOUR
+1 TITL Zemplén, 17 February 1906, no. 14, p. 3. Municipal decision of 14 February on lighting the factory entrance
+1 NOTE https://epa.oszk.hu/04700/04772/01723/pdf/EPA04772_zemplen_1906_014.pdf#page=3
+0 @S523@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 29 September 1906, no. 77, p. 4. Baleset, Tivadar’s mother and sister Paula in the vineyard carriage
+1 NOTE https://epa.oszk.hu/03500/03581/00809/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_077.pdf#page=4
+0 @S524@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 3 October 1906, no. 78, p. 2. Telephone subscribers, sparkling wine factory no. 37
+1 NOTE https://epa.oszk.hu/03500/03581/00810/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_078.pdf#page=2
+0 @S525@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 13 October 1906, no. 81, p. 4. Engagement of Tivadar Szőllősy and Margit, daughter of Dr. Mór Beer
+1 NOTE https://epa.oszk.hu/03500/03581/00813/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_081.pdf#page=4
+0 @S526@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 28 November 1906, no. 94, p. 2. New telephone subscribers, Szőllőssy Tivadar
+1 NOTE https://epa.oszk.hu/03500/03581/00826/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_094.pdf#page=2
+0 @S527@ SOUR
+1 TITL Zemplén, 28 November 1906, no. 95, p. 3. New telephone subscribers, Szőllősi Tivadar, no. 53
+1 NOTE https://epa.oszk.hu/04700/04772/01804/pdf/EPA04772_zemplen_1906_095.pdf#page=3
+0 @S528@ SOUR
+1 TITL Zemplén, 12 December 1906, no. 99, p. 2. Műkedvelő-társulat Sátoraljaújhelyben, founding meeting on 9 December
+1 NOTE https://epa.oszk.hu/04700/04772/01808/pdf/EPA04772_zemplen_1906_099.pdf#page=2
+0 @S529@ SOUR
+1 TITL Zemplén, 21 November 1914, no. 93, p. 2. Elections at the Sátoraljaújhely Jewish soup kitchen association
+1 NOTE https://epa.oszk.hu/04700/04772/02615/pdf/EPA04772_zemplen_1914_093.pdf#page=2
+0 @S530@ SOUR
+1 TITL György Madár, Merengés egy régi kép fölött, Újhelyi Körkép, 2020, no. 4, p. 6. Inscription ascribed to Szöllősi Tivadar
+1 NOTE https://epa.oszk.hu/05000/05038/00294/pdf/EPA05038_ujhelyi_korkep_2020_04.pdf#page=6
+0 @S531@ SOUR
+1 TITL New York City Municipal Archives, Manhattan marriage certificate index, 23506, 29 October 1905. Kornel Szollosy and Irina Wilhelin. Identity unresolved
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1905&number=23506&county=MANHATTAN
+0 @S532@ SOUR
+1 TITL New York City Municipal Archives, Manhattan birth certificate index, 43515, 10 September 1909. Emery L Szolossy, unassigned
+1 NOTE https://data.cityofnewyork.us/resource/5gq7-rgmv.json?year=1909&number=43515&county=MANHATTAN
+0 @S533@ SOUR
+1 TITL New York City Municipal Archives, Manhattan marriage certificate index, 4100, 6 February 1911. Cornell E Szolloy and Lenor M Bracamonte
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1911&number=4100&county=MANHATTAN
+0 @S534@ SOUR
+1 TITL New York City Municipal Archives, Manhattan marriage certificate index. Cornell Emery and Jean Weill, 11603 and 11490, April 1925
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1925&number=11603&county=MANHATTAN
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1925&number=11490&county=MANHATTAN
+0 @S535@ SOUR
+1 TITL New York City Municipal Archives, Queens death certificate index, 618, 24 January 1919. Leonor M Emery, 27. Identity provisional
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?year=1919&number=618&county=queens
+0 @S536@ SOUR
+1 TITL Trow’s directory of Manhattan and the Bronx, 1912, part 3, Szollosy Cornell E, supplies, 112 Broad
+1 NOTE https://archive.org/details/trowsgeneraldir1912p3trow/page/n550/mode/1up
+0 @S537@ SOUR
+1 TITL Trow’s directory of Manhattan and the Bronx, 1915, p. 1803. Szollosy Cornell E, accountant, 600 West 204th Street
+1 NOTE https://archive.org/details/trowsgeneraldire1915trow/page/n1650/mode/1up
+0 @S538@ SOUR
+1 TITL Trow’s directory of Manhattan and the Bronx, 1917, pp. 705 and 2265. Cornell Emery, importer, 115 Broadway, room 619
+1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n684/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up
 0 TRLR

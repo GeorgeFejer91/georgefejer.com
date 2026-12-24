@@ -202,7 +202,8 @@ window.familyArchive = {
      "Arthur Szőllősi",
      "Spelling in the 1886 notice.",
      [
-      "S16"
+      "S16",
+      "S515"
      ]
     ],
     [
@@ -223,7 +224,8 @@ window.familyArchive = {
      "Arthur Szőllőssy",
      "Spelling in his mother-in-law’s death notice.",
      [
-      "S159"
+      "S159",
+      "S516"
      ]
     ],
     [
@@ -261,6 +263,13 @@ window.familyArchive = {
      [
       "S432"
      ]
+    ],
+    [
+     "Artur Szőlőssy",
+     "Spelling in the legal committee list. The finance committee list on the same page uses Szőllőssy Arthur.",
+     [
+      "S516"
+     ]
     ]
    ],
    "events": [
@@ -271,6 +280,8 @@ window.familyArchive = {
     "Elected to the town’s economic and audit committees · 30 DEC 1890 · Sátoraljaújhely, Hungary",
     "Director at Szegi Gőzmalom Rt. · 14 FEB 1891",
     "Director at Szegi Gőzmalom Rt. · 16 FEB 1896",
+    "Elected to the legal and finance committees of the city council · 26 SEP 1905 · Sátoraljaújhely, Hungary",
+    "Reported the carriage collision involving his wife and Paula to the local police · SEP 1906 · Sátoraljaújhely, Hungary",
     "Managing director of the county commercial bank · 31 DEC 1909 · Sátoraljaújhely, Hungary",
     "Death · 15 JUL 1915",
     "Lawyer",
@@ -292,9 +303,11 @@ window.familyArchive = {
     "S7",
     "S16",
     "S17",
+    "S515",
     "S32",
     "S33",
     "S159",
+    "S516",
     "S160",
     "S167",
     "S187",
@@ -319,6 +332,7 @@ window.familyArchive = {
     "S432",
     "S443",
     "S447",
+    "S523",
     "S14",
     "S13",
     "S426"
@@ -355,6 +369,7 @@ window.familyArchive = {
     "Szőllősy Arthúr",
     "Szöllösi Dr. Artur",
     "Szőlősi Artúr",
+    "Szőlőssy Artur",
     "Szöllösi Artur"
    ],
    "media": [
@@ -393,7 +408,10 @@ window.familyArchive = {
     218,
     222,
     224,
-    225
+    225,
+    276,
+    277,
+    285
    ],
    "section": "weinberger"
   },
@@ -461,7 +479,8 @@ window.familyArchive = {
     "A December 1919 municipal notice for Fehér Elemérné does not identify this woman as Ilona. The spelling is left unassigned.",
     "A November 1906 contribution list gives Fejér Elemérné at Nagymihály. This predates Ilona’s 1914 wedding and cannot document her married name.",
     "An August 1928 guest list pairs Fejér Elemérné and Fejér Andorné. Other households used the same names. The list gives no birth surnames, family ties or identifying addresses.",
-    "In addition to 417/3 from frame 210, the archive lists mixed registers 417/11 and 417/20 for the period of Ilona’s likely birth. None of the three entries in the catalogue identifies her parents."
+    "In addition to 417/3 from frame 210, the archive lists mixed registers 417/11 and 417/20 for the period of Ilona’s likely birth. None of the three entries in the catalogue identifies her parents.",
+    "The report on the 1906 carriage accident names Tivadar’s mother and sister Paula. It gives no evidence about Ilona’s mother."
    ],
    "refs": [
     "S14",
@@ -481,6 +500,7 @@ window.familyArchive = {
     "S440",
     "S442",
     "S446",
+    "S523",
     "S10"
    ],
    "parents": [
@@ -989,7 +1009,10 @@ window.familyArchive = {
      "Tivadar Szőllősi",
      "Spelling in the cited record.",
      [
-      "S114"
+      "S114",
+      "S520",
+      "S522",
+      "S527"
      ]
     ],
     [
@@ -1005,9 +1028,42 @@ window.familyArchive = {
      [
       "S367"
      ]
+    ],
+    [
+     "Tivadar Szőlősi",
+     "The council agenda uses a single l. The factory report on the same page uses Szőllősi.",
+     [
+      "S520"
+     ]
+    ],
+    [
+     "Tivadar Szőllőssy",
+     "One of two spellings for subscriber 53 in the local newspapers of 28 November 1906.",
+     [
+      "S526",
+      "S527"
+     ]
+    ],
+    [
+     "Tivadar Szöllősi",
+     "A local writer transcribes this signature on the back of a view of Sátoraljaújhely. The identification is probable.",
+     [
+      "S530"
+     ]
+    ],
+    [
+     "Tivadarka Szöllősi",
+     "Diminutive used by György Madár when describing the pupil who received the picture.",
+     [
+      "S530"
+     ]
     ]
    ],
    "events": [
+    "Advertised cellars and a cellar house for rent and sought a trainee · 21 NOV 1905 · Sátoraljaújhely, Hungary",
+    "Showed visitors his new sparkling wine factory near the Piarist garden · 8 FEB 1906 · Sátoraljaújhely, Hungary",
+    "Council approved an electric lamp outside his factory on condition he pay half the lighting cost · 14 FEB 1906 · Sátoraljaújhely, Hungary",
+    "Engagement to Margit Beer reported in the local press · 13 OCT 1906 · Sátoraljaújhely, Hungary",
     "Sales representative for vineyard supplies in Tokaj-Hegyalja · FEB 1908 · Sátoraljaújhely, Hungary",
     "Resignation as managing director of the merchants’, artisans’ and farmers’ credit cooperative · 8 FEB 1908 · Sátoraljaújhely, Hungary",
     "Company director at Budapesti Élelmezési Rt.",
@@ -1016,7 +1072,10 @@ window.familyArchive = {
    "notes": [
     "The 1903 advertisement names his father Arthur. The engagement names his town and trade. A later directory places his widow at the Budapest firm’s address, Baross utca 75.",
     "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
-    "The testimony for Margot Szolosy renders the name of her husband as Todor. It identifies no other husband."
+    "The testimony for Margot Szolosy renders the name of her husband as Todor. It identifies no other husband.",
+    "The telephone lists distinguish the Szőllősy sparkling wine factory, no. 37 in October 1906, from Tivadar’s listing, no. 53 in November.",
+    "A 2020 account quotes an inscription in which a Tivadar Szöllősi says his tutor Sándor Andorka gave him a picture painted in 1893. The town and school years fit. The inscription gives no parents.",
+    "The report calls Mrs Arthur Szőllősy his mother and Paula his sister, using nővére. They were riding in his carriage. It does not say he was a passenger."
    ],
    "refs": [
     "S12",
@@ -1027,6 +1086,9 @@ window.familyArchive = {
     "S72",
     "S92",
     "S114",
+    "S520",
+    "S522",
+    "S527",
     "S138",
     "S150",
     "S151",
@@ -1037,6 +1099,13 @@ window.familyArchive = {
     "S368",
     "S369",
     "S445",
+    "S517",
+    "S526",
+    "S530",
+    "S521",
+    "S525",
+    "S524",
+    "S523",
     "S18",
     "S425",
     "S426",
@@ -1064,7 +1133,11 @@ window.familyArchive = {
     "Szőllősy Tivadar",
     "Szőllősi Tivadar",
     "Szőllősy Todor",
-    "Szöllősy Tivadar"
+    "Szöllősy Tivadar",
+    "Szőlősi Tivadar",
+    "Szőllőssy Tivadar",
+    "Szöllősi Tivadar",
+    "Szöllősi Tivadarka"
    ],
    "media": [
     1,
@@ -1076,7 +1149,13 @@ window.familyArchive = {
     46,
     72,
     186,
-    187
+    187,
+    278,
+    283,
+    284,
+    285,
+    286,
+    287
    ],
    "section": "beer"
   },
@@ -1411,7 +1490,9 @@ window.familyArchive = {
      "Szőllősy Arthurné",
      "Married name in Hungarian order",
      [
-      "S50"
+      "S50",
+      "S519",
+      "S523"
      ]
     ],
     [
@@ -1476,9 +1557,19 @@ window.familyArchive = {
      [
       "S428"
      ]
+    ],
+    [
+     "Szőllősi Arthurné",
+     "Probable married spelling at the January 1906 benefit. The other newspaper uses Szőllősy Arthurné.",
+     [
+      "S518",
+      "S519"
+     ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Injured with Paula on the carriage ride home from the vineyard · 25 SEP 1906 · Sátoraljaújhely, Hungary"
+   ],
    "notes": [
     "Wife of Arthur. The 1886 notice names their children Tivadar, Kornél and Paula.",
     "Possible US record under Rose Szollosy in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
@@ -1490,6 +1581,8 @@ window.familyArchive = {
     "S18",
     "S19",
     "S50",
+    "S519",
+    "S523",
     "S51",
     "S117",
     "S136",
@@ -1507,6 +1600,7 @@ window.familyArchive = {
     "S426",
     "S428",
     "S447",
+    "S518",
     "S13",
     "S23"
    ],
@@ -1547,7 +1641,8 @@ window.familyArchive = {
     "Szőllösy Arthurné",
     "Szőllőssy Arturné",
     "Szőlőssi Arthurné",
-    "Szöllösy Arthurné"
+    "Szöllösy Arthurné",
+    "Szőllősi Arthurné"
    ],
    "media": [
     1,
@@ -1569,7 +1664,9 @@ window.familyArchive = {
     214,
     217,
     220,
-    223
+    223,
+    279,
+    285
    ],
    "section": "mandel"
   },
@@ -1604,7 +1701,8 @@ window.familyArchive = {
     "A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.",
     "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s.",
     "The Pannonia list appears to name uncle Bela Mandel in New York. Róza had a brother of that name. Neither the uncle’s identity nor the link to Cornell Emery is settled.",
-    "The possible street address on the passenger list has a partial directory match to Bert Mandel. The 1917 directory also distinguishes two New Yorkers called Bela Mandel. The identity of the uncle is unresolved."
+    "The possible street address on the passenger list has a partial directory match to Bert Mandel. The 1917 directory also distinguishes two New Yorkers called Bela Mandel. The identity of the uncle is unresolved.",
+    "Manhattan marriage certificate 23506 of 1905 indexes Kornel Szollosy with Irina Wilhelin. The index omits parents and birthplace. No marriage has been assigned on this evidence."
    ],
    "refs": [
     "S16",
@@ -1632,11 +1730,13 @@ window.familyArchive = {
     "S352",
     "S356",
     "S445",
+    "S531",
     "S18",
     "S13",
     "S425",
     "S426",
-    "S447"
+    "S447",
+    "S523"
    ],
    "parents": [
     3,
@@ -1685,7 +1785,8 @@ window.familyArchive = {
      "Paula Szőllősy",
      "Spelling in the cited record.",
      [
-      "S114"
+      "S114",
+      "S519"
      ]
     ],
     [
@@ -1703,18 +1804,28 @@ window.familyArchive = {
      ]
     ]
    ],
-   "events": [],
+   "events": [
+    "Named among the masked dancers at the Jewish soup kitchen benefit · 10 JAN 1906 · Sátoraljaújhely, Hungary",
+    "Injured with Tivadar’s mother on the carriage ride home from the vineyard · 25 SEP 1906 · Sátoraljaújhely, Hungary",
+    "Listed at the founding meeting of the local amateur arts society · 9 DEC 1906 · Sátoraljaújhely, Hungary"
+   ],
    "notes": [
-    "Possible US record under Paula Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943."
+    "Possible US record under Paula Haner in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
+    "The 1906 report calls Paula Tivadar’s nővére, normally his older sister. No birth year has been assigned.",
+    "The ball lists differ. Zemplén places Manci with Paula. The other newspaper names Olga and Paula. No identity or sibling relationship for Manci is inferred."
    ],
    "refs": [
     "S16",
     "S114",
+    "S519",
     "S117",
     "S136",
     "S137",
     "S141",
     "S445",
+    "S518",
+    "S528",
+    "S523",
     "S18",
     "S13",
     "S425",
@@ -1751,7 +1862,11 @@ window.familyArchive = {
     24,
     44,
     45,
-    49
+    49,
+    280,
+    281,
+    285,
+    288
    ],
    "section": "haner"
   },
@@ -1767,7 +1882,9 @@ window.familyArchive = {
      "Kun Frigyesné",
      "Married name in Hungarian order",
      [
-      "S16"
+      "S16",
+      "S518",
+      "S519"
      ]
     ],
     [
@@ -1805,10 +1922,13 @@ window.familyArchive = {
    "notes": [
     "Kun Frigyesné appears in May 1886 as an ordinary member supporting a proposed orphanage and in July on the Jewish women’s association committee list. Both entries probably refer to Otília.",
     "The school history lists Mrs Frigyes Kun among the founding donors of fifty forints for winter meals for schoolchildren. A likely reference to Otília.",
-    "Kun Frigyesné and Szőlőssi Arthurné probably refer to Otília and Róza on the list of women taking turns at the town soup kitchen between 19 January and 19 February 1880."
+    "Kun Frigyesné and Szőlőssi Arthurné probably refer to Otília and Róza on the list of women taking turns at the town soup kitchen between 19 January and 19 February 1880.",
+    "Both reports of the January 1906 charity ball list Kun Frigyesné. The attribution to Otília is probable."
    ],
    "refs": [
     "S16",
+    "S518",
+    "S519",
     "S32",
     "S33",
     "S187",
@@ -1889,7 +2009,8 @@ window.familyArchive = {
      "kozmai Kun Frigyes",
      "Hungarian order with the territorial designation granted in 1899.",
      [
-      "S309"
+      "S309",
+      "S529"
      ]
     ]
    ],
@@ -1898,6 +2019,7 @@ window.familyArchive = {
     "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862.",
     "Trustee of the Kaesztenbaum Foundation · 3 FEB 1880 · Sátoraljaújhely, Hungary",
     "County proclamation of the patent of nobility · 28 SEP 1899 · Sátoraljaújhely, Hungary",
+    "Reported elected president of the Jewish soup kitchen association · NOV 1914 · Sátoraljaújhely, Hungary",
     "Death · 27 JUN 1917 · Budapest, Hungary",
     "Director of the Sátoraljaújhely Savings Bank"
    ],
@@ -1915,6 +2037,7 @@ window.familyArchive = {
     "S187",
     "S308",
     "S309",
+    "S529",
     "S311",
     "S374",
     "S409",
@@ -1957,7 +2080,8 @@ window.familyArchive = {
     172,
     196,
     208,
-    219
+    219,
+    289
    ],
    "section": "kun"
   },
@@ -6555,7 +6679,8 @@ window.familyArchive = {
     "An indexed family tree agrees on her father, husband and exact death date. It names Johanna Gutman as her mother and gives 8 July 1881 in Bodrogszerdahely for her birth. Both claims need a register check.",
     "The duplicate Jewish register for Királyhelmec district includes Bodrogszerdahely but lacks 1881. The 1907 Debrecen marriage and 1958 Budapest death records may identify her parents.",
     "The Hajdú-Bihar finding aid locates the Debrecen marriage duplicates for 1907 in XXXIII.18.b. The register entry itself remains to be examined.",
-    "Possible match only. An 1897 Balkány guest list places Fried Kornél among the girls and Fried Józsefné among the women. It gives no relationship. Neither name identifies Kornélia’s mother."
+    "Possible match only. An 1897 Balkány guest list places Fried Kornél among the girls and Fried Józsefné among the women. It gives no relationship. Neither name identifies Kornélia’s mother.",
+    "Two papers list Fried Kornél among the girls at the January 1906 ball in Sátoraljaújhely. This is also the form at Balkány in 1897. The lists give no parent or town for this guest. The identification is open."
    ],
    "refs": [
     "S8",
@@ -6573,6 +6698,8 @@ window.familyArchive = {
     "S326",
     "S345",
     "S378",
+    "S518",
+    "S519",
     "S145",
     "S146",
     "S147"
@@ -6615,7 +6742,8 @@ window.familyArchive = {
     91,
     92,
     147,
-    197
+    197,
+    282
    ],
    "war": "Survived the Shoah · the Kozma cemetery index records her death in 1958",
    "section": "kornelia"
@@ -6984,6 +7112,7 @@ window.familyArchive = {
     "S114",
     "S183",
     "S203",
+    "S525",
     "S70",
     "S69",
     "S74"
@@ -7012,7 +7141,8 @@ window.familyArchive = {
    ],
    "media": [
     46,
-    72
+    72,
+    286
    ],
    "section": "beer-goldner",
    "war": "Murdered in the Shoah · death march toward Austria · Yad Vashem 5591165"
@@ -7061,6 +7191,7 @@ window.familyArchive = {
     "S68",
     "S75",
     "S204",
+    "S525",
     "S73"
    ],
    "parents": [],
@@ -7109,7 +7240,8 @@ window.familyArchive = {
     "Beer Mór"
    ],
    "media": [
-    72
+    72,
+    286
    ],
    "section": "beer"
   },
@@ -12395,7 +12527,8 @@ window.familyArchive = {
    "notes": [
     "Died aged 62. The paper identifies Sándor as a former chief accountant in Sátoraljaújhely and names their daughter Olga.",
     "Possible married form in a 1908 benefit list, Szőllősi Sándorné. Olga Szőllősi appears separately. The report gives neither the woman’s own name nor a relationship.",
-    "Possible appearance as Szőllősi Sándorné on a 1917 donor list, the same spelling as in 1908. Neither list gives her personal name."
+    "Possible appearance as Szőllősi Sándorné on a 1917 donor list, the same spelling as in 1908. Neither list gives her personal name.",
+    "The 1906 report prints Szőlősi Sándorné beside Szőllősi Arthurné. This may refer to Margit Sipos. Neither married name supplies the woman’s own given name."
    ],
    "refs": [
     "S119",
@@ -12403,6 +12536,7 @@ window.familyArchive = {
     "S117",
     "S368",
     "S397",
+    "S518",
     "S115"
    ],
    "parents": [],
@@ -12418,12 +12552,14 @@ window.familyArchive = {
     "Sipos Margit",
     "Szőllőssy Sándorné",
     "Szőllősi Sándorné",
-    "Szőllősi Sándorné"
+    "Szőllősi Sándorné",
+    "Szőlősi Sándorné"
    ],
    "media": [
     42,
     188,
-    214
+    214,
+    279
    ],
    "section": "bettelheim"
   },
@@ -12458,7 +12594,8 @@ window.familyArchive = {
    "notes": [
     "The 1910 engagement names her father. Her mother’s death notice identifies her husband under his later surname. Her wartime fate is unknown.",
     "The Olga born in 1915 postdates this woman’s engagement. The Ipolyvece records name Patriasz as a birth surname or Eugen as husband. None establishes a wartime fate for Olga, daughter of Margit Sipos.",
-    "A possible early spelling is Olga Szőllősi, listed at a charity evening in 1908. Neither parent is identified in that list."
+    "A possible early spelling is Olga Szőllősi, listed at a charity evening in 1908. Neither parent is identified in that list.",
+    "Olga Szőllősy appears two places before Paula in a January 1906 list. The account does not identify her parents."
    ],
    "refs": [
     "S115",
@@ -12466,6 +12603,7 @@ window.familyArchive = {
     "S119",
     "S377",
     "S368",
+    "S519",
     "S111",
     "S120"
    ],
@@ -12489,7 +12627,8 @@ window.familyArchive = {
    ],
    "media": [
     47,
-    188
+    188,
+    280
    ],
    "section": "bettelheim"
   },
@@ -12710,6 +12849,13 @@ window.familyArchive = {
       "S126",
       "S116"
      ]
+    ],
+    [
+     "Dr. Jakab Bettelheim",
+     "The family announcement gives his professional title and name without the generational suffix.",
+     [
+      "S116"
+     ]
     ]
    ],
    "events": [
@@ -12719,12 +12865,14 @@ window.familyArchive = {
    "notes": [
     "Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz.",
     "The Budapest memorial records death at Auschwitz in 1944. Yad Vashem 5847990 indexes the same collection. Its summary reports murder while the source status reads missing.",
-    "The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab."
+    "The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab.",
+    "A November 1914 report names Dr. Jakab Bettelheim as secretary of the Jewish soup kitchen association. The identification is likely, pending an address or another identifier."
    ],
    "refs": [
     "S126",
     "S116",
     "S417",
+    "S529",
     "S122",
     "S124"
    ],
@@ -12740,10 +12888,13 @@ window.familyArchive = {
    "other": [],
    "queries": [
     "Bettelheim Dr. Jakab Sr.",
-    "Bettelheim Jakab Sr."
+    "Bettelheim Dr. Jakab",
+    "Bettelheim Jakab Sr.",
+    "Bettelheim Jakab"
    ],
    "media": [
-    48
+    48,
+    289
    ],
    "section": "bettelheim",
    "war": "Murdered in the Shoah · Auschwitz · 1944 · Holocaust Memorial Center 64293"
@@ -17328,7 +17479,8 @@ window.familyArchive = {
      "Cornell E. Szolloy",
      "Earlier surname in the marriage index. The match rests on the Bracamonte name in the Amherst entry. Check the original spelling.",
      [
-      "S220"
+      "S220",
+      "S533"
      ]
     ],
     [
@@ -17336,6 +17488,15 @@ window.familyArchive = {
      "Probable earlier surname in the 1917 New York directory. The date and legal basis of the switch to Emery are unknown.",
      [
       "S222"
+     ]
+    ],
+    [
+     "Cornell E. Szollosy",
+     "Probable earlier name in the 1912 and 1915 directories. Compare Cornell E Szolloy in the 1911 marriage index. The directories give no family relationships.",
+     [
+      "S536",
+      "S537",
+      "S533"
      ]
     ]
    ],
@@ -17348,7 +17509,9 @@ window.familyArchive = {
    "notes": [
     "Probable match to Kornél Szőllősi. No parentage is assigned here. US passport 411655, the 1911 marriage certificate and the 1929 death certificate may identify the parents.",
     "The Budapest index gives the same address as the widower and his sons Arthur and Theodore in the US census, 489 Sanford Avenue, Flushing. The census gives Hungary for Cornell and both his parents.",
-    "The census reports immigration in 1902 and naturalization in 1909. The 1920 and 1922 lists give 1911. Later manifests differ between July and June 1911 and in the court name. The petition is still needed."
+    "The census reports immigration in 1902 and naturalization in 1909. The 1920 and 1922 lists give 1911. Later manifests differ between July and June 1911 and in the court name. The petition is still needed.",
+    "The 1905 marriage index and a 1909 birth indexed under Emery L Szolossy give no parental link to this household. The names alone do not identify a spouse or child.",
+    "The 1917 directory lists both a salesman named Cornell Szollosy and an importer named Cornell Emery. The entries have different addresses and no cross-reference. The change of surname and its date remain unproved."
    ],
    "refs": [
     "S157",
@@ -17369,10 +17532,17 @@ window.familyArchive = {
     "S234",
     "S235",
     "S220",
+    "S533",
     "S222",
     "S231",
     "S236",
-    "S237"
+    "S237",
+    "S531",
+    "S532",
+    "S536",
+    "S537",
+    "S534",
+    "S538"
    ],
    "parents": [],
    "partners": [
@@ -17398,7 +17568,8 @@ window.familyArchive = {
     "Emery Cornell",
     "Emery Kornél",
     "Szolloy Cornell E.",
-    "Szollosy Cornell"
+    "Szollosy Cornell",
+    "Szollosy Cornell E."
    ],
    "media": [
     109,
@@ -17412,7 +17583,10 @@ window.familyArchive = {
     119,
     120,
     121,
-    122
+    122,
+    290,
+    291,
+    292
    ],
    "section": "kornel"
   },
@@ -17464,7 +17638,9 @@ window.familyArchive = {
     "S226",
     "S348",
     "S349",
-    "S351"
+    "S351",
+    "S533",
+    "S535"
    ],
    "parents": [],
    "partners": [
@@ -17540,7 +17716,8 @@ window.familyArchive = {
     "S227",
     "S234",
     "S230",
-    "S220"
+    "S220",
+    "S533"
    ],
    "parents": [
     321,
@@ -17609,7 +17786,8 @@ window.familyArchive = {
     "S228",
     "S236",
     "S237",
-    "S244"
+    "S244",
+    "S534"
    ],
    "parents": [],
    "partners": [
@@ -35598,6 +35776,154 @@ window.familyArchive = {
     "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=294",
     "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=232"
    ]
+  ],
+  "S515": [
+   "Zemplén, 28 September 1905, no. 107, p. 2. City council elections on 26 September",
+   [
+    "https://epa.oszk.hu/04700/04772/01672/pdf/EPA04772_zemplen_1905_107.pdf#page=2"
+   ]
+  ],
+  "S516": [
+   "Felsőmagyarországi Hírlap, 27 September 1905, no. 78, p. 3. Legal and finance committees",
+   [
+    "https://epa.oszk.hu/03500/03581/00706/pdf/EPA03581_felsomagyarorszagi_hirlap_1905_078.pdf#page=3"
+   ]
+  ],
+  "S517": [
+   "Zemplén, 21 November 1905, no. 129, pp. 4–5. Cellars for rent and a place for a trainee",
+   [
+    "https://epa.oszk.hu/04700/04772/01694/pdf/EPA04772_zemplen_1905_129.pdf#page=4",
+    "https://epa.oszk.hu/04700/04772/01694/pdf/EPA04772_zemplen_1905_129.pdf#page=5"
+   ]
+  ],
+  "S518": [
+   "Zemplén, 13 January 1906, no. 4, p. 4. Kalikó-bál, report and guest lists for the charity ball on 10 January",
+   [
+    "https://epa.oszk.hu/04700/04772/01713/pdf/EPA04772_zemplen_1906_004.pdf#page=4"
+   ]
+  ],
+  "S519": [
+   "Felsőmagyarországi Hírlap, 13 January 1906, no. 3, pp. 4–5. Masked dancers and guests at the soup kitchen benefit",
+   [
+    "https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=5",
+    "https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=4"
+   ]
+  ],
+  "S520": [
+   "Zemplén, 10 February 1906, no. 12, p. 4. Az újhelyi pezsgőgyár bemutatása and the municipal agenda",
+   [
+    "https://epa.oszk.hu/04700/04772/01721/pdf/EPA04772_zemplen_1906_012.pdf#page=4"
+   ]
+  ],
+  "S521": [
+   "Felsőmagyarországi Hírlap, 10 February 1906, no. 11, p. 4. Visit to Tivadar’s sparkling wine factory on 8 February",
+   [
+    "https://epa.oszk.hu/03500/03581/00743/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_011.pdf#page=4"
+   ]
+  ],
+  "S522": [
+   "Zemplén, 17 February 1906, no. 14, p. 3. Municipal decision of 14 February on lighting the factory entrance",
+   [
+    "https://epa.oszk.hu/04700/04772/01723/pdf/EPA04772_zemplen_1906_014.pdf#page=3"
+   ]
+  ],
+  "S523": [
+   "Felsőmagyarországi Hírlap, 29 September 1906, no. 77, p. 4. Baleset, Tivadar’s mother and sister Paula in the vineyard carriage",
+   [
+    "https://epa.oszk.hu/03500/03581/00809/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_077.pdf#page=4"
+   ]
+  ],
+  "S524": [
+   "Felsőmagyarországi Hírlap, 3 October 1906, no. 78, p. 2. Telephone subscribers, sparkling wine factory no. 37",
+   [
+    "https://epa.oszk.hu/03500/03581/00810/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_078.pdf#page=2"
+   ]
+  ],
+  "S525": [
+   "Felsőmagyarországi Hírlap, 13 October 1906, no. 81, p. 4. Engagement of Tivadar Szőllősy and Margit, daughter of Dr. Mór Beer",
+   [
+    "https://epa.oszk.hu/03500/03581/00813/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_081.pdf#page=4"
+   ]
+  ],
+  "S526": [
+   "Felsőmagyarországi Hírlap, 28 November 1906, no. 94, p. 2. New telephone subscribers, Szőllőssy Tivadar",
+   [
+    "https://epa.oszk.hu/03500/03581/00826/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_094.pdf#page=2"
+   ]
+  ],
+  "S527": [
+   "Zemplén, 28 November 1906, no. 95, p. 3. New telephone subscribers, Szőllősi Tivadar, no. 53",
+   [
+    "https://epa.oszk.hu/04700/04772/01804/pdf/EPA04772_zemplen_1906_095.pdf#page=3"
+   ]
+  ],
+  "S528": [
+   "Zemplén, 12 December 1906, no. 99, p. 2. Műkedvelő-társulat Sátoraljaújhelyben, founding meeting on 9 December",
+   [
+    "https://epa.oszk.hu/04700/04772/01808/pdf/EPA04772_zemplen_1906_099.pdf#page=2"
+   ]
+  ],
+  "S529": [
+   "Zemplén, 21 November 1914, no. 93, p. 2. Elections at the Sátoraljaújhely Jewish soup kitchen association",
+   [
+    "https://epa.oszk.hu/04700/04772/02615/pdf/EPA04772_zemplen_1914_093.pdf#page=2"
+   ]
+  ],
+  "S530": [
+   "György Madár, Merengés egy régi kép fölött, Újhelyi Körkép, 2020, no. 4, p. 6. Inscription ascribed to Szöllősi Tivadar",
+   [
+    "https://epa.oszk.hu/05000/05038/00294/pdf/EPA05038_ujhelyi_korkep_2020_04.pdf#page=6"
+   ]
+  ],
+  "S531": [
+   "New York City Municipal Archives, Manhattan marriage certificate index, 23506, 29 October 1905. Kornel Szollosy and Irina Wilhelin. Identity unresolved",
+   [
+    "https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1905&number=23506&county=MANHATTAN"
+   ]
+  ],
+  "S532": [
+   "New York City Municipal Archives, Manhattan birth certificate index, 43515, 10 September 1909. Emery L Szolossy, unassigned",
+   [
+    "https://data.cityofnewyork.us/resource/5gq7-rgmv.json?year=1909&number=43515&county=MANHATTAN"
+   ]
+  ],
+  "S533": [
+   "New York City Municipal Archives, Manhattan marriage certificate index, 4100, 6 February 1911. Cornell E Szolloy and Lenor M Bracamonte",
+   [
+    "https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1911&number=4100&county=MANHATTAN"
+   ]
+  ],
+  "S534": [
+   "New York City Municipal Archives, Manhattan marriage certificate index. Cornell Emery and Jean Weill, 11603 and 11490, April 1925",
+   [
+    "https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1925&number=11603&county=MANHATTAN",
+    "https://data.cityofnewyork.us/resource/j62e-7maa.json?year=1925&number=11490&county=MANHATTAN"
+   ]
+  ],
+  "S535": [
+   "New York City Municipal Archives, Queens death certificate index, 618, 24 January 1919. Leonor M Emery, 27. Identity provisional",
+   [
+    "https://data.cityofnewyork.us/resource/797j-9xvg.json?year=1919&number=618&county=queens"
+   ]
+  ],
+  "S536": [
+   "Trow’s directory of Manhattan and the Bronx, 1912, part 3, Szollosy Cornell E, supplies, 112 Broad",
+   [
+    "https://archive.org/details/trowsgeneraldir1912p3trow/page/n550/mode/1up"
+   ]
+  ],
+  "S537": [
+   "Trow’s directory of Manhattan and the Bronx, 1915, p. 1803. Szollosy Cornell E, accountant, 600 West 204th Street",
+   [
+    "https://archive.org/details/trowsgeneraldire1915trow/page/n1650/mode/1up"
+   ]
+  ],
+  "S538": [
+   "Trow’s directory of Manhattan and the Bronx, 1917, pp. 705 and 2265. Cornell Emery, importer, 115 Broadway, room 619",
+   [
+    "https://archive.org/details/trowsgeneraldire1917trow/page/n684/mode/1up",
+    "https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up"
+   ]
   ]
  },
  "album": [
@@ -39779,6 +40105,235 @@ window.familyArchive = {
    ],
    "credit": "Magyar Tudomány, Scientific Qualifications Committee · Library of the Hungarian Academy of Sciences · PDF p. 292",
    "url": "https://real-j.mtak.hu/125/1/MATUD_1971.pdf#page=292",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/arthur-committees.jpg",
+   "title": "Arthur on two council committees",
+   "date": "28 Sep 1905",
+   "caption": "Sátoraljaújhely’s council elected Arthur Szőllősi to the committees for legal affairs and finance on 26 September.",
+   "ids": [
+    3
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 2",
+   "url": "https://epa.oszk.hu/04700/04772/01672/pdf/EPA04772_zemplen_1905_107.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/arthur-two-spellings.jpg",
+   "title": "Two spellings in the same column",
+   "date": "27 Sep 1905",
+   "caption": "The legal committee list ends with Szőlőssy Artur and two other names. The finance committee list gives Szőllőssy Arthur.",
+   "ids": [
+    3
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/03500/03581/00706/pdf/EPA03581_felsomagyarorszagi_hirlap_1905_078.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/tivadar-cellars.jpg",
+   "title": "Cellars for rent",
+   "date": "21 Nov 1905",
+   "caption": "Tivadar Szőllősy offered cellars and a cellar house for rent. He also advertised a vacancy for a trainee.",
+   "ids": [
+    8
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/04700/04772/01694/pdf/EPA04772_zemplen_1905_129.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/charity-dance-1906.jpg",
+   "title": "The two married names",
+   "date": "13 Jan 1906",
+   "caption": "The guest list places Szőllősi Arthurné and Szőlősi Sándorné together. They are probably Róza Mandel and Margit Sipos. The report omits their personal names.",
+   "ids": [
+    13,
+    209
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/04700/04772/01713/pdf/EPA04772_zemplen_1906_004.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paula-olga.jpg",
+   "title": "Olga and Paula at the benefit",
+   "date": "13 Jan 1906",
+   "caption": "The list of young women names Szőllősy Olga, Szepessy Manci and Szőllősy Paula. Olga is probably the daughter of Sándor and Margit. The guest list does not specify their relationships.",
+   "ids": [
+    15,
+    210
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paula-dance.jpg",
+   "title": "Paula in the masked procession",
+   "date": "13 Jan 1906",
+   "caption": "The account of the charity ball includes Paula among the dancers wearing masks and calico costumes.",
+   "ids": [
+    15
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 5",
+   "url": "https://epa.oszk.hu/03500/03581/00735/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_003.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-kornel-1906.jpg",
+   "title": "A guest named Fried Kornél",
+   "date": "13 Jan 1906",
+   "caption": "Fried Kornél follows Fried Etelka in the list of girls. The name matches an 1897 list in Balkány. Whether this was Elemér’s sister Kornélia remains uncertain.",
+   "ids": [
+    89
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/04700/04772/01713/pdf/EPA04772_zemplen_1906_004.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/tivadar-factory.jpg",
+   "title": "The sparkling wine factory",
+   "date": "10 Feb 1906",
+   "caption": "The report identifies Tivadar Szőllősi as the owner. It locates the building next to the garden of the Piarist monastery and describes the cellar, production floor and upstairs offices.",
+   "ids": [
+    8
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/04700/04772/01721/pdf/EPA04772_zemplen_1906_012.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/tivadar-light.jpg",
+   "title": "An electric lamp for the factory",
+   "date": "17 Feb 1906",
+   "caption": "The council agreed to put a lamp outside the factory if Tivadar paid half the cost of the lighting. The decision gives no installation date.",
+   "ids": [
+    8
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/04700/04772/01723/pdf/EPA04772_zemplen_1906_014.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paula-carriage.jpg",
+   "title": "On the way back from the vineyard",
+   "date": "29 Sep 1906",
+   "caption": "The newspaper calls Mrs Arthur Szőllősy Tivadar’s mother and Paula his sister. Both suffered minor injuries when the carriage overturned on 25 September. Arthur, the bank director, reported the collision.",
+   "ids": [
+    3,
+    8,
+    13,
+    15
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/03500/03581/00809/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_077.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/beer-engagement.jpg",
+   "title": "Margit Beer and Tivadar Szőllősy",
+   "date": "13 Oct 1906",
+   "caption": "The report identifies the local sparkling wine producer, his fiancée Margit and her father Dr. Mór Beer of Lőcse, now Levoča.",
+   "ids": [
+    8,
+    95,
+    96
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA · PDF p. 4",
+   "url": "https://epa.oszk.hu/03500/03581/00813/pdf/EPA03581_felsomagyarorszagi_hirlap_1906_081.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/tivadar-phone.jpg",
+   "title": "Subscriber 53",
+   "date": "28 Nov 1906",
+   "caption": "Two newspapers give the same number for Tivadar. This one spells his surname Szőllősi. The factory already appeared as subscriber 37 in October.",
+   "ids": [
+    8
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 3",
+   "url": "https://epa.oszk.hu/04700/04772/01804/pdf/EPA04772_zemplen_1906_095.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paula-society.jpg",
+   "title": "Paula at the town hall",
+   "date": "12 Dec 1906",
+   "caption": "Paula Szőllősi appears in the list of participants at the founding meeting of the local amateur arts society on 9 December.",
+   "ids": [
+    15
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 2",
+   "url": "https://epa.oszk.hu/04700/04772/01808/pdf/EPA04772_zemplen_1906_099.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-bettelheim.jpg",
+   "title": "A shared committee in wartime",
+   "date": "21 Nov 1914",
+   "caption": "The Jewish soup kitchen association elected Frigyes Kun as president and Dr. Jakab Bettelheim as secretary. The latter was likely the Sátoraljaújhely lawyer. The notice gives no age.",
+   "ids": [
+    17,
+    214
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA · PDF p. 2",
+   "url": "https://epa.oszk.hu/04700/04772/02615/pdf/EPA04772_zemplen_1914_093.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-1912.jpg",
+   "title": "Cornell E. Szollosy in the supplies trade",
+   "date": "1912",
+   "caption": "The older spelling and middle initial occur together at 112 Broad Street. The directory supplies no family details.",
+   "ids": [
+    321
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldir1912p3trow/page/n550/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-1915.jpg",
+   "title": "An accountant in Manhattan",
+   "date": "1915",
+   "caption": "Cornell E. Szollosy appears at 600 West 204th Street. The link to the later shipbuilder remains provisional.",
+   "ids": [
+    321
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldire1915trow/page/n1650/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-importer.jpg",
+   "title": "The importer at 115 Broadway",
+   "date": "1917",
+   "caption": "The business directory lists Cornell Emery in room 619. The same volume lists Cornell Szollosy as a salesman on Andrews Avenue. No entry explicitly connects the names.",
+   "ids": [
+    321
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n2240/mode/1up",
    "license": "Historical record excerpt"
   }
  ],
