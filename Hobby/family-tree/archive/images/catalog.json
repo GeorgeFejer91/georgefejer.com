@@ -3096,5 +3096,241 @@
     "credit": "Nyíregyháza · National Széchényi Library, EPA",
     "url": "https://epa.oszk.hu/03600/03693/00011/pdf/EPA03693_nyiregyhaza_1897_11.pdf#page=5",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szollosy-benefit-1886.jpg",
+    "title": "Four gifts at a benefit",
+    "date": "24 January 1886",
+    "caption": "The accounts list the wives of Arthur, Bernát and Gyula, followed by Sándor. These are likely matches to the family in Sátoraljaújhely.",
+    "ids": [
+      13,
+      12,
+      19,
+      20
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=7",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/eotvos-1886.jpg",
+    "title": "One forint each for the Eötvös fund",
+    "date": "24 January 1886",
+    "caption": "The list includes Szöllösi Arthur and Szőllőssy Gyula. The fund helped teachers, widows and students.",
+    "ids": [
+      3,
+      18
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=8",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/benefit-organisers-1886.jpg",
+    "title": "Thanks to the organisers",
+    "date": "31 January 1886",
+    "caption": "The organisers included Szőllőssy Sándor and Kun Géza. The report does not identify Géza’s parents.",
+    "ids": [
+      20,
+      24
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00320/pdf/EPA04772_zemplen_1886_05.pdf#page=5",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/red-cross-1886.jpg",
+    "title": "Relief for the wounded",
+    "date": "28 February 1886",
+    "caption": "Kun Frigyesné and Szőllösy Arthurné appear in the one-forint group, Szöllősy Sándor among those giving forty krajcár. The women are likely Otília and Róza.",
+    "ids": [
+      16,
+      13,
+      20
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00324/pdf/EPA04772_zemplen_1886_09.pdf#page=7",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szegi-1885.jpg",
+    "title": "The Szegi steam mill accounts",
+    "date": "7 March 1886",
+    "caption": "Gyula appears under the title főigazgató. Arthur was on the supervisory board. The accounts cover 1885.",
+    "ids": [
+      18,
+      3
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/szegi-arthur-1886.jpg",
+    "title": "The spelling Arthúr",
+    "date": "7 March 1886",
+    "caption": "The supervisory board’s statement of 20 February at Szegimalom prints the name Szőllősy Arthúr.",
+    "ids": [
+      3
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=5",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/paczin-1886.jpg",
+    "title": "Relief after the fire in Páczin",
+    "date": "2 May 1886",
+    "caption": "The list credits the wives of Gyula and Arthur with one forint and fifty krajcár respectively. These are probable matches.",
+    "ids": [
+      19,
+      13
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00333/pdf/EPA04772_zemplen_1886_18.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/orphanage-1886.jpg",
+    "title": "A proposed orphanage in Sátoraljaújhely",
+    "date": "23 May 1886",
+    "caption": "The founder listed as Szőllösy Bernátné gave thirty forints. Kun Frigyesné gave three. The married names suggest Vilma and her daughter Otília.",
+    "ids": [
+      12,
+      16
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00336/pdf/EPA04772_zemplen_1886_21.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/orphanage-members-1886.jpg",
+    "title": "Another subscription list for the orphanage",
+    "date": "30 May 1886",
+    "caption": "The wife of Gyula appears among founding members and the wife of Artur among ordinary members. The names likely refer to Amália Barna and Róza Mandel.",
+    "ids": [
+      19,
+      13
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00337/pdf/EPA04772_zemplen_1886_22.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/women-committee-1886.jpg",
+    "title": "The Jewish women’s association committee",
+    "date": "18 July 1886",
+    "caption": "Kun Frigyesné and Szöllősy Bernáthné appear on the elected committee. Their own names are absent. The July report describes a May meeting.",
+    "ids": [
+      16,
+      12
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/00344/pdf/EPA04772_zemplen_1886_29.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/kun-proclamation-1899.jpg",
+    "title": "The county proclaims the patent",
+    "date": "1 October 1899",
+    "caption": "The county assembly heard the proclamation of the patent of kozmai Kun Frigyes on 28 September, seven months after the grant.",
+    "ids": [
+      17
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/arthur-bank-1916.jpg",
+    "title": "The bank remembers Arthur",
+    "date": "4 March 1916",
+    "caption": "In its report for 1915 the board recalls ten years of legal service and twenty-seven years as managing director.",
+    "ids": [
+      3
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/elemer-bank-1915.jpg",
+    "title": "Elemér on the year-end accounts",
+    "date": "4 March 1916",
+    "caption": "The accounts dated 31 December 1915 identify Fejér Elemér as chief accountant. His name is printed.",
+    "ids": [
+      2
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/elemer-vineyard-1916.jpg",
+    "title": "The vineyard company secretary",
+    "date": "1 April 1916",
+    "caption": "The March notice tells shareholders to ask Fejér Elemér for the reports at the bank in Sátoraljaújhely between two and four in the afternoon.",
+    "ids": [
+      2
+    ],
+    "credit": "Zemplén · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/04700/04772/02759/pdf/EPA04772_zemplen_1916_027.pdf#page=4",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejerne-january-1917.jpg",
+    "title": "Gifts to the Jewish women’s association",
+    "date": "26 January 1917",
+    "caption": "Fejér Elemérné is among those giving five. Her married name suggests Ilona. The paper gives no birth surname.",
+    "ids": [
+      4
+    ],
+    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/03500/03581/01812/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_07.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/elemer-vineyard-1917.jpg",
+    "title": "A second meeting notice",
+    "date": "13 February 1917",
+    "caption": "The notice for 28 February again names Fejér Elemér as secretary of the Bodrogszerdahely vineyard company and gives the bank as the meeting place.",
+    "ids": [
+      2
+    ],
+    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/03500/03581/01817/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_12.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fejerne-arthurne-1917.jpg",
+    "title": "Two married names side by side",
+    "date": "23 February 1917",
+    "caption": "Fejér Elemérné and Szőllőssi Arthurné appear consecutively. The list also includes the widow of Miksa Bettelheim and the wife of Sándor Szőllősi. The identifications are tentative.",
+    "ids": [
+      4,
+      13,
+      213,
+      209
+    ],
+    "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+    "url": "https://epa.oszk.hu/03500/03581/01820/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_15.pdf#page=2",
+    "license": "Historical record excerpt"
   }
 ]

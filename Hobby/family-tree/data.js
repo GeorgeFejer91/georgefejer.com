@@ -96,14 +96,20 @@ window.familyArchive = {
     "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 11, row 7, grave 12. Indexed as Fehér in error according to the family.",
     "Chief accountant at Hitelbank Rt. under the name Fried · 31 DEC 1911 · Sátoraljaújhely, Hungary",
     "Authorized signatory and chief accountant at Hitelbank Rt. · 31 DEC 1912 · Sátoraljaújhely, Hungary",
-    "Chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank · 31 DEC 1913 · Sátoraljaújhely, Hungary"
+    "Chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank · 31 DEC 1913 · Sátoraljaújhely, Hungary",
+    "Chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank · 31 DEC 1915 · Sátoraljaújhely, Hungary",
+    "Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. · 31 MAR 1916 · Sátoraljaújhely, Hungary",
+    "Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt. · FEB 1917 · Sátoraljaújhely, Hungary",
+    "Lower year at the Debrecen Commercial Academy · FROM 1897 TO 1898 · Debrecen, Hungary"
    ],
    "notes": [
     "A possible younger brother, Béla Jeremiás Fried, was born in the same village in 1890. The entry names József and Hancsa Guttman. The identity of the two sets of parents remains open.",
     "The Satu Mare survivor list includes a Fried Elemer born in 1914. He cannot be this man, who died in 1927.",
     "Hitelbank Rt. held its founding meeting in April 1911. The reports establish the bank’s history. They do not say when Elemér joined.",
     "The 1913 statement appeared on 31 January 1914. Its closing date does not date the legal name change. The engagement notice of 10 January already calls him Fejér.",
-    "An official named Elemér Fejér was assigned to Nagymihály in 1907. A 1914 soup kitchen list gives a donor’s name without his occupation. The contribution remains unattributed."
+    "An official named Elemér Fejér was assigned to Nagymihály in 1907. A 1914 soup kitchen list gives a donor’s name without his occupation. The contribution remains unattributed.",
+    "The roll gives Fried Elemér and Tasnád-Szarvad. The next two annual reports are catalogued with restricted access. Graduation remains unverified.",
+    "A Fejér Elemér described as a district official in Homonna in 1917 is kept separate from the bank accountant."
    ],
    "refs": [
     "S45",
@@ -124,6 +130,12 @@ window.familyArchive = {
     "S372",
     "S375",
     "S374",
+    "S393",
+    "S394",
+    "S395",
+    "S414",
+    "S415",
+    "S398",
     "S14",
     "S10"
    ],
@@ -146,7 +158,10 @@ window.familyArchive = {
     "Fejér Elemér",
     "Fried Elemér",
     "Fejér Elemér György",
-    "Fehér Elemér"
+    "Fehér Elemér",
+    "Bodrogszerdahely",
+    "Bodrogszerdahelyi Immunis Homoki Szőlőtelep",
+    "Debrecen Commercial Academy"
    ],
    "media": [
     1,
@@ -163,7 +178,10 @@ window.familyArchive = {
     25,
     123,
     193,
-    194
+    194,
+    210,
+    211,
+    213
    ],
    "section": "name"
   },
@@ -222,6 +240,13 @@ window.familyArchive = {
       "S362",
       "S363"
      ]
+    ],
+    [
+     "Arthúr Szőllősy",
+     "Supervisory board certification at Szegimalom on 20 February 1886. The accounts use Szőllősi Arthur.",
+     [
+      "S400"
+     ]
     ]
    ],
    "events": [
@@ -231,7 +256,10 @@ window.familyArchive = {
     "Death · 15 JUL 1915",
     "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868.",
     "City representative in Sátoraljaújhely",
-    "Managing director of the county commercial bank · 31 DEC 1909 · Sátoraljaújhely, Hungary"
+    "Managing director of the county commercial bank · 31 DEC 1909 · Sátoraljaújhely, Hungary",
+    "Legal counsel for ten years at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank · Sátoraljaújhely, Hungary",
+    "Managing director for 27 years at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank · Sátoraljaújhely, Hungary",
+    "Supervisory board member at Szegi Gőzmalom Rt. · 31 DEC 1885"
    ],
    "notes": [
     "The local paper reports that he died shortly after returning by carriage from his vineyard. It gives his age as 68, slightly at odds with the birth year.",
@@ -260,6 +288,10 @@ window.familyArchive = {
     "S366",
     "S372",
     "S373",
+    "S392",
+    "S400",
+    "S401",
+    "S407",
     "S14",
     "S13"
    ],
@@ -291,7 +323,8 @@ window.familyArchive = {
     "Szöllösi Arthur",
     "Szőllőssy Arthur",
     "Szöllősy Arthur",
-    "Szőlősy Arthur"
+    "Szőlősy Arthur",
+    "Szőllősy Arthúr"
    ],
    "media": [
     1,
@@ -320,7 +353,11 @@ window.familyArchive = {
     189,
     190,
     191,
-    192
+    192,
+    199,
+    202,
+    203,
+    209
    ],
    "section": "weinberger"
   },
@@ -382,7 +419,10 @@ window.familyArchive = {
     "Possible US record under Ilona Fejer in the Cornell Emery trusts. The order gives no relationship or proof of survival in 1943.",
     "Sátoraljaújhely civil marriages for February 1914 are listed on film 5846765. Jewish births for 1886–95 are catalogued on A3553, unit 417/3. These are finding aids.",
     "Her age in her son’s 1917 birth extract appears to be 26. If read correctly, it suggests October 1890 to October 1891. The original entry and her own birth record are still needed.",
-    "The engagement notice uses Ilonka Szőllősy and identifies her father as bank director Arthur. Her wedding notice uses Szőllősi for his surname."
+    "The engagement notice uses Ilonka Szőllősy and identifies her father as bank director Arthur. Her wedding notice uses Szőllősi for his surname.",
+    "Possible mention as Fejér Elemérné among donors to the Jewish women’s association in Sátoraljaújhely in January 1917.",
+    "In February 1917 a list for a children’s charity places Fejér Elemérné immediately before Szőllőssi Arthurné. Both identifications are probable. The list gives no kinship.",
+    "A December 1919 municipal notice for Fehér Elemérné does not identify this woman as Ilona. The spelling is left unassigned."
    ],
    "refs": [
     "S14",
@@ -396,6 +436,9 @@ window.familyArchive = {
     "S298",
     "S46",
     "S372",
+    "S396",
+    "S397",
+    "S399",
     "S10"
    ],
    "parents": [
@@ -429,7 +472,9 @@ window.familyArchive = {
     20,
     22,
     24,
-    49
+    49,
+    212,
+    214
    ],
    "section": "wedding"
   },
@@ -991,11 +1036,14 @@ window.familyArchive = {
    ],
    "events": [
     "Death · 27 NOV 1886",
-    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
+    "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868.",
+    "Birth · ABT 1811 · Estimated from his death in his 76th year on 27 November 1886."
    ],
    "notes": [
     "Died in his 76th year and the 51st year of marriage.",
-    "A biography of his grandson Oszkár traces ancestors to Nagyvárad (Oradea) and mentions an unnamed banker grandfather. The account does not identify which ancestors moved."
+    "A biography of his grandson Oszkár traces ancestors to Nagyvárad (Oradea) and mentions an unnamed banker grandfather. The account does not identify which ancestors moved.",
+    "The 1886 report about a teacher named Weinberger Bernát in Sztropkó is kept separate. This family in Sátoraljaújhely changed its surname in 1868.",
+    "The 1869 census for Sátoraljaújhely survives in MNL-BAZML SFL XV. 83, boxes 77–79. Search under Weinberger and Szöllösi. No household sheet has been verified."
    ],
    "refs": [
     "S16",
@@ -1003,6 +1051,8 @@ window.familyArchive = {
     "S33",
     "S187",
     "S321",
+    "S411",
+    "S413",
     "S17"
    ],
    "parents": [],
@@ -1064,6 +1114,27 @@ window.familyArchive = {
      [
       "S184"
      ]
+    ],
+    [
+     "Szöllősy Bernátné",
+     "Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.",
+     [
+      "S401"
+     ]
+    ],
+    [
+     "Szőllösy Bernátné",
+     "Likely married spelling on the list of founding members of the proposed orphanage, May 1886.",
+     [
+      "S406"
+     ]
+    ],
+    [
+     "Szöllősy Bernáthné",
+     "Likely spelling in the Jewish women’s association committee list, July 1886. The h belongs to the printed form of her husband’s name.",
+     [
+      "S408"
+     ]
     ]
    ],
    "events": [
@@ -1076,7 +1147,10 @@ window.familyArchive = {
    "refs": [
     "S17",
     "S16",
-    "S184"
+    "S184",
+    "S401",
+    "S406",
+    "S408"
    ],
    "parents": [],
    "partners": [
@@ -1097,6 +1171,9 @@ window.familyArchive = {
     "Szőllősi Bernátné",
     "Schön Mina",
     "Szőllősy Özv. Bernátné",
+    "Szöllősy Bernátné",
+    "Szőllösy Bernátné",
+    "Szöllősy Bernáthné",
     "Szőllősy Bernátné"
    ],
    "media": [
@@ -1104,8 +1181,12 @@ window.familyArchive = {
     15,
     16,
     73,
-    74
-   ]
+    74,
+    198,
+    205,
+    207
+   ],
+   "section": "weinberger"
   },
   "13": {
    "sex": "F",
@@ -1142,6 +1223,34 @@ window.familyArchive = {
      [
       "S168"
      ]
+    ],
+    [
+     "Szőllőssi Arthurné",
+     "Probable married spelling in a February 1917 charity list next to Fejér Elemérné. The list omits the women’s own names.",
+     [
+      "S397"
+     ]
+    ],
+    [
+     "Szöllősy Arthurné",
+     "Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.",
+     [
+      "S401"
+     ]
+    ],
+    [
+     "Szőllösy Arthurné",
+     "Likely married form in a Red Cross list in February 1886. Compare the May fire relief list.",
+     [
+      "S403"
+     ]
+    ],
+    [
+     "Szőllőssy Arturné",
+     "Probable married name on the May 1886 list for the orphanage. The paper omits the h in Arthur.",
+     [
+      "S407"
+     ]
     ]
    ],
    "events": [],
@@ -1163,6 +1272,11 @@ window.familyArchive = {
     "S159",
     "S160",
     "S168",
+    "S397",
+    "S401",
+    "S403",
+    "S405",
+    "S407",
     "S13",
     "S23"
    ],
@@ -1197,7 +1311,11 @@ window.familyArchive = {
     "Szőllősy Arthurné",
     "Szőllősy Arturné",
     "Szőllőssy Arthurné",
-    "Szőllősy Özv. Arthurné"
+    "Szőllősy Özv. Arthurné",
+    "Szőllőssi Arthurné",
+    "Szöllősy Arthurné",
+    "Szőllösy Arthurné",
+    "Szőllőssy Arturné"
    ],
    "media": [
     1,
@@ -1211,7 +1329,12 @@ window.familyArchive = {
     49,
     55,
     56,
-    62
+    62,
+    198,
+    201,
+    204,
+    206,
+    214
    ],
    "section": "mandel"
   },
@@ -1436,13 +1559,18 @@ window.familyArchive = {
    "events": [
     "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
    ],
-   "notes": [],
+   "notes": [
+    "Kun Frigyesné appears in May 1886 as an ordinary member supporting a proposed orphanage and in July on the Jewish women’s association committee list. Both entries probably refer to Otília."
+   ],
    "refs": [
     "S16",
     "S32",
     "S33",
     "S187",
     "S308",
+    "S403",
+    "S406",
+    "S408",
     "S17",
     "S310",
     "S314",
@@ -1478,7 +1606,10 @@ window.familyArchive = {
    "media": [
     15,
     78,
-    160
+    160,
+    201,
+    205,
+    207
    ],
    "section": "kun"
   },
@@ -1516,12 +1647,15 @@ window.familyArchive = {
     "Surname change from Kohn to Kún · 1862 · Ministry decree 19399/1862.",
     "Birth · 6 JUN 1834",
     "Death · 27 JUN 1917 · Budapest, Hungary",
-    "Director of the Sátoraljaújhely Savings Bank"
+    "Director of the Sátoraljaújhely Savings Bank",
+    "County proclamation of the patent of nobility · 28 SEP 1899 · Sátoraljaújhely, Hungary"
    ],
    "notes": [
     "He supported the local Jewish soup kitchen and clothing charity. The death notice reports 84, while the dates in the family chart give 83 completed years.",
     "One account of the grant also lists a Pál. His identity and mother remain unresolved. The family chart names three sons.",
-    "Listed as Kozmai Kun Frigyes among the donors of ten crowns each to the Sátoraljaújhely Jewish soup kitchen in March 1914."
+    "Listed as Kozmai Kun Frigyes among the donors of ten crowns each to the Sátoraljaújhely Jewish soup kitchen in March 1914.",
+    "The 1886 county roll contains Kun Frigyes, Kun Dániel and Kun Pál. It does not identify Pál as a son. Check Királyi Könyvek, volume 70, pages 541–543, cited by Fiala.",
+    "A local meat consumers’ association elected a Kun Frigyes to its supervisory board on 29 August 1886. The report gives too little detail for certain identification."
    ],
    "refs": [
     "S16",
@@ -1531,6 +1665,9 @@ window.familyArchive = {
     "S309",
     "S311",
     "S374",
+    "S409",
+    "S410",
+    "S412",
     "S310",
     "S314",
     "S316"
@@ -1559,7 +1696,8 @@ window.familyArchive = {
     169,
     170,
     172,
-    196
+    196,
+    208
    ],
    "section": "kun"
   },
@@ -1612,6 +1750,13 @@ window.familyArchive = {
      [
       "S324"
      ]
+    ],
+    [
+     "Gyula Szőllőssy",
+     "Probable spelling in the Eötvös fund list, January 1886.",
+     [
+      "S401"
+     ]
     ]
    ],
    "events": [
@@ -1619,7 +1764,8 @@ window.familyArchive = {
     "Landowner in Zemplén County",
     "Birth · 23 MAY 1842",
     "Death · JUN 1904",
-    "Burial · Fiumei Road Cemetery, Budapest, Hungary"
+    "Burial · Fiumei Road Cemetery, Budapest, Hungary",
+    "General director (főigazgató) at Szegi Gőzmalom Rt. · 31 DEC 1885"
    ],
    "notes": [
     "The memorial appears to give the 18th. The funeral report of 21 June names his son Oszkár and son-in-law Béla Gerenday.",
@@ -1635,6 +1781,8 @@ window.familyArchive = {
     "S325",
     "S324",
     "S322",
+    "S400",
+    "S401",
     "S17"
    ],
    "parents": [
@@ -1663,7 +1811,8 @@ window.familyArchive = {
     "Szöllősi Gyula",
     "Szöllősy Gyula",
     "Szőllősy Gyula",
-    "Szöllösy Gyula"
+    "Szöllösy Gyula",
+    "Szőllőssy Gyula"
    ],
    "media": [
     15,
@@ -1671,7 +1820,9 @@ window.familyArchive = {
     78,
     162,
     167,
-    168
+    168,
+    199,
+    202
    ],
    "section": "gerenday"
   },
@@ -1696,6 +1847,27 @@ window.familyArchive = {
      [
       "S322"
      ]
+    ],
+    [
+     "Szöllősi Gyuláné",
+     "Probable married form among subscribers in March 1886.",
+     [
+      "S404"
+     ]
+    ],
+    [
+     "Szőllőssy Gyuláné",
+     "Likely married form in a May 1886 fire relief list. Compare the similar form in the orphanage list.",
+     [
+      "S405"
+     ]
+    ],
+    [
+     "Szöllőssy Gyuláné",
+     "Likely variant in the May 1886 orphanage list. Vowel marks in the small type are less certain than the names.",
+     [
+      "S407"
+     ]
     ]
    ],
    "events": [
@@ -1707,6 +1879,10 @@ window.familyArchive = {
    "refs": [
     "S16",
     "S322",
+    "S401",
+    "S404",
+    "S405",
+    "S407",
     "S321"
    ],
    "parents": [],
@@ -1724,11 +1900,17 @@ window.familyArchive = {
     "Barna Amália",
     "Szöllősy Gyuláné",
     "Barna Amalia",
+    "Szöllősi Gyuláné",
+    "Szőllőssy Gyuláné",
+    "Szöllőssy Gyuláné",
     "Szőllősi Gyulané"
    ],
    "media": [
     15,
-    162
+    162,
+    198,
+    204,
+    206
    ],
    "section": "gerenday"
   },
@@ -1774,12 +1956,21 @@ window.familyArchive = {
      [
       "S119"
      ]
+    ],
+    [
+     "Sándor Szöllősy",
+     "Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.",
+     [
+      "S401"
+     ]
     ]
    ],
    "events": [
     "Surname change from Weinberger to Szöllösi · 1868 · Ministry decree 20021/1868."
    ],
-   "notes": [],
+   "notes": [
+    "Szőllőssy Sándor and Kun Géza appear among organisers thanked in a report dated 22 January 1886. The list supplies no family relationship."
+   ],
    "refs": [
     "S16",
     "S17",
@@ -1789,6 +1980,9 @@ window.familyArchive = {
     "S115",
     "S119",
     "S187",
+    "S401",
+    "S402",
+    "S403",
     "S117"
    ],
    "parents": [
@@ -1814,7 +2008,8 @@ window.familyArchive = {
     "Szöllösi Sándor",
     "Szöllősi Sándor",
     "Szőllősy Sándor",
-    "Szőllőssy Sándor"
+    "Szőllőssy Sándor",
+    "Szöllősy Sándor"
    ],
    "media": [
     1,
@@ -1822,7 +2017,10 @@ window.familyArchive = {
     16,
     42,
     47,
-    78
+    78,
+    198,
+    200,
+    201
    ],
    "section": "bettelheim"
   },
@@ -2134,12 +2332,14 @@ window.familyArchive = {
     "Birth · 5 MAY 1863 · Sátoraljaújhely, Hungary"
    ],
    "notes": [
-    "The chart places his birth after the 1862 surname decree. He is absent from the entry for Frigyes, Viktor and Béla."
+    "The chart places his birth after the 1862 surname decree. He is absent from the entry for Frigyes, Viktor and Béla.",
+    "The name Kun Géza occurs among the organisers of a local benefit. The name alone cannot identify him as the son of Otília and Frigyes."
    ],
    "refs": [
     "S16",
     "S308",
     "S309",
+    "S402",
     "S310",
     "S314",
     "S316"
@@ -2166,7 +2366,8 @@ window.familyArchive = {
    ],
    "media": [
     15,
-    160
+    160,
+    200
    ],
    "section": "kun"
   },
@@ -11767,13 +11968,15 @@ window.familyArchive = {
    ],
    "notes": [
     "Died aged 62. The paper identifies Sándor as a former chief accountant in Sátoraljaújhely and names their daughter Olga.",
-    "Possible married form in a 1908 benefit list, Szőllősi Sándorné. Olga Szőllősi appears separately. The report gives neither the woman’s own name nor a relationship."
+    "Possible married form in a 1908 benefit list, Szőllősi Sándorné. Olga Szőllősi appears separately. The report gives neither the woman’s own name nor a relationship.",
+    "Possible appearance as Szőllősi Sándorné on a 1917 donor list, the same spelling as in 1908. Neither list gives her personal name."
    ],
    "refs": [
     "S119",
     "S111",
     "S117",
     "S368",
+    "S397",
     "S115"
    ],
    "parents": [],
@@ -11788,11 +11991,13 @@ window.familyArchive = {
    "queries": [
     "Sipos Margit",
     "Szőllőssy Sándorné",
+    "Szőllősi Sándorné",
     "Szőllősi Sándorné"
    ],
    "media": [
     42,
-    188
+    188,
+    214
    ],
    "section": "bettelheim"
   },
@@ -11904,7 +12109,8 @@ window.familyArchive = {
     "Murdered in the Shoah · 1944 · Forced labour. Two records give 16 October at Pusztavám. Another gives 2 June, also indexed as missing."
    ],
    "notes": [
-    "Lawyer in Miskolc. MACSE gives Sátoraljaújhely as his birthplace. Memorial record 59138 gives Mezőlaborc. The exact date of birth and parents distinguish him from other men named Ignác Balla."
+    "Lawyer in Miskolc. MACSE gives Sátoraljaújhely as his birthplace. Memorial record 59138 gives Mezőlaborc. The exact date of birth and parents distinguish him from other men named Ignác Balla.",
+    "A different Ignacz Balla in Yad Vashem 529363 was born in Kecskemét, son of Antal and husband of Malvin Rosenthal. His record does not belong to Olga’s husband."
    ],
    "refs": [
     "S122",
@@ -11915,6 +12121,7 @@ window.familyArchive = {
     "S120",
     "S115",
     "S121",
+    "S416",
     "S117",
     "S119",
     "S126"
@@ -12018,6 +12225,13 @@ window.familyArchive = {
      [
       "S116"
      ]
+    ],
+    [
+     "Özv. Bettelheim Miksáné",
+     "Widowed form in the 1938 death report.",
+     [
+      "S116"
+     ]
     ]
    ],
    "events": [
@@ -12025,14 +12239,16 @@ window.familyArchive = {
     "Burial · 25 AUG 1938"
    ],
    "notes": [
-    "Died aged 86. Her notice identifies the two lawyers as her sons. Memorial records give her own name with several spellings."
+    "Died aged 86. Her notice identifies the two lawyers as her sons. Memorial records give her own name with several spellings.",
+    "A donor styled özv. Bettelheim Miksáné on a 1917 list may be Nina. Her own name is absent."
    ],
    "refs": [
     "S122",
     "S126",
     "S124",
     "S123",
-    "S116"
+    "S116",
+    "S397"
    ],
    "parents": [],
    "partners": [
@@ -12049,10 +12265,12 @@ window.familyArchive = {
     "Groszmann Mina",
     "Goszmann Nina",
     "Bettelheim Miksáné",
+    "Bettelheim Özv. Miksáné",
     "Bettelheim Miksané"
    ],
    "media": [
-    48
+    48,
+    214
    ],
    "section": "bettelheim"
   },
@@ -12073,11 +12291,14 @@ window.familyArchive = {
     "Murdered in the Shoah · 1944 · Auschwitz"
    ],
    "notes": [
-    "Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz."
+    "Senior lawyer in Sátoraljaújhely. The memorial entry identifies both parents and records deportation to Auschwitz.",
+    "The Budapest memorial records death at Auschwitz in 1944. Yad Vashem 5847990 indexes the same collection. Its summary reports murder while the source status reads missing.",
+    "The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab."
    ],
    "refs": [
     "S126",
     "S116",
+    "S417",
     "S122",
     "S124"
    ],
@@ -26216,6 +26437,169 @@ window.familyArchive = {
     "https://collections.yadvashem.org/en/names/7308136",
     "https://collections.yadvashem.org/en/names/6773094"
    ]
+  ],
+  "S392": [
+   "Zemplén, 4 March 1916, no. 19, p. 3. The bank’s report on the service of Arthur Szőllősi",
+   [
+    "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=3"
+   ]
+  ],
+  "S393": [
+   "Zemplén, 4 March 1916, no. 19, p. 4. Fejér Elemér as chief accountant on the accounts for 1915",
+   [
+    "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=4"
+   ]
+  ],
+  "S394": [
+   "Zemplén, 1 April 1916, no. 27, p. 4. Meeting of the Bodrogszerdahely vineyard company. Fejér Elemér, secretary",
+   [
+    "https://epa.oszk.hu/04700/04772/02759/pdf/EPA04772_zemplen_1916_027.pdf#page=4"
+   ]
+  ],
+  "S395": [
+   "Felsőmagyarországi Hírlap, 13 February 1917, no. 12, p. 2. Vineyard company meeting notice for 28 February. Fejér Elemér, secretary",
+   [
+    "https://epa.oszk.hu/03500/03581/01817/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_12.pdf#page=2"
+   ]
+  ],
+  "S396": [
+   "Felsőmagyarországi Hírlap, 26 January 1917, no. 7, p. 3. Sátoraljaújhely Jewish women’s association donations. Fejér Elemérné",
+   [
+    "https://epa.oszk.hu/03500/03581/01812/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_07.pdf#page=3"
+   ]
+  ],
+  "S397": [
+   "Felsőmagyarországi Hírlap, 23 February 1917, no. 15, p. 2. Support for the schooling and clothing of Jewish children. Fejér Elemérné and Szőllőssi Arthurné",
+   [
+    "https://epa.oszk.hu/03500/03581/01820/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_15.pdf#page=2"
+   ]
+  ],
+  "S398": [
+   "Felsőmagyarországi Hírlap, 14 November 1917, no. 87, p. 2. Separate official named Fejér Elemér in the Homonna district",
+   [
+    "https://epa.oszk.hu/03500/03581/01892/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_87.pdf#page=2"
+   ]
+  ],
+  "S399": [
+   "Zemplén, 4 December 1919, no. 55, p. 3. Municipal notice naming Fehér Elemérné. Identity unresolved",
+   [
+    "https://epa.oszk.hu/04700/04772/02853/pdf/EPA04772_zemplen_1919_55.pdf#page=3"
+   ]
+  ],
+  "S400": [
+   "Zemplén, 7 March 1886, no. 10, pp. 4–5. Gyula and Arthur in the 1885 accounts of the Szegi steam mill and the February 1886 reports",
+   [
+    "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=4",
+    "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=5"
+   ]
+  ],
+  "S401": [
+   "Zemplén, 24 January 1886, no. 4, pp. 7–8. Gifts at the benefit dinner and dance. The Eötvös fund and cultural society",
+   [
+    "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=7",
+    "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=8"
+   ]
+  ],
+  "S402": [
+   "Zemplén, 31 January 1886, no. 5, p. 5. Acknowledgment to organisers including Sándor Szőllőssy and Géza Kun",
+   [
+    "https://epa.oszk.hu/04700/04772/00320/pdf/EPA04772_zemplen_1886_05.pdf#page=5"
+   ]
+  ],
+  "S403": [
+   "Zemplén, 28 February 1886, no. 9, p. 7. Local Red Cross donations for people wounded in the Balkans",
+   [
+    "https://epa.oszk.hu/04700/04772/00324/pdf/EPA04772_zemplen_1886_09.pdf#page=7"
+   ]
+  ],
+  "S404": [
+   "Zemplén, 28 March 1886, no. 13, p. 5. Szöllősi Gyuláné in a subscription list for the March benefit",
+   [
+    "https://epa.oszk.hu/04700/04772/00328/pdf/EPA04772_zemplen_1886_13.pdf#page=5"
+   ]
+  ],
+  "S405": [
+   "Zemplén, 2 May 1886, no. 18, p. 2. Relief for victims of the fire in Páczin",
+   [
+    "https://epa.oszk.hu/04700/04772/00333/pdf/EPA04772_zemplen_1886_18.pdf#page=2"
+   ]
+  ],
+  "S406": [
+   "Zemplén, 23 May 1886, no. 21, p. 4. Founders and ordinary members supporting a proposed orphanage in Sátoraljaújhely",
+   [
+    "https://epa.oszk.hu/04700/04772/00336/pdf/EPA04772_zemplen_1886_21.pdf#page=4"
+   ]
+  ],
+  "S407": [
+   "Zemplén, 30 May 1886, no. 22, p. 3. Orphanage subscription lists including the wives of Gyula and Artur",
+   [
+    "https://epa.oszk.hu/04700/04772/00337/pdf/EPA04772_zemplen_1886_22.pdf#page=3"
+   ]
+  ],
+  "S408": [
+   "Zemplén, 18 July 1886, no. 29, p. 4. Election to the committee of the Jewish women’s association of Sátoraljaújhely",
+   [
+    "https://epa.oszk.hu/04700/04772/00344/pdf/EPA04772_zemplen_1886_29.pdf#page=4"
+   ]
+  ],
+  "S409": [
+   "Zemplén, 16 May 1886, no. 20, p. 1. County meeting roll including Kun Pál and Kun Frigyes. No relationship stated",
+   [
+    "https://epa.oszk.hu/04700/04772/00335/pdf/EPA04772_zemplen_1886_20.pdf#page=1"
+   ]
+  ],
+  "S410": [
+   "Zemplén, 1 October 1899, no. 40, p. 3. Proclamation of the patent of kozmai Kun Frigyes at the county assembly",
+   [
+    "https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=3",
+    "https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=2"
+   ]
+  ],
+  "S411": [
+   "Zemplén, 18 April 1886, no. 16, p. 2. A teacher called Weinberger Bernát in Sztropkó. No family link established",
+   [
+    "https://epa.oszk.hu/04700/04772/00331/pdf/EPA04772_zemplen_1886_16.pdf#page=2"
+   ]
+  ],
+  "S412": [
+   "Zemplén, 5 September 1886, no. 36, p. 4. Election of a Kun Frigyes to a supervisory board in Sátoraljaújhely",
+   [
+    "https://epa.oszk.hu/04700/04772/00351/pdf/EPA04772_zemplen_1886_36.pdf#page=4"
+   ]
+  ],
+  "S413": [
+   "Róbert Bagdi and Gábor Demeter, Történelmi Szemle, 2015, notes 15 and 17. Census of Sátoraljaújhely, MNL-BAZML SFL XV. 83, boxes 77–79",
+   [
+    "https://real.mtak.hu/29953/1/bagdi_demeter_u.pdf#page=6"
+   ]
+  ],
+  "S414": [
+   "Debrecen Commercial Academy, 1897–98 school report, lower year, no. 8. Fried Elemér of Tasnád-Szarvad",
+   [
+    "https://library.hungaricana.hu/hu/view/Debrecen_05257_kereskedelmi_akademia_05280_1897/?pg=54"
+   ]
+  ],
+  "S415": [
+   "University of Debrecen, commercial academy reports for 1898–99 and 1899–1900. Restricted catalogue items. Attendance unverified",
+   [
+    "https://dea.lib.unideb.hu/items/a32e9d95-63c1-4fb1-8628-ae3ddc2151fb",
+    "https://dea.lib.unideb.hu/items/74621aec-21a0-4b00-8de9-c118777dfe51"
+   ]
+  ],
+  "S416": [
+   "Yad Vashem 529363, Ignacz Balla of Kecskemét, son of Antal. Different family",
+   [
+    "https://collections.yadvashem.org/en/names/529363"
+   ]
+  ],
+  "S417": [
+   "Yad Vashem, Bettelheim households in Sátoraljaújhely. Spouses of Soma, Sándor, Gyula and Dr. Márton. Comparisons only",
+   [
+    "https://collections.yadvashem.org/en/names/6511430",
+    "https://collections.yadvashem.org/en/names/6511214",
+    "https://collections.yadvashem.org/en/names/6508187",
+    "https://collections.yadvashem.org/en/names/5848201"
+   ]
   ]
  },
  "album": [
@@ -29316,6 +29700,242 @@ window.familyArchive = {
    "credit": "Nyíregyháza · National Széchényi Library, EPA",
    "url": "https://epa.oszk.hu/03600/03693/00011/pdf/EPA03693_nyiregyhaza_1897_11.pdf#page=5",
    "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szollosy-benefit-1886.jpg",
+   "title": "Four gifts at a benefit",
+   "date": "24 January 1886",
+   "caption": "The accounts list the wives of Arthur, Bernát and Gyula, followed by Sándor. These are likely matches to the family in Sátoraljaújhely.",
+   "ids": [
+    13,
+    12,
+    19,
+    20
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=7",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/eotvos-1886.jpg",
+   "title": "One forint each for the Eötvös fund",
+   "date": "24 January 1886",
+   "caption": "The list includes Szöllösi Arthur and Szőllőssy Gyula. The fund helped teachers, widows and students.",
+   "ids": [
+    3,
+    18
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=8",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/benefit-organisers-1886.jpg",
+   "title": "Thanks to the organisers",
+   "date": "31 January 1886",
+   "caption": "The organisers included Szőllőssy Sándor and Kun Géza. The report does not identify Géza’s parents.",
+   "ids": [
+    20,
+    24
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00320/pdf/EPA04772_zemplen_1886_05.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/red-cross-1886.jpg",
+   "title": "Relief for the wounded",
+   "date": "28 February 1886",
+   "caption": "Kun Frigyesné and Szőllösy Arthurné appear in the one-forint group, Szöllősy Sándor among those giving forty krajcár. The women are likely Otília and Róza.",
+   "ids": [
+    16,
+    13,
+    20
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00324/pdf/EPA04772_zemplen_1886_09.pdf#page=7",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szegi-1885.jpg",
+   "title": "The Szegi steam mill accounts",
+   "date": "7 March 1886",
+   "caption": "Gyula appears under the title főigazgató. Arthur was on the supervisory board. The accounts cover 1885.",
+   "ids": [
+    18,
+    3
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/szegi-arthur-1886.jpg",
+   "title": "The spelling Arthúr",
+   "date": "7 March 1886",
+   "caption": "The supervisory board’s statement of 20 February at Szegimalom prints the name Szőllősy Arthúr.",
+   "ids": [
+    3
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/paczin-1886.jpg",
+   "title": "Relief after the fire in Páczin",
+   "date": "2 May 1886",
+   "caption": "The list credits the wives of Gyula and Arthur with one forint and fifty krajcár respectively. These are probable matches.",
+   "ids": [
+    19,
+    13
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00333/pdf/EPA04772_zemplen_1886_18.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/orphanage-1886.jpg",
+   "title": "A proposed orphanage in Sátoraljaújhely",
+   "date": "23 May 1886",
+   "caption": "The founder listed as Szőllösy Bernátné gave thirty forints. Kun Frigyesné gave three. The married names suggest Vilma and her daughter Otília.",
+   "ids": [
+    12,
+    16
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00336/pdf/EPA04772_zemplen_1886_21.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/orphanage-members-1886.jpg",
+   "title": "Another subscription list for the orphanage",
+   "date": "30 May 1886",
+   "caption": "The wife of Gyula appears among founding members and the wife of Artur among ordinary members. The names likely refer to Amália Barna and Róza Mandel.",
+   "ids": [
+    19,
+    13
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00337/pdf/EPA04772_zemplen_1886_22.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/women-committee-1886.jpg",
+   "title": "The Jewish women’s association committee",
+   "date": "18 July 1886",
+   "caption": "Kun Frigyesné and Szöllősy Bernáthné appear on the elected committee. Their own names are absent. The July report describes a May meeting.",
+   "ids": [
+    16,
+    12
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/00344/pdf/EPA04772_zemplen_1886_29.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/kun-proclamation-1899.jpg",
+   "title": "The county proclaims the patent",
+   "date": "1 October 1899",
+   "caption": "The county assembly heard the proclamation of the patent of kozmai Kun Frigyes on 28 September, seven months after the grant.",
+   "ids": [
+    17
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/arthur-bank-1916.jpg",
+   "title": "The bank remembers Arthur",
+   "date": "4 March 1916",
+   "caption": "In its report for 1915 the board recalls ten years of legal service and twenty-seven years as managing director.",
+   "ids": [
+    3
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/elemer-bank-1915.jpg",
+   "title": "Elemér on the year-end accounts",
+   "date": "4 March 1916",
+   "caption": "The accounts dated 31 December 1915 identify Fejér Elemér as chief accountant. His name is printed.",
+   "ids": [
+    2
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/elemer-vineyard-1916.jpg",
+   "title": "The vineyard company secretary",
+   "date": "1 April 1916",
+   "caption": "The March notice tells shareholders to ask Fejér Elemér for the reports at the bank in Sátoraljaújhely between two and four in the afternoon.",
+   "ids": [
+    2
+   ],
+   "credit": "Zemplén · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/04700/04772/02759/pdf/EPA04772_zemplen_1916_027.pdf#page=4",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejerne-january-1917.jpg",
+   "title": "Gifts to the Jewish women’s association",
+   "date": "26 January 1917",
+   "caption": "Fejér Elemérné is among those giving five. Her married name suggests Ilona. The paper gives no birth surname.",
+   "ids": [
+    4
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/03500/03581/01812/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_07.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/elemer-vineyard-1917.jpg",
+   "title": "A second meeting notice",
+   "date": "13 February 1917",
+   "caption": "The notice for 28 February again names Fejér Elemér as secretary of the Bodrogszerdahely vineyard company and gives the bank as the meeting place.",
+   "ids": [
+    2
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/03500/03581/01817/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_12.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fejerne-arthurne-1917.jpg",
+   "title": "Two married names side by side",
+   "date": "23 February 1917",
+   "caption": "Fejér Elemérné and Szőllőssi Arthurné appear consecutively. The list also includes the widow of Miksa Bettelheim and the wife of Sándor Szőllősi. The identifications are tentative.",
+   "ids": [
+    4,
+    13,
+    213,
+    209
+   ],
+   "credit": "Felsőmagyarországi Hírlap · National Széchényi Library, EPA",
+   "url": "https://epa.oszk.hu/03500/03581/01820/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_15.pdf#page=2",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -29764,9 +30384,9 @@ window.familyArchive = {
     11,
     12
    ],
-   "union": "Married · 51st year in 1886",
+   "union": "Married c. 1836",
    "place": "",
-   "date": "",
+   "date": "c. 1836",
    "family": 7
   },
   {
@@ -32681,6 +33301,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1811,
+    0,
+    0
+   ],
+   "date": "c. 1811",
+   "kind": "Birth",
+   "ids": [
+    11
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
     1814,
     0,
     0
@@ -32986,6 +33620,21 @@ window.familyArchive = {
    ],
    "place": "",
    "group": null
+  },
+  {
+   "key": [
+    1836,
+    0,
+    0
+   ],
+   "date": "c. 1836",
+   "kind": "Marriage",
+   "ids": [
+    11,
+    12
+   ],
+   "place": "",
+   "group": 7
   },
   {
    "key": [

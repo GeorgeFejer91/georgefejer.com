@@ -95,6 +95,27 @@
 1 NOTE An official named Elemér Fejér was assigned to Nagymihály in 1907. A 1914 soup kitchen list gives a donor’s name without his occupation. The contribution remains unattributed.
 1 SOUR @S375@
 1 SOUR @S374@
+1 OCCU Chief accountant at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank
+2 DATE 31 DEC 1915
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S393@
+1 OCCU Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt.
+2 DATE 31 MAR 1916
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S394@
+1 OCCU Secretary of Bodrogszerdahelyi Immunis Homoki Szőlőtelep Rt.
+2 DATE FEB 1917
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S395@
+1 EVEN
+2 TYPE Lower year at the Debrecen Commercial Academy
+2 DATE FROM 1897 TO 1898
+2 PLAC Debrecen, Hungary
+2 SOUR @S414@
+1 NOTE The roll gives Fried Elemér and Tasnád-Szarvad. The next two annual reports are catalogued with restricted access. Graduation remains unverified.
+1 SOUR @S415@
+1 NOTE A Fejér Elemér described as a district official in Homonna in 1917 is kept separate from the bank accountant.
+1 SOUR @S398@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
 1 NAME Artur /Szőllősi/
@@ -158,6 +179,20 @@
 1 SOUR @S366@
 1 SOUR @S372@
 1 SOUR @S373@
+1 OCCU Legal counsel for ten years at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S392@
+1 OCCU Managing director for 27 years at Zemplénmegyei Kereskedelmi-, Ipar-, Termény- és Hitelbank
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S392@
+1 OCCU Supervisory board member at Szegi Gőzmalom Rt.
+2 DATE 31 DEC 1885
+2 SOUR @S400@
+1 NAME Arthúr /Szőllősy/
+2 NOTE Supervisory board certification at Szegimalom on 20 February 1886. The accounts use Szőllősi Arthur.
+2 SOUR @S400@
+1 SOUR @S401@
+1 SOUR @S407@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -196,6 +231,12 @@
 1 SOUR @S46@
 1 NOTE The engagement notice uses Ilonka Szőllősy and identifies her father as bank director Arthur. Her wedding notice uses Szőllősi for his surname.
 1 SOUR @S372@
+1 NOTE Possible mention as Fejér Elemérné among donors to the Jewish women’s association in Sátoraljaújhely in January 1917.
+1 SOUR @S396@
+1 NOTE In February 1917 a list for a children’s charity places Fejér Elemérné immediately before Szőllőssi Arthurné. Both identifications are probable. The list gives no kinship.
+1 SOUR @S397@
+1 NOTE A December 1919 municipal notice for Fehér Elemérné does not identify this woman as Ilona. The spelling is left unassigned.
+1 SOUR @S399@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -431,6 +472,14 @@
 1 SOUR @S187@
 1 NOTE A biography of his grandson Oszkár traces ancestors to Nagyvárad (Oradea) and mentions an unnamed banker grandfather. The account does not identify which ancestors moved.
 1 SOUR @S321@
+1 NOTE The 1886 report about a teacher named Weinberger Bernát in Sztropkó is kept separate. This family in Sátoraljaújhely changed its surname in 1868.
+1 SOUR @S411@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S16@
+2 NOTE Estimated from his death in his 76th year on 27 November 1886.
+1 NOTE The 1869 census for Sátoraljaújhely survives in MNL-BAZML SFL XV. 83, boxes 77–79. Search under Weinberger and Szöllösi. No household sheet has been verified.
+1 SOUR @S413@
 0 @I12@ INDI
 1 NAME Vilma /Schön/
 1 SEX F
@@ -453,6 +502,15 @@
 2 SOUR @S184@
 1 NOTE The local papers disagree on her name and age. One gives Mina, 82. Zemplén gives Vilma, 84 and announces the funeral for 4 June at 2 pm from Kazinczi Street.
 1 SOUR @S184@
+1 NAME /Szöllősy/ Bernátné
+2 NOTE Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.
+2 SOUR @S401@
+1 NAME /Szőllösy/ Bernátné
+2 NOTE Likely married spelling on the list of founding members of the proposed orphanage, May 1886.
+2 SOUR @S406@
+1 NAME /Szöllősy/ Bernáthné
+2 NOTE Likely spelling in the Jewish women’s association committee list, July 1886. The h belongs to the printed form of her husband’s name.
+2 SOUR @S408@
 0 @I13@ INDI
 1 NAME Róza /Mandel/
 1 SEX F
@@ -482,6 +540,19 @@
 2 SOUR @S168@
 1 NOTE A week after Arthur’s death his widow offered the Szemszúró vineyard for sale, in whole or in part. The outcome is unknown.
 1 SOUR @S168@
+1 NAME /Szőllőssi/ Arthurné
+2 NOTE Probable married spelling in a February 1917 charity list next to Fejér Elemérné. The list omits the women’s own names.
+2 SOUR @S397@
+1 NAME /Szöllősy/ Arthurné
+2 NOTE Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.
+2 SOUR @S401@
+1 NAME /Szőllösy/ Arthurné
+2 NOTE Likely married form in a Red Cross list in February 1886. Compare the May fire relief list.
+2 SOUR @S403@
+1 SOUR @S405@
+1 NAME /Szőllőssy/ Arturné
+2 NOTE Probable married name on the May 1886 list for the orphanage. The paper omits the h in Arthur.
+2 SOUR @S407@
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
@@ -570,6 +641,10 @@
 1 NAME Ottilia /Szöllössy/
 2 NOTE Spelling in the cited record.
 2 SOUR @S308@
+1 SOUR @S403@
+1 NOTE Kun Frigyesné appears in May 1886 as an ordinary member supporting a proposed orphanage and in July on the Jewish women’s association committee list. Both entries probably refer to Otília.
+1 SOUR @S406@
+1 SOUR @S408@
 0 @I17@ INDI
 1 NAME Frigyes /Kun/
 1 SEX M
@@ -605,6 +680,15 @@
 1 SOUR @S309@
 1 NOTE Listed as Kozmai Kun Frigyes among the donors of ten crowns each to the Sátoraljaújhely Jewish soup kitchen in March 1914.
 1 SOUR @S374@
+1 NOTE The 1886 county roll contains Kun Frigyes, Kun Dániel and Kun Pál. It does not identify Pál as a son. Check Királyi Könyvek, volume 70, pages 541–543, cited by Fiala.
+1 SOUR @S409@
+1 EVEN
+2 TYPE County proclamation of the patent of nobility
+2 DATE 28 SEP 1899
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S410@
+1 NOTE A local meat consumers’ association elected a Kun Frigyes to its supervisory board on 29 August 1886. The report gives too little detail for certain identification.
+1 SOUR @S412@
 0 @I18@ INDI
 1 NAME Gyula /Szőllősi/
 1 SEX M
@@ -651,6 +735,12 @@
 1 SOUR @S322@
 1 NOTE He chaired the liquidators of the Szegi steam mill. Arthur was a fellow liquidator. Their account dated 12 June 1904 appeared after Gyula’s death.
 1 SOUR @S325@
+1 OCCU General director (főigazgató) at Szegi Gőzmalom Rt.
+2 DATE 31 DEC 1885
+2 SOUR @S400@
+1 NAME Gyula /Szőllőssy/
+2 NOTE Probable spelling in the Eötvös fund list, January 1886.
+2 SOUR @S401@
 0 @I19@ INDI
 1 NAME Amália /Barna/
 1 SEX F
@@ -667,6 +757,16 @@
 2 SOUR @S322@
 1 NOTE The memorial gives both her married name and her birth name. The statue obscures part of the birth date.
 1 SOUR @S322@
+1 SOUR @S401@
+1 NAME /Szöllősi/ Gyuláné
+2 NOTE Probable married form among subscribers in March 1886.
+2 SOUR @S404@
+1 NAME /Szőllőssy/ Gyuláné
+2 NOTE Likely married form in a May 1886 fire relief list. Compare the similar form in the orphanage list.
+2 SOUR @S405@
+1 NAME /Szöllőssy/ Gyuláné
+2 NOTE Likely variant in the May 1886 orphanage list. Vowel marks in the small type are less certain than the names.
+2 SOUR @S407@
 0 @I20@ INDI
 1 NAME Sándor /Szőllősi/
 1 SEX M
@@ -696,6 +796,12 @@
 2 SOUR @S119@
 1 FAMS @F88@
 1 SOUR @S187@
+1 NAME Sándor /Szöllősy/
+2 NOTE Probable spelling in the January 1886 list of gifts from Sátoraljaújhely. The list gives no family relationships.
+2 SOUR @S401@
+1 NOTE Szőllőssy Sándor and Kun Géza appear among organisers thanked in a report dated 22 January 1886. The list supplies no family relationship.
+1 SOUR @S402@
+1 SOUR @S403@
 0 @I21@ INDI
 1 NAME Mór /Szőllősi/
 1 SEX M
@@ -835,6 +941,8 @@
 1 NOTE The chart places his birth after the 1862 surname decree. He is absent from the entry for Frigyes, Viktor and Béla.
 1 SOUR @S308@
 1 FAMS @F171@
+1 NOTE The name Kun Géza occurs among the organisers of a local benefit. The name alone cannot identify him as the son of Otília and Frigyes.
+1 SOUR @S402@
 0 @I25@ INDI
 1 NAME Alice /Szőllősi/
 1 SEX F
@@ -3650,6 +3758,8 @@
 1 FAMS @F88@
 1 NOTE Possible married form in a 1908 benefit list, Szőllősi Sándorné. Olga Szőllősi appears separately. The report gives neither the woman’s own name nor a relationship.
 1 SOUR @S368@
+1 NOTE Possible appearance as Szőllősi Sándorné on a 1917 donor list, the same spelling as in 1908. Neither list gives her personal name.
+1 SOUR @S397@
 0 @I210@ INDI
 1 NAME Olga /Szőllősy/
 2 SOUR @S115@
@@ -3705,6 +3815,8 @@
 2 SOUR @S125@
 1 FAMS @F89@
 1 FAMC @F90@
+1 NOTE A different Ignacz Balla in Yad Vashem 529363 was born in Kecskemét, son of Antal and husband of Malvin Rosenthal. His record does not belong to Olga’s husband.
+1 SOUR @S416@
 0 @I212@ INDI
 1 NAME Miksa /Bettelheim/
 2 SOUR @S116@
@@ -3736,6 +3848,11 @@
 2 DATE 25 AUG 1938
 2 SOUR @S116@
 1 FAMS @F90@
+1 NAME Özv. /Bettelheim/ Miksáné
+2 NOTE Widowed form in the 1938 death report.
+2 SOUR @S116@
+1 NOTE A donor styled özv. Bettelheim Miksáné on a 1917 list may be Nina. Her own name is absent.
+1 SOUR @S397@
 0 @I214@ INDI
 1 NAME Dr. Jakab /Bettelheim/ Sr.
 2 SOUR @S126@
@@ -3752,6 +3869,10 @@
 2 PLAC Auschwitz
 2 SOUR @S126@
 1 FAMC @F90@
+1 NOTE The Budapest memorial records death at Auschwitz in 1944. Yad Vashem 5847990 indexes the same collection. Its summary reports murder while the source status reads missing.
+1 SOUR @S126@
+1 NOTE The Bettelheim wives in the comparison records have husbands named Soma, Sándor, Gyula or Dr. Márton. None identifies a wife of Dr. Jakab.
+1 SOUR @S417@
 0 @I215@ INDI
 1 NAME Béla /Gerenday/
 2 SOUR @S134@
@@ -7111,6 +7232,10 @@
 1 NOTE Family groups follow the order and kinship terms of the 1886 death notice.
 1 SOUR @S16@
 1 SOUR @S17@
+1 MARR
+2 DATE ABT 1836
+2 SOUR @S16@
+2 NOTE The death notice of 27 November 1886 puts Bernát in his 51st year of marriage. The wedding likely fell between late 1835 and November 1836.
 0 @F8@ FAM
 1 HUSB @I3@
 1 WIFE @I13@
@@ -9738,4 +9863,89 @@
 1 TITL Yad Vashem, Shoah Names Database. Ilona Mikolasch and Ilona Mikolas, born in 1904. Comparison only
 1 NOTE https://collections.yadvashem.org/en/names/7308136
 1 NOTE https://collections.yadvashem.org/en/names/6773094
+0 @S392@ SOUR
+1 TITL Zemplén, 4 March 1916, no. 19, p. 3. The bank’s report on the service of Arthur Szőllősi
+1 NOTE https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=3
+0 @S393@ SOUR
+1 TITL Zemplén, 4 March 1916, no. 19, p. 4. Fejér Elemér as chief accountant on the accounts for 1915
+1 NOTE https://epa.oszk.hu/04700/04772/02751/pdf/EPA04772_zemplen_1916_019.pdf#page=4
+0 @S394@ SOUR
+1 TITL Zemplén, 1 April 1916, no. 27, p. 4. Meeting of the Bodrogszerdahely vineyard company. Fejér Elemér, secretary
+1 NOTE https://epa.oszk.hu/04700/04772/02759/pdf/EPA04772_zemplen_1916_027.pdf#page=4
+0 @S395@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 13 February 1917, no. 12, p. 2. Vineyard company meeting notice for 28 February. Fejér Elemér, secretary
+1 NOTE https://epa.oszk.hu/03500/03581/01817/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_12.pdf#page=2
+0 @S396@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 26 January 1917, no. 7, p. 3. Sátoraljaújhely Jewish women’s association donations. Fejér Elemérné
+1 NOTE https://epa.oszk.hu/03500/03581/01812/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_07.pdf#page=3
+0 @S397@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 23 February 1917, no. 15, p. 2. Support for the schooling and clothing of Jewish children. Fejér Elemérné and Szőllőssi Arthurné
+1 NOTE https://epa.oszk.hu/03500/03581/01820/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_15.pdf#page=2
+0 @S398@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 14 November 1917, no. 87, p. 2. Separate official named Fejér Elemér in the Homonna district
+1 NOTE https://epa.oszk.hu/03500/03581/01892/pdf/EPA03581_felsomagyarorszagi_hirlap_1917_87.pdf#page=2
+0 @S399@ SOUR
+1 TITL Zemplén, 4 December 1919, no. 55, p. 3. Municipal notice naming Fehér Elemérné. Identity unresolved
+1 NOTE https://epa.oszk.hu/04700/04772/02853/pdf/EPA04772_zemplen_1919_55.pdf#page=3
+0 @S400@ SOUR
+1 TITL Zemplén, 7 March 1886, no. 10, pp. 4–5. Gyula and Arthur in the 1885 accounts of the Szegi steam mill and the February 1886 reports
+1 NOTE https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=4
+1 NOTE https://epa.oszk.hu/04700/04772/00325/pdf/EPA04772_zemplen_1886_10.pdf#page=5
+0 @S401@ SOUR
+1 TITL Zemplén, 24 January 1886, no. 4, pp. 7–8. Gifts at the benefit dinner and dance. The Eötvös fund and cultural society
+1 NOTE https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=7
+1 NOTE https://epa.oszk.hu/04700/04772/00319/pdf/EPA04772_zemplen_1886_04.pdf#page=8
+0 @S402@ SOUR
+1 TITL Zemplén, 31 January 1886, no. 5, p. 5. Acknowledgment to organisers including Sándor Szőllőssy and Géza Kun
+1 NOTE https://epa.oszk.hu/04700/04772/00320/pdf/EPA04772_zemplen_1886_05.pdf#page=5
+0 @S403@ SOUR
+1 TITL Zemplén, 28 February 1886, no. 9, p. 7. Local Red Cross donations for people wounded in the Balkans
+1 NOTE https://epa.oszk.hu/04700/04772/00324/pdf/EPA04772_zemplen_1886_09.pdf#page=7
+0 @S404@ SOUR
+1 TITL Zemplén, 28 March 1886, no. 13, p. 5. Szöllősi Gyuláné in a subscription list for the March benefit
+1 NOTE https://epa.oszk.hu/04700/04772/00328/pdf/EPA04772_zemplen_1886_13.pdf#page=5
+0 @S405@ SOUR
+1 TITL Zemplén, 2 May 1886, no. 18, p. 2. Relief for victims of the fire in Páczin
+1 NOTE https://epa.oszk.hu/04700/04772/00333/pdf/EPA04772_zemplen_1886_18.pdf#page=2
+0 @S406@ SOUR
+1 TITL Zemplén, 23 May 1886, no. 21, p. 4. Founders and ordinary members supporting a proposed orphanage in Sátoraljaújhely
+1 NOTE https://epa.oszk.hu/04700/04772/00336/pdf/EPA04772_zemplen_1886_21.pdf#page=4
+0 @S407@ SOUR
+1 TITL Zemplén, 30 May 1886, no. 22, p. 3. Orphanage subscription lists including the wives of Gyula and Artur
+1 NOTE https://epa.oszk.hu/04700/04772/00337/pdf/EPA04772_zemplen_1886_22.pdf#page=3
+0 @S408@ SOUR
+1 TITL Zemplén, 18 July 1886, no. 29, p. 4. Election to the committee of the Jewish women’s association of Sátoraljaújhely
+1 NOTE https://epa.oszk.hu/04700/04772/00344/pdf/EPA04772_zemplen_1886_29.pdf#page=4
+0 @S409@ SOUR
+1 TITL Zemplén, 16 May 1886, no. 20, p. 1. County meeting roll including Kun Pál and Kun Frigyes. No relationship stated
+1 NOTE https://epa.oszk.hu/04700/04772/00335/pdf/EPA04772_zemplen_1886_20.pdf#page=1
+0 @S410@ SOUR
+1 TITL Zemplén, 1 October 1899, no. 40, p. 3. Proclamation of the patent of kozmai Kun Frigyes at the county assembly
+1 NOTE https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=3
+1 NOTE https://epa.oszk.hu/04700/04772/01028/pdf/EPA04772_zemplen_1899_40.pdf#page=2
+0 @S411@ SOUR
+1 TITL Zemplén, 18 April 1886, no. 16, p. 2. A teacher called Weinberger Bernát in Sztropkó. No family link established
+1 NOTE https://epa.oszk.hu/04700/04772/00331/pdf/EPA04772_zemplen_1886_16.pdf#page=2
+0 @S412@ SOUR
+1 TITL Zemplén, 5 September 1886, no. 36, p. 4. Election of a Kun Frigyes to a supervisory board in Sátoraljaújhely
+1 NOTE https://epa.oszk.hu/04700/04772/00351/pdf/EPA04772_zemplen_1886_36.pdf#page=4
+0 @S413@ SOUR
+1 TITL Róbert Bagdi and Gábor Demeter, Történelmi Szemle, 2015, notes 15 and 17. Census of Sátoraljaújhely, MNL-BAZML SFL XV. 83, boxes 77–79
+1 NOTE https://real.mtak.hu/29953/1/bagdi_demeter_u.pdf#page=6
+0 @S414@ SOUR
+1 TITL Debrecen Commercial Academy, 1897–98 school report, lower year, no. 8. Fried Elemér of Tasnád-Szarvad
+1 NOTE https://library.hungaricana.hu/hu/view/Debrecen_05257_kereskedelmi_akademia_05280_1897/?pg=54
+0 @S415@ SOUR
+1 TITL University of Debrecen, commercial academy reports for 1898–99 and 1899–1900. Restricted catalogue items. Attendance unverified
+1 NOTE https://dea.lib.unideb.hu/items/a32e9d95-63c1-4fb1-8628-ae3ddc2151fb
+1 NOTE https://dea.lib.unideb.hu/items/74621aec-21a0-4b00-8de9-c118777dfe51
+0 @S416@ SOUR
+1 TITL Yad Vashem 529363, Ignacz Balla of Kecskemét, son of Antal. Different family
+1 NOTE https://collections.yadvashem.org/en/names/529363
+0 @S417@ SOUR
+1 TITL Yad Vashem, Bettelheim households in Sátoraljaújhely. Spouses of Soma, Sándor, Gyula and Dr. Márton. Comparisons only
+1 NOTE https://collections.yadvashem.org/en/names/6511430
+1 NOTE https://collections.yadvashem.org/en/names/6511214
+1 NOTE https://collections.yadvashem.org/en/names/6508187
+1 NOTE https://collections.yadvashem.org/en/names/5848201
 0 TRLR
