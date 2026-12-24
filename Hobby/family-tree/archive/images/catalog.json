@@ -1962,5 +1962,36 @@
     "credit": "Orizaba · lines 14–15 · Statue of Liberty–Ellis Island Foundation",
     "url": "https://www.statueofliberty.org/arrival-details/?id=246G-8HK",
     "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/fried-bela-1890.png",
+    "title": "Béla Jeremiás Fried in Sărăuad",
+    "date": "28 Oct 1890",
+    "caption": "The regional index names Hancsa Guttman and József, a farmer. It adds a death date of 10 December 1891. These eight fields reproduce the transcription. The original register has not been inspected.",
+    "ids": [
+      327,
+      328,
+      329,
+      1,
+      2,
+      56
+    ],
+    "credit": "Szatmar.us · Vidéki születések · register 1551",
+    "url": "https://szatmar.us/db/videki%20szuletesek.html",
+    "license": "Typeset index excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/emery-conte-grande-1933.png",
+    "title": "Jean Emery and a conflicting birth year",
+    "date": "4 Jan 1933",
+    "caption": "Line 5 lists a widow with an address on Larchmont Avenue. Her reported birthday and birthplace match the 1925 and 1928 lists. The year differs by two years. The foundation indexes the voyage by its 1932 departure.",
+    "ids": [
+      324
+    ],
+    "credit": "Conte Grande · T715-5278-599 · Statue of Liberty–Ellis Island Foundation",
+    "url": "https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ",
+    "license": "US manifest excerpts stacked in column order"
   }
 ]

@@ -27,6 +27,8 @@
 1 SOUR @S143@
 1 SOUR @S144@
 1 SOUR @S149@
+1 NOTE An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry.
+1 SOUR @S238@
 0 @I2@ INDI
 1 NAME Elemér /Fejér/
 1 NAME Elemér /Fried/
@@ -65,6 +67,11 @@
 1 NAME Elemér György /Fejér/
 2 NOTE Later given names attributed to the father in the marginal note. Reading provisional.
 2 SOUR @S46@
+1 NOTE A possible younger brother, Béla Jeremiás Fried, was born in the same village in 1890. The entry names József and Hancsa Guttman. The identity of the two sets of parents remains open.
+1 SOUR @S238@
+1 SOUR @S239@
+1 NOTE The Satu Mare survivor list includes a Fried Elemer born in 1914. He cannot be this man, who died in 1927.
+1 SOUR @S242@
 0 @I3@ INDI
 1 NAME Arthur /Szőllősy/
 1 NAME Artur /Szőllősi/
@@ -1099,6 +1106,8 @@
 1 SOUR @S45@
 1 NOTE The family extract names her as the mother of Elemér. The mother of Andor remains unidentified.
 1 FAMS @F24@
+1 NOTE Hancsa Guttman is the name indexed for Béla’s mother in the same village in 1890. It is a clue to the unclear given name here. The two women have separate profiles pending comparison of the registers.
+1 SOUR @S238@
 0 @I57@ INDI
 1 NAME Gabrielle
 1 SEX F
@@ -4626,6 +4635,8 @@
 2 NOTE Both passenger lists give this date. In April 1928 the age column gives 28, one year too high. A birth record is still needed.
 1 NOTE Jean crossed with Cornell in 1925 and 1928. The Orizaba manifest explicitly identifies him as her husband and gives their Larchmont address.
 1 SOUR @S237@
+1 NOTE A widowed Jean Emery, probably this woman, returned in January 1933. The manifest gives 21 May 1902 in New York and a different house number on Larchmont Avenue. The two earlier lists give 1900, consistent with age 29 in April 1930.
+1 SOUR @S244@
 0 @I325@ INDI
 1 NAME Theodore E. /Emery/
 2 SOUR @S226@
@@ -4661,6 +4672,56 @@
 1 FAMC @F132@
 1 NOTE Possible match to sculptor Lin Emery, also called Lenore. The ages, Larchmont and a Hungarian father agree. Seek a record that names her parents. No dates or relationships have been transferred from the artist’s biography.
 1 SOUR @S229@
+1 NOTE The Delaware Art Museum gives the sculptor’s earlier name as Lenore Emery. The museum and the Lin Emery Papers both give 1926–2021. Neither description establishes that Jean was her mother.
+1 SOUR @S243@
+0 @I327@ INDI
+1 NAME Béla Jeremiás /Fried/
+2 SOUR @S238@
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1890
+2 PLAC Tasnádszarvad, Szilágy, Hungary
+2 SOUR @S238@
+1 DEAT
+2 DATE 10 DEC 1891
+2 SOUR @S238@
+1 NOTE The birth transcription gives his parents as József and Hancsa Guttman. He may be a younger brother of Elemér. The two sets of parents remain separate until their identities can be checked.
+1 SOUR @S45@
+1 SOUR @S239@
+1 NAME Bela Jeremias /Fried/
+2 NOTE Spelling in the regional birth index, which gives the village as Sarauad, now Sărăuad.
+2 SOUR @S238@
+1 NOTE The death date comes from a note in the birth transcription. No place of death is given. The Tășnad death index covers 1891. Its catalogue entry does not confirm the event.
+1 SOUR @S238@
+1 SOUR @S240@
+1 FAMC @F134@
+0 @I328@ INDI
+1 NAME József /Fried/
+2 SOUR @S238@
+1 SEX M
+1 NOTE Béla’s father is indexed as Jozsef, farmer, Kisvarda. The surname follows the child’s entry. The place might describe his origin or residence. He may also be Elemér’s father.
+1 OCCU Farmer
+2 SOUR @S238@
+1 SOUR @S241@
+1 NAME Jozsef /Fried/
+2 NOTE Unaccented spelling in the transcription of his son’s birth.
+2 SOUR @S238@
+1 FAMS @F134@
+1 ASSO @I1@
+2 RELA Possible match
+2 SOUR @S238@
+2 SOUR @S45@
+0 @I329@ INDI
+1 NAME Hancsa /Guttman/
+2 SOUR @S238@
+1 SEX F
+1 NOTE Béla’s mother. The index reads Guttman Hancsa, Homoroade. Neither an exact village nor the kind of connection to the place is certain. Her identification with Elemér’s mother is a hypothesis.
+1 SOUR @S245@
+1 FAMS @F134@
+1 ASSO @I56@
+2 RELA Possible match
+2 SOUR @S238@
+2 SOUR @S45@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -5586,6 +5647,12 @@
 1 CHIL @I325@
 1 SOUR @S230@
 1 NOTE The 1920 census identifies Cornell as Theodore’s father. The record gives his mother’s birthplace only.
+0 @F134@ FAM
+1 HUSB @I328@
+1 WIFE @I329@
+1 CHIL @I327@
+1 SOUR @S238@
+1 NOTE The birth index supplies both parents. It does not give a marriage date or establish that this is the same household as the parents of Elemér Fried.
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -6385,4 +6452,30 @@
 0 @S237@ SOUR
 1 TITL New York passenger manifest, T715-4239-525. Orizaba, 3 April 1928, lines 14–15. Cornell and Jean Emery, Larchmont. Statue of Liberty–Ellis Island Foundation
 1 NOTE https://www.statueofliberty.org/arrival-details/?id=246G-8HK
+0 @S238@ SOUR
+1 TITL Szatmar.us, Vidéki születések. Fried, Bela Jeremias, Sarauad, 28 October 1890. Transcription citing Satu Mare register 1551, with a death note
+1 NOTE https://szatmar.us/db/videki%20szuletesek.html
+0 @S239@ SOUR
+1 TITL Zeydele, Jewish registers of Tășnad. Satu Mare County Archives SM-F-00022-1-1550 and 1551. Catalogue only
+1 NOTE https://zeydele.com/towns/ro/tashnad
+0 @S240@ SOUR
+1 TITL Romanian National Archives, Satu Mare, SM-F-00022-1-1552a. Tășnad Jewish alphabetical death index, 1850–1895. Catalogue only
+1 NOTE https://descopera.arhivelenationale.ro/cota/?cid=9816684
+0 @S241@ SOUR
+1 TITL Hungarian National Archives, Kisvárda Jewish births, X 5448, A3519, vol. 314/1, from frame 115, 1851–1875. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29137
+0 @S242@ SOUR
+1 TITL Szatmári Mementó, Mártírok and Túlélők. Comparison of names. The 1914 Fried Elemer is a different person
+1 NOTE https://szatmar.us/db/Martirok.html
+1 NOTE https://szatmar.us/db/Tulelok.html
+0 @S243@ SOUR
+1 TITL Delaware Art Museum, Lin Emery. Historic New Orleans Collection, Lin Emery Papers. Biographical leads only
+1 NOTE https://emuseum.delart.org/people/879/lin-emery
+1 NOTE https://hnoc.org/research-collections/collection-highlights/the-lin-emery-papers
+0 @S244@ SOUR
+1 TITL Conte Grande, New York arrival 4 January 1933, line 5. T715-5278-599. Statue of Liberty–Ellis Island Foundation, indexed under 1932
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ
+0 @S245@ SOUR
+1 TITL Varga E. Árpád, historical place names of Homoroade, Satu Mare. Place-name reference only
+1 NOTE https://nepszamlalas.adatbank.ro/?megye=SM&nev=Homorod+kozseg&pg=nevvaltozatok
 0 TRLR

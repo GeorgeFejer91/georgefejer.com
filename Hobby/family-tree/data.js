@@ -15,13 +15,16 @@ window.familyArchive = {
     "Death · 15 JUN 1920",
     "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 11, row 7, grave 12."
    ],
-   "notes": [],
+   "notes": [
+    "An 1890 birth at the same village as Elemér names a farmer József and Hancsa Guttman. The two fathers may be the same person. Kisvárda occurs only in the later entry."
+   ],
    "refs": [
     "S1",
     "S2",
     "S143",
     "S144",
     "S149",
+    "S238",
     "S8",
     "S45"
    ],
@@ -39,6 +42,10 @@ window.familyArchive = {
     [
      84,
      "Probable grandchild"
+    ],
+    [
+     328,
+     "Possible match"
     ]
    ],
    "queries": [
@@ -47,7 +54,8 @@ window.familyArchive = {
    "media": [
     9,
     10,
-    50
+    50,
+    123
    ],
    "section": "fried"
   },
@@ -83,7 +91,10 @@ window.familyArchive = {
     "Death · 30 JUN 1927",
     "Burial · Kozma Street Jewish Cemetery, Budapest, Hungary · Section 11, row 7, grave 12. Indexed as Fehér in error according to the family."
    ],
-   "notes": [],
+   "notes": [
+    "A possible younger brother, Béla Jeremiás Fried, was born in the same village in 1890. The entry names József and Hancsa Guttman. The identity of the two sets of parents remains open.",
+    "The Satu Mare survivor list includes a Fried Elemer born in 1914. He cannot be this man, who died in 1927."
+   ],
    "refs": [
     "S45",
     "S1",
@@ -93,6 +104,9 @@ window.familyArchive = {
     "S6",
     "S8",
     "S46",
+    "S238",
+    "S239",
+    "S242",
     "S14",
     "S10"
    ],
@@ -129,7 +143,8 @@ window.familyArchive = {
     21,
     22,
     23,
-    25
+    25,
+    123
    ],
    "section": "name"
   },
@@ -3638,10 +3653,12 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "The family extract names her as the mother of Elemér. The mother of Andor remains unidentified."
+    "The family extract names her as the mother of Elemér. The mother of Andor remains unidentified.",
+    "Hancsa Guttman is the name indexed for Béla’s mother in the same village in 1890. It is a clue to the unclear given name here. The two women have separate profiles pending comparison of the registers."
    ],
    "refs": [
-    "S45"
+    "S45",
+    "S238"
    ],
    "parents": [],
    "partners": [
@@ -3651,13 +3668,20 @@ window.familyArchive = {
     2
    ],
    "siblings": [],
-   "other": [],
+   "other": [
+    [
+     329,
+     "Possible match"
+    ]
+   ],
    "queries": [
     "Gutman",
     "Gutman Hänese",
     "Fried Józsefné"
    ],
-   "media": [],
+   "media": [
+    123
+   ],
    "section": "birth"
   },
   "57": {
@@ -16205,7 +16229,8 @@ window.familyArchive = {
    ],
    "notes": [
     "The 1930 census describes Arthur and Theodore as her stepsons and Leonore as her daughter. Jean is marked M for married although the Larchmont death index places Cornell’s death in 1929.",
-    "Jean crossed with Cornell in 1925 and 1928. The Orizaba manifest explicitly identifies him as her husband and gives their Larchmont address."
+    "Jean crossed with Cornell in 1925 and 1928. The Orizaba manifest explicitly identifies him as her husband and gives their Larchmont address.",
+    "A widowed Jean Emery, probably this woman, returned in January 1933. The manifest gives 21 May 1902 in New York and a different house number on Larchmont Avenue. The two earlier lists give 1900, consistent with age 29 in April 1930."
    ],
    "refs": [
     "S225",
@@ -16213,7 +16238,8 @@ window.familyArchive = {
     "S227",
     "S228",
     "S236",
-    "S237"
+    "S237",
+    "S244"
    ],
    "parents": [],
    "partners": [
@@ -16233,7 +16259,8 @@ window.familyArchive = {
     111,
     113,
     121,
-    122
+    122,
+    124
    ],
    "section": "kornel"
   },
@@ -16307,12 +16334,14 @@ window.familyArchive = {
    "events": [],
    "notes": [
     "Age three in 1930. The initial after Leonore is uncertain. Jean is her recorded mother. The father was born in Hungary. Cornell is a probable father, pending a birth record.",
-    "Possible match to sculptor Lin Emery, also called Lenore. The ages, Larchmont and a Hungarian father agree. Seek a record that names her parents. No dates or relationships have been transferred from the artist’s biography."
+    "Possible match to sculptor Lin Emery, also called Lenore. The ages, Larchmont and a Hungarian father agree. Seek a record that names her parents. No dates or relationships have been transferred from the artist’s biography.",
+    "The Delaware Art Museum gives the sculptor’s earlier name as Lenore Emery. The museum and the Lin Emery Papers both give 1926–2021. Neither description establishes that Jean was her mother."
    ],
    "refs": [
     "S226",
     "S225",
-    "S229"
+    "S229",
+    "S243"
    ],
    "parents": [
     324
@@ -16335,6 +16364,163 @@ window.familyArchive = {
     113
    ],
    "section": "kornel"
+  },
+  "327": {
+   "sex": "M",
+   "names": [
+    [
+     "Béla Jeremiás Fried",
+     "",
+     [
+      "S238"
+     ]
+    ],
+    [
+     "Bela Jeremias Fried",
+     "Spelling in the regional birth index, which gives the village as Sarauad, now Sărăuad.",
+     [
+      "S238"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 28 OCT 1890 · Tasnádszarvad, Szilágy, Hungary",
+    "Death · 10 DEC 1891"
+   ],
+   "notes": [
+    "The birth transcription gives his parents as József and Hancsa Guttman. He may be a younger brother of Elemér. The two sets of parents remain separate until their identities can be checked.",
+    "The death date comes from a note in the birth transcription. No place of death is given. The Tășnad death index covers 1891. Its catalogue entry does not confirm the event."
+   ],
+   "refs": [
+    "S238",
+    "S45",
+    "S239",
+    "S240"
+   ],
+   "parents": [
+    328,
+    329
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Fried Béla Jeremiás",
+    "Fried Bela Jeremias",
+    "Sărăuad",
+    "Sarauad",
+    "Tasnádszarvad"
+   ],
+   "media": [
+    123
+   ],
+   "section": "birth"
+  },
+  "328": {
+   "sex": "M",
+   "names": [
+    [
+     "József Fried",
+     "",
+     [
+      "S238"
+     ]
+    ],
+    [
+     "Jozsef Fried",
+     "Unaccented spelling in the transcription of his son’s birth.",
+     [
+      "S238"
+     ]
+    ]
+   ],
+   "events": [
+    "Farmer"
+   ],
+   "notes": [
+    "Béla’s father is indexed as Jozsef, farmer, Kisvarda. The surname follows the child’s entry. The place might describe his origin or residence. He may also be Elemér’s father."
+   ],
+   "refs": [
+    "S238",
+    "S241",
+    "S45"
+   ],
+   "parents": [],
+   "partners": [
+    329
+   ],
+   "children": [
+    327
+   ],
+   "siblings": [],
+   "other": [
+    [
+     1,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Fried József",
+    "Fried Jozsef",
+    "Sărăuad",
+    "Sarauad",
+    "Tasnádszarvad",
+    "Kisvárda"
+   ],
+   "media": [
+    123
+   ],
+   "section": "birth"
+  },
+  "329": {
+   "sex": "F",
+   "names": [
+    [
+     "Hancsa Guttman",
+     "",
+     [
+      "S238"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Béla’s mother. The index reads Guttman Hancsa, Homoroade. Neither an exact village nor the kind of connection to the place is certain. Her identification with Elemér’s mother is a hypothesis."
+   ],
+   "refs": [
+    "S238",
+    "S245",
+    "S45"
+   ],
+   "parents": [],
+   "partners": [
+    328
+   ],
+   "children": [
+    327
+   ],
+   "siblings": [],
+   "other": [
+    [
+     56,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Guttman Hancsa",
+    "Fried Józsefné",
+    "Sărăuad",
+    "Sarauad",
+    "Tasnádszarvad",
+    "Homoroade",
+    "Guttmann Hancsa",
+    "Hancsa Guttmann"
+   ],
+   "media": [
+    123
+   ],
+   "section": "birth"
   }
  },
  "sources": {
@@ -17839,6 +18025,56 @@ window.familyArchive = {
    "New York passenger manifest, T715-4239-525. Orizaba, 3 April 1928, lines 14–15. Cornell and Jean Emery, Larchmont. Statue of Liberty–Ellis Island Foundation",
    [
     "https://www.statueofliberty.org/arrival-details/?id=246G-8HK"
+   ]
+  ],
+  "S238": [
+   "Szatmar.us, Vidéki születések. Fried, Bela Jeremias, Sarauad, 28 October 1890. Transcription citing Satu Mare register 1551, with a death note",
+   [
+    "https://szatmar.us/db/videki%20szuletesek.html"
+   ]
+  ],
+  "S239": [
+   "Zeydele, Jewish registers of Tășnad. Satu Mare County Archives SM-F-00022-1-1550 and 1551. Catalogue only",
+   [
+    "https://zeydele.com/towns/ro/tashnad"
+   ]
+  ],
+  "S240": [
+   "Romanian National Archives, Satu Mare, SM-F-00022-1-1552a. Tășnad Jewish alphabetical death index, 1850–1895. Catalogue only",
+   [
+    "https://descopera.arhivelenationale.ro/cota/?cid=9816684"
+   ]
+  ],
+  "S241": [
+   "Hungarian National Archives, Kisvárda Jewish births, X 5448, A3519, vol. 314/1, from frame 115, 1851–1875. Catalogue only",
+   [
+    "https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29137"
+   ]
+  ],
+  "S242": [
+   "Szatmári Mementó, Mártírok and Túlélők. Comparison of names. The 1914 Fried Elemer is a different person",
+   [
+    "https://szatmar.us/db/Martirok.html",
+    "https://szatmar.us/db/Tulelok.html"
+   ]
+  ],
+  "S243": [
+   "Delaware Art Museum, Lin Emery. Historic New Orleans Collection, Lin Emery Papers. Biographical leads only",
+   [
+    "https://emuseum.delart.org/people/879/lin-emery",
+    "https://hnoc.org/research-collections/collection-highlights/the-lin-emery-papers"
+   ]
+  ],
+  "S244": [
+   "Conte Grande, New York arrival 4 January 1933, line 5. T715-5278-599. Statue of Liberty–Ellis Island Foundation, indexed under 1932",
+   [
+    "https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ"
+   ]
+  ],
+  "S245": [
+   "Varga E. Árpád, historical place names of Homoroade, Satu Mare. Place-name reference only",
+   [
+    "https://nepszamlalas.adatbank.ro/?megye=SM&nev=Homorod+kozseg&pg=nevvaltozatok"
    ]
   ]
  },
@@ -19806,6 +20042,37 @@ window.familyArchive = {
    "credit": "Orizaba · lines 14–15 · Statue of Liberty–Ellis Island Foundation",
    "url": "https://www.statueofliberty.org/arrival-details/?id=246G-8HK",
    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/fried-bela-1890.png",
+   "title": "Béla Jeremiás Fried in Sărăuad",
+   "date": "28 Oct 1890",
+   "caption": "The regional index names Hancsa Guttman and József, a farmer. It adds a death date of 10 December 1891. These eight fields reproduce the transcription. The original register has not been inspected.",
+   "ids": [
+    327,
+    328,
+    329,
+    1,
+    2,
+    56
+   ],
+   "credit": "Szatmar.us · Vidéki születések · register 1551",
+   "url": "https://szatmar.us/db/videki%20szuletesek.html",
+   "license": "Typeset index excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/emery-conte-grande-1933.png",
+   "title": "Jean Emery and a conflicting birth year",
+   "date": "4 Jan 1933",
+   "caption": "Line 5 lists a widow with an address on Larchmont Avenue. Her reported birthday and birthplace match the 1925 and 1928 lists. The year differs by two years. The foundation indexes the voyage by its 1932 departure.",
+   "ids": [
+    324
+   ],
+   "credit": "Conte Grande · T715-5278-599 · Statue of Liberty–Ellis Island Foundation",
+   "url": "https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ",
+   "license": "US manifest excerpts stacked in column order"
   }
  ],
  "timeline": [
@@ -20592,7 +20859,8 @@ window.familyArchive = {
    "union": "Parents of Elemér · marriage unverified",
    "place": "",
    "date": "",
-   "family": 24
+   "family": 24,
+   "parentsOnly": true
   },
   {
    "ids": [
@@ -20898,6 +21166,17 @@ window.familyArchive = {
    "ids": [
     21
    ]
+  },
+  {
+   "ids": [
+    328,
+    329
+   ],
+   "union": "Parents of Béla · marriage unverified",
+   "place": "",
+   "date": "",
+   "family": 134,
+   "parentsOnly": true
   },
   {
    "ids": [
@@ -21237,6 +21516,11 @@ window.familyArchive = {
   {
    "ids": [
     297
+   ]
+  },
+  {
+   "ids": [
+    327
    ]
   },
   {
@@ -23990,6 +24274,20 @@ window.familyArchive = {
   {
    "key": [
     1890,
+    10,
+    28
+   ],
+   "date": "28 October 1890",
+   "kind": "Birth",
+   "ids": [
+    327
+   ],
+   "place": "Tasnádszarvad, Szilágy, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1890,
     12,
     22
    ],
@@ -24027,6 +24325,20 @@ window.familyArchive = {
     139
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1891,
+    12,
+    10
+   ],
+   "date": "10 December 1891",
+   "kind": "Death",
+   "ids": [
+    327
+   ],
+   "place": "",
    "group": null
   },
   {
