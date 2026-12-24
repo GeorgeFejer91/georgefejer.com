@@ -286,8 +286,9 @@
     const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.split(' · ')[1]
       ?.match(/^(?:(?:AFT|BEF|ABT|CAL|EST) )?(?:(?:\d\d? )?[A-Z]{3} )?(\d{4})$/)?.[1];
     const b=year('Birth'),d=year('Death')||year('Murdered in the Shoah')||year('Shoah victim');
-    if(b&&d)return (p.events.some(x=>x.startsWith('Birth · ABT'))?'c. ':'')+b+' – '+d;
-    return b?'Born '+b:d?'Died '+d:'';
+    const born=p.events.some(x=>x.startsWith('Birth · ABT '))?'c. '+b:b;
+    if(b&&d)return born+' – '+d;
+    return b?'Born '+born:d?'Died '+d:'';
   };
   function person(i,caption) {
     const p=people[i],box=el('div','','node');
@@ -588,7 +589,7 @@
   function inBranch(b,branch) {
     return branch==='All'||branch==='War'&&people[b].war||
       branch==='Core'&&(b<=10||[56,57,89,90,327,328,329].includes(b))||
-      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326)||
+      branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326||b===464||b===465)||
       branch==='Kun'&&([16,17,22,23,24].includes(b)||b>=427&&b<=463)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
       branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=426)||

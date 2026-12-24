@@ -463,6 +463,9 @@
 1 SOUR @S19@
 1 SOUR @S160@
 1 SOUR @S230@
+1 NOTE The possible street address on the passenger list has a partial directory match to Bert Mandel. The 1917 directory also distinguishes two New Yorkers called Bela Mandel. The identity of the uncle is unresolved.
+1 SOUR @S352@
+1 SOUR @S356@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -1224,6 +1227,15 @@
 1 NOTE A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York.
 1 SOUR @S232@
 1 SOUR @S160@
+1 NOTE The 1905 New York directory places a carrier named Bert Mandel at 172 East End Avenue, a possible reading of Kornél’s 1904 destination. The entries for that building in 1900 and 1910 do not establish this identification.
+1 SOUR @S352@
+1 SOUR @S353@
+1 SOUR @S350@
+1 NOTE A second lead is Bela J. Mandel, a laundry operator. The 1917 directory separately lists a shoe company officer of the same name. Neither man is linked to Gizella Böhm in these records.
+1 SOUR @S356@
+1 SOUR @S354@
+1 SOUR @S355@
+1 SOUR @S357@
 0 @I53@ INDI
 1 NAME Pál /Mandel/
 1 SEX M
@@ -4922,6 +4934,20 @@
 1 NOTE In 1920 Frank and Helen Bracamonte occupied a separate household in the same dwelling as Cornell and his sons. The census does not identify a relationship to Leonor. Both boys’ mother is listed as born in Washington.
 1 SOUR @S230@
 1 SOUR @S226@
+1 ASSO @I464@
+2 RELA Probable mother
+2 SOUR @S348@
+2 SOUR @S349@
+2 SOUR @S220@
+2 SOUR @S221@
+2 SOUR @S226@
+1 NAME Leonor /Bracamonte/
+2 NOTE Probable earlier record. Age 18 and an unmarried stenographer in the 1910 Manhattan census.
+2 SOUR @S348@
+1 NOTE The 1910 census identifies Helen’s daughter as Leonor, born in Washington. The boys’ mother was born in Washington, DC according to the 1930 census. The 1911 Manhattan certificate could settle the match.
+1 SOUR @S348@
+1 SOUR @S349@
+1 SOUR @S351@
 0 @I323@ INDI
 1 NAME Arthur Bernard /Emery/
 2 SOUR @S221@
@@ -6882,6 +6908,41 @@
 1 NAME farkasfalvi /Mauks/ Kornélia
 2 NOTE Spelling in the cited record.
 2 SOUR @S331@
+0 @I464@ INDI
+1 NAME Helen /Bracamonte/
+2 SOUR @S348@
+2 SOUR @S349@
+1 SEX F
+1 BIRT
+2 DATE ABT 1871
+2 PLAC England
+2 SOUR @S348@
+1 NOTE The 1910 census calls Helen a widow aged 39, born in England to parents born in France. She reported one child, still living. Bracamonte is her married surname. Her birth surname is unknown.
+1 NAME Helene /Bracamonte/
+2 NOTE Widow of Frank at the same address in the 1910 directory.
+2 SOUR @S349@
+1 EVEN
+2 TYPE Census
+2 DATE 22 APR 1910
+2 PLAC Manhattan, New York, USA
+2 NOTE Helen and her daughter Leonor lived at 20 West 104th Street. Helen reported 1884 as her immigration year.
+2 SOUR @S348@
+1 NOTE Leonor, 18, was born in Washington. Her father was born in Spain. The combination of name, age and birthplace suggests the bride of Cornell E. Szolloy. The marriage certificate could confirm her mother.
+1 SOUR @S348@
+1 SOUR @S220@
+1 SOUR @S226@
+1 SOUR @S350@
+1 NOTE The 1920 Flushing couple present a conflict. That Helen is listed as married and born in Guatemala. The English birthplace and French parents appear on Frank’s line. The tree keeps the two households separate.
+1 SOUR @S230@
+1 FAMS @F185@
+0 @I465@ INDI
+1 NAME Frank /Bracamonte/
+2 SOUR @S349@
+1 SEX M
+1 NOTE The 1910 Manhattan directory names Frank through his widow Helene. The entry does not establish that he fathered Leonor. A man of this name was recorded with a wife in Queens in 1920.
+1 SOUR @S348@
+1 SOUR @S230@
+1 FAMS @F185@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -8177,6 +8238,12 @@
 1 WIFE @I461@
 1 SOUR @S319@
 1 SOUR @S334@
+0 @F185@ FAM
+1 HUSB @I465@
+1 WIFE @I464@
+1 SOUR @S349@
+1 SOUR @S348@
+1 NOTE The 1910 directory names the widow’s husband. The matching census address supports her identity. No date of marriage or of Frank’s death is known.
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -9390,4 +9457,44 @@
 0 @S347@ SOUR
 1 TITL Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entry 74, Budapest-Pest, pp. 136–137. Indexes and microfilm references
 1 NOTE https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=138
+0 @S348@ SOUR
+1 TITL US census, 22 April 1910. Manhattan, ED 609, sheet 13A, lines 35–36, dwelling 43, family 317. Helen and Leonor Bracamonte. T624, roll 1024
+1 NOTE https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up
+0 @S349@ SOUR
+1 TITL Trow’s general directory of Manhattan and the Bronx, 1910, part 1. Bracamonte, Helene, widow of Frank
+1 NOTE https://archive.org/details/trowsgeneraldir1910p1trow/page/n346/mode/1up
+0 @S350@ SOUR
+1 TITL US Census Bureau, Bulletin 374, 1910, table 3. Manhattan districts 280, 609 and 658, pp. 5–7
+1 NOTE https://www2.census.gov/library/publications/decennial/1910/bulletins/demographics/374-population-new-york-city-number-of-inhabitants-by-enumeration-districts.pdf#page=6
+0 @S351@ SOUR
+1 TITL District of Columbia, Birth Returns, 1874–1897. FamilySearch collection 2001148, coverage and indexing limits
+1 NOTE https://www.familysearch.org/en/search/collection/2001148
+0 @S352@ SOUR
+1 TITL Trow’s general directory of Manhattan and the Bronx, 1905, part 2. Bert Mandel, carrier. Address comparison only
+1 NOTE https://archive.org/details/trowsgeneraldir1905p2trow/page/n604/mode/1up
+0 @S353@ SOUR
+1 TITL US census, Manhattan, 172 East End Avenue. 1900, ED 819, sheet 11B and 1910, ED 280, sheets 10A and 10B. Address checks
+1 NOTE https://archive.org/details/12thcensusofpopu1117unit/page/n418/mode/1up
+1 NOTE https://archive.org/details/13thcensus1910po1013unit/page/n160/mode/1up
+1 NOTE https://archive.org/details/13thcensus1910po1013unit/page/n161/mode/1up
+0 @S354@ SOUR
+1 TITL Trow’s New York directories, part 2. B. J. Mandel in 1906 and Bela J. Mandel in 1907, 1909 and 1910. Laundry at 1811 Amsterdam Avenue
+1 NOTE https://archive.org/details/trowsgeneraldir1906p2trow/page/n718/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldir1907p2trow/page/n778/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldir1909p2trow/page/n648/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldir1910p2trow/page/n712/mode/1up
+0 @S355@ SOUR
+1 TITL Trow’s New York directories, part 2, 1911, 1912 and 1914. Bela J. Mandel, laundry. The last two give 321 St Nicholas Avenue
+1 NOTE https://archive.org/details/trowsgeneraldir1911p2trow/page/n656/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldir1912p2trow/page/n668/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldir1914p2trow/page/n568/mode/1up
+0 @S356@ SOUR
+1 TITL Trow’s New York directory, 1917, pp. 1337 and 1586. Two entries for Bela Mandel and a listing for Premier Hand Laundry
+1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n1316/mode/1up
+1 NOTE https://archive.org/details/trowsgeneraldire1917trow/page/n1565/mode/1up
+0 @S357@ SOUR
+1 TITL US census, Manhattan, 1910. ED 658, supplementary entries for 466 West 149th Street and 1811 Amsterdam Avenue. T624, roll 1025
+1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n691/mode/1up
+1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n693/mode/1up
+1 NOTE https://archive.org/details/13thcensus1910po1025unit/page/n695/mode/1up
 0 TRLR

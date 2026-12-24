@@ -1178,7 +1178,8 @@ window.familyArchive = {
     "Kornél and Tivadar appear together in two school lists and in the 1902 and 1903 staff listings.",
     "A Homonna school entry suggests birth in 1882. Confirmation from a birth record is still needed.",
     "Cornell Emery held US passport 411655. The application and the Larchmont death certificate may identify his parents. His details remain separate from Kornél’s.",
-    "The Pannonia list appears to name uncle Bela Mandel in New York. Róza had a brother of that name. Neither the uncle’s identity nor the link to Cornell Emery is settled."
+    "The Pannonia list appears to name uncle Bela Mandel in New York. Róza had a brother of that name. Neither the uncle’s identity nor the link to Cornell Emery is settled.",
+    "The possible street address on the passenger list has a partial directory match to Bert Mandel. The 1917 directory also distinguishes two New Yorkers called Bela Mandel. The identity of the uncle is unresolved."
    ],
    "refs": [
     "S16",
@@ -1203,6 +1204,8 @@ window.familyArchive = {
     "S19",
     "S160",
     "S230",
+    "S352",
+    "S356",
     "S18",
     "S13"
    ],
@@ -1235,7 +1238,9 @@ window.familyArchive = {
     15,
     24,
     109,
-    117
+    117,
+    181,
+    182
    ],
    "section": "kornel"
   },
@@ -3711,12 +3716,21 @@ window.familyArchive = {
    ],
    "events": [],
    "notes": [
-    "A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York."
+    "A 1904 passenger’s New York contact appears to read uncle Bela Mandel. His name fits Róza’s brother. The list alone cannot place this Béla in New York.",
+    "The 1905 New York directory places a carrier named Bert Mandel at 172 East End Avenue, a possible reading of Kornél’s 1904 destination. The entries for that building in 1900 and 1910 do not establish this identification.",
+    "A second lead is Bela J. Mandel, a laundry operator. The 1917 directory separately lists a shoe company officer of the same name. Neither man is linked to Gizella Böhm in these records."
    ],
    "refs": [
     "S19",
     "S232",
     "S160",
+    "S352",
+    "S353",
+    "S350",
+    "S356",
+    "S354",
+    "S355",
+    "S357",
     "S159"
    ],
    "parents": [
@@ -3748,7 +3762,9 @@ window.familyArchive = {
     17,
     55,
     56,
-    117
+    117,
+    181,
+    182
    ],
    "section": "mandel"
   },
@@ -16637,20 +16653,31 @@ window.familyArchive = {
      [
       "S224"
      ]
+    ],
+    [
+     "Leonor Bracamonte",
+     "Probable earlier record. Age 18 and an unmarried stenographer in the 1910 Manhattan census.",
+     [
+      "S348"
+     ]
     ]
    ],
    "events": [],
    "notes": [
     "The 1911 marriage index and Arthur’s college entry agree on the couple once the husband’s surname variation is taken into account.",
     "A possible death entry on 24 January 1919 gives age 27. Confirm against Queens certificate 618 before assigning a death date.",
-    "In 1920 Frank and Helen Bracamonte occupied a separate household in the same dwelling as Cornell and his sons. The census does not identify a relationship to Leonor. Both boys’ mother is listed as born in Washington."
+    "In 1920 Frank and Helen Bracamonte occupied a separate household in the same dwelling as Cornell and his sons. The census does not identify a relationship to Leonor. Both boys’ mother is listed as born in Washington.",
+    "The 1910 census identifies Helen’s daughter as Leonor, born in Washington. The boys’ mother was born in Washington, DC according to the 1930 census. The 1911 Manhattan certificate could settle the match."
    ],
    "refs": [
     "S221",
     "S220",
     "S224",
     "S230",
-    "S226"
+    "S226",
+    "S348",
+    "S349",
+    "S351"
    ],
    "parents": [],
    "partners": [
@@ -16662,6 +16689,10 @@ window.familyArchive = {
    "siblings": [],
    "other": [
     [
+     464,
+     "Probable mother"
+    ],
+    [
      325,
      "Probable son"
     ]
@@ -16669,14 +16700,18 @@ window.familyArchive = {
    "queries": [
     "Bracamonte Leonor Mary",
     "Bracamonte Lenor M.",
-    "Emery Leonor M."
+    "Emery Leonor M.",
+    "Bracamonte Leonor"
    ],
    "media": [
     114,
     115,
-    116
+    116,
+    177,
+    178,
+    179
    ],
-   "section": "kornel"
+   "section": "bracamonte"
   },
   "323": {
    "sex": "M",
@@ -23403,6 +23438,101 @@ window.familyArchive = {
     164
    ],
    "section": "kun"
+  },
+  "464": {
+   "sex": "F",
+   "names": [
+    [
+     "Helen Bracamonte",
+     "",
+     [
+      "S348",
+      "S349"
+     ]
+    ],
+    [
+     "Helene Bracamonte",
+     "Widow of Frank at the same address in the 1910 directory.",
+     [
+      "S349"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · ABT 1871 · England",
+    "Census · 22 APR 1910 · Manhattan, New York, USA · Helen and her daughter Leonor lived at 20 West 104th Street. Helen reported 1884 as her immigration year."
+   ],
+   "notes": [
+    "The 1910 census calls Helen a widow aged 39, born in England to parents born in France. She reported one child, still living. Bracamonte is her married surname. Her birth surname is unknown.",
+    "Leonor, 18, was born in Washington. Her father was born in Spain. The combination of name, age and birthplace suggests the bride of Cornell E. Szolloy. The marriage certificate could confirm her mother.",
+    "The 1920 Flushing couple present a conflict. That Helen is listed as married and born in Guatemala. The English birthplace and French parents appear on Frank’s line. The tree keeps the two households separate."
+   ],
+   "refs": [
+    "S348",
+    "S349",
+    "S220",
+    "S226",
+    "S350",
+    "S230"
+   ],
+   "parents": [],
+   "partners": [
+    465
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     322,
+     "Probable daughter"
+    ]
+   ],
+   "queries": [
+    "Bracamonte Helen",
+    "Bracamonte Helene"
+   ],
+   "media": [
+    177,
+    178,
+    179,
+    180
+   ],
+   "section": "bracamonte"
+  },
+  "465": {
+   "sex": "M",
+   "names": [
+    [
+     "Frank Bracamonte",
+     "",
+     [
+      "S349"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The 1910 Manhattan directory names Frank through his widow Helene. The entry does not establish that he fathered Leonor. A man of this name was recorded with a wife in Queens in 1920."
+   ],
+   "refs": [
+    "S349",
+    "S348",
+    "S230"
+   ],
+   "parents": [],
+   "partners": [
+    464
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Bracamonte Frank"
+   ],
+   "media": [
+    180
+   ],
+   "section": "bracamonte"
   }
  },
  "sources": {
@@ -25651,6 +25781,76 @@ window.familyArchive = {
    "Kinga Frojimovics, Magyarországi zsidó anyakönyvek (2007), entry 74, Budapest-Pest, pp. 136–137. Indexes and microfilm references",
    [
     "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Magyarorszagi_zsido_anyakonyvek.pdf#page=138"
+   ]
+  ],
+  "S348": [
+   "US census, 22 April 1910. Manhattan, ED 609, sheet 13A, lines 35–36, dwelling 43, family 317. Helen and Leonor Bracamonte. T624, roll 1024",
+   [
+    "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up"
+   ]
+  ],
+  "S349": [
+   "Trow’s general directory of Manhattan and the Bronx, 1910, part 1. Bracamonte, Helene, widow of Frank",
+   [
+    "https://archive.org/details/trowsgeneraldir1910p1trow/page/n346/mode/1up"
+   ]
+  ],
+  "S350": [
+   "US Census Bureau, Bulletin 374, 1910, table 3. Manhattan districts 280, 609 and 658, pp. 5–7",
+   [
+    "https://www2.census.gov/library/publications/decennial/1910/bulletins/demographics/374-population-new-york-city-number-of-inhabitants-by-enumeration-districts.pdf#page=6"
+   ]
+  ],
+  "S351": [
+   "District of Columbia, Birth Returns, 1874–1897. FamilySearch collection 2001148, coverage and indexing limits",
+   [
+    "https://www.familysearch.org/en/search/collection/2001148"
+   ]
+  ],
+  "S352": [
+   "Trow’s general directory of Manhattan and the Bronx, 1905, part 2. Bert Mandel, carrier. Address comparison only",
+   [
+    "https://archive.org/details/trowsgeneraldir1905p2trow/page/n604/mode/1up"
+   ]
+  ],
+  "S353": [
+   "US census, Manhattan, 172 East End Avenue. 1900, ED 819, sheet 11B and 1910, ED 280, sheets 10A and 10B. Address checks",
+   [
+    "https://archive.org/details/12thcensusofpopu1117unit/page/n418/mode/1up",
+    "https://archive.org/details/13thcensus1910po1013unit/page/n160/mode/1up",
+    "https://archive.org/details/13thcensus1910po1013unit/page/n161/mode/1up"
+   ]
+  ],
+  "S354": [
+   "Trow’s New York directories, part 2. B. J. Mandel in 1906 and Bela J. Mandel in 1907, 1909 and 1910. Laundry at 1811 Amsterdam Avenue",
+   [
+    "https://archive.org/details/trowsgeneraldir1906p2trow/page/n718/mode/1up",
+    "https://archive.org/details/trowsgeneraldir1907p2trow/page/n778/mode/1up",
+    "https://archive.org/details/trowsgeneraldir1909p2trow/page/n648/mode/1up",
+    "https://archive.org/details/trowsgeneraldir1910p2trow/page/n712/mode/1up"
+   ]
+  ],
+  "S355": [
+   "Trow’s New York directories, part 2, 1911, 1912 and 1914. Bela J. Mandel, laundry. The last two give 321 St Nicholas Avenue",
+   [
+    "https://archive.org/details/trowsgeneraldir1911p2trow/page/n656/mode/1up",
+    "https://archive.org/details/trowsgeneraldir1912p2trow/page/n668/mode/1up",
+    "https://archive.org/details/trowsgeneraldir1914p2trow/page/n568/mode/1up"
+   ]
+  ],
+  "S356": [
+   "Trow’s New York directory, 1917, pp. 1337 and 1586. Two entries for Bela Mandel and a listing for Premier Hand Laundry",
+   [
+    "https://archive.org/details/trowsgeneraldire1917trow/page/n1316/mode/1up",
+    "https://archive.org/details/trowsgeneraldire1917trow/page/n1565/mode/1up"
+   ]
+  ],
+  "S357": [
+   "US census, Manhattan, 1910. ED 658, supplementary entries for 466 West 149th Street and 1811 Amsterdam Avenue. T624, roll 1025",
+   [
+    "https://archive.org/details/13thcensus1910po1025unit/page/n691/mode/1up",
+    "https://archive.org/details/13thcensus1910po1025unit/page/n693/mode/1up",
+    "https://archive.org/details/13thcensus1910po1025unit/page/n695/mode/1up"
    ]
   ]
  },
@@ -28472,6 +28672,90 @@ window.familyArchive = {
    "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
    "url": "https://epa.oszk.hu/05800/05875/01603/pdf/EPA05875_magyar_kereskedok_lapja_1912_044.pdf#page=13",
    "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bracamonte-1910.jpg",
+   "title": "Helen and her daughter Leonor",
+   "date": "22 Apr 1910",
+   "caption": "Lines 35 and 36 in Manhattan, district 609, sheet 13A. The first columns give the house, dwelling and family numbers. The link to the 1911 bride is probable.",
+   "ids": [
+    464,
+    322
+   ],
+   "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+   "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bracamonte-origins-1910.jpg",
+   "title": "Reading the two generations across the census",
+   "date": "22 Apr 1910",
+   "caption": "The last three columns in this detail give birthplaces for the person, the father and the mother. Helen’s row reads England, France and France. Leonor’s reads Washington, Spain and England.",
+   "ids": [
+    464,
+    322
+   ],
+   "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+   "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bracamonte-work-1910.jpg",
+   "title": "Leonor’s work",
+   "date": "22 Apr 1910",
+   "caption": "The enumerator wrote stenographer on Leonor’s line and recorded a manufacturing company as her workplace. The form does not name her employer.",
+   "ids": [
+    322,
+    464
+   ],
+   "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+   "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/bracamonte-trow-1910.jpg",
+   "title": "Helene Bracamonte, widow of Frank",
+   "date": "1910",
+   "caption": "The directory gives the same house number and street as the census. The abbreviation wid identifies her as Frank’s widow. It leaves Leonor’s father unnamed.",
+   "ids": [
+    464,
+    465
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldir1910p1trow/page/n346/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-carrier-1905.jpg",
+   "title": "Who lived at 172 East End Avenue?",
+   "date": "1905",
+   "caption": "Near the foot of the column, Bert Mandel, a carrier, appears at a possible reading of Kornél’s destination in 1904. His identity remains open.",
+   "ids": [
+    14,
+    52
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldir1905p2trow/page/n604/mode/1up",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-names-1917.jpg",
+   "title": "Two New Yorkers called Bela Mandel",
+   "date": "1917",
+   "caption": "Two entries under Mandel on page 1337. One man worked in the laundry business, the other in the shoe trade. Neither is confirmed as Gizella Böhm’s husband.",
+   "ids": [
+    52,
+    14
+   ],
+   "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+   "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n1316/mode/1up",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -29937,6 +30221,16 @@ window.familyArchive = {
    "ids": [
     64
    ]
+  },
+  {
+   "ids": [
+    464,
+    465
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 185
   },
   {
    "ids": [
@@ -32947,6 +33241,20 @@ window.familyArchive = {
     255
    ],
    "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1871,
+    0,
+    0
+   ],
+   "date": "c. 1871",
+   "kind": "Birth",
+   "ids": [
+    464
+   ],
+   "place": "England",
    "group": null
   },
   {

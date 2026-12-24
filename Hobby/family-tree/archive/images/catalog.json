@@ -2816,5 +2816,89 @@
     "credit": "Magyar Kereskedők Lapja · National Széchényi Library, EPA",
     "url": "https://epa.oszk.hu/05800/05875/01603/pdf/EPA05875_magyar_kereskedok_lapja_1912_044.pdf#page=13",
     "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bracamonte-1910.jpg",
+    "title": "Helen and her daughter Leonor",
+    "date": "22 Apr 1910",
+    "caption": "Lines 35 and 36 in Manhattan, district 609, sheet 13A. The first columns give the house, dwelling and family numbers. The link to the 1911 bride is probable.",
+    "ids": [
+      464,
+      322
+    ],
+    "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+    "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bracamonte-origins-1910.jpg",
+    "title": "Reading the two generations across the census",
+    "date": "22 Apr 1910",
+    "caption": "The last three columns in this detail give birthplaces for the person, the father and the mother. Helen’s row reads England, France and France. Leonor’s reads Washington, Spain and England.",
+    "ids": [
+      464,
+      322
+    ],
+    "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+    "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bracamonte-work-1910.jpg",
+    "title": "Leonor’s work",
+    "date": "22 Apr 1910",
+    "caption": "The enumerator wrote stenographer on Leonor’s line and recorded a manufacturing company as her workplace. The form does not name her employer.",
+    "ids": [
+      322,
+      464
+    ],
+    "credit": "US Census Bureau · National Archives, T624, roll 1024 · Internet Archive",
+    "url": "https://archive.org/details/13thcensus1910po1024unit/page/n292/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/bracamonte-trow-1910.jpg",
+    "title": "Helene Bracamonte, widow of Frank",
+    "date": "1910",
+    "caption": "The directory gives the same house number and street as the census. The abbreviation wid identifies her as Frank’s widow. It leaves Leonor’s father unnamed.",
+    "ids": [
+      464,
+      465
+    ],
+    "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+    "url": "https://archive.org/details/trowsgeneraldir1910p1trow/page/n346/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-carrier-1905.jpg",
+    "title": "Who lived at 172 East End Avenue?",
+    "date": "1905",
+    "caption": "Near the foot of the column, Bert Mandel, a carrier, appears at a possible reading of Kornél’s destination in 1904. His identity remains open.",
+    "ids": [
+      14,
+      52
+    ],
+    "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+    "url": "https://archive.org/details/trowsgeneraldir1905p2trow/page/n604/mode/1up",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-names-1917.jpg",
+    "title": "Two New Yorkers called Bela Mandel",
+    "date": "1917",
+    "caption": "Two entries under Mandel on page 1337. One man worked in the laundry business, the other in the shoe trade. Neither is confirmed as Gizella Böhm’s husband.",
+    "ids": [
+      52,
+      14
+    ],
+    "credit": "Trow’s directory of Manhattan and the Bronx · Internet Archive",
+    "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n1316/mode/1up",
+    "license": "Historical record excerpt"
   }
 ]
