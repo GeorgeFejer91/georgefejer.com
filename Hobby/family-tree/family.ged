@@ -193,6 +193,31 @@
 2 SOUR @S400@
 1 SOUR @S401@
 1 SOUR @S407@
+1 NAME Dr. Artur /Szöllösi/
+2 NOTE The 1896 school history lists a lawyer and bank director under this name among former pupils.
+2 SOUR @S421@
+1 SOUR @S425@
+1 SOUR @S427@
+1 SOUR @S429@
+1 OCCU Supervisory board member at Szegi Gőzmalom Rt.
+2 DATE 27 FEB 1882
+2 SOUR @S429@
+1 OCCU Director at Szegi Gőzmalom Rt.
+2 DATE 14 FEB 1891
+2 SOUR @S430@
+1 OCCU Director at Szegi Gőzmalom Rt.
+2 DATE 16 FEB 1896
+2 SOUR @S431@
+1 NAME Artúr /Szőlősi/
+2 NOTE Municipal committee list in the first issue of Zemplén in 1891.
+2 SOUR @S432@
+1 EVEN
+2 TYPE Elected to the town’s economic and audit committees
+2 DATE 30 DEC 1890
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S432@
+1 SOUR @S443@
+1 SOUR @S447@
 0 @I4@ INDI
 1 NAME Ilona /Szőllősy/
 2 NICK Ilonka
@@ -237,6 +262,12 @@
 1 SOUR @S397@
 1 NOTE A December 1919 municipal notice for Fehér Elemérné does not identify this woman as Ilona. The spelling is left unassigned.
 1 SOUR @S399@
+1 NOTE A November 1906 contribution list gives Fejér Elemérné at Nagymihály. This predates Ilona’s 1914 wedding and cannot document her married name.
+1 SOUR @S440@
+1 NOTE An August 1928 guest list pairs Fejér Elemérné and Fejér Andorné. Other households used the same names. The list gives no birth surnames, family ties or identifying addresses.
+1 SOUR @S442@
+1 NOTE In addition to 417/3 from frame 210, the archive lists mixed registers 417/11 and 417/20 for the period of Ilona’s likely birth. None of the three entries in the catalogue identifies her parents.
+1 SOUR @S446@
 0 @I5@ INDI
 1 NAME Dr. György Artur /Fejér/
 2 NPFX Dr.
@@ -361,6 +392,8 @@
 1 NOTE Nyírmihálydi Jewish births through 1885 are catalogued on film A3526, unit 330/1, starting at frame 366. No entry for Andor has been verified.
 1 SOUR @S299@
 1 SOUR @S297@
+1 NOTE The new chief official of Tokaj district in 1927 was jeddi Fejér Andor, already seventeen years in public service. The report does not identify him as Andor Fried.
+1 SOUR @S441@
 0 @I7@ INDI
 1 NAME Rózsika /Reichmann/
 1 SEX F
@@ -378,6 +411,8 @@
 2 SOUR @S42@
 1 NOTE The wartime list identifies another Róza Reichmann as the wife of József Goldstein. A shared surname and town do not establish this as Rózsika.
 1 SOUR @S218@
+1 NOTE An August 1928 guest list pairs Fejér Elemérné and Fejér Andorné. Other households used the same names. The list gives no birth surnames, family ties or identifying addresses.
+1 SOUR @S442@
 0 @I8@ INDI
 1 NAME Tivadar /Szőllősy/
 1 SEX M
@@ -420,6 +455,7 @@
 2 PLAC Sátoraljaújhely, Hungary
 2 SOUR @S368@
 2 SOUR @S369@
+1 SOUR @S445@
 0 @I9@ INDI
 1 NAME József /Reichmann/
 1 SEX M
@@ -480,6 +516,49 @@
 2 NOTE Estimated from his death in his 76th year on 27 November 1886.
 1 NOTE The 1869 census for Sátoraljaújhely survives in MNL-BAZML SFL XV. 83, boxes 77–79. Search under Weinberger and Szöllösi. No household sheet has been verified.
 1 SOUR @S413@
+1 NAME Bernat /Weinberger/
+2 NOTE The English translation of Knopfler prints the given name without the accent at the September 1845 meeting.
+2 SOUR @S418@
+1 NAME Bernat /Szöllösi/
+2 NOTE Retrospective spelling in the English translation. It describes events before the 1868 decree.
+2 SOUR @S418@
+1 EVEN
+2 TYPE Elected to an eleven-member committee on establishing a Jewish school
+2 DATE 16 SEP 1845
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S418@
+1 EVEN
+2 TYPE Chosen for the committee overseeing the new school
+2 DATE 27 SEP 1847
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S418@
+1 EVEN
+2 TYPE Assigned to inspect the fire-damaged school
+2 DATE 10 JUN 1852
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S418@
+1 EVEN
+2 TYPE Chair of the school’s economic and finance committees
+2 DATE 4 DEC 1853
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S418@
+1 NOTE Knopfler links Bernát Weinberger with the later surname Szöllösi. His use of the new surname for earlier events is retrospective. The Gyula Weinberger serving in 1852 cannot be Bernát’s son born in 1842.
+1 SOUR @S418@
+1 NOTE The congregation chose Bernát and Leó Pollatsek to inspect school equipment in Kassa. The narrative places the decision after a decree of August 1859. The name index gives 1858. No exact year is assigned here.
+1 SOUR @S419@
+1 EVEN
+2 TYPE Member of the newly formed congregational school board
+2 DATE 1872
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S420@
+1 EVEN
+2 TYPE Became president of the Jewish congregation
+2 DATE 1 OCT 1874
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S420@
+1 NOTE The school history lists a bequest of 150 forints under Bernát’s name for the society that supplied books and clothing to poor schoolchildren.
+1 SOUR @S420@
+1 SOUR @S448@
 0 @I12@ INDI
 1 NAME Vilma /Schön/
 1 SEX F
@@ -511,6 +590,8 @@
 1 NAME /Szöllősy/ Bernáthné
 2 NOTE Likely spelling in the Jewish women’s association committee list, July 1886. The h belongs to the printed form of her husband’s name.
 2 SOUR @S408@
+1 NOTE Floodwater entered rooms at the back of a house identified with Szöllősy Bernáthné in March 1891. The spelling matches the 1886 committee list. The report gives no personal name or proof of residence.
+1 SOUR @S433@
 0 @I13@ INDI
 1 NAME Róza /Mandel/
 1 SEX F
@@ -553,6 +634,15 @@
 1 NAME /Szőllőssy/ Arturné
 2 NOTE Probable married name on the May 1886 list for the orphanage. The paper omits the h in Arthur.
 2 SOUR @S407@
+1 NOTE A local relief collection names Szőllösy Arthurné in January 1880, about a year after the engagement. It probably refers to Róza. The wedding date is still unknown.
+1 SOUR @S425@
+1 NAME /Szőlőssi/ Arthurné
+2 NOTE Likely married form among the women supervising the Sátoraljaújhely soup kitchen in its first month, 1880.
+2 SOUR @S426@
+1 NAME /Szöllösy/ Arthurné
+2 NOTE Likely spelling on a subscription list for the unveiling of a Rákóczi memorial plaque in 1882.
+2 SOUR @S428@
+1 SOUR @S447@
 0 @I14@ INDI
 1 NAME Kornél /Szőllősi/
 1 SEX M
@@ -594,6 +684,7 @@
 1 NOTE The possible street address on the passenger list has a partial directory match to Bert Mandel. The 1917 directory also distinguishes two New Yorkers called Bela Mandel. The identity of the uncle is unresolved.
 1 SOUR @S352@
 1 SOUR @S356@
+1 SOUR @S445@
 0 @I15@ INDI
 1 NAME Paula /Szőllősi/
 1 SEX F
@@ -613,6 +704,7 @@
 1 SOUR @S136@
 1 SOUR @S137@
 1 SOUR @S141@
+1 SOUR @S445@
 0 @I16@ INDI
 1 NAME Otília /Szőllősi/
 1 SEX F
@@ -645,6 +737,12 @@
 1 NOTE Kun Frigyesné appears in May 1886 as an ordinary member supporting a proposed orphanage and in July on the Jewish women’s association committee list. Both entries probably refer to Otília.
 1 SOUR @S406@
 1 SOUR @S408@
+1 NOTE The school history lists Mrs Frigyes Kun among the founding donors of fifty forints for winter meals for schoolchildren. A likely reference to Otília.
+1 SOUR @S449@
+1 NOTE Kun Frigyesné and Szőlőssi Arthurné probably refer to Otília and Róza on the list of women taking turns at the town soup kitchen between 19 January and 19 February 1880.
+1 SOUR @S426@
+1 SOUR @S425@
+1 SOUR @S447@
 0 @I17@ INDI
 1 NAME Frigyes /Kun/
 1 SEX M
@@ -689,6 +787,15 @@
 2 SOUR @S410@
 1 NOTE A local meat consumers’ association elected a Kun Frigyes to its supervisory board on 29 August 1886. The report gives too little detail for certain identification.
 1 SOUR @S412@
+1 OCCU Trustee of the Kaesztenbaum Foundation
+2 DATE 3 FEB 1880
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S422@
+2 SOUR @S423@
+1 SOUR @S425@
+1 NOTE The 1896 county report confirms his office. Its reference to fourteen years conflicts with the election published in February 1880. Knopfler supplies the exact day and cites an audit in 1882.
+1 SOUR @S424@
+1 SOUR @S447@
 0 @I18@ INDI
 1 NAME Gyula /Szőllősi/
 1 SEX M
@@ -741,6 +848,20 @@
 1 NAME Gyula /Szőllőssy/
 2 NOTE Probable spelling in the Eötvös fund list, January 1886.
 2 SOUR @S401@
+1 SOUR @S427@
+1 NAME Gyula /Szőllösy/
+2 NOTE Spelling on the board report dated 21 February 1882.
+2 SOUR @S429@
+1 OCCU Director at Szegi Gőzmalom Rt.
+2 DATE 21 FEB 1882
+2 SOUR @S429@
+1 OCCU General director at Szegi Gőzmalom Rt.
+2 DATE 14 FEB 1891
+2 SOUR @S430@
+1 OCCU General director at Szegi Gőzmalom Rt.
+2 DATE 16 FEB 1896
+2 SOUR @S431@
+1 SOUR @S443@
 0 @I19@ INDI
 1 NAME Amália /Barna/
 1 SEX F
@@ -767,6 +888,13 @@
 1 NAME /Szöllőssy/ Gyuláné
 2 NOTE Likely variant in the May 1886 orphanage list. Vowel marks in the small type are less certain than the names.
 2 SOUR @S407@
+1 NAME /Szőllősy/ Gyuláné
+2 NOTE Probable married form among the women collecting gifts in February 1880.
+2 SOUR @S427@
+1 NAME /Szöllösy/ Gyuláné
+2 NOTE Likely spelling on a subscription list for the unveiling of a Rákóczi memorial plaque in 1882.
+2 SOUR @S428@
+1 SOUR @S448@
 0 @I20@ INDI
 1 NAME Sándor /Szőllősi/
 1 SEX M
@@ -802,6 +930,7 @@
 1 NOTE Szőllőssy Sándor and Kun Géza appear among organisers thanked in a report dated 22 January 1886. The list supplies no family relationship.
 1 SOUR @S402@
 1 SOUR @S403@
+1 SOUR @S427@
 0 @I21@ INDI
 1 NAME Mór /Szőllősi/
 1 SEX M
@@ -846,6 +975,67 @@
 1 SOUR @S187@
 1 NOTE The 1930 notice lists kozmai Kun Lacika as his godson. The boy’s parents are unidentified.
 1 SOUR @S117@
+1 NOTE The 1896 school history lists Dr. Mor Szollossi at Nvarad. The name and profession fit, but the location needs corroboration. The Igló records independently identify the Miskolc doctor.
+1 SOUR @S421@
+1 BIRT
+2 DATE 1862
+2 PLAC Sátoraljaújhely, Hungary
+2 SOUR @S434@
+2 SOUR @S435@
+1 NAME Móricz /Szőllőssy/
+2 NOTE Heading of Ágnes Gyárfás’s 1974 medical biography.
+2 SOUR @S434@
+1 NAME Móricz /Szőllősy/
+2 NOTE The English abstract on PDF page 118 spells the surname with one s before the y.
+2 SOUR @S434@
+1 NAME Móricz /Szölösy/
+2 NOTE Class VIII roll at Igló in 1878–79, from Sátoraljaújhely in Zemplén.
+2 SOUR @S435@
+1 NAME Dr. Mór /Szőllőssy/
+2 NOTE The 1909 reunion identifies him as a hospital chief physician in Miskolc.
+2 SOUR @S436@
+1 NAME Dr. Móric /Szöllősy/
+2 NOTE Printed in the June 1914 list of volunteer nursing instructors in Miskolc.
+2 SOUR @S437@
+1 EVEN
+2 TYPE Completed secondary school at the Lutheran gymnasium
+2 DATE 1879
+2 PLAC Igló, Szepes, Hungary (now Spišská Nová Ves, Slovakia)
+2 SOUR @S435@
+2 SOUR @S436@
+1 EVEN
+2 TYPE Completed university studies in Vienna
+2 DATE 1889
+2 PLAC Vienna, Austria
+2 SOUR @S434@
+1 OCCU Physician at Szent István Hospital
+2 DATE 1890
+2 PLAC Budapest, Hungary
+2 SOUR @S434@
+1 EVEN
+2 TYPE Joined Erzsébet Hospital as a specialist in obstetrics and gynaecology
+2 DATE 1900
+2 PLAC Miskolc, Hungary
+2 SOUR @S434@
+1 EVEN
+2 TYPE Attended the thirtieth reunion of the class of 1879
+2 DATE 27 JUN 1909
+2 PLAC Igló, Szepes, Hungary (now Spišská Nová Ves, Slovakia)
+2 SOUR @S436@
+1 OCCU Instructor for Red Cross volunteer nurses
+2 DATE 1914
+2 PLAC Miskolc, Hungary
+2 SOUR @S437@
+1 EVEN
+2 TYPE Retired from hospital service
+2 DATE 1929
+2 PLAC Miskolc, Hungary
+2 SOUR @S434@
+1 NOTE Gyárfás describes his work founding midwifery training in Borsod and says he remained unmarried. Her reference to winter 1930 is imprecise. The family gave 2 November 1930.
+1 SOUR @S434@
+1 NOTE The ELTE catalogue identifies a register of students in Vienna for 1867–90. His individual university entry still needs checking under both surnames.
+1 SOUR @S439@
+1 SOUR @S444@
 0 @I22@ INDI
 1 NAME Viktor /Kun/
 1 SEX M
@@ -881,6 +1071,7 @@
 2 SOUR @S315@
 1 NOTE Zemplén calls him a son of Frigyes and reports age 79. The dates give 78 completed years.
 1 SOUR @S316@
+1 SOUR @S444@
 0 @I23@ INDI
 1 NAME Béla /Kun/
 1 SEX M
@@ -926,6 +1117,9 @@
 1 NOTE The portrait form gives the same birthplace and birthday as the family chart. The newspaper calls him a son of Frigyes and gives age 74. He had completed 73 years.
 1 SOUR @S314@
 1 FAMS @F170@
+1 NOTE The 1876–77 class VIII register at Igló includes a Jewish pupil named Kun Béla from Sátoraljaújhely. The town, year and name fit. The entry gives no father, so this identification remains tentative.
+1 SOUR @S438@
+1 SOUR @S444@
 0 @I24@ INDI
 1 NAME Géza /Kun/
 1 SEX M
@@ -943,6 +1137,7 @@
 1 FAMS @F171@
 1 NOTE The name Kun Géza occurs among the organisers of a local benefit. The name alone cannot identify him as the son of Otília and Frigyes.
 1 SOUR @S402@
+1 SOUR @S444@
 0 @I25@ INDI
 1 NAME Alice /Szőllősi/
 1 SEX F
@@ -7249,6 +7444,10 @@
 1 SOUR @S16@
 1 SOUR @S18@
 1 SOUR @S13@
+1 NOTE The local press used the married form in January and February 1880. These likely references predate the explicit 1886 family notice. No exact wedding date has been assigned.
+1 SOUR @S425@
+1 SOUR @S426@
+1 SOUR @S447@
 0 @F9@ FAM
 1 HUSB @I17@
 1 WIFE @I16@
@@ -7264,6 +7463,7 @@
 1 SOUR @S310@
 1 SOUR @S314@
 1 SOUR @S316@
+1 SOUR @S447@
 0 @F10@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
@@ -9948,4 +10148,131 @@
 1 NOTE https://collections.yadvashem.org/en/names/6511214
 1 NOTE https://collections.yadvashem.org/en/names/6508187
 1 NOTE https://collections.yadvashem.org/en/names/5848201
+0 @S418@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Bernát Weinberger (Szöllösi) and the school committees, 1845–53
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=20
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=21
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=24
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=25
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=33
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=34
+0 @S419@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Mission to Kassa. Compare the dates in the account and index
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=46
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=45
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=92
+0 @S420@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. The 1872 school board, the congregation presidency in 1874 and the pupil aid fund
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=61
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=57
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=62
+0 @S421@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Former pupils, including the lawyer and bank director Dr. Artur Szöllösi and a physician listed in Nagyvárad
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=71
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=70
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=92
+0 @S422@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Appointment of Frigyes Kun on 3 February 1880 and the school board
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=74
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=69
+0 @S423@ SOUR
+1 TITL Zemplén, 15 February 1880, no. 7, p. 3. The committee elects Kun Frigyes trustee of the Kásztenbaum foundation
+1 NOTE https://epa.oszk.hu/04700/04772/00007/pdf/EPA04772_zemplen_1880_07.pdf#page=3
+0 @S424@ SOUR
+1 TITL Zemplén, 9 February 1896, no. 6, p. 2. Foundation audit for 1895, naming Frigyes Kun as trustee
+1 NOTE https://epa.oszk.hu/04700/04772/00839/pdf/EPA04772_zemplen_1896_06.pdf#page=2
+0 @S425@ SOUR
+1 TITL Zemplén, 25 January 1880, no. 4, pp. 4–5. Local relief gifts including Szőllösy Arthurné. Vacancy for the Kásztenbaum trusteeship
+1 NOTE https://epa.oszk.hu/04700/04772/00004/pdf/EPA04772_zemplen_1880_04.pdf#page=4
+1 NOTE https://epa.oszk.hu/04700/04772/00004/pdf/EPA04772_zemplen_1880_04.pdf#page=5
+0 @S426@ SOUR
+1 TITL Zemplén, 29 February 1880, no. 9, p. 3. Soup kitchen report for 19 January to 19 February. Kun Frigyesné and Szőlőssi Arthurné
+1 NOTE https://epa.oszk.hu/04700/04772/00009/pdf/EPA04772_zemplen_1880_09.pdf#page=3
+0 @S427@ SOUR
+1 TITL Zemplén, 1 February 1880, no. 5, p. 3. Arthur, Gyula and Sándor on a list of gifts in Sátoraljaújhely
+1 NOTE https://epa.oszk.hu/04700/04772/00005/pdf/EPA04772_zemplen_1880_05.pdf#page=3
+0 @S428@ SOUR
+1 TITL Zemplén, 5 March 1882, no. 10, p. 3. Gifts for a Rákóczi memorial plaque. The married forms of Gyula’s and Arthur’s wives
+1 NOTE https://epa.oszk.hu/04700/04772/00116/pdf/EPA04772_zemplen_1882_10.pdf#page=3
+0 @S429@ SOUR
+1 TITL Zemplén, 5 March 1882, no. 10, p. 2. Szegi steam mill, 1881 financial year. Board report of 21 February and supervisory report of 27 February 1882
+1 NOTE https://epa.oszk.hu/04700/04772/00116/pdf/EPA04772_zemplen_1882_10.pdf#page=2
+0 @S430@ SOUR
+1 TITL Zemplén, 8 March 1891, no. 10, pp. 6–7. Szegi steam mill report of 14 February and accounts. Arthur now on the board of directors
+1 NOTE https://epa.oszk.hu/04700/04772/00583/pdf/EPA04772_zemplen_1891_10.pdf#page=6
+1 NOTE https://epa.oszk.hu/04700/04772/00583/pdf/EPA04772_zemplen_1891_10.pdf#page=7
+0 @S431@ SOUR
+1 TITL Zemplén, 1 March 1896, no. 9, p. 3. Directors of the Szegi steam mill on 16 February
+1 NOTE https://epa.oszk.hu/04700/04772/00842/pdf/EPA04772_zemplen_1896_09.pdf#page=3
+0 @S432@ SOUR
+1 TITL Zemplén, January 1891, no. 1, p. 3. Sátoraljaújhely town committees elected on 30 December 1890
+1 NOTE https://epa.oszk.hu/04700/04772/00574/pdf/EPA04772_zemplen_1891_01.pdf#page=3
+0 @S433@ SOUR
+1 TITL Zemplén, 15 March 1891, no. 11, p. 4. Flooding in Sátoraljaújhely. The house of Szöllősy Bernáthné
+1 NOTE https://epa.oszk.hu/04700/04772/00584/pdf/EPA04772_zemplen_1891_11.pdf#page=4
+0 @S434@ SOUR
+1 TITL Ágnes Gyárfás, Szőllőssy Móricz (1862–1930), Az Orvosi Könyvtáros 14, no. 4, 1974, pp. 356–361. Life of the obstetrician and founder of the Borsod midwifery school
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=11
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=12
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=14
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=15
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=16
+1 NOTE https://real-j.mtak.hu/29686/4/az-orvosi-konyvtaros-1974-14evf-4sz.pdf#page=118
+0 @S435@ SOUR
+1 TITL Lutheran gymnasium, Igló, 1878–79. Class VIII, Szölösy Móricz of Sátoraljaújhely
+1 NOTE https://medit.lutheran.hu/files/ertesito_iglo_gimnazium_1878_1879.pdf#page=31
+1 NOTE https://medit.lutheran.hu/files/ertesito_iglo_gimnazium_1878_1879.pdf#page=30
+0 @S436@ SOUR
+1 TITL Lutheran gymnasium, Igló, 1909–10, p. 14. Class of 1879 reunion on 27 June 1909, Dr. Szőllőssy Mór, Miskolc
+1 NOTE https://medit.lutheran.hu/files/ertesito_iglo_gimnazium_1909_1910.pdf#page=14
+0 @S437@ SOUR
+1 TITL Külügy–Hadügy, 14 June 1914, no. 8, p. 4. Instructors in Red Cross volunteer nursing courses, Miskolc
+1 NOTE https://www.bibliotecadeva.ro/periodice/kulugy/1914/06/kulugy_hadugy_1914_06_8.pdf#page=4
+0 @S438@ SOUR
+1 TITL Lutheran gymnasium, Igló, 1876–77. Class VIII, Kun Béla of Sátoraljaújhely
+1 NOTE https://medit.lutheran.hu/files/ertesito_iglo_gimnazium_1876_1877.pdf#page=32
+1 NOTE https://medit.lutheran.hu/files/ertesito_iglo_gimnazium_1876_1877.pdf#page=31
+0 @S439@ SOUR
+1 TITL Gábor Patyi et al., Magyarországi diákok bécsi egyetemeken és főiskolákon, 1867–1890, ELTE, 2015, ISBN 9789632845838. Catalogue only
+1 NOTE https://eltekonyvtarak.elte.hu/hu/ekl-leveltar/konyv/magyarorszagi-diakok-becsi-egyetemeken-es-foiskolakon-1867-1890
+0 @S440@ SOUR
+1 TITL Zemplén, 3 November 1906, no. 88, p. 4. Another Fejér Elemérné, on the Nagymihály subscription sheet before Ilona’s marriage
+1 NOTE https://epa.oszk.hu/04700/04772/01797/pdf/EPA04772_zemplen_1906_088.pdf#page=4
+0 @S441@ SOUR
+1 TITL Zemplén, 3 July 1927, no. 47, p. 3. The Tokaj district elects jeddi Fejér Andor. A comparison for the married name Fejér Andorné
+1 NOTE https://epa.oszk.hu/04700/04772/03156/pdf/EPA04772_zemplen_1927_47.pdf#page=3
+0 @S442@ SOUR
+1 TITL A Társaság, 26 August 1928, no. 35, p. 5. Erdőbénye-fürdő ball, 4 August. Two married names, identification unresolved
+1 NOTE https://epa.oszk.hu/06300/06394/00669/pdf/EPA06394_a_tarsasag_1928_035.pdf#page=5
+0 @S443@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Births, 1827–50 and 1841–46. A3554, 417/9 and 417/13. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29730
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29738
+0 @S444@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Births, 1851–74. A3553, 417/1 and A3554, 417/14. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29720
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29741
+0 @S445@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Births, 1874–85. A3553, 417/2 and A3554, 417/15. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29721
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29742
+0 @S446@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Births and mixed registers. Additional searches for 1890–91 in 417/3, 417/11 and 417/20. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29722
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29734
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29747
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29748
+0 @S447@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Marriages in 417/5, 417/16 and 417/17. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29725
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29743
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29744
+0 @S448@ SOUR
+1 TITL Hungarian National Archives, Sátoraljaújhely Jewish district, X 5537. Deaths, 1886–95. A3553 and A3554, 417/8. Catalogue only
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29728
+1 NOTE https://aol.mnl.gov.hu/adatbazis/mikrofilm-anyakonyvek/adatlap/29729
+0 @S449@ SOUR
+1 TITL Sándor Knopfler, History of the Sátoraljaújhely Jewish primary school, 1896, translated by Agi and Stephen Casey. Mrs Frigyes Kun and the founding gifts to the society providing winter meals for schoolchildren
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=65
+1 NOTE https://mek.oszk.hu/01800/01863/01863.pdf#page=64
 0 TRLR
