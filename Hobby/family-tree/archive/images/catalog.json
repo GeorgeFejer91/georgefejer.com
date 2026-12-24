@@ -1993,5 +1993,189 @@
     "credit": "Conte Grande · T715-5278-599 · Statue of Liberty–Ellis Island Foundation",
     "url": "https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ",
     "license": "US manifest excerpts stacked in column order"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eduard-sons-1899.png",
+    "title": "A son and a nephew named Pál",
+    "date": "22 Oct 1899",
+    "caption": "The obituary names Eduard Mandel’s sons, factory director Mandl Dezső and landowner ifj. Mandl Pál. The MP who came from Budapest lost his uncle.",
+    "ids": [
+      110,
+      111,
+      330,
+      32
+    ],
+    "credit": "Egyenlőség · BCU Cluj",
+    "url": "archive/sources/XVIII-43-18991022.pdf#page=12",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-ede-nyirbator-1899.png",
+    "title": "Death and burial in Nyírbátor",
+    "date": "21 Oct 1899",
+    "caption": "Ede Mandel died on the 18th and was buried on the 20th. The report describes his son as a landowner at Szécskeresztúr.",
+    "ids": [
+      110,
+      330
+    ],
+    "credit": "Felsőmagyarországi Hírlap · EPA",
+    "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eduard-descendants-1899.png",
+    "title": "Four generations of the Mandel family",
+    "date": "20 Oct 1899",
+    "caption": "The paper counts seven children, 35 grandchildren and 11 great-grandchildren among the mourners. It does not list them by name.",
+    "ids": [
+      110
+    ],
+    "credit": "Debreczeni Ellenőr · EPA",
+    "url": "archive/sources/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eduard-notice-1899.png",
+    "title": "The family announces Eduárd’s death",
+    "date": "22 Oct 1899",
+    "caption": "The notice mentions his work as president of the twentieth Jewish community district and a board member of the local savings bank.",
+    "ids": [
+      110
+    ],
+    "credit": "Debreczen-Nagyváradi Értesítő · University of Debrecen",
+    "url": "archive/sources/Debreczen_Nagyvaradi_Ertesito_1899_43.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-eduard-grandchildren-1899.png",
+    "title": "How many grandchildren?",
+    "date": "20 Oct 1899",
+    "caption": "The headline says 34, the article 35. The comment that all bore Hungarian names gives no individual name changes.",
+    "ids": [
+      110
+    ],
+    "credit": "Debreczeni Ujság · EPA",
+    "url": "archive/sources/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-pal-estate-1897.png",
+    "title": "Pál Mandel in Szécskeresztúr",
+    "date": "5 Sep 1897",
+    "caption": "Pál was one of five contacts in an advertisement offering an estate for sale or lease. The advertisement does not establish ownership.",
+    "ids": [
+      330
+    ],
+    "credit": "Zemplén · EPA",
+    "url": "archive/sources/EPA04772_zemplen_1897_36.pdf#page=11",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-pal-tax-1905.png",
+    "title": "Pál on the county list",
+    "date": "23 Sep 1905",
+    "caption": "The list of leading taxpayers again places Mandel Pál in Szécskeresztúr.",
+    "ids": [
+      330
+    ],
+    "credit": "Zemplén · EPA",
+    "url": "archive/sources/EPA04772_zemplen_1905_105.pdf#page=2",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-jakab-derecske-1879.png",
+    "title": "Jakab’s farm in Derecske",
+    "date": "1 Jun 1879",
+    "caption": "Buyers could obtain tobacco seedlings through the steward of Jakab Mandel’s farm.",
+    "ids": [
+      28
+    ],
+    "credit": "Debreczen-Nagyváradi Értesítő · University of Debrecen",
+    "url": "archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_24.pdf#page=5",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-nyiregyhaza-1944.png",
+    "title": "Irén, Jenő, Éva and Mária Mandel",
+    "date": "11 Apr 1944",
+    "caption": "Selected rows 3003–3005 and 3007 give each mother’s name. Later notes 732–735 record Auschwitz, 6 June 1944, for all four.",
+    "ids": [
+      333,
+      335,
+      334,
+      336,
+      332,
+      338
+    ],
+    "credit": "Hungarian National Archives · Nyíregyháza list",
+    "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/korach-mandel-szerena-1944.png",
+    "title": "Szeréna Mandel, Korach Jenőné",
+    "date": "11 Apr 1944",
+    "caption": "Row 2598 names her mother as Kaimovits Mária. Note 636 records her death at Auschwitz on 6 June 1944.",
+    "ids": [
+      339,
+      340,
+      338
+    ],
+    "credit": "Hungarian National Archives · Nyíregyháza list",
+    "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=93",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/moskovitz-mandel-hermina-1944.png",
+    "title": "Emil Moskovitz and Hermina Mandel",
+    "date": "11 Apr 1944",
+    "caption": "Rows 3121 and 3122 name their mothers. Note 757 applies to Hermina alone. Her mother’s surname here reads Kalmanovits.",
+    "ids": [
+      342,
+      341,
+      343,
+      338
+    ],
+    "credit": "Hungarian National Archives · Nyíregyháza list",
+    "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=111",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-samu-1944.png",
+    "title": "Samu Mandel and the disputed death place",
+    "date": "11 Apr 1944",
+    "caption": "Row 3009 names his mother. Note 736 gives Nyíregyháza on 30 April 1944. The Yad Vashem index gives Auschwitz on the same day.",
+    "ids": [
+      344,
+      350
+    ],
+    "credit": "Hungarian National Archives · Nyíregyháza list",
+    "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107",
+    "license": "Historical record excerpt"
+  },
+  {
+    "kind": "Document",
+    "file": "archive/images/mandel-karoly-lawyer-1934.png",
+    "title": "Dr. Károly Mandel, lawyer",
+    "date": "1934",
+    "caption": "Born in Somos in 1876, he practised in Nyírbátor from 1906 and in Pécs from 1927. The biography names no wife.",
+    "ids": [
+      347
+    ],
+    "credit": "Pécs-Baranyai Ismertető · MédiaDigitár",
+    "url": "https://www.mediadigitar.hu/idoszaki/kezi_konyvtar/pecsbaranyaiismerteto_01_1934.pdf#page=398",
+    "license": "Historical record excerpt"
   }
 ]

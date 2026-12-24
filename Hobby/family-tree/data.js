@@ -2082,7 +2082,8 @@ window.familyArchive = {
    ],
    "notes": [
     "Birth year from two histories. Newspaper ages differ.",
-    "The 19 January issue puts him in his 58th year. The 26 January issue places his funeral one day before his father died."
+    "The 19 January issue puts him in his 58th year. The 26 January issue places his funeral one day before his father died.",
+    "In June 1879 his Derecske farm advertised tobacco seedlings ready for planting."
    ],
    "refs": [
     "S23",
@@ -2093,6 +2094,7 @@ window.familyArchive = {
     "S22",
     "S180",
     "S181",
+    "S253",
     "S19",
     "S29",
     "S30"
@@ -2128,7 +2130,8 @@ window.familyArchive = {
     67,
     68,
     69,
-    70
+    70,
+    132
    ],
    "section": "mandy"
   },
@@ -2397,7 +2400,8 @@ window.familyArchive = {
    ],
    "notes": [
     "Younger brother of Jakab. Distinct from the Pál named among Amália Nagy’s children.",
-    "The birth year is disputed. Szabó gives 6 January 1839, Egyetértés gives 6 January 1840 and the family said he was in his 68th year at death. The day and month agree in the first two sources."
+    "The birth year is disputed. Szabó gives 6 January 1839, Egyetértés gives 6 January 1840 and the family said he was in his 68th year at death. The day and month agree in the first two sources.",
+    "Egyenlőség calls the MP a nephew of the deceased Eduard Mandel. The landowner Pál in the same article was Eduard’s son."
    ],
    "refs": [
     "S22",
@@ -2411,6 +2415,7 @@ window.familyArchive = {
     "S181",
     "S182",
     "S189",
+    "S246",
     "S23",
     "S29",
     "S30",
@@ -2504,7 +2509,8 @@ window.familyArchive = {
     81,
     83,
     84,
-    87
+    87,
+    125
    ],
    "section": "mandy"
   },
@@ -6642,22 +6648,37 @@ window.familyArchive = {
      [
       "S81"
      ]
+    ],
+    [
+     "Eduard Mandel",
+     "Spelling in Egyenlőség.",
+     [
+      "S246"
+     ]
     ]
    ],
    "events": [
     "Birth · 1814",
-    "Death · 1899",
+    "Death · 18 OCT 1899 · Nyírbátor, Hungary",
+    "Burial · 20 OCT 1899 · Nyírbátor, Hungary",
     "Founder of the Bóni industrial works in Nyírbátor"
    ],
    "notes": [
-    "Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893."
+    "Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893.",
+    "The family notice says he died in his 85th year. Debreczeni Ellenőr gives his age as 85 and counts seven children, 35 grandchildren and 11 great-grandchildren among the mourners.",
+    "Another report gives 34 grandchildren in the headline and 35 in the text. Its general comment about Hungarian names cannot establish any particular change of surname."
    ],
    "refs": [
     "S80",
     "S81",
+    "S246",
+    "S247",
+    "S249",
     "S78",
     "S93",
     "S180",
+    "S248",
+    "S250",
     "S79",
     "S96",
     "S82"
@@ -6669,7 +6690,8 @@ window.familyArchive = {
    "children": [
     111,
     112,
-    130
+    130,
+    330
    ],
    "siblings": [
     30
@@ -6678,13 +6700,19 @@ window.familyArchive = {
    "queries": [
     "Mandel Eduárd",
     "Mandel Edvárd",
-    "Mandel Ede"
+    "Mandel Ede",
+    "Mandel Eduard"
    ],
    "media": [
     29,
-    70
+    70,
+    125,
+    126,
+    127,
+    128,
+    129
    ],
-   "section": "mandy"
+   "section": "nyiregyhaza"
   },
   "111": {
    "sex": "M",
@@ -6694,6 +6722,13 @@ window.familyArchive = {
      "",
      [
       "S82"
+     ]
+    ],
+    [
+     "Dezső Mandl",
+     "Director named in his father’s obituary.",
+     [
+      "S246"
      ]
     ]
    ],
@@ -6708,9 +6743,12 @@ window.familyArchive = {
    "refs": [
     "S82",
     "S95",
+    "S246",
     "S93",
     "S96",
-    "S80"
+    "S80",
+    "S247",
+    "S262"
    ],
    "parents": [
     110
@@ -6719,11 +6757,13 @@ window.familyArchive = {
     114
    ],
    "children": [
-    115
+    115,
+    345
    ],
    "siblings": [
     112,
-    130
+    130,
+    330
    ],
    "other": [
     [
@@ -6732,10 +6772,13 @@ window.familyArchive = {
     ]
    ],
    "queries": [
-    "Mandel Dezső"
+    "Mandel Dezső",
+    "Mandl Dezső"
    ],
-   "media": [],
-   "section": "mandy"
+   "media": [
+    125
+   ],
+   "section": "nyiregyhaza"
   },
   "112": {
    "sex": "F",
@@ -6754,7 +6797,9 @@ window.familyArchive = {
     "S82",
     "S93",
     "S96",
-    "S80"
+    "S80",
+    "S246",
+    "S247"
    ],
    "parents": [
     110
@@ -6767,7 +6812,8 @@ window.familyArchive = {
    ],
    "siblings": [
     111,
-    130
+    130,
+    330
    ],
    "other": [],
    "queries": [
@@ -6834,7 +6880,8 @@ window.familyArchive = {
    ],
    "refs": [
     "S82",
-    "S95"
+    "S95",
+    "S262"
    ],
    "parents": [
     113,
@@ -6844,7 +6891,8 @@ window.familyArchive = {
     111
    ],
    "children": [
-    115
+    115,
+    345
    ],
    "siblings": [],
    "other": [],
@@ -6871,7 +6919,8 @@ window.familyArchive = {
    ],
    "notes": [],
    "refs": [
-    "S82"
+    "S82",
+    "S262"
    ],
    "parents": [
     111,
@@ -6879,7 +6928,9 @@ window.familyArchive = {
    ],
    "partners": [],
    "children": [],
-   "siblings": [],
+   "siblings": [
+    345
+   ],
    "other": [],
    "queries": [
     "Mandel András"
@@ -7770,7 +7821,9 @@ window.familyArchive = {
     "S95",
     "S96",
     "S80",
-    "S82"
+    "S82",
+    "S246",
+    "S247"
    ],
    "parents": [
     110
@@ -7779,7 +7832,8 @@ window.familyArchive = {
    "children": [],
    "siblings": [
     111,
-    112
+    112,
+    330
    ],
    "other": [],
    "queries": [
@@ -16521,6 +16575,1149 @@ window.familyArchive = {
     123
    ],
    "section": "birth"
+  },
+  "330": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Mandel",
+     "",
+     [
+      "S251",
+      "S252",
+      "S246",
+      "S247"
+     ]
+    ],
+    [
+     "ifj. Mandl Pál",
+     "Younger Pál in the obituary. The prefix distinguishes a namesake.",
+     [
+      "S246"
+     ]
+    ]
+   ],
+   "events": [
+    "Landowner · 1899 · Szécskeresztúr, Zemplén, Hungary"
+   ],
+   "notes": [
+    "Eduárd’s son. The obituary names the younger Pál separately from the MP, Eduárd’s nephew. The place and date suggest a match to the father of Irén and Éva."
+   ],
+   "refs": [
+    "S251",
+    "S252",
+    "S246",
+    "S247",
+    "S93",
+    "S96",
+    "S80",
+    "S82"
+   ],
+   "parents": [
+    110
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    111,
+    112,
+    130
+   ],
+   "other": [
+    [
+     331,
+     "Probable match"
+    ]
+   ],
+   "queries": [
+    "Mandel Pál",
+    "Mandl ifj. Pál"
+   ],
+   "media": [
+    125,
+    126,
+    130,
+    131
+   ],
+   "section": "nyiregyhaza"
+  },
+  "331": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Mandel",
+     "",
+     [
+      "S256",
+      "S257"
+     ]
+    ],
+    [
+     "Pal Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S256"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Father of two daughters born in Szécskeresztúr. Neither memorial entry names their grandfather. The link to the landowner is probable."
+   ],
+   "refs": [
+    "S256",
+    "S257",
+    "S246",
+    "S247",
+    "S251",
+    "S252",
+    "S254"
+   ],
+   "parents": [],
+   "partners": [
+    332
+   ],
+   "children": [
+    333,
+    334
+   ],
+   "siblings": [],
+   "other": [
+    [
+     330,
+     "Probable match"
+    ],
+    [
+     348,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Mandel Pál",
+    "Mandel Pal"
+   ],
+   "media": [],
+   "section": "nyiregyhaza"
+  },
+  "332": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Holländer",
+     "",
+     [
+      "S256",
+      "S257",
+      "S254"
+     ]
+    ],
+    [
+     "Mária Hollender",
+     "The spelling beside both daughters on the local list.",
+     [
+      "S254"
+     ]
+    ],
+    [
+     "Maria Hollaender",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S256"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Both daughters’ memorial entries name Holländer Mária. The Nyíregyháza list gives Hollender. The records do not date a change of spelling."
+   ],
+   "refs": [
+    "S256",
+    "S257",
+    "S254"
+   ],
+   "parents": [],
+   "partners": [
+    331
+   ],
+   "children": [
+    333,
+    334
+   ],
+   "siblings": [],
+   "other": [
+    [
+     349,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Holländer Mária",
+    "Hollender Mária",
+    "Hollaender Maria"
+   ],
+   "media": [
+    133
+   ],
+   "section": "nyiregyhaza"
+  },
+  "333": {
+   "sex": "F",
+   "names": [
+    [
+     "Irén Mandel",
+     "",
+     [
+      "S256",
+      "S254"
+     ]
+    ],
+    [
+     "Iren Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S256"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1895 · Szécskeresztúr, Zemplén, Hungary",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 732 to the Nyíregyháza list."
+   ],
+   "notes": [],
+   "refs": [
+    "S256",
+    "S254",
+    "S257"
+   ],
+   "parents": [
+    331,
+    332
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [
+    334
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Irén",
+    "Mandel Iren"
+   ],
+   "media": [
+    133
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 732"
+  },
+  "334": {
+   "sex": "F",
+   "names": [
+    [
+     "Éva Mandel",
+     "",
+     [
+      "S257",
+      "S254"
+     ]
+    ],
+    [
+     "Dr. Mandel Jenőné",
+     "Married name in Hungarian order.",
+     [
+      "S257"
+     ]
+    ],
+    [
+     "Eva Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S257"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1898 · Szécskeresztúr, Zemplén, Hungary",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 734 to the Nyíregyháza list."
+   ],
+   "notes": [
+    "Mandel was also her birth surname. Her daughter’s memorial names her and Dr. Jenő Mandel as the parents."
+   ],
+   "refs": [
+    "S257",
+    "S254",
+    "S256",
+    "S259",
+    "S258"
+   ],
+   "parents": [
+    331,
+    332
+   ],
+   "partners": [
+    335
+   ],
+   "children": [
+    336
+   ],
+   "siblings": [
+    333
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Éva",
+    "Mandel Dr. Jenőné",
+    "Mandel Eva",
+    "Mandel Jenőné"
+   ],
+   "media": [
+    133
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 734"
+  },
+  "335": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Jenő Mandel",
+     "",
+     [
+      "S258",
+      "S254"
+     ]
+    ],
+    [
+     "Dr. Jeno Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S258"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1882",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 733 to the Nyíregyháza list."
+   ],
+   "notes": [
+    "The list identifies his wife as Éva, born Mandel. The memorial entry for their daughter names the couple."
+   ],
+   "refs": [
+    "S258",
+    "S254",
+    "S259",
+    "S257",
+    "S260",
+    "S261"
+   ],
+   "parents": [
+    337,
+    338
+   ],
+   "partners": [
+    334
+   ],
+   "children": [
+    336
+   ],
+   "siblings": [
+    341,
+    339
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Dr. Jenő",
+    "Mandel Dr. Jeno",
+    "Mandel Jenő",
+    "Mandel Jeno"
+   ],
+   "media": [
+    133
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 733"
+  },
+  "336": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Mandel",
+     "",
+     [
+      "S259",
+      "S254"
+     ]
+    ],
+    [
+     "Maria Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S259"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1938 · Nyíregyháza, Hungary",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 735 to the Nyíregyháza list."
+   ],
+   "notes": [],
+   "refs": [
+    "S259",
+    "S254",
+    "S258",
+    "S257"
+   ],
+   "parents": [
+    335,
+    334
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Mária",
+    "Mandel Maria"
+   ],
+   "media": [
+    133
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 735"
+  },
+  "337": {
+   "sex": "M",
+   "names": [
+    [
+     "Károly Mandel",
+     "",
+     [
+      "S258",
+      "S260",
+      "S261"
+     ]
+    ],
+    [
+     "Karoly Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S258"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The father of Hermina, Jenő and Szerén belongs to an earlier generation than the lawyer born in 1876."
+   ],
+   "refs": [
+    "S258",
+    "S260",
+    "S261"
+   ],
+   "parents": [],
+   "partners": [
+    338
+   ],
+   "children": [
+    341,
+    335,
+    339
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Károly",
+    "Mandel Karoly"
+   ],
+   "media": [],
+   "section": "nyiregyhaza"
+  },
+  "338": {
+   "sex": "F",
+   "names": [
+    [
+     "Mari Kaimovits",
+     "",
+     [
+      "S258",
+      "S260",
+      "S261",
+      "S254"
+     ]
+    ],
+    [
+     "Mária Kaimovits",
+     "Local list for Jenő and Szeréna.",
+     [
+      "S254"
+     ]
+    ],
+    [
+     "Mária Kalmanovits",
+     "Conflicting maternal name on Hermina’s row. The three Budapest entries agree on Kaimovits Mari.",
+     [
+      "S254"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S258",
+    "S260",
+    "S261",
+    "S254"
+   ],
+   "parents": [],
+   "partners": [
+    337
+   ],
+   "children": [
+    341,
+    335,
+    339
+   ],
+   "siblings": [],
+   "other": [
+    [
+     350,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Kaimovits Mari",
+    "Kaimovits Mária",
+    "Kalmanovits Mária"
+   ],
+   "media": [
+    133,
+    134,
+    135
+   ],
+   "section": "nyiregyhaza"
+  },
+  "339": {
+   "sex": "F",
+   "names": [
+    [
+     "Szerén Mandel",
+     "",
+     [
+      "S260",
+      "S254"
+     ]
+    ],
+    [
+     "Szeréna Mandel",
+     "Birth name on the local list.",
+     [
+      "S254"
+     ]
+    ],
+    [
+     "Szeréna Korach",
+     "Married surname in the local list index.",
+     [
+      "S260"
+     ]
+    ],
+    [
+     "Szeren Korach",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S260"
+     ]
+    ],
+    [
+     "Korach Jenőné",
+     "Married name in Hungarian order.",
+     [
+      "S254"
+     ]
+    ],
+    [
+     "özv. Korach Jenőné",
+     "Widowed name in the Budapest memorial.",
+     [
+      "S260"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1884 · Magy, Szabolcs, Hungary",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 636 to the Nyíregyháza list."
+   ],
+   "notes": [
+    "The Budapest record calls her a widow. The Nyíregyháza entry uses her married name. No date of death is assigned to Jenő Korach."
+   ],
+   "refs": [
+    "S260",
+    "S254",
+    "S258",
+    "S261"
+   ],
+   "parents": [
+    337,
+    338
+   ],
+   "partners": [
+    340
+   ],
+   "children": [],
+   "siblings": [
+    341,
+    335
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Szerén",
+    "Mandel Szeréna",
+    "Korach Szeréna",
+    "Korach Szeren",
+    "Korach Jenőné",
+    "Korach özv. Jenőné"
+   ],
+   "media": [
+    134
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 636"
+  },
+  "340": {
+   "sex": "M",
+   "names": [
+    [
+     "Jenő Korach",
+     "",
+     [
+      "S260",
+      "S254"
+     ]
+    ],
+    [
+     "Jeno Korach",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S260"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S260",
+    "S254"
+   ],
+   "parents": [],
+   "partners": [
+    339
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Korach Jenő",
+    "Korach Jeno"
+   ],
+   "media": [
+    134
+   ],
+   "section": "nyiregyhaza"
+  },
+  "341": {
+   "sex": "F",
+   "names": [
+    [
+     "Hermina Mandel",
+     "",
+     [
+      "S261",
+      "S254"
+     ]
+    ],
+    [
+     "Moskovits Emilné",
+     "Married name in Hungarian order.",
+     [
+      "S261"
+     ]
+    ],
+    [
+     "Moskovitz Emilné",
+     "Married name in Hungarian order.",
+     [
+      "S254"
+     ]
+    ],
+    [
+     "Hermina Moskovits",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S261"
+     ]
+    ],
+    [
+     "Hermina Moskovitz",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S261"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1880 · Magy, Szabolcs, Hungary",
+    "Murdered in the Shoah · 6 JUN 1944 · Auschwitz, German-occupied Poland · Date in note 757 to the Nyíregyháza list."
+   ],
+   "notes": [
+    "The memorial gives the same parents as for Jenő and Szerén. The local list gives a different spelling of her mother’s surname, Kalmanovits."
+   ],
+   "refs": [
+    "S261",
+    "S254",
+    "S258",
+    "S260"
+   ],
+   "parents": [
+    337,
+    338
+   ],
+   "partners": [
+    342
+   ],
+   "children": [],
+   "siblings": [
+    335,
+    339
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Hermina",
+    "Moskovits Emilné",
+    "Moskovitz Emilné",
+    "Moskovits Hermina",
+    "Moskovitz Hermina"
+   ],
+   "media": [
+    135
+   ],
+   "section": "nyiregyhaza",
+   "war": "Murdered in the Shoah · Auschwitz · 6 June 1944 · Nyíregyháza list, note 757"
+  },
+  "342": {
+   "sex": "M",
+   "names": [
+    [
+     "Emil Moskovitz",
+     "",
+     [
+      "S254",
+      "S265"
+     ]
+    ],
+    [
+     "Emil Moskovits",
+     "Spelling in the memorial record for Hermina.",
+     [
+      "S261"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Recorded in the 1944 census. His fate is unknown. The note about Auschwitz belongs to Hermina."
+   ],
+   "refs": [
+    "S254",
+    "S265",
+    "S261"
+   ],
+   "parents": [
+    343
+   ],
+   "partners": [
+    341
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Moskovitz Emil",
+    "Moskovits Emil"
+   ],
+   "media": [
+    135
+   ],
+   "section": "nyiregyhaza"
+  },
+  "343": {
+   "sex": "F",
+   "names": [
+    [
+     "Sarolta Kohn",
+     "",
+     [
+      "S254",
+      "S265"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [],
+   "refs": [
+    "S254",
+    "S265"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    342
+   ],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Kohn Sarolta"
+   ],
+   "media": [
+    135
+   ],
+   "section": "nyiregyhaza"
+  },
+  "344": {
+   "sex": "M",
+   "names": [
+    [
+     "Samu Mandel",
+     "",
+     [
+      "S254",
+      "S264"
+     ]
+    ]
+   ],
+   "events": [
+    "Death · 30 APR 1944"
+   ],
+   "notes": [
+    "Note 736 gives Nyíregyháza. Yad Vashem indexes the same list as a murder at Auschwitz on that day. Both place and circumstances need verification. His father is unknown."
+   ],
+   "refs": [
+    "S254",
+    "S264"
+   ],
+   "parents": [
+    350
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [],
+   "queries": [
+    "Mandel Samu"
+   ],
+   "media": [
+    136
+   ],
+   "section": "nyiregyhaza",
+   "war": "Shoah record · place disputed · Nyíregyháza list, note 736 and Yad Vashem 11300256"
+  },
+  "345": {
+   "sex": "F",
+   "names": [
+    [
+     "Erzsébet Mandel",
+     "",
+     [
+      "S262",
+      "S82"
+     ]
+    ],
+    [
+     "Dr. Mandel Károlyné",
+     "Married name in Hungarian order.",
+     [
+      "S262"
+     ]
+    ],
+    [
+     "Erzsebet Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S262"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1883 · Nyírbátor, Hungary",
+    "Shoah victim · MAY 1944 · Germany · Reported month and country. The Budapest entry gives a death. Yad Vashem lists the person as murdered but its source status reads missing."
+   ],
+   "notes": [
+    "One of the daughters of Dezső Mandel and Gizella Kern. Her birth and married surnames were both Mandel. The memorial supplies her husband’s title and given name."
+   ],
+   "refs": [
+    "S262",
+    "S82"
+   ],
+   "parents": [
+    111,
+    114
+   ],
+   "partners": [
+    346
+   ],
+   "children": [],
+   "siblings": [
+    115
+   ],
+   "other": [],
+   "queries": [
+    "Mandel Erzsébet",
+    "Mandel Dr. Károlyné",
+    "Mandel Erzsebet",
+    "Mandel Károlyné"
+   ],
+   "media": [],
+   "section": "nyiregyhaza",
+   "war": "Shoah victim · reported death in May 1944 · Holocaust Memorial Center 30300 · source status missing at Yad Vashem"
+  },
+  "346": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Károly Mandel",
+     "",
+     [
+      "S262"
+     ]
+    ],
+    [
+     "Dr. Karoly Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S262"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Identified as Erzsébet’s husband. A lawyer of this name practised in her birthplace, but a marriage record is needed to identify him securely."
+   ],
+   "refs": [
+    "S262"
+   ],
+   "parents": [],
+   "partners": [
+    345
+   ],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     347,
+     "Probable match"
+    ]
+   ],
+   "queries": [
+    "Mandel Dr. Károly",
+    "Mandel Dr. Karoly",
+    "Mandel Károly",
+    "Mandel Karoly"
+   ],
+   "media": [],
+   "section": "nyiregyhaza"
+  },
+  "347": {
+   "sex": "M",
+   "names": [
+    [
+     "Dr. Károly Mandel",
+     "",
+     [
+      "S263",
+      "S255"
+     ]
+    ],
+    [
+     "Dr. Karoly Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S263"
+     ]
+    ]
+   ],
+   "events": [
+    "Birth · 1876 · Somos",
+    "Lawyer · FROM 1906 · Nyírbátor, Hungary",
+    "Lawyer · FROM 1927 · Pécs, Hungary",
+    "Shoah victim · MAY 1944 · Germany · Reported month and country. The Budapest entry gives a death. Yad Vashem lists the person as murdered but its source status reads missing."
+   ],
+   "notes": [
+    "The lawyer and the Budapest memorial entry agree on name, title, year and birthplace. The possible match to Erzsébet’s husband also rests on his practice in Nyírbátor and the reported deaths in May 1944."
+   ],
+   "refs": [
+    "S263",
+    "S255",
+    "S262"
+   ],
+   "parents": [
+    348,
+    349
+   ],
+   "partners": [],
+   "children": [],
+   "siblings": [],
+   "other": [
+    [
+     346,
+     "Probable match"
+    ]
+   ],
+   "queries": [
+    "Mandel Dr. Károly",
+    "Mandel Dr. Karoly",
+    "Mandel Károly",
+    "Mandel Karoly"
+   ],
+   "media": [
+    137
+   ],
+   "section": "nyiregyhaza",
+   "war": "Shoah victim · reported death in May 1944 · Holocaust Memorial Center 77248 · source status missing at Yad Vashem"
+  },
+  "348": {
+   "sex": "M",
+   "names": [
+    [
+     "Pál Mandel",
+     "",
+     [
+      "S263"
+     ]
+    ],
+    [
+     "Pal Mandel",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S263"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Father of Károly born in Somos. The names of both parents resemble those of Irén and Éva, born in another town 19 and 22 years later."
+   ],
+   "refs": [
+    "S263",
+    "S256",
+    "S257"
+   ],
+   "parents": [],
+   "partners": [
+    349
+   ],
+   "children": [
+    347
+   ],
+   "siblings": [],
+   "other": [
+    [
+     331,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Mandel Pál",
+    "Mandel Pal"
+   ],
+   "media": [],
+   "section": "nyiregyhaza"
+  },
+  "349": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Hollender",
+     "",
+     [
+      "S263"
+     ]
+    ],
+    [
+     "Maria Hollender",
+     "Spelling in the Yad Vashem index.",
+     [
+      "S263"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "The memorial record for Dr. Károly Mandel names Hollender Mária. A common name and similar spelling alone cannot establish that she also bore Irén and Éva."
+   ],
+   "refs": [
+    "S263",
+    "S256",
+    "S257"
+   ],
+   "parents": [],
+   "partners": [
+    348
+   ],
+   "children": [
+    347
+   ],
+   "siblings": [],
+   "other": [
+    [
+     332,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Hollender Mária",
+    "Hollender Maria"
+   ],
+   "media": [],
+   "section": "nyiregyhaza"
+  },
+  "350": {
+   "sex": "F",
+   "names": [
+    [
+     "Mária Kaimovits",
+     "",
+     [
+      "S254",
+      "S264"
+     ]
+    ]
+   ],
+   "events": [],
+   "notes": [
+    "Mother of Samu. The name matches that on Jenő’s and Szeréna’s entries. No father is named for Samu, so he is not assigned to their family."
+   ],
+   "refs": [
+    "S254",
+    "S264",
+    "S258"
+   ],
+   "parents": [],
+   "partners": [],
+   "children": [
+    344
+   ],
+   "siblings": [],
+   "other": [
+    [
+     338,
+     "Possible match"
+    ]
+   ],
+   "queries": [
+    "Kaimovits Mária"
+   ],
+   "media": [
+    136
+   ],
+   "section": "nyiregyhaza"
   }
  },
  "sources": {
@@ -18075,6 +19272,150 @@ window.familyArchive = {
    "Varga E. Árpád, historical place names of Homoroade, Satu Mare. Place-name reference only",
    [
     "https://nepszamlalas.adatbank.ro/?megye=SM&nev=Homorod+kozseg&pg=nevvaltozatok"
+   ]
+  ],
+  "S246": [
+   "Egyenlőség, 22 October 1899, deaths. Eduard Mandel, his sons Dezső and Pál and his nephew the MP",
+   [
+    "archive/sources/XVIII-43-18991022.pdf#page=12",
+    "https://dspace.bcucluj.ro/bitstream/123456789/91241/1/XVIII-43-18991022.pdf#page=12"
+   ]
+  ],
+  "S247": [
+   "Felsőmagyarországi Hírlap, 21 October 1899. Ede Mandel and his son in Szécskeresztúr",
+   [
+    "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3",
+    "https://epa.oszk.hu/03500/03581/00100/pdf/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3"
+   ]
+  ],
+  "S248": [
+   "Debreczeni Ellenőr, 20 October 1899, midday issue. Seven children, 35 grandchildren and 11 great-grandchildren",
+   [
+    "archive/sources/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2",
+    "https://epa.oszk.hu/05500/05559/05168/pdf/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2"
+   ]
+  ],
+  "S249": [
+   "Debreczen-Nagyváradi Értesítő, 22 October 1899. Family notice for Eduárd Mandel",
+   [
+    "archive/sources/Debreczen_Nagyvaradi_Ertesito_1899_43.pdf#page=2",
+    "https://dea.lib.unideb.hu/server/api/core/bitstreams/dc4e438b-2d7c-4783-8cf6-58aaa3ac773c/content#page=2"
+   ]
+  ],
+  "S250": [
+   "Debreczeni Ujság, 20 October 1899. Harmincznégy unoka, with a different number in the text",
+   [
+    "archive/sources/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3",
+    "https://epa.oszk.hu/05500/05567/00552/pdf/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3"
+   ]
+  ],
+  "S251": [
+   "Zemplén, 5 September 1897. Estate advertisement listing Pál Mandel at Szécskeresztúr",
+   [
+    "archive/sources/EPA04772_zemplen_1897_36.pdf#page=11",
+    "https://epa.oszk.hu/04700/04772/00921/pdf/EPA04772_zemplen_1897_36.pdf#page=11"
+   ]
+  ],
+  "S252": [
+   "Zemplén, 23 September 1905. Pál Mandel of Szécskeresztúr on the county list of leading taxpayers",
+   [
+    "archive/sources/EPA04772_zemplen_1905_105.pdf#page=2",
+    "https://epa.oszk.hu/04700/04772/01670/pdf/EPA04772_zemplen_1905_105.pdf#page=2"
+   ]
+  ],
+  "S253": [
+   "Debreczen-Nagyváradi Értesítő, 1 and 29 June 1879. Tobacco seedlings on Jakab Mandel’s farm at Derecske",
+   [
+    "archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_24.pdf#page=5",
+    "https://dea.lib.unideb.hu/server/api/core/bitstreams/2c2ef9f6-e1be-4819-81d8-13398eb5c9bf/content#page=5",
+    "https://dea.lib.unideb.hu/server/api/core/bitstreams/bc134bb2-8697-48c2-962b-f7068c68e26a/content#page=4"
+   ]
+  ],
+  "S254": [
+   "Hungarian National Archives, Nyíregyháza Jewish residents, 11 April 1944. Printed pp. 253, 267 and 271 with later notes 636, 732–736 and 757",
+   [
+    "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107",
+    "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=93",
+    "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=111"
+   ]
+  ],
+  "S255": [
+   "Pécs-Baranyai Ismertető, 1934. Biography of Dr. Károly Mandel, lawyer born in Somos in 1876",
+   [
+    "https://www.mediadigitar.hu/idoszaki/kezi_konyvtar/pecsbaranyaiismerteto_01_1934.pdf#page=398"
+   ]
+  ],
+  "S256": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Irén Mandel, born 1895 in Szécskeresztúr",
+   [
+    "https://nevek.hdke.hu/en/person/87330",
+    "https://collections.yadvashem.org/en/names/5829514",
+    "https://collections.yadvashem.org/en/names/11300235"
+   ]
+  ],
+  "S257": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Éva Mandel, Dr. Mandel Jenőné, born 1898 in Szécskeresztúr",
+   [
+    "https://nevek.hdke.hu/en/person/88096",
+    "https://collections.yadvashem.org/en/names/14792162"
+   ]
+  ],
+  "S258": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Dr. Jenő Mandel, born 1882",
+   [
+    "https://nevek.hdke.hu/en/person/20781",
+    "https://collections.yadvashem.org/en/names/5829499",
+    "https://collections.yadvashem.org/en/names/11300238"
+   ]
+  ],
+  "S259": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Mária Mandel, born 1938 in Nyíregyháza",
+   [
+    "https://nevek.hdke.hu/en/person/7908",
+    "https://collections.yadvashem.org/en/names/5829356",
+    "https://collections.yadvashem.org/en/names/11300248"
+   ]
+  ],
+  "S260": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Szerén or Szeréna Mandel, widow of Jenő Korach, born 1884",
+   [
+    "https://nevek.hdke.hu/en/person/33836",
+    "https://collections.yadvashem.org/en/names/13561788",
+    "https://collections.yadvashem.org/en/names/11207846"
+   ]
+  ],
+  "S261": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Hermina Mandel, Moskovits Emilné, born 1880",
+   [
+    "https://nevek.hdke.hu/en/person/24477",
+    "https://collections.yadvashem.org/en/names/13460247",
+    "https://collections.yadvashem.org/en/names/11318260"
+   ]
+  ],
+  "S262": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Erzsébet Mandel, Dr. Mandel Károlyné, born 1883 in Nyírbátor",
+   [
+    "https://nevek.hdke.hu/en/person/30300",
+    "https://collections.yadvashem.org/en/names/5837262"
+   ]
+  ],
+  "S263": [
+   "Budapest Holocaust Memorial Center and Yad Vashem. Dr. Károly Mandel, born 1876 in Somos",
+   [
+    "https://nevek.hdke.hu/en/person/77248",
+    "https://collections.yadvashem.org/en/names/5837272"
+   ]
+  ],
+  "S264": [
+   "Yad Vashem, Nyíregyháza list. Samu Mandel, son of Mária Kaimovits. The death place differs from printed note 736",
+   [
+    "https://collections.yadvashem.org/en/names/11300256"
+   ]
+  ],
+  "S265": [
+   "Yad Vashem, Nyíregyháza list. Emil Moskovitz, son of Sarolta Kohn, recorded in the census",
+   [
+    "https://collections.yadvashem.org/en/names/11318211"
    ]
   ]
  },
@@ -20073,6 +21414,190 @@ window.familyArchive = {
    "credit": "Conte Grande · T715-5278-599 · Statue of Liberty–Ellis Island Foundation",
    "url": "https://www.statueofliberty.org/arrival-details/?id=24JB-9JZ",
    "license": "US manifest excerpts stacked in column order"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-eduard-sons-1899.png",
+   "title": "A son and a nephew named Pál",
+   "date": "22 Oct 1899",
+   "caption": "The obituary names Eduard Mandel’s sons, factory director Mandl Dezső and landowner ifj. Mandl Pál. The MP who came from Budapest lost his uncle.",
+   "ids": [
+    110,
+    111,
+    330,
+    32
+   ],
+   "credit": "Egyenlőség · BCU Cluj",
+   "url": "archive/sources/XVIII-43-18991022.pdf#page=12",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-ede-nyirbator-1899.png",
+   "title": "Death and burial in Nyírbátor",
+   "date": "21 Oct 1899",
+   "caption": "Ede Mandel died on the 18th and was buried on the 20th. The report describes his son as a landowner at Szécskeresztúr.",
+   "ids": [
+    110,
+    330
+   ],
+   "credit": "Felsőmagyarországi Hírlap · EPA",
+   "url": "archive/sources/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-eduard-descendants-1899.png",
+   "title": "Four generations of the Mandel family",
+   "date": "20 Oct 1899",
+   "caption": "The paper counts seven children, 35 grandchildren and 11 great-grandchildren among the mourners. It does not list them by name.",
+   "ids": [
+    110
+   ],
+   "credit": "Debreczeni Ellenőr · EPA",
+   "url": "archive/sources/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-eduard-notice-1899.png",
+   "title": "The family announces Eduárd’s death",
+   "date": "22 Oct 1899",
+   "caption": "The notice mentions his work as president of the twentieth Jewish community district and a board member of the local savings bank.",
+   "ids": [
+    110
+   ],
+   "credit": "Debreczen-Nagyváradi Értesítő · University of Debrecen",
+   "url": "archive/sources/Debreczen_Nagyvaradi_Ertesito_1899_43.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-eduard-grandchildren-1899.png",
+   "title": "How many grandchildren?",
+   "date": "20 Oct 1899",
+   "caption": "The headline says 34, the article 35. The comment that all bore Hungarian names gives no individual name changes.",
+   "ids": [
+    110
+   ],
+   "credit": "Debreczeni Ujság · EPA",
+   "url": "archive/sources/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-pal-estate-1897.png",
+   "title": "Pál Mandel in Szécskeresztúr",
+   "date": "5 Sep 1897",
+   "caption": "Pál was one of five contacts in an advertisement offering an estate for sale or lease. The advertisement does not establish ownership.",
+   "ids": [
+    330
+   ],
+   "credit": "Zemplén · EPA",
+   "url": "archive/sources/EPA04772_zemplen_1897_36.pdf#page=11",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-pal-tax-1905.png",
+   "title": "Pál on the county list",
+   "date": "23 Sep 1905",
+   "caption": "The list of leading taxpayers again places Mandel Pál in Szécskeresztúr.",
+   "ids": [
+    330
+   ],
+   "credit": "Zemplén · EPA",
+   "url": "archive/sources/EPA04772_zemplen_1905_105.pdf#page=2",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-jakab-derecske-1879.png",
+   "title": "Jakab’s farm in Derecske",
+   "date": "1 Jun 1879",
+   "caption": "Buyers could obtain tobacco seedlings through the steward of Jakab Mandel’s farm.",
+   "ids": [
+    28
+   ],
+   "credit": "Debreczen-Nagyváradi Értesítő · University of Debrecen",
+   "url": "archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_24.pdf#page=5",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-nyiregyhaza-1944.png",
+   "title": "Irén, Jenő, Éva and Mária Mandel",
+   "date": "11 Apr 1944",
+   "caption": "Selected rows 3003–3005 and 3007 give each mother’s name. Later notes 732–735 record Auschwitz, 6 June 1944, for all four.",
+   "ids": [
+    333,
+    335,
+    334,
+    336,
+    332,
+    338
+   ],
+   "credit": "Hungarian National Archives · Nyíregyháza list",
+   "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/korach-mandel-szerena-1944.png",
+   "title": "Szeréna Mandel, Korach Jenőné",
+   "date": "11 Apr 1944",
+   "caption": "Row 2598 names her mother as Kaimovits Mária. Note 636 records her death at Auschwitz on 6 June 1944.",
+   "ids": [
+    339,
+    340,
+    338
+   ],
+   "credit": "Hungarian National Archives · Nyíregyháza list",
+   "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=93",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/moskovitz-mandel-hermina-1944.png",
+   "title": "Emil Moskovitz and Hermina Mandel",
+   "date": "11 Apr 1944",
+   "caption": "Rows 3121 and 3122 name their mothers. Note 757 applies to Hermina alone. Her mother’s surname here reads Kalmanovits.",
+   "ids": [
+    342,
+    341,
+    343,
+    338
+   ],
+   "credit": "Hungarian National Archives · Nyíregyháza list",
+   "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=111",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-samu-1944.png",
+   "title": "Samu Mandel and the disputed death place",
+   "date": "11 Apr 1944",
+   "caption": "Row 3009 names his mother. Note 736 gives Nyíregyháza on 30 April 1944. The Yad Vashem index gives Auschwitz on the same day.",
+   "ids": [
+    344,
+    350
+   ],
+   "credit": "Hungarian National Archives · Nyíregyháza list",
+   "url": "https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107",
+   "license": "Historical record excerpt"
+  },
+  {
+   "kind": "Document",
+   "file": "archive/images/mandel-karoly-lawyer-1934.png",
+   "title": "Dr. Károly Mandel, lawyer",
+   "date": "1934",
+   "caption": "Born in Somos in 1876, he practised in Nyírbátor from 1906 and in Pécs from 1927. The biography names no wife.",
+   "ids": [
+    347
+   ],
+   "credit": "Pécs-Baranyai Ismertető · MédiaDigitár",
+   "url": "https://www.mediadigitar.hu/idoszaki/kezi_konyvtar/pecsbaranyaiismerteto_01_1934.pdf#page=398",
+   "license": "Historical record excerpt"
   }
  ],
  "timeline": [
@@ -20884,6 +22409,17 @@ window.familyArchive = {
   },
   {
    "ids": [
+    348,
+    349
+   ],
+   "union": "Parents · marriage unverified",
+   "place": "",
+   "date": "",
+   "family": 143,
+   "parentsOnly": true
+  },
+  {
+   "ids": [
     45,
     44
    ],
@@ -21009,6 +22545,33 @@ window.familyArchive = {
   },
   {
    "ids": [
+    337,
+    338
+   ],
+   "union": "Parents · marriage unverified",
+   "place": "",
+   "date": "",
+   "family": 137,
+   "parentsOnly": true
+  },
+  {
+   "ids": [
+    343
+   ]
+  },
+  {
+   "ids": [
+    331,
+    332
+   ],
+   "union": "Parents · marriage unverified",
+   "place": "",
+   "date": "",
+   "family": 135,
+   "parentsOnly": true
+  },
+  {
+   "ids": [
     130
    ]
   },
@@ -21106,6 +22669,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 127
+  },
+  {
+   "ids": [
+    330
+   ]
   },
   {
    "ids": [
@@ -21290,11 +22858,6 @@ window.familyArchive = {
   },
   {
    "ids": [
-    115
-   ]
-  },
-  {
-   "ids": [
     129
    ]
   },
@@ -21307,6 +22870,11 @@ window.familyArchive = {
    "place": "",
    "date": "",
    "family": 42
+  },
+  {
+   "ids": [
+    347
+   ]
   },
   {
    "ids": [
@@ -21375,6 +22943,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    341,
+    342
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 139
+  },
+  {
+   "ids": [
     8,
     95
    ],
@@ -21415,6 +22993,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    335,
+    334
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 136
+  },
+  {
+   "ids": [
     151
    ]
   },
@@ -21445,6 +23033,16 @@ window.familyArchive = {
   },
   {
    "ids": [
+    345,
+    346
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 142
+  },
+  {
+   "ids": [
     2,
     4
    ],
@@ -21452,6 +23050,21 @@ window.familyArchive = {
    "place": "Sátoraljaújhely, Hungary",
    "date": "18 February 1914",
    "family": 3
+  },
+  {
+   "ids": [
+    115
+   ]
+  },
+  {
+   "ids": [
+    339,
+    340
+   ],
+   "union": "Married · date unknown",
+   "place": "",
+   "date": "",
+   "family": 138
   },
   {
    "ids": [
@@ -21531,6 +23144,11 @@ window.familyArchive = {
   {
    "ids": [
     128
+   ]
+  },
+  {
+   "ids": [
+    333
    ]
   },
   {
@@ -21745,12 +23363,27 @@ window.familyArchive = {
   },
   {
    "ids": [
+    336
+   ]
+  },
+  {
+   "ids": [
     10
    ]
   },
   {
    "ids": [
     320
+   ]
+  },
+  {
+   "ids": [
+    350
+   ]
+  },
+  {
+   "ids": [
+    344
    ]
   }
  ],
@@ -23782,6 +25415,20 @@ window.familyArchive = {
   {
    "key": [
     1876,
+    0,
+    0
+   ],
+   "date": "1876",
+   "kind": "Birth",
+   "ids": [
+    347
+   ],
+   "place": "Somos",
+   "group": null
+  },
+  {
+   "key": [
+    1876,
     8,
     8
    ],
@@ -23894,6 +25541,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1880,
+    0,
+    0
+   ],
+   "date": "1880",
+   "kind": "Birth",
+   "ids": [
+    341
+   ],
+   "place": "Magy, Szabolcs, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1882,
     0,
     0
@@ -23904,6 +25565,20 @@ window.familyArchive = {
     321
    ],
    "place": "Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1882,
+    0,
+    0
+   ],
+   "date": "1882",
+   "kind": "Birth",
+   "ids": [
+    335
+   ],
+   "place": "",
    "group": null
   },
   {
@@ -23932,6 +25607,20 @@ window.familyArchive = {
     151
    ],
    "place": "Bükkösd, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1883,
+    0,
+    0
+   ],
+   "date": "1883",
+   "kind": "Birth",
+   "ids": [
+    345
+   ],
+   "place": "Nyírbátor, Hungary",
    "group": null
   },
   {
@@ -23974,6 +25663,20 @@ window.familyArchive = {
     116
    ],
    "place": "Vienna, Austria",
+   "group": null
+  },
+  {
+   "key": [
+    1884,
+    0,
+    0
+   ],
+   "date": "1884",
+   "kind": "Birth",
+   "ids": [
+    339
+   ],
+   "place": "Magy, Szabolcs, Hungary",
    "group": null
   },
   {
@@ -24385,6 +26088,20 @@ window.familyArchive = {
   },
   {
    "key": [
+    1895,
+    0,
+    0
+   ],
+   "date": "1895",
+   "kind": "Birth",
+   "ids": [
+    333
+   ],
+   "place": "Szécskeresztúr, Zemplén, Hungary",
+   "group": null
+  },
+  {
+   "key": [
     1898,
     0,
     0
@@ -24395,6 +26112,20 @@ window.familyArchive = {
     91
    ],
    "place": "Debrecen, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1898,
+    0,
+    0
+   ],
+   "date": "1898",
+   "kind": "Birth",
+   "ids": [
+    334
+   ],
+   "place": "Szécskeresztúr, Zemplén, Hungary",
    "group": null
   },
   {
@@ -24411,20 +26142,6 @@ window.familyArchive = {
    ],
    "place": "Budapest, Kálvin tér Reformed Church",
    "group": 91
-  },
-  {
-   "key": [
-    1899,
-    0,
-    0
-   ],
-   "date": "1899",
-   "kind": "Death",
-   "ids": [
-    110
-   ],
-   "place": "",
-   "group": null
   },
   {
    "key": [
@@ -24452,6 +26169,20 @@ window.familyArchive = {
     306
    ],
    "place": "Budapest, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1899,
+    10,
+    18
+   ],
+   "date": "18 October 1899",
+   "kind": "Death",
+   "ids": [
+    110
+   ],
+   "place": "Nyírbátor, Hungary",
    "group": null
   },
   {
@@ -25325,6 +27056,20 @@ window.familyArchive = {
   {
    "key": [
     1938,
+    0,
+    0
+   ],
+   "date": "1938",
+   "kind": "Birth",
+   "ids": [
+    336
+   ],
+   "place": "Nyíregyháza, Hungary",
+   "group": null
+  },
+  {
+   "key": [
+    1938,
     8,
     24
    ],
@@ -25465,6 +27210,48 @@ window.familyArchive = {
   {
    "key": [
     1944,
+    4,
+    30
+   ],
+   "date": "30 April 1944",
+   "kind": "Death",
+   "ids": [
+    344
+   ],
+   "place": "",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    5,
+    0
+   ],
+   "date": "May 1944",
+   "kind": "Death",
+   "ids": [
+    345
+   ],
+   "place": "Germany",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    5,
+    0
+   ],
+   "date": "May 1944",
+   "kind": "Death",
+   "ids": [
+    347
+   ],
+   "place": "Germany",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
     6,
     0
    ],
@@ -25488,6 +27275,90 @@ window.familyArchive = {
     320
    ],
    "place": "Auschwitz",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    333
+   ],
+   "place": "Auschwitz, German-occupied Poland",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    334
+   ],
+   "place": "Auschwitz, German-occupied Poland",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    335
+   ],
+   "place": "Auschwitz, German-occupied Poland",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    336
+   ],
+   "place": "Auschwitz, German-occupied Poland",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    339
+   ],
+   "place": "Auschwitz, German-occupied Poland",
+   "group": null
+  },
+  {
+   "key": [
+    1944,
+    6,
+    6
+   ],
+   "date": "6 June 1944",
+   "kind": "Death",
+   "ids": [
+    341
+   ],
+   "place": "Auschwitz, German-occupied Poland",
    "group": null
   },
   {

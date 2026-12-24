@@ -736,6 +736,8 @@
 2 SOUR @S181@
 1 NOTE The 19 January issue puts him in his 58th year. The 26 January issue places his funeral one day before his father died.
 1 SOUR @S180@
+1 NOTE In June 1879 his Derecske farm advertised tobacco seedlings ready for planting.
+1 SOUR @S253@
 0 @I29@ INDI
 1 NAME Amália /Nagy/
 1 SEX F
@@ -860,6 +862,8 @@
 1 NAME Dr. Pál /Mandl/
 2 NOTE Spelling in the account of his wife’s death.
 2 SOUR @S189@
+1 NOTE Egyenlőség calls the MP a nephew of the deceased Eduard Mandel. The landowner Pál in the same article was Eduard’s son.
+1 SOUR @S246@
 0 @I33@ INDI
 1 NAME Berta /Fuchs/
 2 SOUR @S188@
@@ -2065,8 +2069,17 @@
 2 DATE 1814
 2 SOUR @S81@
 1 DEAT
-2 DATE 1899
+2 DATE 18 OCT 1899
+2 PLAC Nyírbátor, Hungary
 2 SOUR @S81@
+2 SOUR @S246@
+2 SOUR @S247@
+2 SOUR @S249@
+1 BURI
+2 DATE 20 OCT 1899
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S246@
+2 SOUR @S247@
 1 OCCU Founder of the Bóni industrial works in Nyírbátor
 2 SOUR @S80@
 1 NOTE Younger brother of Ábrahám. Nyírbátor made him its first honorary citizen in 1893.
@@ -2084,6 +2097,13 @@
 3 FORM jpeg
 2 TITL Eduárd Mandel
 1 SOUR @S180@
+1 NAME Eduard /Mandel/
+2 NOTE Spelling in Egyenlőség.
+2 SOUR @S246@
+1 NOTE The family notice says he died in his 85th year. Debreczeni Ellenőr gives his age as 85 and counts seven children, 35 grandchildren and 11 great-grandchildren among the mourners.
+1 SOUR @S248@
+1 NOTE Another report gives 34 grandchildren in the headline and 35 in the text. Its general comment about Hungarian names cannot establish any particular change of surname.
+1 SOUR @S250@
 0 @I111@ INDI
 1 NAME Dezső /Mandel/
 2 SOUR @S82@
@@ -2104,6 +2124,9 @@
 2 SOUR @S82@
 1 FAMC @F45@
 1 FAMS @F47@
+1 NAME Dezső /Mandl/
+2 NOTE Director named in his father’s obituary.
+2 SOUR @S246@
 0 @I112@ INDI
 1 NAME Mária /Mandel/
 2 SOUR @S82@
@@ -4722,6 +4745,374 @@
 2 RELA Possible match
 2 SOUR @S238@
 2 SOUR @S45@
+0 @I330@ INDI
+1 NAME Pál /Mandel/
+2 SOUR @S251@
+2 SOUR @S252@
+2 SOUR @S246@
+2 SOUR @S247@
+1 SEX M
+1 NOTE Eduárd’s son. The obituary names the younger Pál separately from the MP, Eduárd’s nephew. The place and date suggest a match to the father of Irén and Éva.
+1 NAME ifj. /Mandl/ Pál
+2 NOTE Younger Pál in the obituary. The prefix distinguishes a namesake.
+2 SOUR @S246@
+1 OCCU Landowner
+2 DATE 1899
+2 PLAC Szécskeresztúr, Zemplén, Hungary
+2 SOUR @S246@
+2 SOUR @S247@
+1 FAMC @F45@
+0 @I331@ INDI
+1 NAME Pál /Mandel/
+2 SOUR @S256@
+2 SOUR @S257@
+1 SEX M
+1 NOTE Father of two daughters born in Szécskeresztúr. Neither memorial entry names their grandfather. The link to the landowner is probable.
+1 NAME Pal /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S256@
+1 ASSO @I330@
+2 RELA Probable match
+2 SOUR @S246@
+2 SOUR @S247@
+2 SOUR @S251@
+2 SOUR @S252@
+2 SOUR @S256@
+2 SOUR @S257@
+1 FAMS @F135@
+0 @I332@ INDI
+1 NAME Mária /Holländer/
+2 SOUR @S256@
+2 SOUR @S257@
+2 SOUR @S254@
+1 SEX F
+1 NOTE Both daughters’ memorial entries name Holländer Mária. The Nyíregyháza list gives Hollender. The records do not date a change of spelling.
+1 NAME Mária /Hollender/
+2 NOTE The spelling beside both daughters on the local list.
+2 SOUR @S254@
+1 NAME Maria /Hollaender/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S256@
+1 FAMS @F135@
+0 @I333@ INDI
+1 NAME Irén /Mandel/
+2 SOUR @S256@
+2 SOUR @S254@
+1 SEX F
+1 BIRT
+2 DATE 1895
+2 PLAC Szécskeresztúr, Zemplén, Hungary
+2 SOUR @S256@
+1 NAME Iren /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S256@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 732 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S256@
+1 FAMC @F135@
+0 @I334@ INDI
+1 NAME Éva /Mandel/
+2 SOUR @S257@
+2 SOUR @S254@
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Szécskeresztúr, Zemplén, Hungary
+2 SOUR @S257@
+1 NOTE Mandel was also her birth surname. Her daughter’s memorial names her and Dr. Jenő Mandel as the parents.
+1 NAME Dr. /Mandel/ Jenőné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S257@
+1 NAME Eva /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S257@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 734 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S257@
+1 FAMC @F135@
+1 FAMS @F136@
+0 @I335@ INDI
+1 NAME Dr. Jenő /Mandel/
+2 SOUR @S258@
+2 SOUR @S254@
+1 SEX M
+1 BIRT
+2 DATE 1882
+2 SOUR @S258@
+1 NOTE The list identifies his wife as Éva, born Mandel. The memorial entry for their daughter names the couple.
+1 NAME Dr. Jeno /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S258@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 733 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S258@
+1 FAMS @F136@
+1 FAMC @F137@
+0 @I336@ INDI
+1 NAME Mária /Mandel/
+2 SOUR @S259@
+2 SOUR @S254@
+1 SEX F
+1 BIRT
+2 DATE 1938
+2 PLAC Nyíregyháza, Hungary
+2 SOUR @S259@
+1 NAME Maria /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S259@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 735 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S259@
+1 FAMC @F136@
+0 @I337@ INDI
+1 NAME Károly /Mandel/
+2 SOUR @S258@
+2 SOUR @S260@
+2 SOUR @S261@
+1 SEX M
+1 NOTE The father of Hermina, Jenő and Szerén belongs to an earlier generation than the lawyer born in 1876.
+1 NAME Karoly /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S258@
+1 FAMS @F137@
+0 @I338@ INDI
+1 NAME Mari /Kaimovits/
+2 SOUR @S258@
+2 SOUR @S260@
+2 SOUR @S261@
+2 SOUR @S254@
+1 SEX F
+1 NAME Mária /Kaimovits/
+2 NOTE Local list for Jenő and Szeréna.
+2 SOUR @S254@
+1 NAME Mária /Kalmanovits/
+2 NOTE Conflicting maternal name on Hermina’s row. The three Budapest entries agree on Kaimovits Mari.
+2 SOUR @S254@
+1 FAMS @F137@
+0 @I339@ INDI
+1 NAME Szerén /Mandel/
+2 SOUR @S260@
+2 SOUR @S254@
+1 SEX F
+1 BIRT
+2 DATE 1884
+2 PLAC Magy, Szabolcs, Hungary
+2 SOUR @S260@
+1 NOTE The Budapest record calls her a widow. The Nyíregyháza entry uses her married name. No date of death is assigned to Jenő Korach.
+1 NAME Szeréna /Mandel/
+2 NOTE Birth name on the local list.
+2 SOUR @S254@
+1 NAME Szeréna /Korach/
+2 NOTE Married surname in the local list index.
+2 SOUR @S260@
+1 NAME Szeren /Korach/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S260@
+1 NAME /Korach/ Jenőné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S254@
+1 NAME özv. /Korach/ Jenőné
+2 NOTE Widowed name in the Budapest memorial.
+2 SOUR @S260@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 636 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S260@
+1 FAMS @F138@
+1 FAMC @F137@
+0 @I340@ INDI
+1 NAME Jenő /Korach/
+2 SOUR @S260@
+2 SOUR @S254@
+1 SEX M
+1 NAME Jeno /Korach/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S260@
+1 FAMS @F138@
+0 @I341@ INDI
+1 NAME Hermina /Mandel/
+2 SOUR @S261@
+2 SOUR @S254@
+1 SEX F
+1 BIRT
+2 DATE 1880
+2 PLAC Magy, Szabolcs, Hungary
+2 SOUR @S261@
+1 NOTE The memorial gives the same parents as for Jenő and Szerén. The local list gives a different spelling of her mother’s surname, Kalmanovits.
+1 NAME /Moskovits/ Emilné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S261@
+1 NAME /Moskovitz/ Emilné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S254@
+1 NAME Hermina /Moskovits/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S261@
+1 NAME Hermina /Moskovitz/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S261@
+1 DEAT Y
+2 TYPE Murdered in the Shoah
+2 DATE 6 JUN 1944
+2 PLAC Auschwitz, German-occupied Poland
+2 NOTE Date in note 757 to the Nyíregyháza list.
+2 SOUR @S254@
+2 SOUR @S261@
+1 FAMC @F137@
+1 FAMS @F139@
+0 @I342@ INDI
+1 NAME Emil /Moskovitz/
+2 SOUR @S254@
+2 SOUR @S265@
+1 SEX M
+1 NOTE Recorded in the 1944 census. His fate is unknown. The note about Auschwitz belongs to Hermina.
+1 NAME Emil /Moskovits/
+2 NOTE Spelling in the memorial record for Hermina.
+2 SOUR @S261@
+1 FAMS @F139@
+1 FAMC @F140@
+0 @I343@ INDI
+1 NAME Sarolta /Kohn/
+2 SOUR @S254@
+2 SOUR @S265@
+1 SEX F
+1 FAMS @F140@
+0 @I344@ INDI
+1 NAME Samu /Mandel/
+2 SOUR @S254@
+2 SOUR @S264@
+1 SEX M
+1 DEAT
+2 DATE 30 APR 1944
+2 SOUR @S254@
+1 NOTE Note 736 gives Nyíregyháza. Yad Vashem indexes the same list as a murder at Auschwitz on that day. Both place and circumstances need verification. His father is unknown.
+1 SOUR @S264@
+1 FAMC @F141@
+0 @I345@ INDI
+1 NAME Erzsébet /Mandel/
+2 SOUR @S262@
+2 SOUR @S82@
+1 SEX F
+1 BIRT
+2 DATE 1883
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S262@
+1 NOTE One of the daughters of Dezső Mandel and Gizella Kern. Her birth and married surnames were both Mandel. The memorial supplies her husband’s title and given name.
+1 NAME Dr. /Mandel/ Károlyné
+2 NOTE Married name in Hungarian order.
+2 SOUR @S262@
+1 NAME Erzsebet /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S262@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE MAY 1944
+2 PLAC Germany
+2 NOTE Reported month and country. The Budapest entry gives a death. Yad Vashem lists the person as murdered but its source status reads missing.
+2 SOUR @S262@
+1 FAMC @F47@
+1 FAMS @F142@
+0 @I346@ INDI
+1 NAME Dr. Károly /Mandel/
+2 SOUR @S262@
+1 SEX M
+1 NOTE Identified as Erzsébet’s husband. A lawyer of this name practised in her birthplace, but a marriage record is needed to identify him securely.
+1 NAME Dr. Karoly /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S262@
+1 FAMS @F142@
+0 @I347@ INDI
+1 NAME Dr. Károly /Mandel/
+2 SOUR @S263@
+2 SOUR @S255@
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 PLAC Somos
+2 SOUR @S263@
+1 NOTE The lawyer and the Budapest memorial entry agree on name, title, year and birthplace. The possible match to Erzsébet’s husband also rests on his practice in Nyírbátor and the reported deaths in May 1944.
+1 NAME Dr. Karoly /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S263@
+1 OCCU Lawyer
+2 DATE FROM 1906
+2 PLAC Nyírbátor, Hungary
+2 SOUR @S255@
+1 OCCU Lawyer
+2 DATE FROM 1927
+2 PLAC Pécs, Hungary
+2 SOUR @S255@
+1 DEAT Y
+2 TYPE Shoah victim
+2 DATE MAY 1944
+2 PLAC Germany
+2 NOTE Reported month and country. The Budapest entry gives a death. Yad Vashem lists the person as murdered but its source status reads missing.
+2 SOUR @S263@
+1 ASSO @I346@
+2 RELA Probable match
+2 SOUR @S262@
+2 SOUR @S263@
+2 SOUR @S255@
+1 FAMC @F143@
+0 @I348@ INDI
+1 NAME Pál /Mandel/
+2 SOUR @S263@
+1 SEX M
+1 NOTE Father of Károly born in Somos. The names of both parents resemble those of Irén and Éva, born in another town 19 and 22 years later.
+1 NAME Pal /Mandel/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S263@
+1 ASSO @I331@
+2 RELA Possible match
+2 SOUR @S263@
+2 SOUR @S256@
+2 SOUR @S257@
+1 FAMS @F143@
+0 @I349@ INDI
+1 NAME Mária /Hollender/
+2 SOUR @S263@
+1 SEX F
+1 NOTE The memorial record for Dr. Károly Mandel names Hollender Mária. A common name and similar spelling alone cannot establish that she also bore Irén and Éva.
+1 NAME Maria /Hollender/
+2 NOTE Spelling in the Yad Vashem index.
+2 SOUR @S263@
+1 ASSO @I332@
+2 RELA Possible match
+2 SOUR @S263@
+2 SOUR @S256@
+2 SOUR @S257@
+1 FAMS @F143@
+0 @I350@ INDI
+1 NAME Mária /Kaimovits/
+2 SOUR @S254@
+2 SOUR @S264@
+1 SEX F
+1 NOTE Mother of Samu. The name matches that on Jenő’s and Szeréna’s entries. No father is named for Samu, so he is not assigned to their family.
+1 ASSO @I338@
+2 RELA Possible match
+2 SOUR @S254@
+2 SOUR @S264@
+2 SOUR @S258@
+1 FAMS @F141@
 0 @F1@ FAM
 1 HUSB @I1@
 1 CHIL @I6@
@@ -5047,10 +5438,13 @@
 1 CHIL @I111@
 1 CHIL @I112@
 1 CHIL @I130@
+1 CHIL @I330@
 1 SOUR @S93@
 1 SOUR @S96@
 1 SOUR @S80@
 1 SOUR @S82@
+1 SOUR @S246@
+1 SOUR @S247@
 0 @F46@ FAM
 1 HUSB @I113@
 1 WIFE @I112@
@@ -5060,7 +5454,9 @@
 1 HUSB @I111@
 1 WIFE @I114@
 1 CHIL @I115@
+1 CHIL @I345@
 1 SOUR @S82@
+1 SOUR @S262@
 0 @F48@ FAM
 1 HUSB @I35@
 1 WIFE @I116@
@@ -5653,6 +6049,60 @@
 1 CHIL @I327@
 1 SOUR @S238@
 1 NOTE The birth index supplies both parents. It does not give a marriage date or establish that this is the same household as the parents of Elemér Fried.
+0 @F135@ FAM
+1 HUSB @I331@
+1 WIFE @I332@
+1 CHIL @I333@
+1 CHIL @I334@
+1 SOUR @S256@
+1 SOUR @S257@
+1 SOUR @S254@
+0 @F136@ FAM
+1 HUSB @I335@
+1 WIFE @I334@
+1 CHIL @I336@
+1 SOUR @S259@
+1 SOUR @S258@
+1 SOUR @S257@
+1 SOUR @S254@
+0 @F137@ FAM
+1 HUSB @I337@
+1 WIFE @I338@
+1 CHIL @I341@
+1 CHIL @I335@
+1 CHIL @I339@
+1 SOUR @S258@
+1 SOUR @S260@
+1 SOUR @S261@
+0 @F138@ FAM
+1 HUSB @I340@
+1 WIFE @I339@
+1 SOUR @S260@
+1 SOUR @S254@
+0 @F139@ FAM
+1 HUSB @I342@
+1 WIFE @I341@
+1 SOUR @S254@
+1 SOUR @S261@
+0 @F140@ FAM
+1 WIFE @I343@
+1 CHIL @I342@
+1 SOUR @S254@
+1 SOUR @S265@
+0 @F141@ FAM
+1 WIFE @I350@
+1 CHIL @I344@
+1 SOUR @S254@
+1 SOUR @S264@
+0 @F142@ FAM
+1 HUSB @I346@
+1 WIFE @I345@
+1 SOUR @S262@
+0 @F143@ FAM
+1 HUSB @I348@
+1 WIFE @I349@
+1 CHIL @I347@
+1 SOUR @S263@
 0 @S1@ SOUR
 1 TITL Friends of Budapest Jewish Cemetery, records 16061 and 16062
 1 NOTE archive/kozma-16062.json
@@ -6478,4 +6928,88 @@
 0 @S245@ SOUR
 1 TITL Varga E. Árpád, historical place names of Homoroade, Satu Mare. Place-name reference only
 1 NOTE https://nepszamlalas.adatbank.ro/?megye=SM&nev=Homorod+kozseg&pg=nevvaltozatok
+0 @S246@ SOUR
+1 TITL Egyenlőség, 22 October 1899, deaths. Eduard Mandel, his sons Dezső and Pál and his nephew the MP
+1 NOTE archive/sources/XVIII-43-18991022.pdf#page=12
+1 NOTE https://dspace.bcucluj.ro/bitstream/123456789/91241/1/XVIII-43-18991022.pdf#page=12
+0 @S247@ SOUR
+1 TITL Felsőmagyarországi Hírlap, 21 October 1899. Ede Mandel and his son in Szécskeresztúr
+1 NOTE archive/sources/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3
+1 NOTE https://epa.oszk.hu/03500/03581/00100/pdf/EPA03581_felsomagyarorszagi_hirlap_1899_084.pdf#page=3
+0 @S248@ SOUR
+1 TITL Debreczeni Ellenőr, 20 October 1899, midday issue. Seven children, 35 grandchildren and 11 great-grandchildren
+1 NOTE archive/sources/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2
+1 NOTE https://epa.oszk.hu/05500/05559/05168/pdf/EPA05559_debreczeni_ellenor_1899_268_deli.pdf#page=2
+0 @S249@ SOUR
+1 TITL Debreczen-Nagyváradi Értesítő, 22 October 1899. Family notice for Eduárd Mandel
+1 NOTE archive/sources/Debreczen_Nagyvaradi_Ertesito_1899_43.pdf#page=2
+1 NOTE https://dea.lib.unideb.hu/server/api/core/bitstreams/dc4e438b-2d7c-4783-8cf6-58aaa3ac773c/content#page=2
+0 @S250@ SOUR
+1 TITL Debreczeni Ujság, 20 October 1899. Harmincznégy unoka, with a different number in the text
+1 NOTE archive/sources/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3
+1 NOTE https://epa.oszk.hu/05500/05567/00552/pdf/EPA05567_debreczeni_ujsag_1899_262.pdf#page=3
+0 @S251@ SOUR
+1 TITL Zemplén, 5 September 1897. Estate advertisement listing Pál Mandel at Szécskeresztúr
+1 NOTE archive/sources/EPA04772_zemplen_1897_36.pdf#page=11
+1 NOTE https://epa.oszk.hu/04700/04772/00921/pdf/EPA04772_zemplen_1897_36.pdf#page=11
+0 @S252@ SOUR
+1 TITL Zemplén, 23 September 1905. Pál Mandel of Szécskeresztúr on the county list of leading taxpayers
+1 NOTE archive/sources/EPA04772_zemplen_1905_105.pdf#page=2
+1 NOTE https://epa.oszk.hu/04700/04772/01670/pdf/EPA04772_zemplen_1905_105.pdf#page=2
+0 @S253@ SOUR
+1 TITL Debreczen-Nagyváradi Értesítő, 1 and 29 June 1879. Tobacco seedlings on Jakab Mandel’s farm at Derecske
+1 NOTE archive/sources/Debreczen_Nagyvaradi_Ertesito_1879_24.pdf#page=5
+1 NOTE https://dea.lib.unideb.hu/server/api/core/bitstreams/2c2ef9f6-e1be-4819-81d8-13398eb5c9bf/content#page=5
+1 NOTE https://dea.lib.unideb.hu/server/api/core/bitstreams/bc134bb2-8697-48c2-962b-f7068c68e26a/content#page=4
+0 @S254@ SOUR
+1 TITL Hungarian National Archives, Nyíregyháza Jewish residents, 11 April 1944. Printed pp. 253, 267 and 271 with later notes 636, 732–736 and 757
+1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=107
+1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=93
+1 NOTE https://mnl.gov.hu/sites/default/files/szszbml/a_nyiregyhazi_zsidok_nevsora_0.pdf#page=111
+0 @S255@ SOUR
+1 TITL Pécs-Baranyai Ismertető, 1934. Biography of Dr. Károly Mandel, lawyer born in Somos in 1876
+1 NOTE https://www.mediadigitar.hu/idoszaki/kezi_konyvtar/pecsbaranyaiismerteto_01_1934.pdf#page=398
+0 @S256@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Irén Mandel, born 1895 in Szécskeresztúr
+1 NOTE https://nevek.hdke.hu/en/person/87330
+1 NOTE https://collections.yadvashem.org/en/names/5829514
+1 NOTE https://collections.yadvashem.org/en/names/11300235
+0 @S257@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Éva Mandel, Dr. Mandel Jenőné, born 1898 in Szécskeresztúr
+1 NOTE https://nevek.hdke.hu/en/person/88096
+1 NOTE https://collections.yadvashem.org/en/names/14792162
+0 @S258@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Dr. Jenő Mandel, born 1882
+1 NOTE https://nevek.hdke.hu/en/person/20781
+1 NOTE https://collections.yadvashem.org/en/names/5829499
+1 NOTE https://collections.yadvashem.org/en/names/11300238
+0 @S259@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Mária Mandel, born 1938 in Nyíregyháza
+1 NOTE https://nevek.hdke.hu/en/person/7908
+1 NOTE https://collections.yadvashem.org/en/names/5829356
+1 NOTE https://collections.yadvashem.org/en/names/11300248
+0 @S260@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Szerén or Szeréna Mandel, widow of Jenő Korach, born 1884
+1 NOTE https://nevek.hdke.hu/en/person/33836
+1 NOTE https://collections.yadvashem.org/en/names/13561788
+1 NOTE https://collections.yadvashem.org/en/names/11207846
+0 @S261@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Hermina Mandel, Moskovits Emilné, born 1880
+1 NOTE https://nevek.hdke.hu/en/person/24477
+1 NOTE https://collections.yadvashem.org/en/names/13460247
+1 NOTE https://collections.yadvashem.org/en/names/11318260
+0 @S262@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Erzsébet Mandel, Dr. Mandel Károlyné, born 1883 in Nyírbátor
+1 NOTE https://nevek.hdke.hu/en/person/30300
+1 NOTE https://collections.yadvashem.org/en/names/5837262
+0 @S263@ SOUR
+1 TITL Budapest Holocaust Memorial Center and Yad Vashem. Dr. Károly Mandel, born 1876 in Somos
+1 NOTE https://nevek.hdke.hu/en/person/77248
+1 NOTE https://collections.yadvashem.org/en/names/5837272
+0 @S264@ SOUR
+1 TITL Yad Vashem, Nyíregyháza list. Samu Mandel, son of Mária Kaimovits. The death place differs from printed note 736
+1 NOTE https://collections.yadvashem.org/en/names/11300256
+0 @S265@ SOUR
+1 TITL Yad Vashem, Nyíregyháza list. Emil Moskovitz, son of Sarolta Kohn, recorded in the census
+1 NOTE https://collections.yadvashem.org/en/names/11318211
 0 TRLR

@@ -23,6 +23,10 @@
   const names = p => [...new Set(p.names.map(n => n[0]))];
   const branchLabels = {
     1:'father of Elemér',328:'father of Béla Jeremiás',
+    330:'son of Eduárd',331:'father of Irén',348:'father of Károly',
+    337:'father of Jenő',346:'husband of Erzsébet',347:'lawyer in Pécs',
+    338:'mother of Jenő',350:'mother of Samu',332:'mother of Irén',349:'mother of Károly',
+    112:'mother of Gizella',336:'born 1938',345:'daughter of Dezső',
     125:'born 1910',126:'wife of Béla Somogyi',137:'born 1846',139:'born 1822',141:'died 1835',
     143:'born 1749',147:'father of János',151:'born 1882',158:'born 1902',159:'daughter of Manó',
     166:'died 1922',167:'wife of Ignác Németh',169:'wife of Kálmán Nádosy',177:'wife of Richárd Stefaics',
@@ -234,7 +238,12 @@
       const path=refs[0];
       row.append(path?link(name,path):name);
       if(path?.startsWith('https://gis.erda.hu/'))row.append(' · ',link('Search cemetery',refs.at(-1)));
-      else if(refs[1])row.append(' · ',link(refs[1].endsWith('.xls')?'Download index (XLS)':'Online source',refs[1]));
+      else for(const [i,url] of refs.entries()){
+        if(!i)continue;
+        const yv=url.match(/yadvashem\.org\/en\/names\/(\d+)/);
+        const label=yv?'Yad Vashem '+yv[1]:url.endsWith('.xls')?'Download index (XLS)':refs.length>2?'Online source '+i:'Online source';
+        row.append(' · ',link(label,url));
+      }
       content.append(row);
     }
   }
@@ -263,7 +272,7 @@
     // Only read the date field. A note can mention conflicting years.
     const year = kind => p.events.find(x=>x.startsWith(kind+' · '))?.split(' · ')[1]
       ?.match(/^(?:(?:AFT|BEF|ABT|CAL|EST) )?(?:(?:\d\d? )?[A-Z]{3} )?(\d{4})$/)?.[1];
-    const b=year('Birth'),d=year('Death')||year('Murdered in the Shoah');
+    const b=year('Birth'),d=year('Death')||year('Murdered in the Shoah')||year('Shoah victim');
     if(b&&d)return (p.events.some(x=>x.startsWith('Birth · ABT'))?'c. ':'')+b+' – '+d;
     return b?'Born '+b:d?'Died '+d:'';
   };
@@ -284,7 +293,7 @@
     card.append(el('span',heading,'name'));
     if(year)card.append(el('span',year,'life'));
     const other=alias(i);
-    if(other)card.append(el('span',other,'aliases'));
+    if(other&&clean(other)!==clean(branchLabels[i]||''))card.append(el('span',other,'aliases'));
     if(p.war)card.append(el('span',p.war.split(' · ')[0],'war'));
     if(p.media.length&&!photo)card.append(el('span',p.media.length+(p.media.length===1?' image':' images'),'counter'));
     nodes.set(i,card);
@@ -295,9 +304,9 @@
     const p=people[i],aliases=names(p).slice(1);
     // Keep surname changes and married forms in view. Full readings, with
     // uncertain spellings and citations, open on the name.
-    const short={327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
+    const short={330:'ifj. Mandl Pál · Szécskeresztúr',331:'Father of Irén and Éva',346:'Husband of Erzsébet',347:'Lawyer in Pécs',348:'Father of the lawyer',349:'Mother of the lawyer',350:'Mother of Samu',327:'Possible brother of Elemér',328:'Possibly Elemér’s father',329:'Possibly Elemér’s mother',321:'Indexed as Cornell E. Szolloy · possibly Cornell Szollosy',322:'Possibly Leonor M. Emery',324:'Jean Emery · Mrs. Cornell Emery',84:'Possibly Klára Fejér · Kiss Elemérné',85:'Possibly Lívia Friss · Dr. Fáy Endréné',292:'Özv. Dr. Schultz Henrikné · Dr. Fenyő Sománé',293:'Earlier Sándor Mandel',294:'Earlier György Mandel',32:'Birth year disputed',28:'Jákob Mandel · Jákob Mendli',71:'Regina Békés · Békés Emilné',97:'Janka Kuffler · Dr. Beer Mórné',98:'Ilona Roth · Dr. Róth Márkné',11:'Born Bernát Weinberger',2:'Born Elemér Fried',3:'Born Arthur Weinberger',4:'Ilonka · Fejér Elemérné',5:'Registered as Arthur Tivadar György Fejér',6:'Born Andor Fried',35:'Later Ignácz Mándy',56:'Given name uncertain',57:'Birth surname unknown',117:'Sámuel Dezső Mándy · Likely born Sámuel Mandel'}[i];
     const forms=aliases.filter((s,k)=>/né$/.test(s)||/earlier surname|original surname|birth surname|married name|before the change/i.test(p.names[k+1][1]));
-    return short||forms.join(' · ')||aliases[0];
+    return short||forms.join(' · ')||aliases.find(s=>clean(s)!==clean(names(p)[0]));
   }
   // A row is a documented couple, a pair of parents, or one person.
   // Never join a child to the second spouse just because the pair is shown.
@@ -343,11 +352,14 @@
         const sibling=p.other.some(([j,role])=>/^(Sister|Brother)$/.test(role)&&j<id);
         const other=p.other.filter(([j,role])=>role==='Probable match' || role==='Possible match' || /father|mother/i.test(role)&&!p.parents.length ||
           j<id&&(/^(Sister|Brother)$/.test(role)||!sibling&&/^(Brother|Sister)-in-law$/.test(role)));
+        // All cross-links share a single subgrid cell under this person.
+        const links=el('div','','cross-links');
         for(const [j,label] of other){
           const a=jumpLink(label+' · '+familyName(j),j,'connection');
           if(/probable|possible/i.test(label))a.classList.add('tentative');
-          node.append(a);
+          links.append(a);
         }
+        if(other.length)node.append(links);
         pair.append(node);
       }
     }
@@ -458,8 +470,8 @@
     if(day)stamp.title=e.date;
     row.append(stamp);
     const box=el('div','','house');
-    const victim=e.kind==='Death'&&people[e.ids[0]].war?.startsWith('Murdered in the Shoah');
-    const what=victim?'Murdered in the Shoah':({88:'Wedding announced for'})[e.group]||e.kind;
+    const status=e.kind==='Death'&&people[e.ids[0]].war?.split(' · ')[0];
+    const what=status==='Murdered in the Shoah'?status:status==='Shoah victim'?'Reported death in the Shoah':({88:'Wedding announced for'})[e.group]||e.kind;
     box.append(el('span',[what,day].filter(Boolean).join(' · '),'event-kind'));
     if(e.kind==='Marriage'){
       addPartners(box,unionsOf(home.get(e.ids[0])).find(g=>g.family===e.group),true);
@@ -564,7 +576,7 @@
       branch==='Core'&&(b<=10||[56,57,89,90,327,328,329].includes(b))||
       branch==='Arthur'&&([3,4,8,95].includes(b)||b>=11&&b<=27||b>=208&&b<=217||b>=321&&b<=326)||
       branch==='Gerenday'&&(b===25||b>=215&&b<=283)||
-      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318)||
+      branch==='Mandel'&&(b===13||b>=28&&b<=55||b===58||b>=109&&b<=136||b>=284&&b<=287||b>=291&&b<=318||b>=330&&b<=350)||
       branch==='Baranya'&&([117,123,124,125,126,131,132,133].includes(b)||b>=137&&b<=207)||
       branch==='Beer'&&(b===8||b>=95&&b<=108||b===319||b===320)||
       branch==='Bekes'&&(b>=54&&b<=74&&![56,57,58].includes(b)||b===88||b>=91&&b<=94||b>=288&&b<=290)||

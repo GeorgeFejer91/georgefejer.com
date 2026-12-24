@@ -73,7 +73,7 @@ button:not(.person,.picture){min-height:max(44px,var(--measured,0px))}
  html:not(.large-text) #households .partners .node:last-child{grid-column:3}
  html:not(.large-text) #households .partners .node .generation.up{grid-row:1;align-self:end}
  html:not(.large-text) #households .partners .person{grid-row:2;align-self:start}
- html:not(.large-text) #households .partners .node>.connection{grid-row:3}
+ html:not(.large-text) #households .partners .node>.cross-links{grid-row:3}
  html:not(.large-text) #households .partners>span{grid-row:2;grid-column:2;align-self:start;margin-top:8px}
 }
 .rings::before,.rings::after{content:"";width:12px;height:12px;position:absolute;top:50%;left:50%;border:1.5px solid var(--accent);border-radius:100%;background:#0d0d0c;box-shadow:0 0 0 3px #0d0d0c;transform:translate(-80%,-50%)}
@@ -88,6 +88,7 @@ button:not(.person,.picture){min-height:max(44px,var(--measured,0px))}
 .generation.down .kin{flex-basis:100%}
 .connection,.period{color:var(--quiet);font-size:.9rem;max-width:100%;padding:5px 0}
 .connection{color:#d8bf99;text-wrap:balance}
+.cross-links{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:6px;max-width:100%}
 .connection.tentative{border-bottom:1px dashed var(--accent)}
 .period{position:relative;justify-content:flex-start;gap:10px;width:calc(100% - var(--axis) + 1px);margin-left:calc(var(--axis) - 1px);padding:.5rem 1rem;border-left:1px dashed var(--line);text-align:left}
 .period[aria-expanded=true]{color:var(--accent)}
